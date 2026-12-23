@@ -19,6 +19,18 @@ TSI pomaga uczyć się, porządkować informacje i sprawdzać rozwiązania w roz
 
 Demo odtwarza trzy gotowe dialogi o definicji, całce i niepewności. Działa bez instalacji i bez serwera. Pełna paczka zawiera Pythona i modele. Panel otwiera się w przeglądarce, a serwer można zamknąć przez `ZATRZYMAJ.bat`. Podane rozmiary dotyczą plików w folderach wydania.
 
+## Informacja o dostępności pełnego kodu projektu
+
+Ze względu na ograniczenia finansowe nie mam obecnie możliwości udostępnienia pełnego kodu źródłowego projektu TSI 1.4 w tym repozytorium.
+
+Projekt obejmuje rozbudowaną strukturę kodu, modułów, modeli, wag i pozostałych zasobów, których kompletna publikacja wymaga odpowiednich możliwości technicznych i finansowych. W obecnej sytuacji nie jestem w stanie zapewnić takiego transferu i utrzymania wszystkich plików.
+
+Repozytorium będzie zatem udostępniać dostępne materiały, dokumentację, historię rozwoju, opisy architektury oraz wybrane elementy implementacji.
+
+**Brak pełnego kodu w repozytorium nie oznacza, że projekt jest niekompletny lub że jego rozwój został zakończony.** Pełna wersja TSI 1.4 istnieje poza tym repozytorium, a jej udostępnienie pozostaje uzależnione od możliwości technicznych i finansowych.
+
+Dziękuję wszystkim osobom zainteresowanym projektem za zrozumienie.
+
 ## Sprzęt i połączenie
 
 - **Windows x64** i przeglądarka z obsługą JavaScriptu. Uruchomienie i rozmowę testową sprawdzono na komputerze z **Intel Core i5-3470T**.
