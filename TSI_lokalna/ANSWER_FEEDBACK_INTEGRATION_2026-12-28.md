@@ -33,7 +33,7 @@ Dodano brakujący, jawny cykl korekty odpowiedzi, wykorzystujący istniejący ma
 - `tsi_general/context_memory.py` — zwracanie referencji wersji zapisanej odpowiedzi.
 - `tsi_general/assistant.py` — odczyt zatwierdzonej korekty przed zwykłym routingiem.
 - `tsi_general/server.py` — endpoint `/api/feedback`, kontrola pochodzenia referencji i fallback rejestracji odpowiedzi dla ścieżek wcześniejszego powrotu.
-- `tsi_general/web/index.html` — formularz poprawki przy odpowiedzi oraz wybór przy konflikcie.
+- `tsi_general/web/index.html` — formularz poprawki przy odpowiedzi i komunikat o zapisanej korekcie.
 - `tsi_general/tests/test_answer_feedback.py` — testy izolacji profili, ścisłego dopasowania, najnowszej poprawki, integracji z Assistant.handle i walidacji referencji.
 - `.github/workflows/tsi-answer-feedback.yml` — izolowany workflow testowy dla tej funkcji.
 
@@ -47,16 +47,15 @@ Dodano brakujący, jawny cykl korekty odpowiedzi, wykorzystujący istniejący ma
 
 ## Następny etap
 
-1. Potwierdzić zielony wynik izolowanego unittest w GitHub Actions.
-2. Przeprowadzić test HTTP na lokalnym pakiecie: odpowiedź → zapis poprawki → nowa rozmowa w tym samym profilu → ponowne identyczne pytanie → odczyt poprawki.
-3. Dodać test, że pytanie podobne, ale nieidentyczne, nie dostaje starej korekty.
-4. Dopiero po stabilnym cyklu ocenić osobny mechanizm uczenia readoutu na izolowanej kopii i zbiorze hold-out.
+1. Przeprowadzić test na lokalnym pakiecie Windows: odpowiedź → zapis poprawki → nowa rozmowa w tym samym profilu → ponowne identyczne pytanie → odczyt poprawki.
+2. Sprawdzić zachowanie po restarcie aplikacji i po resecie rozmowy.
+3. Dopiero po stabilnym cyklu ocenić osobny mechanizm uczenia readoutu na izolowanej kopii i zbiorze hold-out.
 
 ## Status
 
 - Kod korekty i pamięci: dodany do gałęzi importowej.
 - UI i API: podłączone statycznie w kodzie.
-- Testy jednostkowe funkcji: 6/6 zaliczone w GitHub Actions.
+- Testy jednostkowe i HTTP funkcji: 7/7 zaliczone w GitHub Actions.
 - Test end-to-end HTTP na uruchomionej aplikacji Windows: nie wykonany.
 - Wagi / checkpointy: bez zmian.
 - Merge do `main`: nie wykonano.
