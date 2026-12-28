@@ -1,0 +1,64 @@
+name: TSI original joint core source check
+
+on:
+  push:
+    branches:
+      - import/tsi-lokalna-2026-12-28
+    paths:
+      - "TSI_lokalna/tsi_native/joint_core.py"
+      - "TSI_lokalna/app/tsi_shared/dual_task_runtime/joint_core.py"
+      - ".github/workflows/tsi-joint-core-source.yml"
+  pull_request:
+    paths:
+      - "TSI_lokalna/tsi_native/joint_core.py"
+      - "TSI_lokalna/app/tsi_shared/dual_task_runtime/joint_core.py"
+      - ".github/workflows/tsi-joint-core-source.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  verify-source:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Verify recovered source and local dependencies
+        run: |
+          set -euo pipefail
+          python -m py_compile TSI_lokalna/tsi_native/joint_core.py
+          python -m py_compile TSI_lokalna/app/tsi_shared/dual_task_runtime/joint_core.py
+          python - <<'PY'
+          import ast
+          import hashlib
+          from pathlib import Path
+
+          root = Path("TSI_lokalna")
+          native = root / "tsi_native"
+          runtime = root / "app/tsi_shared/dual_task_runtime"
+          expected = "90f6913be1ac2fbe98796831cefb5912e5f4f2ac569757c801a159c90de8f18d"
+          source = native / "joint_core.py"
+          assert hashlib.sha256(source.read_bytes()).hexdigest() == expected
+          assert (runtime / "joint_core.py").read_bytes() == source.read_bytes()
+
+          for folder in (native, runtime):
+              for dependency in (
+                  "definition_matrix_dual.py",
+                  "question_matrix_dual.py",
+                  "source_spans.py",
+              ):
+                  assert (folder / dependency).is_file(), f"Missing {folder / dependency}"
+
+          tree = ast.parse((native / "train_memory_rehearsal_v2.py").read_text(encoding="utf-8"))
+          imports = [
+              alias.name
+              for node in ast.walk(tree)
+              if isinstance(node, ast.ImportFrom)
+              for alias in node.names
+          ]
+          assert "restore_joint" in imports
+          assert (native / "joint_core.py").is_file()
+          print("Original joint_core SHA-256 verified; both runtime copies match; imports and dependencies present.")
+          PY
