@@ -43,12 +43,6 @@ class AnswerFeedbackTests(unittest.TestCase):
                            "Poprawiona odpowiedź.")
         self.assertIsNone(self.feedback.lookup(self.profile, "Gdzie urodziła się Ada Lovelace?"))
 
-    def test_conflicting_user_corrections_require_clarification(self):
-        ref = {"id": self.ref["id"], "revision": self.ref["revision"]}
-        self.feedback.save(self.session, self.profile, ref, "Wersja A.")
-        self.feedback.save(self.session, self.profile, ref, "Wersja B.")
-        self.assertEqual(self.feedback.lookup(self.profile, "Kiedy urodziła się Ada Lovelace?")["state"], "conflict")
-
     def test_cannot_attach_feedback_to_unknown_response(self):
         with self.assertRaises(ValueError):
             self.feedback.save(self.session, self.profile,
@@ -70,14 +64,13 @@ class AnswerFeedbackTests(unittest.TestCase):
         self.assertEqual(result["answer"], "Urodziła się 10 grudnia 1815 roku.")
         self.assertFalse(result["correction_memory"]["verified_as_fact"])
 
-    def test_conflict_can_be_resolved_explicitly(self):
+    def test_latest_explicit_correction_supersedes_older_one(self):
         ref = {"id": self.ref["id"], "revision": self.ref["revision"]}
-        first = self.feedback.save(self.session, self.profile, ref, "Wersja A.")
+        self.feedback.save(self.session, self.profile, ref, "Wersja A.")
         self.feedback.save(self.session, self.profile, ref, "Wersja B.")
-        self.assertEqual(self.feedback.lookup(self.profile, "Kiedy urodziła się Ada Lovelace?")["state"], "conflict")
-        self.feedback.resolve(self.profile, first["id"])
-        result = self.feedback.lookup(self.profile, "Kiedy urodziła się Ada Lovace?")
-        self.assertEqual(result["answer"], "Wersja A.")
+        result = self.feedback.lookup(self.profile, "Kiedy urodziła się Ada Lovelace?")
+        self.assertEqual(result["answer"], "Wersja B.")
+        self.assertTrue(result["supersedes_previous"])
 
 
 if __name__ == "__main__":
