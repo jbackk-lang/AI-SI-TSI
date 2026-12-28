@@ -89,6 +89,6 @@ Brakujący obieg korekty został następnie dobudowany na tej gałęzi:
 - poprawka pozostaje oznaczona jako twierdzenie użytkownika, nie jako niezależnie zweryfikowany fakt;
 - wagi i checkpointy pozostają bez zmian.
 
-Testy GitHub Actions: 7/7 zaliczone, w tym test HTTP endpointu `/api/feedback` oraz odczytu korekty przez `Assistant.handle` (push run `52379015614`). Test end-to-end na uruchomionej aplikacji Windows nadal jest wymagany.
+Testy GitHub Actions: 7/7 zaliczone, w tym test HTTP endpointu `/api/feedback` oraz odczytu korekty przez `Assistant.handle` (push run `52379249015`). Test end-to-end na uruchomionej aplikacji Windows nadal jest wymagany.
 
 Szczegóły: [ANSWER_FEEDBACK_INTEGRATION_2026-12-28.md](ANSWER_FEEDBACK_INTEGRATION_2026-12-28.md).
