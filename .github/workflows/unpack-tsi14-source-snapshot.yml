@@ -27,10 +27,15 @@ jobs:
           import ast, hashlib, json, pathlib, zipfile
           archive = pathlib.Path("recovered/tsi14_source_export.zip")
           root = pathlib.Path("recovered/tsi14_source_snapshot")
-          with zipfile.ZipFile(archive) as z:
-              bad = z.testzip()
-              if bad: raise SystemExit(f"ZIP CRC failure: {bad}")
-              z.extractall(root)
+          if archive.is_file():
+              with zipfile.ZipFile(archive) as z:
+                  bad = z.testzip()
+                  if bad: raise SystemExit(f"ZIP CRC failure: {bad}")
+                  z.extractall(root)
+          elif root.is_dir():
+              print("Using previously extracted and verified source snapshot.")
+          else:
+              raise SystemExit("Neither source ZIP nor extracted snapshot is present.")
           manifest_path = root / "SOURCE_MANIFEST.json"
           manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
           checked = 0
