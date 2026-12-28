@@ -14,6 +14,8 @@ on:
       - "TSI_lokalna/tsi_general/tests/test_answer_feedback.py"
       - "TSI_lokalna/tsi_general/feedback_training_export.py"
       - "TSI_lokalna/tsi_general/tests/test_feedback_training_export.py"
+      - "TSI_lokalna/tsi_general/feedback_training_gate.py"
+      - "TSI_lokalna/tsi_general/tests/test_feedback_training_gate.py"
       - ".github/workflows/tsi-answer-feedback.yml"
   pull_request:
     paths:
@@ -26,6 +28,8 @@ on:
       - "TSI_lokalna/tsi_general/tests/test_answer_feedback.py"
       - "TSI_lokalna/tsi_general/feedback_training_export.py"
       - "TSI_lokalna/tsi_general/tests/test_feedback_training_export.py"
+      - "TSI_lokalna/tsi_general/feedback_training_gate.py"
+      - "TSI_lokalna/tsi_general/tests/test_feedback_training_gate.py"
       - ".github/workflows/tsi-answer-feedback.yml"
 
 jobs:
