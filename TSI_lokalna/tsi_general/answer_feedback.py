@@ -88,6 +88,22 @@ class AnswerFeedbackMemory:
             "weights_changed": False
         }
 
+    def resolve(self, profile, feedback_id):
+        if not isinstance(feedback_id, str) or not re.fullmatch(r"[a-f0-9]{32}", feedback_id):
+            raise ValueError("Nieprawidłowy identyfikator poprawki.")
+        with closing(self.store.connect()) as db, db:
+            row = db.execute(
+                "SELECT question_key FROM answer_feedback WHERE id=? AND profile=? AND state='approved_by_user'",
+                (feedback_id, profile)
+            ).fetchone()
+            if not row:
+                raise ValueError("Nie znaleziono zatwierdzonej poprawki dla tego profilu.")
+            db.execute(
+                "UPDATE answer_feedback SET state='superseded' WHERE profile=? AND question_key=? AND state='approved_by_user' AND id<>?",
+                (profile, row[0], feedback_id)
+            )
+        return {"status": "resolved", "selected_id": feedback_id, "weights_changed": False}
+
     def lookup(self, profile, question):
         key = normalize_question(question)
         if not key:
