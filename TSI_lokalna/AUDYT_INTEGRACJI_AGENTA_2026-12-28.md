@@ -92,3 +92,16 @@ Brakujący obieg korekty został następnie dobudowany na tej gałęzi:
 Testy GitHub Actions: 7/7 zaliczone, w tym test HTTP endpointu `/api/feedback` oraz odczytu korekty przez `Assistant.handle` (push run `52379249015`). Test end-to-end na uruchomionej aplikacji Windows nadal jest wymagany.
 
 Szczegóły: [ANSWER_FEEDBACK_INTEGRATION_2026-12-28.md](ANSWER_FEEDBACK_INTEGRATION_2026-12-28.md).
+
+
+## Aktualizacja: pamięć korekt i staging danych — 2026-12-28
+
+Obieg korekt odpowiedzi został dobudowany i ma teraz testy trwałości. GitHub Actions run `52380429112` zakończył etap testów z wynikiem **11/11 OK**: osiem testów pamięci/korekt (w tym odtworzenie `Store` i reset sesji) oraz trzy testy eksportu.
+
+Nowy `feedback_training_export.py` tworzy wyłącznie przeglądowy JSONL. Wymaga jawnego opt-in, zachowuje provenance, nie twierdzi, że poprawka jest faktem, nie nadpisuje pliku i ustawia `training_eligible: false`. Nie jest podłączony do istniejącego trenera rehearsal.
+
+**Ważna granica:** zaliczenie 11 testów potwierdza ograniczony moduł korekt i eksportu, a nie ogólną zdolność TSI do samodzielnego uczenia. Trening nie został uruchomiony; `LearningController`, `DialogueReadout` i aktywne checkpointy nie zostały zmienione. Nie ma jeszcze niezależnej akceptacji korekt jako prawdziwych danych treningowych, podziału train/validation/hold-out ani porównania baseline/candidate.
+
+Następny etap powinien zacząć się od osobnej bramki ręcznej weryfikacji przykładów oraz izolowanego protokołu ewaluacji. Nie wolno automatycznie przekazywać wszystkich `approved_by_user` do trenera ani aktualizować `active_system.json`.
+
+Przebieg testów: https://github.com/jbackk-lang/AI-SI-TSI/actions/runs/52380429112
