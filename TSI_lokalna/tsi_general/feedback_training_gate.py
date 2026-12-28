@@ -38,7 +38,7 @@ def _read_jsonl(path):
 def _assign_splits(keys, seed, train_fraction, validation_fraction):
     ordered = sorted(
         keys,
-        key=lambda key: hashlib.sha256(f"{seed}\\0{key}".encode("utf-8")).hexdigest()
+        key=lambda key: hashlib.sha256(f"{seed}\0{key}".encode("utf-8")).hexdigest()
     )
     count = len(ordered)
     train_count = max(1, int(count * train_fraction))
@@ -179,9 +179,9 @@ def build_verified_feedback_candidate(
     destination.parent.mkdir(parents=True, exist_ok=True)
     temporary = destination.with_name(destination.name + ".tmp")
     try:
-        with temporary.open("x", encoding="utf-8", newline="\\n") as stream:
+        with temporary.open("x", encoding="utf-8", newline="\n") as stream:
             for item in accepted:
-                stream.write(json.dumps(item, ensure_ascii=False, sort_keys=True) + "\\n")
+                stream.write(json.dumps(item, ensure_ascii=False, sort_keys=True) + "\n")
             stream.flush()
             os.fsync(stream.fileno())
         os.link(temporary, destination)
