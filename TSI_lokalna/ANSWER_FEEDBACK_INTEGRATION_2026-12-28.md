@@ -56,7 +56,7 @@ Dodano brakujący, jawny cykl korekty odpowiedzi, wykorzystujący istniejący ma
 
 - Kod korekty i pamięci: dodany do gałęzi importowej.
 - UI i API: podłączone statycznie w kodzie.
-- Weryfikacja logiki magazynu: ograniczony test izolowany przeszedł.
-- Test end-to-end: nie wykonany.
+- Testy jednostkowe funkcji: 6/6 zaliczone w GitHub Actions.
+- Test end-to-end HTTP na uruchomionej aplikacji Windows: nie wykonany.
 - Wagi / checkpointy: bez zmian.
 - Merge do `main`: nie wykonano.
