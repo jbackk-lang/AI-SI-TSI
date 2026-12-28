@@ -3,9 +3,9 @@
 - This is a read-only comparison. No recovered module has been substituted into the active application.
 - Comparison uses SHA-256 of source bytes and basename-based candidate matching.
 - Recovered Python files: **593**
-- Exact byte-identical matches in existing repository: **159**
-- Same basename but different content: **376**
-- No same-basename candidate: **58**
+- Exact byte-identical matches in existing repository: **157**
+- Same basename but different content: **381**
+- No same-basename candidate: **55**
 
 ## Critical module candidates
 
@@ -13,7 +13,7 @@
 |---|---|---|
 | `TSI/artifacts/truth_readout/code/adaptive_conversation_context.py` | **DIFFERENT** | TSI_lokalna/tsi_native/adaptive_conversation_context.py |
 | `TSI/artifacts/truth_readout/code/joint_core.py` | **DIFFERENT** | TSI_lokalna/tsi_native/joint_core.py, TSI_lokalna/app/tsi_shared/dual_task_runtime/joint_core.py |
-| `TSI/artifacts/truth_readout/code/tsi_shared/core.py` | **NEW** | — |
+| `TSI/artifacts/truth_readout/code/tsi_shared/core.py` | **DIFFERENT** | TSI_lokalna/tsi_general/tsi_shared/core.py, TSI_lokalna/app/tsi_shared/core.py |
 | `TSI/artifacts/truth_readout/code/tsi_shared/evidence.py` | **DIFFERENT** | TSI_lokalna/tsi_general/tsi_shared/evidence.py, TSI_lokalna/app/tsi_shared/evidence.py |
 | `TSI/artifacts/truth_readout/code/tsi_shared/goal_tools.py` | **EXACT** | TSI_lokalna/tsi_general/tsi_shared/goal_tools.py, TSI_lokalna/app/tsi_shared/goal_tools.py |
 | `TSI/artifacts/truth_readout/code/tsi_shared/workflow.py` | **EXACT** | TSI_lokalna/tsi_general/tsi_shared/workflow.py, TSI_lokalna/app/tsi_shared/workflow.py |
@@ -32,11 +32,11 @@
 | `TSI/training/web_learning_loop/joint_core.py` | **EXACT** | TSI_lokalna/tsi_native/joint_core.py, TSI_lokalna/app/tsi_shared/dual_task_runtime/joint_core.py |
 | `TSI/training/web_learning_loop/learning_controller.py` | **EXACT** | TSI_lokalna/tsi_native/learning_controller.py |
 | `TSI/training/web_learning_loop/self_correct_probe.py` | **DIFFERENT** | TSI_lokalna/tsi_native/self_correct_probe.py |
-| `TSI/training/workflow-2026-10-20/tsi_shared/core.py` | **NEW** | — |
+| `TSI/training/workflow-2026-10-20/tsi_shared/core.py` | **DIFFERENT** | TSI_lokalna/tsi_general/tsi_shared/core.py, TSI_lokalna/app/tsi_shared/core.py |
 | `TSI/training/workflow-2026-10-20/tsi_shared/evidence.py` | **DIFFERENT** | TSI_lokalna/tsi_general/tsi_shared/evidence.py, TSI_lokalna/app/tsi_shared/evidence.py |
 | `TSI/training/workflow-2026-10-20/tsi_shared/workflow.py` | **EXACT** | TSI_lokalna/tsi_general/tsi_shared/workflow.py, TSI_lokalna/app/tsi_shared/workflow.py |
 | `TSI/training/workflow-2026-10-20/tsi_shared/workflow_checks.py` | **DIFFERENT** | TSI_lokalna/tsi_general/tsi_shared/workflow_checks.py, TSI_lokalna/app/tsi_shared/workflow_checks.py |
-| `TSI/tsi_shared/core.py` | **NEW** | — |
+| `TSI/tsi_shared/core.py` | **DIFFERENT** | TSI_lokalna/tsi_general/tsi_shared/core.py, TSI_lokalna/app/tsi_shared/core.py |
 | `TSI/tsi_shared/evidence.py` | **DIFFERENT** | TSI_lokalna/tsi_general/tsi_shared/evidence.py, TSI_lokalna/app/tsi_shared/evidence.py |
 | `TSI/tsi_shared/goal_tools.py` | **EXACT** | TSI_lokalna/tsi_general/tsi_shared/goal_tools.py, TSI_lokalna/app/tsi_shared/goal_tools.py |
 | `TSI/tsi_shared/workflow.py` | **EXACT** | TSI_lokalna/tsi_general/tsi_shared/workflow.py, TSI_lokalna/app/tsi_shared/workflow.py |
@@ -95,7 +95,6 @@
 - `TSI/tsi_shared/adapters.py` == `TSI_lokalna/tsi_general/tsi_shared/adapters.py`, `TSI_lokalna/app/tsi_shared/adapters.py`
 - `TSI/tsi_shared/request_math.py` == `TSI_lokalna/tsi_native/tsi_rebuild_20261028/request_math.py`
 - `TSI/tsi_shared/workflow.py` == `TSI_lokalna/tsi_general/tsi_shared/workflow.py`, `TSI_lokalna/app/tsi_shared/workflow.py`
-- `TSI/tsi_shared/local_tools.py` == `TSI_lokalna/tsi_general/tsi_shared/local_tools.py`, `TSI_lokalna/app/tsi_shared/local_tools.py`
 - `TSI/tsi_shared/roles.py` == `TSI_lokalna/tsi_general/tsi_shared/roles.py`, `TSI_lokalna/app/tsi_shared/roles.py`
 - `TSI/tsi_shared/workflow_checks.py` == `TSI_lokalna/tsi_general/tsi_shared/workflow_checks.py`, `TSI_lokalna/app/tsi_shared/workflow_checks.py`
 - `TSI/tsi_shared/fused_native/__init__.py` == `TSI_lokalna/python/Lib/urllib/__init__.py`, `TSI_lokalna/python/Lib/pydoc_data/__init__.py`, `TSI_lokalna/python/Lib/email/mime/__init__.py`, `TSI_lokalna/python/Lib/test/tokenizedata/__init__.py`, `TSI_lokalna/python/Lib/test/libregrtest/__init__.py`
@@ -199,7 +198,6 @@
 - `TSI/artifacts/truth_readout/code/tsi_shared/__main__.py` == `TSI_lokalna/tsi_general/tsi_shared/__main__.py`, `TSI_lokalna/app/tsi_shared/__main__.py`
 - `TSI/artifacts/truth_readout/code/tsi_shared/adapters.py` == `TSI_lokalna/tsi_general/tsi_shared/adapters.py`, `TSI_lokalna/app/tsi_shared/adapters.py`
 - `TSI/artifacts/truth_readout/code/tsi_shared/workflow.py` == `TSI_lokalna/tsi_general/tsi_shared/workflow.py`, `TSI_lokalna/app/tsi_shared/workflow.py`
-- `TSI/artifacts/truth_readout/code/tsi_shared/local_tools.py` == `TSI_lokalna/tsi_general/tsi_shared/local_tools.py`, `TSI_lokalna/app/tsi_shared/local_tools.py`
 - `TSI/artifacts/truth_readout/code/tsi_shared/roles.py` == `TSI_lokalna/tsi_general/tsi_shared/roles.py`, `TSI_lokalna/app/tsi_shared/roles.py`
 - `TSI/artifacts/truth_readout/code/tsi_shared/workflow_checks.py` == `TSI_lokalna/tsi_general/tsi_shared/workflow_checks.py`, `TSI_lokalna/app/tsi_shared/workflow_checks.py`
 - `TSI/artifacts/truth_readout/code/tsi_shared/fused_native/__init__.py` == `TSI_lokalna/python/Lib/urllib/__init__.py`, `TSI_lokalna/python/Lib/pydoc_data/__init__.py`, `TSI_lokalna/python/Lib/email/mime/__init__.py`, `TSI_lokalna/python/Lib/test/tokenizedata/__init__.py`, `TSI_lokalna/python/Lib/test/libregrtest/__init__.py`
@@ -251,6 +249,7 @@
 - `TSI/polish_matrices.py` <> `TSI_lokalna/tsi_general/polish_matrices.py`, `TSI_lokalna/app/code/tsi_universal/polish_matrices.py`
 - `TSI/answer_resolution.py` <> `TSI_lokalna/tsi_general/answer_resolution.py`
 - `TSI/tsi_shared/planner.py` <> `TSI_lokalna/python/Lib/site-packages/torch/distributed/checkpoint/planner.py`, `TSI_lokalna/tsi_general/tsi_shared/planner.py`, `TSI_lokalna/app/tsi_shared/planner.py`
+- `TSI/tsi_shared/core.py` <> `TSI_lokalna/tsi_general/tsi_shared/core.py`, `TSI_lokalna/app/tsi_shared/core.py`
 - `TSI/tsi_shared/evidence.py` <> `TSI_lokalna/tsi_general/tsi_shared/evidence.py`, `TSI_lokalna/app/tsi_shared/evidence.py`
 - `TSI/tsi_shared/matrix_schema.py` <> `TSI_lokalna/tsi_general/tsi_shared/matrix_schema.py`, `TSI_lokalna/app/tsi_shared/matrix_schema.py`
 - `TSI/tsi_shared/hardware.py` <> `TSI_lokalna/tsi_general/tsi_shared/hardware.py`, `TSI_lokalna/app/tsi_shared/hardware.py`
@@ -258,6 +257,7 @@
 - `TSI/tsi_shared/tasks.py` <> `TSI_lokalna/python/Lib/asyncio/tasks.py`, `TSI_lokalna/tsi_general/tsi_shared/tasks.py`, `TSI_lokalna/app/tsi_shared/tasks.py`
 - `TSI/tsi_shared/pending_task.py` <> `TSI_lokalna/tsi_native/tsi_rebuild_20261028/pending_task.py`, `TSI_lokalna/tsi_general/tsi_shared/pending_task.py`
 - `TSI/tsi_shared/evidence_model.py` <> `TSI_lokalna/tsi_general/tsi_shared/evidence_model.py`, `TSI_lokalna/app/tsi_shared/evidence_model.py`
+- `TSI/tsi_shared/local_tools.py` <> `TSI_lokalna/tsi_general/tsi_shared/local_tools.py`, `TSI_lokalna/app/tsi_shared/local_tools.py`
 - `TSI/tsi_shared/fused_native/word_language.py` <> `TSI_lokalna/tsi_general/tsi_shared/fused_native/word_language.py`, `TSI_lokalna/app/tsi_shared/fused_native/word_language.py`, `TSI_lokalna/app/code/tsi_core/word_language.py`
 - `TSI/tsi_shared/fused_native/word_context_expansion.py` <> `TSI_lokalna/tsi_general/tsi_shared/fused_native/word_context_expansion.py`, `TSI_lokalna/app/tsi_shared/fused_native/word_context_expansion.py`, `TSI_lokalna/app/code/tsi_core/word_context_expansion.py`
 - `TSI/tsi_shared/fused_native/language.py` <> `TSI_lokalna/tsi_general/tsi_shared/fused_native/language.py`, `TSI_lokalna/app/tsi_shared/fused_native/language.py`, `TSI_lokalna/app/code/tsi_core/language.py`
@@ -495,6 +495,7 @@
 - `TSI/training/solver-logic-students-2026-10-21/code/train_pointer_matrix.py` <> `TSI_lokalna/tsi_native/train_pointer_matrix.py`
 - `TSI/training/solver-logic-students-2026-10-21/code/package_solver_students.py` <> `TSI_lokalna/tsi_native/package_solver_students.py`
 - `TSI/training/solver-logic-students-2026-10-21/code/train_question_matrix.py` <> `TSI_lokalna/tsi_native/train_question_matrix.py`
+- `TSI/training/workflow-2026-10-20/tsi_shared/core.py` <> `TSI_lokalna/tsi_general/tsi_shared/core.py`, `TSI_lokalna/app/tsi_shared/core.py`
 - `TSI/training/workflow-2026-10-20/tsi_shared/__main__.py` <> `TSI_lokalna/python/Lib/zipfile/__main__.py`, `TSI_lokalna/python/Lib/turtledemo/__main__.py`, `TSI_lokalna/python/Lib/tkinter/__main__.py`, `TSI_lokalna/python/Lib/idlelib/__main__.py`, `TSI_lokalna/python/Lib/ensurepip/__main__.py`
 - `TSI/training/workflow-2026-10-20/tsi_shared/evidence.py` <> `TSI_lokalna/tsi_general/tsi_shared/evidence.py`, `TSI_lokalna/app/tsi_shared/evidence.py`
 - `TSI/training/workflow-2026-10-20/tsi_shared/__init__.py` <> `TSI_lokalna/tsi_native/tsi_rebuild_20261028/__init__.py`, `TSI_lokalna/python/Lib/__phello__/__init__.py`, `TSI_lokalna/python/Lib/zipfile/__init__.py`, `TSI_lokalna/python/Lib/turtledemo/__init__.py`, `TSI_lokalna/python/Lib/tkinter/__init__.py`
@@ -503,16 +504,12 @@
 - `TSI/training/joint-rehearsal-2026-10-21/code/train_joint_rehearsal.py` <> `TSI_lokalna/tsi_native/train_joint_rehearsal.py`
 - `TSI/training/joint-rehearsal-2026-10-21/code/probe_single_rollback.py` <> `TSI_lokalna/tsi_native/probe_single_rollback.py`
 - `TSI/training/joint-rehearsal-2026-10-21/code/finish_joint_rehearsal.py` <> `TSI_lokalna/tsi_native/finish_joint_rehearsal.py`
-- `TSI/training/joint-rehearsal-2026-10-21/code/probe_half_hint.py` <> `TSI_lokalna/tsi_native/probe_half_hint.py`
-- `TSI/training/joint-rehearsal-2026-10-21/code/continue_error_corrector.py` <> `TSI_lokalna/tsi_native/continue_error_corrector.py`
-- `TSI/training/joint-rehearsal-2026-10-21/code/evaluate_joint_history.py` <> `TSI_lokalna/tsi_native/evaluate_joint_history.py`
 
 ## Recovered modules without same-basename counterpart
 
 - `TSI/dialogue_intent.py`
 - `TSI/answer_roles.py`
 - `TSI/signal_field.py`
-- `TSI/tsi_shared/core.py`
 - `TSI/tsi_shared/fused_native/word_vector_geometry_core.py`
 - `TSI/training/dual-core-error-correction-2026-10-21/test_core_synchronization.py`
 - `TSI/training/dual-core-error-correction-2026-10-21/dual_core.py`
@@ -556,7 +553,6 @@
 - `TSI/training/solver-logic-students-2026-10-21/code/single_definition_core.py`
 - `TSI/training/workflow-2026-10-20/tests/test_core.py`
 - `TSI/training/workflow-2026-10-20/tests/test_workflow.py`
-- `TSI/training/workflow-2026-10-20/tsi_shared/core.py`
 - `TSI/training/joint-rehearsal-2026-10-21/code/test_core_synchronization.py`
 - `TSI/training/joint-rehearsal-2026-10-21/code/finish_joint_core.py`
 - `TSI/training/joint-rehearsal-2026-10-21/code/dual_core.py`
@@ -565,5 +561,4 @@
 - `TSI/training/joint-rehearsal-2026-10-21/code/train_joint_core.py`
 - `TSI/training/joint-rehearsal-2026-10-21/code/single_definition_core.py`
 - `TSI/artifacts/truth_readout/code/dual_core.py`
-- `TSI/artifacts/truth_readout/code/tsi_shared/core.py`
 - `TSI/artifacts/truth_readout/code/tsi_shared/fused_native/word_vector_geometry_core.py`
