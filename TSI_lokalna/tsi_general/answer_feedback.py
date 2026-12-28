@@ -119,6 +119,7 @@ class AnswerFeedbackMemory:
             ).fetchall()
         print("DEBUG CANDIDATES", repr(profile), repr(key), candidates)
         rows = [row[:5] for row in candidates if row[5] == "approved_by_user" and row[6] == key]
+        print("DEBUG FILTERED", rows)
         if not rows:
             return None
         answers = {row[2] for row in rows}
