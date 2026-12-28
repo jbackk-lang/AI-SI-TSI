@@ -1,0 +1,94 @@
+{
+  "status": "packaged",
+  "active_manager": {
+    "model_kind": "composite_residual",
+    "checkpoint": "code/manager/manager_deployment/composite_selection_artifacts_verification_direct_250.pt",
+    "sha256": "57cbca149634a2ea478bef3fe29151355dcdf88ccd224bec46bd43c574caeb70",
+    "selected_step": 250,
+    "scope": "Local neural manager for structured expression plus Polish intent; original vector and math cores unchanged.",
+    "rollback": {
+      "model_kind": "learned_ensemble",
+      "checkpoint": "code/manager/manager_deployment/verified_ensemble_71_80.pt",
+      "sha256": "0b0cd9d2771ddad2851e3a136f17ef559285e9f3ec85cd24d948a0dd6e1b1830",
+      "selected_step": "mixture",
+      "rollback": {
+        "model_kind": "direct_neural",
+        "checkpoint": "code/manager/manager_deployment/human_replay_artifacts_direct_1992.pt",
+        "sha256": "22265a5c2cafc81ac8d21f544f624f6198e168d9d80bf048f6099b5f89938c74",
+        "selected_step": 1992,
+        "scope": "Local neural manager for structured expression plus Polish intent; original vector and math cores unchanged.",
+        "rollback": {
+          "model_kind": "direct_neural",
+          "checkpoint": "code/manager/manager_deployment/direct_1200.pt",
+          "sha256": "2150f1219944450c08634f4eb23065822d3bde9cbcd8d9e3d6962fa706fe5ac2",
+          "selected_step": 1200,
+          "scope": "Local neural manager for structured expression plus Polish intent; original vector and math cores unchanged.",
+          "rollback": {
+            "model_kind": "direct_neural",
+            "checkpoint": "code/manager/manager_deployment/direct_2000.pt",
+            "sha256": "798e27c2482bb3a4af2e6e167127acbf85cedec92492fd37c04e9c7abae2f5cd",
+            "selected_step": 2000,
+            "scope": "Local neural manager for structured expression plus Polish intent; original vector and math cores unchanged.",
+            "rollback": {
+              "model_kind": "representation_scratch",
+              "checkpoint": "code/manager/manager_deployment/scratch_75.pt",
+              "sha256": "a9b4a17162283678b8d42c5ecca9cef0e707f5f7a58c19a46f7f14cf35e4f138",
+              "selected_step": 75,
+              "scope": "Default neural routing of ExperimentalManager only. Original TSI vector/math cores unchanged.",
+              "authorization": "User requested applying a model that improves results; accepts aggregate improvement with disclosed regressions.",
+              "rollback": {
+                "model_kind": "legacy"
+              }
+            }
+          }
+        }
+      },
+      "scope": "Verified incremental gain68->71/80 with zero lost correct cases,240/240 retention and10/10 executions.90% target remains unmet. Synthetic bounded five-intent task; structured expression supplied separately.",
+      "policy": "Apply demonstrated safe improvement under standing user instruction;90% is a research target, not a prerequisite for every improvement."
+    }
+  },
+  "source_active_sha256": "427ac10cee9eeaecfbab1bc0bc24cb1bd0b6d030da39fbf1c21a6a155453b4ff",
+  "model_migrations": [
+    {
+      "source": "C:\\Users\\jback\\Documents\\Codex\\2026-10-07\\sp\\work\\tsi_manager_trial\\manager_deployment\\scratch_75.pt",
+      "local": "code/manager/manager_deployment/scratch_75.pt",
+      "sha256": "a9b4a17162283678b8d42c5ecca9cef0e707f5f7a58c19a46f7f14cf35e4f138"
+    },
+    {
+      "source": "C:\\Users\\jback\\Documents\\Codex\\2026-10-07\\sp\\work\\tsi_manager_trial\\manager_deployment\\direct_2000.pt",
+      "local": "code/manager/manager_deployment/direct_2000.pt",
+      "sha256": "798e27c2482bb3a4af2e6e167127acbf85cedec92492fd37c04e9c7abae2f5cd"
+    },
+    {
+      "source": "C:\\Users\\jback\\Documents\\Codex\\2026-10-07\\sp\\work\\tsi_manager_trial\\manager_deployment\\direct_1200.pt",
+      "local": "code/manager/manager_deployment/direct_1200.pt",
+      "sha256": "2150f1219944450c08634f4eb23065822d3bde9cbcd8d9e3d6962fa706fe5ac2"
+    },
+    {
+      "source": "C:\\Users\\jback\\Documents\\Codex\\2026-10-07\\sp\\work\\tsi_manager_trial\\manager_deployment\\human_replay_artifacts_direct_1992.pt",
+      "local": "code/manager/manager_deployment/human_replay_artifacts_direct_1992.pt",
+      "sha256": "22265a5c2cafc81ac8d21f544f624f6198e168d9d80bf048f6099b5f89938c74"
+    },
+    {
+      "source": "C:\\Users\\jback\\Documents\\Codex\\2026-10-07\\sp\\work\\tsi_manager_trial\\experience_artifacts\\best.pt",
+      "local": "code/manager/experience_artifacts/best.pt",
+      "sha256": "675d6b5b8ac6d409d60cf769cdbd0867181d22c3a820ff76f739b6c6963d2a99"
+    },
+    {
+      "source": "C:\\Users\\jback\\Documents\\Codex\\2026-10-07\\sp\\work\\tsi_manager_trial\\manager_deployment\\verified_ensemble_71_80.pt",
+      "local": "code/manager/manager_deployment/verified_ensemble_71_80.pt",
+      "sha256": "0b0cd9d2771ddad2851e3a136f17ef559285e9f3ec85cd24d948a0dd6e1b1830"
+    },
+    {
+      "source": "C:\\Users\\jback\\Documents\\Codex\\2026-10-07\\sp\\work\\tsi_manager_trial\\manager_deployment\\composite_selection_artifacts_verification_direct_250.pt",
+      "local": "code/manager/manager_deployment/composite_selection_artifacts_verification_direct_250.pt",
+      "sha256": "57cbca149634a2ea478bef3fe29151355dcdf88ccd224bec46bd43c574caeb70"
+    }
+  ],
+  "protected_core_files": 11,
+  "changes": [
+    "Relative artifact paths and recalculated hashes of migrated model containers",
+    "Local paths for core and mathematical backend; numerical logic unchanged"
+  ],
+  "scope": "Complete source snapshot and active model dependencies. Intermediate manager checkpoints and download caches remain in the original work directory; not a complete archive of every training state. Local repository has no remote."
+}

@@ -1,0 +1,19 @@
+{
+  "name": "timderSI",
+  "short_name": "TSI",
+  "constructor": "TIMDRWorkflow-driven NetworkConstructor",
+  "architecture": "shared name encoder + learned addressed memory + ternary decision",
+  "parameters": 49957,
+  "checkpoint": "artifacts/candidate_150.pt",
+  "initial": "artifacts/initial.pt",
+  "automatic_training": false,
+  "old_experiment_untouched": true,
+  "version": "0.1",
+  "source_sha256": {
+    "builder.py": "37bef2886ac36eaab403297eb473b7980e507158cabd61ead59cb5ed96157010",
+    "network.py": "3e56b069a98c37f43c9435b2c0cff04d9f1952228bf6f30937b21c3d07ec71a0",
+    "tsi.py": "82f72347a505387be6229ec0faf2fd66f8d99ed76db71cba4479291753af044e"
+  },
+  "construction_trace": "artifacts/construction_trace.json",
+  "independent_report": "artifacts/independent_report.json"
+}

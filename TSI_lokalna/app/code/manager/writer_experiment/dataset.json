@@ -1,0 +1,1090 @@
+[
+  {
+    "features": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "text": "pomiń pokrywkę",
+    "constraints": {
+      "top": false
+    },
+    "split": "test"
+  },
+  {
+    "features": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "text": "usuń pokrywkę",
+    "constraints": {
+      "top": false
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "text": "pokrywkę pomiń",
+    "constraints": {
+      "top": false
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "text": "pokrywkę usuń",
+    "constraints": {
+      "top": false
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "text": "nie dodawaj pokrywki",
+    "constraints": {
+      "top": false
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "text": "nie uwzględniaj pokrywki",
+    "constraints": {
+      "top": false
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "text": "pokrywki nie dodawaj",
+    "constraints": {
+      "top": false
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "text": "pokrywki nie uwzględniaj",
+    "constraints": {
+      "top": false
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "text": "dodaj pokrywkę",
+    "constraints": {
+      "top": true
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "text": "uwzględnij pokrywkę",
+    "constraints": {
+      "top": true
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "text": "pokrywkę dodaj",
+    "constraints": {
+      "top": true
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "text": "pokrywkę uwzględnij",
+    "constraints": {
+      "top": true
+    },
+    "split": "test"
+  },
+  {
+    "features": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "text": "nie pomijaj pokrywki",
+    "constraints": {
+      "top": true
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "text": "nie usuwaj pokrywki",
+    "constraints": {
+      "top": true
+    },
+    "split": "test"
+  },
+  {
+    "features": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "text": "pokrywki nie pomijaj",
+    "constraints": {
+      "top": true
+    },
+    "split": "test"
+  },
+  {
+    "features": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "text": "pokrywki nie usuwaj",
+    "constraints": {
+      "top": true
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "text": "pomiń dekiel",
+    "constraints": {
+      "top": false
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "text": "usuń dekiel",
+    "constraints": {
+      "top": false
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "text": "dekiel pomiń",
+    "constraints": {
+      "top": false
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "text": "dekiel usuń",
+    "constraints": {
+      "top": false
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "text": "nie dodawaj dekla",
+    "constraints": {
+      "top": false
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "text": "nie uwzględniaj dekla",
+    "constraints": {
+      "top": false
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "text": "dekla nie dodawaj",
+    "constraints": {
+      "top": false
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "text": "dekla nie uwzględniaj",
+    "constraints": {
+      "top": false
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "text": "dodaj dekiel",
+    "constraints": {
+      "top": true
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "text": "uwzględnij dekiel",
+    "constraints": {
+      "top": true
+    },
+    "split": "test"
+  },
+  {
+    "features": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "text": "dekiel dodaj",
+    "constraints": {
+      "top": true
+    },
+    "split": "test"
+  },
+  {
+    "features": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "text": "dekiel uwzględnij",
+    "constraints": {
+      "top": true
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "text": "nie pomijaj dekla",
+    "constraints": {
+      "top": true
+    },
+    "split": "test"
+  },
+  {
+    "features": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "text": "nie usuwaj dekla",
+    "constraints": {
+      "top": true
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "text": "dekla nie pomijaj",
+    "constraints": {
+      "top": true
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "text": "dekla nie usuwaj",
+    "constraints": {
+      "top": true
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "text": "pomiń wieko",
+    "constraints": {
+      "top": false
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "text": "usuń wieko",
+    "constraints": {
+      "top": false
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "text": "wieko pomiń",
+    "constraints": {
+      "top": false
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "text": "wieko usuń",
+    "constraints": {
+      "top": false
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "text": "nie dodawaj wieka",
+    "constraints": {
+      "top": false
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "text": "nie uwzględniaj wieka",
+    "constraints": {
+      "top": false
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "text": "wieka nie dodawaj",
+    "constraints": {
+      "top": false
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "text": "wieka nie uwzględniaj",
+    "constraints": {
+      "top": false
+    },
+    "split": "test"
+  },
+  {
+    "features": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "text": "dodaj wieko",
+    "constraints": {
+      "top": true
+    },
+    "split": "test"
+  },
+  {
+    "features": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "text": "uwzględnij wieko",
+    "constraints": {
+      "top": true
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "text": "wieko dodaj",
+    "constraints": {
+      "top": true
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "text": "wieko uwzględnij",
+    "constraints": {
+      "top": true
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "text": "nie pomijaj wieka",
+    "constraints": {
+      "top": true
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "text": "nie usuwaj wieka",
+    "constraints": {
+      "top": true
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "text": "wieka nie pomijaj",
+    "constraints": {
+      "top": true
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "text": "wieka nie usuwaj",
+    "constraints": {
+      "top": true
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "text": "pomiń dno",
+    "constraints": {
+      "bottom": false
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "text": "usuń dno",
+    "constraints": {
+      "bottom": false
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "text": "dno pomiń",
+    "constraints": {
+      "bottom": false
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "text": "dno usuń",
+    "constraints": {
+      "bottom": false
+    },
+    "split": "test"
+  },
+  {
+    "features": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "text": "nie dodawaj dna",
+    "constraints": {
+      "bottom": false
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "text": "nie uwzględniaj dna",
+    "constraints": {
+      "bottom": false
+    },
+    "split": "test"
+  },
+  {
+    "features": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "text": "dna nie dodawaj",
+    "constraints": {
+      "bottom": false
+    },
+    "split": "test"
+  },
+  {
+    "features": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "text": "dna nie uwzględniaj",
+    "constraints": {
+      "bottom": false
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "text": "dodaj dno",
+    "constraints": {
+      "bottom": true
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "text": "uwzględnij dno",
+    "constraints": {
+      "bottom": true
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0
+    ],
+    "text": "dno dodaj",
+    "constraints": {
+      "bottom": true
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "text": "dno uwzględnij",
+    "constraints": {
+      "bottom": true
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "text": "nie pomijaj dna",
+    "constraints": {
+      "bottom": true
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "text": "nie usuwaj dna",
+    "constraints": {
+      "bottom": true
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "text": "dna nie pomijaj",
+    "constraints": {
+      "bottom": true
+    },
+    "split": "train"
+  },
+  {
+    "features": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "text": "dna nie usuwaj",
+    "constraints": {
+      "bottom": true
+    },
+    "split": "train"
+  }
+]

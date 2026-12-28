@@ -1,0 +1,874 @@
+{
+  "schema": "tsi.lexical_matrix_experiment/1",
+  "status": "experimental_not_active",
+  "stats": {
+    "concepts": 67,
+    "forms": 310,
+    "features": 13,
+    "word_sense_shape": [
+      310,
+      67
+    ],
+    "sense_feature_shape": [
+      67,
+      13
+    ],
+    "float32_matrix_bytes": 86564,
+    "uint8_int8_matrix_bytes": 21641,
+    "prototype_resident_matrix_bytes": 24649,
+    "packed_matrix_bytes": 3008,
+    "matrix_size_reduction": 28.777925531914892,
+    "scope": "Rozmiary samych macierzy, bez indeksu słów, definicji, kodu i środowiska Python. Prototyp przechowuje także macierze referencyjne; packed_matrix_bytes nie oznacza całego zużycia RAM. Prototyp przechowuje także macierze referencyjne; packed_matrix_bytes nie oznacza całego zużycia RAM. Prototyp przechowuje także macierze referencyjne; packed_matrix_bytes nie oznacza całego zużycia RAM. Kwantyzacja jest bezstratna dla jawnych wartości 0/1 i -1/0/1."
+  },
+  "suites": [
+    {
+      "name": "acceptance",
+      "sha256": "b79f334ca804a2490b1d7f0663a940e063e8ec827dea4fc41a1b9cb5012dd842",
+      "correct": 41,
+      "total": 41,
+      "cases": [
+        {
+          "text": "Oblicz pole prostokąta.",
+          "correct": true,
+          "actual": [
+            "area"
+          ],
+          "expected": [
+            "area"
+          ],
+          "quantization_exact": true
+        },
+        {
+          "text": "Jakie jest pole elektryczne?",
+          "correct": true,
+          "actual": [
+            "field_physics"
+          ],
+          "expected": [
+            "field_physics"
+          ],
+          "quantization_exact": true
+        },
+        {
+          "text": "To pole obsiano pszenicą.",
+          "correct": true,
+          "actual": [
+            "field_agriculture"
+          ],
+          "expected": [
+            "field_agriculture"
+          ],
+          "quantization_exact": true
+        },
+        {
+          "text": "Pole kwadratu jest nieznane.",
+          "correct": true,
+          "actual": [
+            "area"
+          ],
+          "expected": [
+            "area"
+          ],
+          "quantization_exact": true
+        },
+        {
+          "text": "To pole magnetyczne.",
+          "correct": true,
+          "actual": [
+            "field_physics"
+          ],
+          "expected": [
+            "field_physics"
+          ],
+          "quantization_exact": true
+        },
+        {
+          "text": "Pole rolne ma granice.",
+          "correct": true,
+          "actual": [
+            "field_agriculture"
+          ],
+          "expected": [
+            "field_agriculture"
+          ],
+          "quantization_exact": true
+        },
+        {
+          "text": "Wyznacz pierwiastek równania.",
+          "correct": true,
+          "actual": [
+            "root_math"
+          ],
+          "expected": [
+            "root_math"
+          ],
+          "quantization_exact": true
+        },
+        {
+          "text": "Pierwiastek chemiczny ma atomy.",
+          "correct": true,
+          "actual": [
+            "element_chemistry"
+          ],
+          "expected": [
+            "element_chemistry"
+          ],
+          "quantization_exact": true
+        },
+        {
+          "text": "Oblicz pierwiastek kwadratowy z 9.",
+          "correct": true,
+          "actual": [
+            "root_math"
+          ],
+          "expected": [
+            "root_math"
+          ],
+          "quantization_exact": true
+        },
+        {
+          "text": "Pierwiastek ma liczbę atomową.",
+          "correct": true,
+          "actual": [
+            "element_chemistry"
+          ],
+          "expected": [
+            "element_chemistry"
+          ],
+          "quantization_exact": true
+        },
+        {
+          "text": "Pokaż pole.",
+          "correct": true,
+          "actual": [
+            "ambiguous"
+          ],
+          "expected": [
+            "ambiguous"
+          ],
+          "quantization_exact": true
+        },
+        {
+          "text": "Wyznacz pierwiastek.",
+          "correct": true,
+          "actual": [
+            "ambiguous"
+          ],
+          "expected": [
+            "ambiguous"
+          ],
+          "quantization_exact": true
+        },
+        {
+          "text": "Pole prostokąta. Dalej pole magnetyczne.",
+          "correct": true,
+          "actual": [
+            "area",
+            "field_physics"
+          ],
+          "expected": [
+            "area",
+            "field_physics"
+          ],
+          "quantization_exact": true
+        },
+        {
+          "text": "z pokrywką",
+          "correct": true,
+          "actual": true,
+          "expected": true,
+          "quantization_exact": true
+        },
+        {
+          "text": "z wiekiem",
+          "correct": true,
+          "actual": true,
+          "expected": true,
+          "quantization_exact": true
+        },
+        {
+          "text": "z deklem",
+          "correct": true,
+          "actual": true,
+          "expected": true,
+          "quantization_exact": true
+        },
+        {
+          "text": "bez pokrywki",
+          "correct": true,
+          "actual": false,
+          "expected": false,
+          "quantization_exact": true
+        },
+        {
+          "text": "bez wieka",
+          "correct": true,
+          "actual": false,
+          "expected": false,
+          "quantization_exact": true
+        },
+        {
+          "text": "bez dekla",
+          "correct": true,
+          "actual": false,
+          "expected": false,
+          "quantization_exact": true
+        },
+        {
+          "text": "dodaj pokrywkę",
+          "correct": true,
+          "actual": true,
+          "expected": true,
+          "quantization_exact": true
+        },
+        {
+          "text": "dodaj wieko",
+          "correct": true,
+          "actual": true,
+          "expected": true,
+          "quantization_exact": true
+        },
+        {
+          "text": "dodaj dekiel",
+          "correct": true,
+          "actual": true,
+          "expected": true,
+          "quantization_exact": true
+        },
+        {
+          "text": "pomiń pokrywkę",
+          "correct": true,
+          "actual": false,
+          "expected": false,
+          "quantization_exact": true
+        },
+        {
+          "text": "pomiń wieko",
+          "correct": true,
+          "actual": false,
+          "expected": false,
+          "quantization_exact": true
+        },
+        {
+          "text": "pomiń dekiel",
+          "correct": true,
+          "actual": false,
+          "expected": false,
+          "quantization_exact": true
+        },
+        {
+          "text": "nie pomijaj pokrywki",
+          "correct": true,
+          "actual": true,
+          "expected": true,
+          "quantization_exact": true
+        },
+        {
+          "text": "nie pomijaj wieka",
+          "correct": true,
+          "actual": true,
+          "expected": true,
+          "quantization_exact": true
+        },
+        {
+          "text": "nie pomijaj dekla",
+          "correct": true,
+          "actual": true,
+          "expected": true,
+          "quantization_exact": true
+        },
+        {
+          "text": "nie dodawaj pokrywki",
+          "correct": true,
+          "actual": false,
+          "expected": false,
+          "quantization_exact": true
+        },
+        {
+          "text": "nie dodawaj wieka",
+          "correct": true,
+          "actual": false,
+          "expected": false,
+          "quantization_exact": true
+        },
+        {
+          "text": "nie dodawaj dekla",
+          "correct": true,
+          "actual": false,
+          "expected": false,
+          "quantization_exact": true
+        },
+        {
+          "text": "nie bez pokrywki",
+          "correct": true,
+          "actual": true,
+          "expected": true,
+          "quantization_exact": true
+        },
+        {
+          "text": "nie bez wieka",
+          "correct": true,
+          "actual": true,
+          "expected": true,
+          "quantization_exact": true
+        },
+        {
+          "text": "nie bez dekla",
+          "correct": true,
+          "actual": true,
+          "expected": true,
+          "quantization_exact": true
+        },
+        {
+          "text": "uwzględnij pokrywkę",
+          "correct": true,
+          "actual": true,
+          "expected": true,
+          "quantization_exact": true
+        },
+        {
+          "text": "uwzględnij wieko",
+          "correct": true,
+          "actual": true,
+          "expected": true,
+          "quantization_exact": true
+        },
+        {
+          "text": "uwzględnij dekiel",
+          "correct": true,
+          "actual": true,
+          "expected": true,
+          "quantization_exact": true
+        },
+        {
+          "text": "oblicz pole magiczne",
+          "correct": true,
+          "actual": true,
+          "expected": true,
+          "quantization_exact": true
+        },
+        {
+          "text": "pierwiastek nowego rodzaju",
+          "correct": true,
+          "actual": true,
+          "expected": true,
+          "quantization_exact": true
+        },
+        {
+          "text": "bez niewiadomki",
+          "correct": true,
+          "actual": true,
+          "expected": true,
+          "quantization_exact": true
+        },
+        {
+          "text": "nie nie dodawaj pokrywki",
+          "correct": true,
+          "actual": true,
+          "expected": true,
+          "quantization_exact": true
+        }
+      ]
+    },
+    {
+      "name": "challenge",
+      "sha256": "7e498b3bb11be0037396f5de0a467b6dd6fdbba11c93ea53292e7c34725e4402",
+      "correct": 20,
+      "total": 20,
+      "cases": [
+        {
+          "text": "Oblicz pole prostokąta i zbadaj pole magnetyczne.",
+          "correct": true,
+          "actual": [
+            "area",
+            "field_physics"
+          ],
+          "expected": [
+            "area",
+            "field_physics"
+          ],
+          "quantization_exact": true
+        },
+        {
+          "text": "Pierwiastek chemiczny oraz pierwiastek równania.",
+          "correct": true,
+          "actual": [
+            "element_chemistry",
+            "root_math"
+          ],
+          "expected": [
+            "element_chemistry",
+            "root_math"
+          ],
+          "quantization_exact": true
+        },
+        {
+          "text": "Pole rolne; pole kwadratu.",
+          "correct": true,
+          "actual": [
+            "field_agriculture",
+            "area"
+          ],
+          "expected": [
+            "field_agriculture",
+            "area"
+          ],
+          "quantization_exact": true
+        },
+        {
+          "text": "Pole elektryczne prostokąta.",
+          "correct": true,
+          "actual": [
+            "ambiguous"
+          ],
+          "expected": [
+            "ambiguous"
+          ],
+          "quantization_exact": true
+        },
+        {
+          "text": "Zbadaj magnetyczne pole.",
+          "correct": true,
+          "actual": [
+            "field_physics"
+          ],
+          "expected": [
+            "field_physics"
+          ],
+          "quantization_exact": true
+        },
+        {
+          "text": "Oblicz pierwiastek kwadratowego wyrażenia.",
+          "correct": true,
+          "actual": [
+            "root_math"
+          ],
+          "expected": [
+            "root_math"
+          ],
+          "quantization_exact": true
+        },
+        {
+          "text": "Pierwiastek atomowy.",
+          "correct": true,
+          "actual": [
+            "element_chemistry"
+          ],
+          "expected": [
+            "element_chemistry"
+          ],
+          "quantization_exact": true
+        },
+        {
+          "text": "Pole, które obsiano pszenicą.",
+          "correct": true,
+          "actual": [
+            "field_agriculture"
+          ],
+          "expected": [
+            "field_agriculture"
+          ],
+          "quantization_exact": true
+        },
+        {
+          "text": "Bez dna i z wiekiem.",
+          "correct": true,
+          "actual": {
+            "bottom": false,
+            "top": true
+          },
+          "expected": {
+            "bottom": false,
+            "top": true
+          },
+          "quantization_exact": true
+        },
+        {
+          "text": "Nie dodawaj dna, uwzględnij dekiel.",
+          "correct": true,
+          "actual": {
+            "bottom": false,
+            "top": true
+          },
+          "expected": {
+            "bottom": false,
+            "top": true
+          },
+          "quantization_exact": true
+        },
+        {
+          "text": "Nie pomijaj dna ani pokrywki.",
+          "correct": true,
+          "actual": {
+            "bottom": true,
+            "top": true
+          },
+          "expected": {
+            "bottom": true,
+            "top": true
+          },
+          "quantization_exact": true
+        },
+        {
+          "text": "Bez dna oraz pokrywki.",
+          "correct": true,
+          "actual": {
+            "bottom": false,
+            "top": false
+          },
+          "expected": {
+            "bottom": false,
+            "top": false
+          },
+          "quantization_exact": true
+        },
+        {
+          "text": "Z dnem bez pokrywki.",
+          "correct": true,
+          "actual": {
+            "bottom": true,
+            "top": false
+          },
+          "expected": {
+            "bottom": true,
+            "top": false
+          },
+          "quantization_exact": true
+        },
+        {
+          "text": "Z pokrywką i bez pokrywki.",
+          "correct": true,
+          "actual": {
+            "top": null
+          },
+          "expected": {
+            "top": null
+          },
+          "quantization_exact": true
+        },
+        {
+          "text": "Z pokrywką, jednak bez pokrywki.",
+          "correct": true,
+          "actual": {
+            "top": false
+          },
+          "expected": {
+            "top": false
+          },
+          "quantization_exact": true
+        },
+        {
+          "text": "Bez dna lub pokrywki.",
+          "correct": true,
+          "actual": {
+            "bottom": null,
+            "top": null
+          },
+          "expected": {
+            "bottom": null,
+            "top": null
+          },
+          "quantization_exact": true
+        },
+        {
+          "text": "Nie pomijaj pokrywki i dna.",
+          "correct": true,
+          "actual": {
+            "top": true,
+            "bottom": true
+          },
+          "expected": {
+            "top": true,
+            "bottom": true
+          },
+          "quantization_exact": true
+        },
+        {
+          "text": "Nie uwzględniaj dna i pokrywki.",
+          "correct": true,
+          "actual": {
+            "bottom": false,
+            "top": false
+          },
+          "expected": {
+            "bottom": false,
+            "top": false
+          },
+          "quantization_exact": true
+        },
+        {
+          "text": "Pomiń wieko, ale nie pomijaj dna.",
+          "correct": true,
+          "actual": {
+            "top": false,
+            "bottom": true
+          },
+          "expected": {
+            "top": false,
+            "bottom": true
+          },
+          "quantization_exact": true
+        },
+        {
+          "text": "Bez pokrywki. Dodaj pokrywkę.",
+          "correct": true,
+          "actual": {
+            "top": null
+          },
+          "expected": {
+            "top": null
+          },
+          "quantization_exact": true
+        }
+      ]
+    },
+    {
+      "name": "fresh",
+      "sha256": "24fda7e1e05bacd4e61b56b60a83ff159126768c5dc3edea8b2cd42d0c836f79",
+      "correct": 20,
+      "total": 20,
+      "cases": [
+        {
+          "text": "Zbadaj pole elektrycznego układu.",
+          "correct": true,
+          "actual": [
+            "field_physics"
+          ],
+          "expected": [
+            "field_physics"
+          ],
+          "quantization_exact": true
+        },
+        {
+          "text": "Pole kwadratu oraz pole rolnego gospodarstwa.",
+          "correct": true,
+          "actual": [
+            "area",
+            "field_agriculture"
+          ],
+          "expected": [
+            "area",
+            "field_agriculture"
+          ],
+          "quantization_exact": true
+        },
+        {
+          "text": "Pierwiastkiem chemicznym jest tlen.",
+          "correct": true,
+          "actual": [
+            "element_chemistry"
+          ],
+          "expected": [
+            "element_chemistry"
+          ],
+          "quantization_exact": true
+        },
+        {
+          "text": "W równaniu pierwiastek jest nieznany.",
+          "correct": true,
+          "actual": [
+            "root_math"
+          ],
+          "expected": [
+            "root_math"
+          ],
+          "quantization_exact": true
+        },
+        {
+          "text": "Pole prostokąta oraz pole.",
+          "correct": true,
+          "actual": [
+            "area",
+            "ambiguous"
+          ],
+          "expected": [
+            "area",
+            "ambiguous"
+          ],
+          "quantization_exact": true
+        },
+        {
+          "text": "Pole elektryczne, a pole prostokąta.",
+          "correct": true,
+          "actual": [
+            "field_physics",
+            "area"
+          ],
+          "expected": [
+            "field_physics",
+            "area"
+          ],
+          "quantization_exact": true
+        },
+        {
+          "text": "Pierwiastek równania. Pierwiastek.",
+          "correct": true,
+          "actual": [
+            "root_math",
+            "ambiguous"
+          ],
+          "expected": [
+            "root_math",
+            "ambiguous"
+          ],
+          "quantization_exact": true
+        },
+        {
+          "text": "Pole nowego rodzaju.",
+          "correct": true,
+          "actual": [
+            "ambiguous"
+          ],
+          "expected": [
+            "ambiguous"
+          ],
+          "quantization_exact": true
+        },
+        {
+          "text": "Nie pomiń dna.",
+          "correct": true,
+          "actual": {
+            "bottom": true
+          },
+          "expected": {
+            "bottom": true
+          },
+          "quantization_exact": true
+        },
+        {
+          "text": "Nie uwzględnij wieka ani dna.",
+          "correct": true,
+          "actual": {
+            "top": false,
+            "bottom": false
+          },
+          "expected": {
+            "top": false,
+            "bottom": false
+          },
+          "quantization_exact": true
+        },
+        {
+          "text": "Bez wieka i dekla.",
+          "correct": true,
+          "actual": {
+            "top": false
+          },
+          "expected": {
+            "top": false
+          },
+          "quantization_exact": true
+        },
+        {
+          "text": "Bez dna i nie bez dekla.",
+          "correct": true,
+          "actual": {
+            "bottom": false,
+            "top": true
+          },
+          "expected": {
+            "bottom": false,
+            "top": true
+          },
+          "quantization_exact": true
+        },
+        {
+          "text": "Z dnem albo bez pokrywki.",
+          "correct": true,
+          "actual": {
+            "bottom": null,
+            "top": null
+          },
+          "expected": {
+            "bottom": null,
+            "top": null
+          },
+          "quantization_exact": true
+        },
+        {
+          "text": "Bez dna. Jednak dodaj dno.",
+          "correct": true,
+          "actual": {
+            "bottom": true
+          },
+          "expected": {
+            "bottom": true
+          },
+          "quantization_exact": true
+        },
+        {
+          "text": "Bez dna. Dodaj dno.",
+          "correct": true,
+          "actual": {
+            "bottom": null
+          },
+          "expected": {
+            "bottom": null
+          },
+          "quantization_exact": true
+        },
+        {
+          "text": "Nie dodawaj pokrywki, a dno uwzględnij.",
+          "correct": true,
+          "actual": {
+            "top": false,
+            "bottom": true
+          },
+          "expected": {
+            "top": false,
+            "bottom": true
+          },
+          "quantization_exact": true
+        },
+        {
+          "text": "Pokrywki nie dodawaj.",
+          "correct": true,
+          "actual": {
+            "top": false
+          },
+          "expected": {
+            "top": false
+          },
+          "quantization_exact": true
+        },
+        {
+          "text": "Dno pomiń.",
+          "correct": true,
+          "actual": {
+            "bottom": false
+          },
+          "expected": {
+            "bottom": false
+          },
+          "quantization_exact": true
+        },
+        {
+          "text": "Wieka nie pomijaj.",
+          "correct": true,
+          "actual": {
+            "top": true
+          },
+          "expected": {
+            "top": true
+          },
+          "quantization_exact": true
+        },
+        {
+          "text": "Nie pomijaj dna i dekla.",
+          "correct": true,
+          "actual": {
+            "bottom": true,
+            "top": true
+          },
+          "expected": {
+            "bottom": true,
+            "top": true
+          },
+          "quantization_exact": true
+        }
+      ]
+    }
+  ],
+  "elapsed_seconds": 0.11024639999959618,
+  "scope": "Authored development sets, including repaired cases. Not an independent estimate of unrestricted language understanding. No native core training or active reader replacement."
+}

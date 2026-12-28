@@ -1,0 +1,14 @@
+{
+  "model": "allegro/herbert-base-cased",
+  "revision": "50e33e0567be0c0b313832314c586e3df0dc2297",
+  "path": "code/manager/polish_encoder_safe",
+  "source": "https://huggingface.co/allegro/herbert-base-cased",
+  "license": "CC BY 4.0",
+  "authors": "Allegro ML Research and Linguistic Engineering Group, Institute of Computer Science, Polish Academy of Sciences; Mroczkowski, Rybak, Wróblewska, Gawlik (2021)",
+  "weight_format": "model.safetensors",
+  "remote_code": false,
+  "token_used": false,
+  "original_path": "code/manager/pretrained_cache/models--allegro--herbert-base-cased/snapshots/50e33e0567be0c0b313832314c586e3df0dc2297",
+  "weights_sha256": "248576c5f5cc1c89270f340597613c77c6211b35f56dc5f87d9044d74157f221",
+  "conversion": "restricted weights_only loader followed by safe serialization"
+}

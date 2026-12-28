@@ -1,0 +1,2767 @@
+{
+  "exact": 9,
+  "total": 9,
+  "controls_exact": 7,
+  "controls_total": 7,
+  "logic_verified": true,
+  "command_matrix_verified": true,
+  "outputs": [
+    {
+      "context": "Ola czyta książkę.",
+      "command": "Wypisz osoby",
+      "expected": "Ola.",
+      "response": {
+        "text": "Ola.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 4,
+        "planned_tokens": 4,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "context_operation": "list_people",
+        "command_evidence": [
+          {
+            "entity": "e0",
+            "kind": "person",
+            "evidence": [
+              {
+                "source": "SGJP",
+                "lexemes": [
+                  "Ola"
+                ],
+                "rule": "personal_name_or_personal_masculine"
+              }
+            ]
+          },
+          {
+            "entity": "e1",
+            "kind": "other",
+            "evidence": [
+              {
+                "word": "książka",
+                "sense": "36",
+                "source": "https://pl.wiktionary.org/wiki/ksi%C4%85%C5%BCka",
+                "head": "dokument",
+                "kind": "other",
+                "path": [
+                  {
+                    "kind": "semantic_anchor",
+                    "value": "dokument"
+                  }
+                ]
+              },
+              {
+                "word": "książka",
+                "sense": "36",
+                "source": "https://pl.wiktionary.org/wiki/ksi%C4%85%C5%BCka",
+                "hypernym": "publikacja",
+                "kind": "other",
+                "path": [
+                  {
+                    "kind": "semantic_anchor",
+                    "value": "publikacja"
+                  }
+                ]
+              },
+              {
+                "word": "książka",
+                "sense": "37",
+                "source": "https://pl.wiktionary.org/wiki/ksi%C4%85%C5%BCka",
+                "head": "treść",
+                "kind": "other",
+                "path": [
+                  {
+                    "kind": "semantic_anchor",
+                    "value": "treść"
+                  }
+                ]
+              },
+              {
+                "word": "książka",
+                "sense": "38",
+                "source": "https://pl.wiktionary.org/wiki/ksi%C4%85%C5%BCka",
+                "head": "plik",
+                "kind": "other",
+                "path": [
+                  {
+                    "kind": "semantic_anchor",
+                    "value": "plik"
+                  }
+                ]
+              },
+              {
+                "word": "książka",
+                "sense": "39",
+                "source": "https://pl.wiktionary.org/wiki/ksi%C4%85%C5%BCka",
+                "head": "brydż",
+                "kind": "other",
+                "path": [
+                  {
+                    "word": "brydż",
+                    "sense": "6908",
+                    "source": "https://pl.wiktionary.org/wiki/bryd%C5%BC",
+                    "head": "gra",
+                    "kind": "other",
+                    "path": [
+                      {
+                        "kind": "semantic_anchor",
+                        "value": "gra"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "brydż",
+                    "sense": "6908",
+                    "source": "https://pl.wiktionary.org/wiki/bryd%C5%BC",
+                    "hypernym": "gra",
+                    "kind": "other",
+                    "path": [
+                      {
+                        "kind": "semantic_anchor",
+                        "value": "gra"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "command_details": {},
+        "sentence_ids": [
+          1
+        ],
+        "all_command_tokens_assigned": true,
+        "reference_scope": "current_request"
+      },
+      "exact": true
+    },
+    {
+      "context": "Ola śpi. Ewa czyta książkę.",
+      "command": "Wymień osoby",
+      "expected": "Ola, Ewa.",
+      "response": {
+        "text": "Ola, Ewa.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          48,
+          36,
+          73,
+          123,
+          101,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 9,
+        "planned_tokens": 9,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "context_operation": "list_people",
+        "command_evidence": [
+          {
+            "entity": "e0",
+            "kind": "person",
+            "evidence": [
+              {
+                "source": "SGJP",
+                "lexemes": [
+                  "Ola"
+                ],
+                "rule": "personal_name_or_personal_masculine"
+              }
+            ]
+          },
+          {
+            "entity": "e1",
+            "kind": "person",
+            "evidence": [
+              {
+                "source": "SGJP",
+                "lexemes": [
+                  "Ewa"
+                ],
+                "rule": "personal_name_or_personal_masculine"
+              }
+            ]
+          },
+          {
+            "entity": "e2",
+            "kind": "other",
+            "evidence": [
+              {
+                "word": "książka",
+                "sense": "36",
+                "source": "https://pl.wiktionary.org/wiki/ksi%C4%85%C5%BCka",
+                "head": "dokument",
+                "kind": "other",
+                "path": [
+                  {
+                    "kind": "semantic_anchor",
+                    "value": "dokument"
+                  }
+                ]
+              },
+              {
+                "word": "książka",
+                "sense": "36",
+                "source": "https://pl.wiktionary.org/wiki/ksi%C4%85%C5%BCka",
+                "hypernym": "publikacja",
+                "kind": "other",
+                "path": [
+                  {
+                    "kind": "semantic_anchor",
+                    "value": "publikacja"
+                  }
+                ]
+              },
+              {
+                "word": "książka",
+                "sense": "37",
+                "source": "https://pl.wiktionary.org/wiki/ksi%C4%85%C5%BCka",
+                "head": "treść",
+                "kind": "other",
+                "path": [
+                  {
+                    "kind": "semantic_anchor",
+                    "value": "treść"
+                  }
+                ]
+              },
+              {
+                "word": "książka",
+                "sense": "38",
+                "source": "https://pl.wiktionary.org/wiki/ksi%C4%85%C5%BCka",
+                "head": "plik",
+                "kind": "other",
+                "path": [
+                  {
+                    "kind": "semantic_anchor",
+                    "value": "plik"
+                  }
+                ]
+              },
+              {
+                "word": "książka",
+                "sense": "39",
+                "source": "https://pl.wiktionary.org/wiki/ksi%C4%85%C5%BCka",
+                "head": "brydż",
+                "kind": "other",
+                "path": [
+                  {
+                    "word": "brydż",
+                    "sense": "6908",
+                    "source": "https://pl.wiktionary.org/wiki/bryd%C5%BC",
+                    "head": "gra",
+                    "kind": "other",
+                    "path": [
+                      {
+                        "kind": "semantic_anchor",
+                        "value": "gra"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "brydż",
+                    "sense": "6908",
+                    "source": "https://pl.wiktionary.org/wiki/bryd%C5%BC",
+                    "hypernym": "gra",
+                    "kind": "other",
+                    "path": [
+                      {
+                        "kind": "semantic_anchor",
+                        "value": "gra"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "command_details": {},
+        "sentence_ids": [
+          1,
+          2
+        ],
+        "all_command_tokens_assigned": true,
+        "reference_scope": "current_request"
+      },
+      "exact": true
+    },
+    {
+      "context": "Ola śpi. Ona czyta książkę.",
+      "command": "Wypisz czynności",
+      "expected": "Ola śpi.\nOla czyta książkę.",
+      "response": {
+        "text": "Ola śpi.\nOla czyta książkę.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          201,
+          159,
+          116,
+          109,
+          50,
+          14,
+          83,
+          112,
+          101,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          111,
+          200,
+          157,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 31,
+        "planned_tokens": 31,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "context_operation": "list_actions",
+        "command_evidence": [
+          {
+            "sentence": 1,
+            "subject": "e0",
+            "object": null,
+            "predicate": "spać",
+            "tense": "present",
+            "negative": false,
+            "surface": "Ola śpi."
+          },
+          {
+            "sentence": 2,
+            "subject": "e0",
+            "object": "e1",
+            "predicate": "czytać",
+            "tense": "present",
+            "negative": false,
+            "surface": "Ola czyta książkę."
+          }
+        ],
+        "command_details": {},
+        "sentence_ids": [
+          1,
+          2
+        ],
+        "all_command_tokens_assigned": true,
+        "reference_scope": "current_request"
+      },
+      "exact": true
+    },
+    {
+      "context": "Ola śpi. Ola śpi.",
+      "command": "Pokaż czynności",
+      "expected": "Ola śpi.",
+      "response": {
+        "text": "Ola śpi.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          201,
+          159,
+          116,
+          109,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 9,
+        "planned_tokens": 9,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "context_operation": "list_actions",
+        "command_evidence": [
+          {
+            "sentence": 1,
+            "subject": "e0",
+            "object": null,
+            "predicate": "spać",
+            "tense": "present",
+            "negative": false,
+            "surface": "Ola śpi."
+          },
+          {
+            "sentence": 2,
+            "subject": "e0",
+            "object": null,
+            "predicate": "spać",
+            "tense": "present",
+            "negative": false,
+            "surface": "Ola śpi."
+          }
+        ],
+        "command_details": {},
+        "sentence_ids": [
+          1,
+          2
+        ],
+        "all_command_tokens_assigned": true,
+        "reference_scope": "current_request"
+      },
+      "exact": true
+    },
+    {
+      "context": "Ola czyta książkę. Ola nie czyta książki.",
+      "command": "Wskaż sprzeczności",
+      "expected": "Zdania 1 i 2: Ola czyta książkę. / Ola nie czyta książki.",
+      "response": {
+        "text": "Zdania 1 i 2: Ola czyta książkę. / Ola nie czyta książki.",
+        "termination": "model_eos",
+        "token_ids": [
+          94,
+          104,
+          101,
+          114,
+          109,
+          101,
+          36,
+          53,
+          36,
+          109,
+          36,
+          54,
+          62,
+          36,
+          83,
+          112,
+          101,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          111,
+          200,
+          157,
+          50,
+          36,
+          51,
+          36,
+          83,
+          112,
+          101,
+          36,
+          114,
+          109,
+          105,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          111,
+          109,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 62,
+        "planned_tokens": 62,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "context_operation": "contradictions",
+        "command_evidence": [
+          {
+            "left": {
+              "sentence": 1,
+              "subject": "e0",
+              "object": "e1",
+              "predicate": "czytać",
+              "tense": "present",
+              "negative": false,
+              "surface": "Ola czyta książkę."
+            },
+            "right": {
+              "sentence": 2,
+              "subject": "e0",
+              "object": "e1",
+              "predicate": "czytać",
+              "tense": "present",
+              "negative": true,
+              "surface": "Ola nie czyta książki."
+            }
+          }
+        ],
+        "command_details": {
+          "contradictions": [
+            {
+              "left": {
+                "sentence": 1,
+                "subject": "e0",
+                "object": "e1",
+                "predicate": "czytać",
+                "tense": "present",
+                "negative": false,
+                "surface": "Ola czyta książkę."
+              },
+              "right": {
+                "sentence": 2,
+                "subject": "e0",
+                "object": "e1",
+                "predicate": "czytać",
+                "tense": "present",
+                "negative": true,
+                "surface": "Ola nie czyta książki."
+              }
+            }
+          ]
+        },
+        "sentence_ids": [
+          1,
+          2
+        ],
+        "all_command_tokens_assigned": true,
+        "reference_scope": "current_request"
+      },
+      "exact": true
+    },
+    {
+      "context": "Ola czyta książkę. Ewa nie czyta książki.",
+      "command": "Pokaż sprzeczności",
+      "expected": "Brak sprzeczności w odczytanych faktach.",
+      "response": {
+        "text": "Brak sprzeczności w odczytanych faktach.",
+        "termination": "model_eos",
+        "token_ids": [
+          70,
+          118,
+          101,
+          111,
+          36,
+          119,
+          116,
+          118,
+          126,
+          105,
+          103,
+          126,
+          114,
+          115,
+          201,
+          159,
+          103,
+          109,
+          36,
+          123,
+          36,
+          115,
+          104,
+          103,
+          126,
+          125,
+          120,
+          101,
+          114,
+          125,
+          103,
+          108,
+          36,
+          106,
+          101,
+          111,
+          120,
+          101,
+          103,
+          108,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 41,
+        "planned_tokens": 41,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "context_operation": "contradictions",
+        "command_evidence": [],
+        "command_details": {
+          "contradictions": []
+        },
+        "sentence_ids": [
+          1,
+          2
+        ],
+        "all_command_tokens_assigned": true,
+        "reference_scope": "current_request"
+      },
+      "exact": true
+    },
+    {
+      "context": "Ola czyta książkę. Ola nie czytała książki.",
+      "command": "Wskaż sprzeczności",
+      "expected": "Brak sprzeczności w odczytanych faktach.",
+      "response": {
+        "text": "Brak sprzeczności w odczytanych faktach.",
+        "termination": "model_eos",
+        "token_ids": [
+          70,
+          118,
+          101,
+          111,
+          36,
+          119,
+          116,
+          118,
+          126,
+          105,
+          103,
+          126,
+          114,
+          115,
+          201,
+          159,
+          103,
+          109,
+          36,
+          123,
+          36,
+          115,
+          104,
+          103,
+          126,
+          125,
+          120,
+          101,
+          114,
+          125,
+          103,
+          108,
+          36,
+          106,
+          101,
+          111,
+          120,
+          101,
+          103,
+          108,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 41,
+        "planned_tokens": 41,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "context_operation": "contradictions",
+        "command_evidence": [],
+        "command_details": {
+          "contradictions": []
+        },
+        "sentence_ids": [
+          1,
+          2
+        ],
+        "all_command_tokens_assigned": true,
+        "reference_scope": "current_request"
+      },
+      "exact": true
+    },
+    {
+      "context": "Ola czyta książkę. Książkę czyta Ola.",
+      "command": "Porównaj zdania",
+      "expected": "Zdania 1 i 2 wyrażają ten sam odczytany fakt.",
+      "response": {
+        "text": "Zdania 1 i 2 wyrażają ten sam odczytany fakt.",
+        "termination": "model_eos",
+        "token_ids": [
+          94,
+          104,
+          101,
+          114,
+          109,
+          101,
+          36,
+          53,
+          36,
+          109,
+          36,
+          54,
+          36,
+          123,
+          125,
+          118,
+          101,
+          201,
+          192,
+          101,
+          110,
+          200,
+          137,
+          36,
+          120,
+          105,
+          114,
+          36,
+          119,
+          101,
+          113,
+          36,
+          115,
+          104,
+          103,
+          126,
+          125,
+          120,
+          101,
+          114,
+          125,
+          36,
+          106,
+          101,
+          111,
+          120,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 47,
+        "planned_tokens": 47,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "context_operation": "compare",
+        "command_evidence": [
+          {
+            "sentence": 1,
+            "subject": "e0",
+            "object": "e1",
+            "predicate": "czytać",
+            "tense": "present",
+            "negative": false,
+            "surface": "Ola czyta książkę."
+          },
+          {
+            "sentence": 2,
+            "subject": "e0",
+            "object": "e1",
+            "predicate": "czytać",
+            "tense": "present",
+            "negative": false,
+            "surface": "Ola czyta książkę."
+          }
+        ],
+        "command_details": {
+          "left": {
+            "sentence": 1,
+            "subject": "e0",
+            "object": "e1",
+            "predicate": "czytać",
+            "tense": "present",
+            "negative": false,
+            "surface": "Ola czyta książkę."
+          },
+          "right": {
+            "sentence": 2,
+            "subject": "e0",
+            "object": "e1",
+            "predicate": "czytać",
+            "tense": "present",
+            "negative": false,
+            "surface": "Ola czyta książkę."
+          },
+          "differences": [],
+          "equivalent": true
+        },
+        "sentence_ids": [
+          1,
+          2
+        ],
+        "all_command_tokens_assigned": true,
+        "reference_scope": "current_request"
+      },
+      "exact": true
+    },
+    {
+      "context": "Ola śpi. Ewa śpi. Ola czyta książkę.",
+      "command": "Porównaj zdania 1 i 2",
+      "expected": "Zdanie 1: Ola śpi.\nZdanie 2: Ewa śpi.\nRóżnice: podmiot.",
+      "response": {
+        "text": "Zdanie 1: Ola śpi.\nZdanie 2: Ewa śpi.\nRóżnice: podmiot.",
+        "termination": "model_eos",
+        "token_ids": [
+          94,
+          104,
+          101,
+          114,
+          109,
+          105,
+          36,
+          53,
+          62,
+          36,
+          83,
+          112,
+          101,
+          36,
+          201,
+          159,
+          116,
+          109,
+          50,
+          14,
+          94,
+          104,
+          101,
+          114,
+          109,
+          105,
+          36,
+          54,
+          62,
+          36,
+          73,
+          123,
+          101,
+          36,
+          201,
+          159,
+          116,
+          109,
+          50,
+          14,
+          86,
+          199,
+          183,
+          201,
+          192,
+          114,
+          109,
+          103,
+          105,
+          62,
+          36,
+          116,
+          115,
+          104,
+          113,
+          109,
+          115,
+          120,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 59,
+        "planned_tokens": 59,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "context_operation": "compare",
+        "command_evidence": [
+          {
+            "sentence": 1,
+            "subject": "e0",
+            "object": null,
+            "predicate": "spać",
+            "tense": "present",
+            "negative": false,
+            "surface": "Ola śpi."
+          },
+          {
+            "sentence": 2,
+            "subject": "e1",
+            "object": null,
+            "predicate": "spać",
+            "tense": "present",
+            "negative": false,
+            "surface": "Ewa śpi."
+          }
+        ],
+        "command_details": {
+          "left": {
+            "sentence": 1,
+            "subject": "e0",
+            "object": null,
+            "predicate": "spać",
+            "tense": "present",
+            "negative": false,
+            "surface": "Ola śpi."
+          },
+          "right": {
+            "sentence": 2,
+            "subject": "e1",
+            "object": null,
+            "predicate": "spać",
+            "tense": "present",
+            "negative": false,
+            "surface": "Ewa śpi."
+          },
+          "differences": [
+            {
+              "field": "subject",
+              "left": "e0",
+              "right": "e1"
+            }
+          ],
+          "equivalent": false
+        },
+        "sentence_ids": [
+          1,
+          2
+        ],
+        "all_command_tokens_assigned": true,
+        "reference_scope": "current_request"
+      },
+      "exact": true
+    }
+  ],
+  "controls": [
+    {
+      "context": "Ola śpi. Ewa czyta. Ola czyta.",
+      "command": "Porównaj zdania",
+      "response": {
+        "status": "needs_data",
+        "text": "",
+        "reason": "select_two_sentences",
+        "available": [
+          1,
+          2,
+          3
+        ]
+      },
+      "exact": true
+    },
+    {
+      "context": "Ola śpi. Ewa czyta.",
+      "command": "Porównaj zdania 1 i 3",
+      "response": {
+        "status": "needs_clarification",
+        "text": "",
+        "reason": "invalid_sentence_selection",
+        "available": [
+          1,
+          2
+        ]
+      },
+      "exact": true
+    },
+    {
+      "context": "Ola śpi.",
+      "command": "Wypisz osoby jutro",
+      "response": {
+        "status": "needs_grammar_rule",
+        "text": "",
+        "reason": "command_extra_condition_not_enabled",
+        "token": "jutro"
+      },
+      "exact": true
+    },
+    {
+      "context": "Ola śpi.",
+      "command": "Wypisz osoby 1 i",
+      "response": {
+        "status": "needs_data",
+        "text": "",
+        "reason": "sentence_selector_incomplete"
+      },
+      "exact": true
+    },
+    {
+      "context": "Ola śpi.",
+      "command": "Porównaj osoby",
+      "response": {
+        "status": "needs_instruction",
+        "text": "",
+        "reason": "command_not_enabled_or_ambiguous"
+      },
+      "exact": true
+    },
+    {
+      "context": "Ola śpi.",
+      "command": "Wypisz qzxnowe",
+      "response": {
+        "status": "needs_inflection_data",
+        "text": "",
+        "reason": "command_unknown_words",
+        "words": [
+          "qzxnowe"
+        ]
+      },
+      "exact": true
+    },
+    {
+      "context": "Ewa pomaga dziecku.",
+      "command": "Wypisz osoby",
+      "response": {
+        "status": "needs_clarification",
+        "text": "",
+        "reason": "entity_person_kind_unknown",
+        "entities": [
+          {
+            "id": "e1",
+            "form": "dziecko"
+          }
+        ],
+        "evidence": [
+          {
+            "entity": "e0",
+            "kind": "person",
+            "evidence": [
+              {
+                "source": "SGJP",
+                "lexemes": [
+                  "Ewa"
+                ],
+                "rule": "personal_name_or_personal_masculine"
+              }
+            ]
+          },
+          {
+            "entity": "e1",
+            "kind": "unknown",
+            "evidence": [
+              {
+                "word": "dziecko",
+                "sense": "289",
+                "source": "https://pl.wiktionary.org/wiki/dziecko",
+                "head": "potomek",
+                "kind": "unknown",
+                "path": [
+                  {
+                    "word": "potomek",
+                    "sense": "51435",
+                    "source": "https://pl.wiktionary.org/wiki/potomek",
+                    "head": "dziecko",
+                    "kind": "unknown",
+                    "path": []
+                  },
+                  {
+                    "word": "potomek",
+                    "sense": "51436",
+                    "source": "https://pl.wiktionary.org/wiki/potomek",
+                    "head": "język",
+                    "kind": "unknown",
+                    "path": [
+                      {
+                        "word": "język",
+                        "sense": "2144",
+                        "source": "https://pl.wiktionary.org/wiki/j%C4%99zyk",
+                        "head": "mięsień",
+                        "kind": "unknown",
+                        "path": [
+                          {
+                            "word": "mięsień",
+                            "sense": "11133",
+                            "source": "https://pl.wiktionary.org/wiki/mi%C4%99sie%C5%84",
+                            "head": "element",
+                            "kind": "unknown",
+                            "path": []
+                          }
+                        ]
+                      },
+                      {
+                        "word": "język",
+                        "sense": "2144",
+                        "source": "https://pl.wiktionary.org/wiki/j%C4%99zyk",
+                        "hypernym": "mięsień",
+                        "kind": "unknown",
+                        "path": [
+                          {
+                            "word": "mięsień",
+                            "sense": "11133",
+                            "source": "https://pl.wiktionary.org/wiki/mi%C4%99sie%C5%84",
+                            "head": "element",
+                            "kind": "unknown",
+                            "path": []
+                          }
+                        ]
+                      },
+                      {
+                        "word": "język",
+                        "sense": "2145",
+                        "source": "https://pl.wiktionary.org/wiki/j%C4%99zyk",
+                        "head": "zbiór",
+                        "kind": "unknown",
+                        "path": [
+                          {
+                            "word": "zbiór",
+                            "sense": "5889",
+                            "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                            "head": "grupa",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zbiór",
+                            "sense": "5890",
+                            "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                            "head": "czynność",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zbiór",
+                            "sense": "5891",
+                            "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                            "head": "plon",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zbiór",
+                            "sense": "5892",
+                            "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                            "head": "zbiór",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zbiór",
+                            "sense": "5893",
+                            "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                            "head": "kolekcja",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zbiór",
+                            "sense": "5894",
+                            "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                            "head": "plik",
+                            "kind": "other",
+                            "path": [
+                              {
+                                "kind": "semantic_anchor",
+                                "value": "plik"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "word": "język",
+                        "sense": "2145",
+                        "source": "https://pl.wiktionary.org/wiki/j%C4%99zyk",
+                        "hypernym": "system",
+                        "kind": "unknown",
+                        "path": [
+                          {
+                            "word": "system",
+                            "sense": "4507",
+                            "source": "https://pl.wiktionary.org/wiki/system",
+                            "head": "układ",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "system",
+                            "sense": "4508",
+                            "source": "https://pl.wiktionary.org/wiki/system",
+                            "head": "sposób",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "system",
+                            "sense": "4509",
+                            "source": "https://pl.wiktionary.org/wiki/system",
+                            "head": "ustrój",
+                            "kind": "unknown",
+                            "path": []
+                          }
+                        ]
+                      },
+                      {
+                        "word": "język",
+                        "sense": "2146",
+                        "source": "https://pl.wiktionary.org/wiki/j%C4%99zyk",
+                        "head": "zbiór",
+                        "kind": "unknown",
+                        "path": [
+                          {
+                            "word": "zbiór",
+                            "sense": "5889",
+                            "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                            "head": "grupa",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zbiór",
+                            "sense": "5890",
+                            "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                            "head": "czynność",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zbiór",
+                            "sense": "5891",
+                            "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                            "head": "plon",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zbiór",
+                            "sense": "5892",
+                            "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                            "head": "zbiór",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zbiór",
+                            "sense": "5893",
+                            "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                            "head": "kolekcja",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zbiór",
+                            "sense": "5894",
+                            "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                            "head": "plik",
+                            "kind": "other",
+                            "path": [
+                              {
+                                "kind": "semantic_anchor",
+                                "value": "plik"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "word": "język",
+                        "sense": "2147",
+                        "source": "https://pl.wiktionary.org/wiki/j%C4%99zyk",
+                        "head": "część",
+                        "kind": "unknown",
+                        "path": [
+                          {
+                            "word": "część",
+                            "sense": "3026",
+                            "source": "https://pl.wiktionary.org/wiki/cz%C4%99%C5%9B%C4%87",
+                            "head": "fragment",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "część",
+                            "sense": "3027",
+                            "source": "https://pl.wiktionary.org/wiki/cz%C4%99%C5%9B%C4%87",
+                            "head": "urządzenie",
+                            "kind": "other",
+                            "path": [
+                              {
+                                "kind": "semantic_anchor",
+                                "value": "urządzenie"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "word": "język",
+                        "sense": "2148",
+                        "source": "https://pl.wiktionary.org/wiki/j%C4%99zyk",
+                        "head": "część",
+                        "kind": "unknown",
+                        "path": [
+                          {
+                            "word": "część",
+                            "sense": "3026",
+                            "source": "https://pl.wiktionary.org/wiki/cz%C4%99%C5%9B%C4%87",
+                            "head": "fragment",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "część",
+                            "sense": "3027",
+                            "source": "https://pl.wiktionary.org/wiki/cz%C4%99%C5%9B%C4%87",
+                            "head": "urządzenie",
+                            "kind": "other",
+                            "path": [
+                              {
+                                "kind": "semantic_anchor",
+                                "value": "urządzenie"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "word": "język",
+                        "sense": "2149",
+                        "source": "https://pl.wiktionary.org/wiki/j%C4%99zyk",
+                        "head": "zbiór",
+                        "kind": "unknown",
+                        "path": [
+                          {
+                            "word": "zbiór",
+                            "sense": "5889",
+                            "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                            "head": "grupa",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zbiór",
+                            "sense": "5890",
+                            "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                            "head": "czynność",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zbiór",
+                            "sense": "5891",
+                            "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                            "head": "plon",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zbiór",
+                            "sense": "5892",
+                            "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                            "head": "zbiór",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zbiór",
+                            "sense": "5893",
+                            "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                            "head": "kolekcja",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zbiór",
+                            "sense": "5894",
+                            "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                            "head": "plik",
+                            "kind": "other",
+                            "path": [
+                              {
+                                "kind": "semantic_anchor",
+                                "value": "plik"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "word": "język",
+                        "sense": "2150",
+                        "source": "https://pl.wiktionary.org/wiki/j%C4%99zyk",
+                        "head": "system",
+                        "kind": "unknown",
+                        "path": [
+                          {
+                            "word": "system",
+                            "sense": "4507",
+                            "source": "https://pl.wiktionary.org/wiki/system",
+                            "head": "układ",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "system",
+                            "sense": "4508",
+                            "source": "https://pl.wiktionary.org/wiki/system",
+                            "head": "sposób",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "system",
+                            "sense": "4509",
+                            "source": "https://pl.wiktionary.org/wiki/system",
+                            "head": "ustrój",
+                            "kind": "unknown",
+                            "path": []
+                          }
+                        ]
+                      },
+                      {
+                        "word": "język",
+                        "sense": "2151",
+                        "source": "https://pl.wiktionary.org/wiki/j%C4%99zyk",
+                        "head": "jeniec",
+                        "kind": "unknown",
+                        "path": [
+                          {
+                            "word": "jeniec",
+                            "sense": "12058",
+                            "source": "https://pl.wiktionary.org/wiki/jeniec",
+                            "head": "osoba",
+                            "kind": "person",
+                            "path": [
+                              {
+                                "kind": "semantic_anchor",
+                                "value": "osoba"
+                              }
+                            ]
+                          },
+                          {
+                            "word": "jeniec",
+                            "sense": "12059",
+                            "source": "https://pl.wiktionary.org/wiki/jeniec",
+                            "head": "jeden",
+                            "kind": "unknown",
+                            "path": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "word": "potomek",
+                    "sense": "51437",
+                    "source": "https://pl.wiktionary.org/wiki/potomek",
+                    "head": "słowo",
+                    "kind": "unknown",
+                    "path": [
+                      {
+                        "word": "słowo",
+                        "sense": "238",
+                        "source": "https://pl.wiktionary.org/wiki/s%C5%82owo",
+                        "head": "część",
+                        "kind": "unknown",
+                        "path": [
+                          {
+                            "word": "część",
+                            "sense": "3026",
+                            "source": "https://pl.wiktionary.org/wiki/cz%C4%99%C5%9B%C4%87",
+                            "head": "fragment",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "część",
+                            "sense": "3027",
+                            "source": "https://pl.wiktionary.org/wiki/cz%C4%99%C5%9B%C4%87",
+                            "head": "urządzenie",
+                            "kind": "other",
+                            "path": [
+                              {
+                                "kind": "semantic_anchor",
+                                "value": "urządzenie"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "word": "słowo",
+                        "sense": "239",
+                        "source": "https://pl.wiktionary.org/wiki/s%C5%82owo",
+                        "head": "obietnica",
+                        "kind": "unknown",
+                        "path": [
+                          {
+                            "word": "obietnica",
+                            "sense": "19606",
+                            "source": "https://pl.wiktionary.org/wiki/obietnica",
+                            "head": "wypowiedź",
+                            "kind": "unknown",
+                            "path": []
+                          }
+                        ]
+                      },
+                      {
+                        "word": "słowo",
+                        "sense": "240",
+                        "source": "https://pl.wiktionary.org/wiki/s%C5%82owo",
+                        "head": "czasownik",
+                        "kind": "unknown",
+                        "path": [
+                          {
+                            "word": "czasownik",
+                            "sense": "2014",
+                            "source": "https://pl.wiktionary.org/wiki/czasownik",
+                            "head": "część",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "czasownik",
+                            "sense": "2014",
+                            "source": "https://pl.wiktionary.org/wiki/czasownik",
+                            "hypernym": "część mowy",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "czasownik",
+                            "sense": "2015",
+                            "source": "https://pl.wiktionary.org/wiki/czasownik",
+                            "head": "kronika",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "czasownik",
+                            "sense": "2016",
+                            "source": "https://pl.wiktionary.org/wiki/czasownik",
+                            "head": "wróżbiarz",
+                            "kind": "unknown",
+                            "path": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "word": "dziecko",
+                "sense": "289",
+                "source": "https://pl.wiktionary.org/wiki/dziecko",
+                "hypernym": "zstępny",
+                "kind": "unknown",
+                "path": [
+                  {
+                    "word": "zstępny",
+                    "sense": "75178",
+                    "source": "https://pl.wiktionary.org/wiki/zst%C4%99pny",
+                    "head": "potomek",
+                    "kind": "unknown",
+                    "path": [
+                      {
+                        "word": "potomek",
+                        "sense": "51435",
+                        "source": "https://pl.wiktionary.org/wiki/potomek",
+                        "head": "dziecko",
+                        "kind": "unknown",
+                        "path": []
+                      },
+                      {
+                        "word": "potomek",
+                        "sense": "51436",
+                        "source": "https://pl.wiktionary.org/wiki/potomek",
+                        "head": "język",
+                        "kind": "unknown",
+                        "path": [
+                          {
+                            "word": "język",
+                            "sense": "2144",
+                            "source": "https://pl.wiktionary.org/wiki/j%C4%99zyk",
+                            "head": "mięsień",
+                            "kind": "unknown",
+                            "path": [
+                              {
+                                "word": "mięsień",
+                                "sense": "11133",
+                                "source": "https://pl.wiktionary.org/wiki/mi%C4%99sie%C5%84",
+                                "head": "element",
+                                "kind": "unknown",
+                                "path": []
+                              }
+                            ]
+                          },
+                          {
+                            "word": "język",
+                            "sense": "2144",
+                            "source": "https://pl.wiktionary.org/wiki/j%C4%99zyk",
+                            "hypernym": "mięsień",
+                            "kind": "unknown",
+                            "path": [
+                              {
+                                "word": "mięsień",
+                                "sense": "11133",
+                                "source": "https://pl.wiktionary.org/wiki/mi%C4%99sie%C5%84",
+                                "head": "element",
+                                "kind": "unknown",
+                                "path": []
+                              }
+                            ]
+                          },
+                          {
+                            "word": "język",
+                            "sense": "2145",
+                            "source": "https://pl.wiktionary.org/wiki/j%C4%99zyk",
+                            "head": "zbiór",
+                            "kind": "unknown",
+                            "path": [
+                              {
+                                "word": "zbiór",
+                                "sense": "5889",
+                                "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                                "head": "grupa",
+                                "kind": "unknown",
+                                "path": []
+                              },
+                              {
+                                "word": "zbiór",
+                                "sense": "5890",
+                                "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                                "head": "czynność",
+                                "kind": "unknown",
+                                "path": []
+                              },
+                              {
+                                "word": "zbiór",
+                                "sense": "5891",
+                                "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                                "head": "plon",
+                                "kind": "unknown",
+                                "path": []
+                              },
+                              {
+                                "word": "zbiór",
+                                "sense": "5892",
+                                "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                                "head": "zbiór",
+                                "kind": "unknown",
+                                "path": []
+                              },
+                              {
+                                "word": "zbiór",
+                                "sense": "5893",
+                                "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                                "head": "kolekcja",
+                                "kind": "unknown",
+                                "path": []
+                              },
+                              {
+                                "word": "zbiór",
+                                "sense": "5894",
+                                "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                                "head": "plik",
+                                "kind": "other",
+                                "path": [
+                                  {
+                                    "kind": "semantic_anchor",
+                                    "value": "plik"
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "word": "język",
+                            "sense": "2145",
+                            "source": "https://pl.wiktionary.org/wiki/j%C4%99zyk",
+                            "hypernym": "system",
+                            "kind": "unknown",
+                            "path": [
+                              {
+                                "word": "system",
+                                "sense": "4507",
+                                "source": "https://pl.wiktionary.org/wiki/system",
+                                "head": "układ",
+                                "kind": "unknown",
+                                "path": []
+                              },
+                              {
+                                "word": "system",
+                                "sense": "4508",
+                                "source": "https://pl.wiktionary.org/wiki/system",
+                                "head": "sposób",
+                                "kind": "unknown",
+                                "path": []
+                              },
+                              {
+                                "word": "system",
+                                "sense": "4509",
+                                "source": "https://pl.wiktionary.org/wiki/system",
+                                "head": "ustrój",
+                                "kind": "unknown",
+                                "path": []
+                              }
+                            ]
+                          },
+                          {
+                            "word": "język",
+                            "sense": "2146",
+                            "source": "https://pl.wiktionary.org/wiki/j%C4%99zyk",
+                            "head": "zbiór",
+                            "kind": "unknown",
+                            "path": [
+                              {
+                                "word": "zbiór",
+                                "sense": "5889",
+                                "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                                "head": "grupa",
+                                "kind": "unknown",
+                                "path": []
+                              },
+                              {
+                                "word": "zbiór",
+                                "sense": "5890",
+                                "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                                "head": "czynność",
+                                "kind": "unknown",
+                                "path": []
+                              },
+                              {
+                                "word": "zbiór",
+                                "sense": "5891",
+                                "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                                "head": "plon",
+                                "kind": "unknown",
+                                "path": []
+                              },
+                              {
+                                "word": "zbiór",
+                                "sense": "5892",
+                                "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                                "head": "zbiór",
+                                "kind": "unknown",
+                                "path": []
+                              },
+                              {
+                                "word": "zbiór",
+                                "sense": "5893",
+                                "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                                "head": "kolekcja",
+                                "kind": "unknown",
+                                "path": []
+                              },
+                              {
+                                "word": "zbiór",
+                                "sense": "5894",
+                                "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                                "head": "plik",
+                                "kind": "other",
+                                "path": [
+                                  {
+                                    "kind": "semantic_anchor",
+                                    "value": "plik"
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "word": "język",
+                            "sense": "2147",
+                            "source": "https://pl.wiktionary.org/wiki/j%C4%99zyk",
+                            "head": "część",
+                            "kind": "unknown",
+                            "path": [
+                              {
+                                "word": "część",
+                                "sense": "3026",
+                                "source": "https://pl.wiktionary.org/wiki/cz%C4%99%C5%9B%C4%87",
+                                "head": "fragment",
+                                "kind": "unknown",
+                                "path": []
+                              },
+                              {
+                                "word": "część",
+                                "sense": "3027",
+                                "source": "https://pl.wiktionary.org/wiki/cz%C4%99%C5%9B%C4%87",
+                                "head": "urządzenie",
+                                "kind": "other",
+                                "path": [
+                                  {
+                                    "kind": "semantic_anchor",
+                                    "value": "urządzenie"
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "word": "język",
+                            "sense": "2148",
+                            "source": "https://pl.wiktionary.org/wiki/j%C4%99zyk",
+                            "head": "część",
+                            "kind": "unknown",
+                            "path": [
+                              {
+                                "word": "część",
+                                "sense": "3026",
+                                "source": "https://pl.wiktionary.org/wiki/cz%C4%99%C5%9B%C4%87",
+                                "head": "fragment",
+                                "kind": "unknown",
+                                "path": []
+                              },
+                              {
+                                "word": "część",
+                                "sense": "3027",
+                                "source": "https://pl.wiktionary.org/wiki/cz%C4%99%C5%9B%C4%87",
+                                "head": "urządzenie",
+                                "kind": "other",
+                                "path": [
+                                  {
+                                    "kind": "semantic_anchor",
+                                    "value": "urządzenie"
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "word": "język",
+                            "sense": "2149",
+                            "source": "https://pl.wiktionary.org/wiki/j%C4%99zyk",
+                            "head": "zbiór",
+                            "kind": "unknown",
+                            "path": [
+                              {
+                                "word": "zbiór",
+                                "sense": "5889",
+                                "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                                "head": "grupa",
+                                "kind": "unknown",
+                                "path": []
+                              },
+                              {
+                                "word": "zbiór",
+                                "sense": "5890",
+                                "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                                "head": "czynność",
+                                "kind": "unknown",
+                                "path": []
+                              },
+                              {
+                                "word": "zbiór",
+                                "sense": "5891",
+                                "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                                "head": "plon",
+                                "kind": "unknown",
+                                "path": []
+                              },
+                              {
+                                "word": "zbiór",
+                                "sense": "5892",
+                                "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                                "head": "zbiór",
+                                "kind": "unknown",
+                                "path": []
+                              },
+                              {
+                                "word": "zbiór",
+                                "sense": "5893",
+                                "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                                "head": "kolekcja",
+                                "kind": "unknown",
+                                "path": []
+                              },
+                              {
+                                "word": "zbiór",
+                                "sense": "5894",
+                                "source": "https://pl.wiktionary.org/wiki/zbi%C3%B3r",
+                                "head": "plik",
+                                "kind": "other",
+                                "path": [
+                                  {
+                                    "kind": "semantic_anchor",
+                                    "value": "plik"
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "word": "język",
+                            "sense": "2150",
+                            "source": "https://pl.wiktionary.org/wiki/j%C4%99zyk",
+                            "head": "system",
+                            "kind": "unknown",
+                            "path": [
+                              {
+                                "word": "system",
+                                "sense": "4507",
+                                "source": "https://pl.wiktionary.org/wiki/system",
+                                "head": "układ",
+                                "kind": "unknown",
+                                "path": []
+                              },
+                              {
+                                "word": "system",
+                                "sense": "4508",
+                                "source": "https://pl.wiktionary.org/wiki/system",
+                                "head": "sposób",
+                                "kind": "unknown",
+                                "path": []
+                              },
+                              {
+                                "word": "system",
+                                "sense": "4509",
+                                "source": "https://pl.wiktionary.org/wiki/system",
+                                "head": "ustrój",
+                                "kind": "unknown",
+                                "path": []
+                              }
+                            ]
+                          },
+                          {
+                            "word": "język",
+                            "sense": "2151",
+                            "source": "https://pl.wiktionary.org/wiki/j%C4%99zyk",
+                            "head": "jeniec",
+                            "kind": "unknown",
+                            "path": [
+                              {
+                                "word": "jeniec",
+                                "sense": "12058",
+                                "source": "https://pl.wiktionary.org/wiki/jeniec",
+                                "head": "osoba",
+                                "kind": "person",
+                                "path": [
+                                  {
+                                    "kind": "semantic_anchor",
+                                    "value": "osoba"
+                                  }
+                                ]
+                              },
+                              {
+                                "word": "jeniec",
+                                "sense": "12059",
+                                "source": "https://pl.wiktionary.org/wiki/jeniec",
+                                "head": "jeden",
+                                "kind": "unknown",
+                                "path": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "word": "potomek",
+                        "sense": "51437",
+                        "source": "https://pl.wiktionary.org/wiki/potomek",
+                        "head": "słowo",
+                        "kind": "unknown",
+                        "path": [
+                          {
+                            "word": "słowo",
+                            "sense": "238",
+                            "source": "https://pl.wiktionary.org/wiki/s%C5%82owo",
+                            "head": "część",
+                            "kind": "unknown",
+                            "path": [
+                              {
+                                "word": "część",
+                                "sense": "3026",
+                                "source": "https://pl.wiktionary.org/wiki/cz%C4%99%C5%9B%C4%87",
+                                "head": "fragment",
+                                "kind": "unknown",
+                                "path": []
+                              },
+                              {
+                                "word": "część",
+                                "sense": "3027",
+                                "source": "https://pl.wiktionary.org/wiki/cz%C4%99%C5%9B%C4%87",
+                                "head": "urządzenie",
+                                "kind": "other",
+                                "path": [
+                                  {
+                                    "kind": "semantic_anchor",
+                                    "value": "urządzenie"
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "word": "słowo",
+                            "sense": "239",
+                            "source": "https://pl.wiktionary.org/wiki/s%C5%82owo",
+                            "head": "obietnica",
+                            "kind": "unknown",
+                            "path": [
+                              {
+                                "word": "obietnica",
+                                "sense": "19606",
+                                "source": "https://pl.wiktionary.org/wiki/obietnica",
+                                "head": "wypowiedź",
+                                "kind": "unknown",
+                                "path": []
+                              }
+                            ]
+                          },
+                          {
+                            "word": "słowo",
+                            "sense": "240",
+                            "source": "https://pl.wiktionary.org/wiki/s%C5%82owo",
+                            "head": "czasownik",
+                            "kind": "unknown",
+                            "path": [
+                              {
+                                "word": "czasownik",
+                                "sense": "2014",
+                                "source": "https://pl.wiktionary.org/wiki/czasownik",
+                                "head": "część",
+                                "kind": "unknown",
+                                "path": []
+                              },
+                              {
+                                "word": "czasownik",
+                                "sense": "2014",
+                                "source": "https://pl.wiktionary.org/wiki/czasownik",
+                                "hypernym": "część mowy",
+                                "kind": "unknown",
+                                "path": []
+                              },
+                              {
+                                "word": "czasownik",
+                                "sense": "2015",
+                                "source": "https://pl.wiktionary.org/wiki/czasownik",
+                                "head": "kronika",
+                                "kind": "unknown",
+                                "path": []
+                              },
+                              {
+                                "word": "czasownik",
+                                "sense": "2016",
+                                "source": "https://pl.wiktionary.org/wiki/czasownik",
+                                "head": "wróżbiarz",
+                                "kind": "unknown",
+                                "path": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "word": "zstępny",
+                    "sense": "75178",
+                    "source": "https://pl.wiktionary.org/wiki/zst%C4%99pny",
+                    "hypernym": "krewny",
+                    "kind": "unknown",
+                    "path": [
+                      {
+                        "word": "krewny",
+                        "sense": "41805",
+                        "source": "https://pl.wiktionary.org/wiki/krewny",
+                        "head": "człowiek",
+                        "kind": "person",
+                        "path": [
+                          {
+                            "kind": "semantic_anchor",
+                            "value": "człowiek"
+                          }
+                        ]
+                      },
+                      {
+                        "word": "krewny",
+                        "sense": "41806",
+                        "source": "https://pl.wiktionary.org/wiki/krewny",
+                        "head": "gatunek",
+                        "kind": "unknown",
+                        "path": [
+                          {
+                            "word": "gatunek",
+                            "sense": "11521",
+                            "source": "https://pl.wiktionary.org/wiki/gatunek",
+                            "head": "odmiana",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "gatunek",
+                            "sense": "11522",
+                            "source": "https://pl.wiktionary.org/wiki/gatunek",
+                            "head": "jednostka",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "gatunek",
+                            "sense": "11522",
+                            "source": "https://pl.wiktionary.org/wiki/gatunek",
+                            "hypernym": "takson",
+                            "kind": "unknown",
+                            "path": []
+                          }
+                        ]
+                      },
+                      {
+                        "word": "krewny",
+                        "sense": "41807",
+                        "source": "https://pl.wiktionary.org/wiki/krewny",
+                        "head": "krew",
+                        "kind": "unknown",
+                        "path": [
+                          {
+                            "word": "krew",
+                            "sense": "8449",
+                            "source": "https://pl.wiktionary.org/wiki/krew",
+                            "head": "tkanka",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "krew",
+                            "sense": "8450",
+                            "source": "https://pl.wiktionary.org/wiki/krew",
+                            "head": "pokrewieństwo",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "krew",
+                            "sense": "8451",
+                            "source": "https://pl.wiktionary.org/wiki/krew",
+                            "head": "natura",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "krew",
+                            "sense": "8453",
+                            "source": "https://pl.wiktionary.org/wiki/krew",
+                            "head": "śmierć",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "krew",
+                            "sense": "8454",
+                            "source": "https://pl.wiktionary.org/wiki/krew",
+                            "head": "oda",
+                            "kind": "unknown",
+                            "path": []
+                          }
+                        ]
+                      },
+                      {
+                        "word": "krewny",
+                        "sense": "41808",
+                        "source": "https://pl.wiktionary.org/wiki/krewny",
+                        "head": "pokrewieństwo",
+                        "kind": "unknown",
+                        "path": [
+                          {
+                            "word": "pokrewieństwo",
+                            "sense": "74077",
+                            "source": "https://pl.wiktionary.org/wiki/pokrewie%C5%84stwo",
+                            "head": "relacja",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "pokrewieństwo",
+                            "sense": "74077",
+                            "source": "https://pl.wiktionary.org/wiki/pokrewie%C5%84stwo",
+                            "hypernym": "koligacja",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "pokrewieństwo",
+                            "sense": "74078",
+                            "source": "https://pl.wiktionary.org/wiki/pokrewie%C5%84stwo",
+                            "head": "podobieństwo",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "pokrewieństwo",
+                            "sense": "74079",
+                            "source": "https://pl.wiktionary.org/wiki/pokrewie%C5%84stwo",
+                            "head": "podobieństwo",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "pokrewieństwo",
+                            "sense": "74080",
+                            "source": "https://pl.wiktionary.org/wiki/pokrewie%C5%84stwo",
+                            "head": "związek",
+                            "kind": "unknown",
+                            "path": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "word": "dziecko",
+                "sense": "290",
+                "source": "https://pl.wiktionary.org/wiki/dziecko",
+                "head": "istota",
+                "kind": "unknown",
+                "path": [
+                  {
+                    "word": "istota",
+                    "sense": "23657",
+                    "source": "https://pl.wiktionary.org/wiki/istota",
+                    "head": "stworzenie",
+                    "kind": "unknown",
+                    "path": [
+                      {
+                        "word": "stworzenie",
+                        "sense": "7958",
+                        "source": "https://pl.wiktionary.org/wiki/stworzenie",
+                        "head": "zwierzę",
+                        "kind": "other",
+                        "path": [
+                          {
+                            "kind": "semantic_anchor",
+                            "value": "zwierzę"
+                          }
+                        ]
+                      },
+                      {
+                        "word": "stworzenie",
+                        "sense": "7959",
+                        "source": "https://pl.wiktionary.org/wiki/stworzenie",
+                        "head": "rzecz",
+                        "kind": "other",
+                        "path": [
+                          {
+                            "kind": "semantic_anchor",
+                            "value": "rzecz"
+                          }
+                        ]
+                      },
+                      {
+                        "word": "stworzenie",
+                        "sense": "23139",
+                        "source": "https://pl.wiktionary.org/wiki/stworzy%C4%87",
+                        "head": "aspekt",
+                        "kind": "unknown",
+                        "path": [
+                          {
+                            "word": "aspekt",
+                            "sense": "8663",
+                            "source": "https://pl.wiktionary.org/wiki/aspekt",
+                            "head": "punkt",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "aspekt",
+                            "sense": "8664",
+                            "source": "https://pl.wiktionary.org/wiki/aspekt",
+                            "head": "cecha",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "aspekt",
+                            "sense": "8665",
+                            "source": "https://pl.wiktionary.org/wiki/aspekt",
+                            "head": "położenie",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "aspekt",
+                            "sense": "8666",
+                            "source": "https://pl.wiktionary.org/wiki/aspekt",
+                            "head": "przepowiednia",
+                            "kind": "unknown",
+                            "path": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "word": "istota",
+                    "sense": "23658",
+                    "source": "https://pl.wiktionary.org/wiki/istota",
+                    "head": "charakter",
+                    "kind": "unknown",
+                    "path": [
+                      {
+                        "word": "charakter",
+                        "sense": "16901",
+                        "source": "https://pl.wiktionary.org/wiki/charakter",
+                        "head": "zespół",
+                        "kind": "unknown",
+                        "path": [
+                          {
+                            "word": "zespół",
+                            "sense": "22662",
+                            "source": "https://pl.wiktionary.org/wiki/zesp%C3%B3%C5%82",
+                            "head": "grupa",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zespół",
+                            "sense": "22662",
+                            "source": "https://pl.wiktionary.org/wiki/zesp%C3%B3%C5%82",
+                            "hypernym": "grupa",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zespół",
+                            "sense": "22663",
+                            "source": "https://pl.wiktionary.org/wiki/zesp%C3%B3%C5%82",
+                            "head": "zbiór",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zespół",
+                            "sense": "22663",
+                            "source": "https://pl.wiktionary.org/wiki/zesp%C3%B3%C5%82",
+                            "hypernym": "grupa",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zespół",
+                            "sense": "22664",
+                            "source": "https://pl.wiktionary.org/wiki/zesp%C3%B3%C5%82",
+                            "head": "grupa",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zespół",
+                            "sense": "22665",
+                            "source": "https://pl.wiktionary.org/wiki/zesp%C3%B3%C5%82",
+                            "head": "całość",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zespół",
+                            "sense": "22666",
+                            "source": "https://pl.wiktionary.org/wiki/zesp%C3%B3%C5%82",
+                            "head": "występowanie",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zespół",
+                            "sense": "22666",
+                            "source": "https://pl.wiktionary.org/wiki/zesp%C3%B3%C5%82",
+                            "hypernym": "choroba",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zespół",
+                            "sense": "22667",
+                            "source": "https://pl.wiktionary.org/wiki/zesp%C3%B3%C5%82",
+                            "head": "grupa",
+                            "kind": "unknown",
+                            "path": []
+                          }
+                        ]
+                      },
+                      {
+                        "word": "charakter",
+                        "sense": "16902",
+                        "source": "https://pl.wiktionary.org/wiki/charakter",
+                        "head": "zespół",
+                        "kind": "unknown",
+                        "path": [
+                          {
+                            "word": "zespół",
+                            "sense": "22662",
+                            "source": "https://pl.wiktionary.org/wiki/zesp%C3%B3%C5%82",
+                            "head": "grupa",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zespół",
+                            "sense": "22662",
+                            "source": "https://pl.wiktionary.org/wiki/zesp%C3%B3%C5%82",
+                            "hypernym": "grupa",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zespół",
+                            "sense": "22663",
+                            "source": "https://pl.wiktionary.org/wiki/zesp%C3%B3%C5%82",
+                            "head": "zbiór",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zespół",
+                            "sense": "22663",
+                            "source": "https://pl.wiktionary.org/wiki/zesp%C3%B3%C5%82",
+                            "hypernym": "grupa",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zespół",
+                            "sense": "22664",
+                            "source": "https://pl.wiktionary.org/wiki/zesp%C3%B3%C5%82",
+                            "head": "grupa",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zespół",
+                            "sense": "22665",
+                            "source": "https://pl.wiktionary.org/wiki/zesp%C3%B3%C5%82",
+                            "head": "całość",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zespół",
+                            "sense": "22666",
+                            "source": "https://pl.wiktionary.org/wiki/zesp%C3%B3%C5%82",
+                            "head": "występowanie",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zespół",
+                            "sense": "22666",
+                            "source": "https://pl.wiktionary.org/wiki/zesp%C3%B3%C5%82",
+                            "hypernym": "choroba",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zespół",
+                            "sense": "22667",
+                            "source": "https://pl.wiktionary.org/wiki/zesp%C3%B3%C5%82",
+                            "head": "grupa",
+                            "kind": "unknown",
+                            "path": []
+                          }
+                        ]
+                      },
+                      {
+                        "word": "charakter",
+                        "sense": "16903",
+                        "source": "https://pl.wiktionary.org/wiki/charakter",
+                        "head": "zespół",
+                        "kind": "unknown",
+                        "path": [
+                          {
+                            "word": "zespół",
+                            "sense": "22662",
+                            "source": "https://pl.wiktionary.org/wiki/zesp%C3%B3%C5%82",
+                            "head": "grupa",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zespół",
+                            "sense": "22662",
+                            "source": "https://pl.wiktionary.org/wiki/zesp%C3%B3%C5%82",
+                            "hypernym": "grupa",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zespół",
+                            "sense": "22663",
+                            "source": "https://pl.wiktionary.org/wiki/zesp%C3%B3%C5%82",
+                            "head": "zbiór",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zespół",
+                            "sense": "22663",
+                            "source": "https://pl.wiktionary.org/wiki/zesp%C3%B3%C5%82",
+                            "hypernym": "grupa",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zespół",
+                            "sense": "22664",
+                            "source": "https://pl.wiktionary.org/wiki/zesp%C3%B3%C5%82",
+                            "head": "grupa",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zespół",
+                            "sense": "22665",
+                            "source": "https://pl.wiktionary.org/wiki/zesp%C3%B3%C5%82",
+                            "head": "całość",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zespół",
+                            "sense": "22666",
+                            "source": "https://pl.wiktionary.org/wiki/zesp%C3%B3%C5%82",
+                            "head": "występowanie",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zespół",
+                            "sense": "22666",
+                            "source": "https://pl.wiktionary.org/wiki/zesp%C3%B3%C5%82",
+                            "hypernym": "choroba",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "zespół",
+                            "sense": "22667",
+                            "source": "https://pl.wiktionary.org/wiki/zesp%C3%B3%C5%82",
+                            "head": "grupa",
+                            "kind": "unknown",
+                            "path": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "word": "istota",
+                    "sense": "23659",
+                    "source": "https://pl.wiktionary.org/wiki/istota",
+                    "head": "coś",
+                    "kind": "unknown",
+                    "path": [
+                      {
+                        "word": "coś",
+                        "sense": "2988",
+                        "source": "https://pl.wiktionary.org/wiki/co%C5%9B",
+                        "head": "nazwa",
+                        "kind": "unknown",
+                        "path": [
+                          {
+                            "word": "nazwa",
+                            "sense": "5667",
+                            "source": "https://pl.wiktionary.org/wiki/nazwa",
+                            "head": "wyraz",
+                            "kind": "unknown",
+                            "path": []
+                          }
+                        ]
+                      },
+                      {
+                        "word": "coś",
+                        "sense": "2989",
+                        "source": "https://pl.wiktionary.org/wiki/co%C5%9B",
+                        "head": "nazwa",
+                        "kind": "unknown",
+                        "path": [
+                          {
+                            "word": "nazwa",
+                            "sense": "5667",
+                            "source": "https://pl.wiktionary.org/wiki/nazwa",
+                            "head": "wyraz",
+                            "kind": "unknown",
+                            "path": []
+                          }
+                        ]
+                      },
+                      {
+                        "word": "coś",
+                        "sense": "2990",
+                        "source": "https://pl.wiktionary.org/wiki/co%C5%9B",
+                        "head": "cecha",
+                        "kind": "unknown",
+                        "path": [
+                          {
+                            "word": "cecha",
+                            "sense": "4088",
+                            "source": "https://pl.wiktionary.org/wiki/cecha",
+                            "head": "element",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "cecha",
+                            "sense": "4089",
+                            "source": "https://pl.wiktionary.org/wiki/cecha",
+                            "head": "cecha",
+                            "kind": "unknown",
+                            "path": []
+                          },
+                          {
+                            "word": "cecha",
+                            "sense": "4091",
+                            "source": "https://pl.wiktionary.org/wiki/cecha",
+                            "head": "poduszka",
+                            "kind": "unknown",
+                            "path": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "word": "dziecko",
+                "sense": "291",
+                "source": "https://pl.wiktionary.org/wiki/dziecko",
+                "head": "gra",
+                "kind": "other",
+                "path": [
+                  {
+                    "kind": "semantic_anchor",
+                    "value": "gra"
+                  }
+                ]
+              },
+              {
+                "word": "dziecko",
+                "sense": "292",
+                "source": "https://pl.wiktionary.org/wiki/dziecko",
+                "head": "dzieło",
+                "kind": "other",
+                "path": [
+                  {
+                    "kind": "semantic_anchor",
+                    "value": "dzieło"
+                  }
+                ]
+              },
+              {
+                "word": "dziecko",
+                "sense": "293",
+                "source": "https://pl.wiktionary.org/wiki/dziecko",
+                "head": "osoba",
+                "kind": "person",
+                "path": [
+                  {
+                    "kind": "semantic_anchor",
+                    "value": "osoba"
+                  }
+                ]
+              },
+              {
+                "word": "dziecko",
+                "sense": "294",
+                "source": "https://pl.wiktionary.org/wiki/dziecko",
+                "head": "proces",
+                "kind": "other",
+                "path": [
+                  {
+                    "kind": "semantic_anchor",
+                    "value": "proces"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "confirmed_people": [
+          "Ewa"
+        ]
+      },
+      "exact": true
+    }
+  ],
+  "weights_changed": false
+}

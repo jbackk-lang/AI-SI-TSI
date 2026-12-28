@@ -1,0 +1,104 @@
+{
+  "passed": 27,
+  "checks": [
+    {
+      "name": "roots",
+      "seconds": 0.3831399999326095
+    },
+    {
+      "name": "opposite roots",
+      "seconds": 0.06414879998192191
+    },
+    {
+      "name": "no real roots",
+      "seconds": 0.032512899953871965
+    },
+    {
+      "name": "both sides",
+      "seconds": 0.09382060007192194
+    },
+    {
+      "name": "hole",
+      "seconds": 0.13381919998209924
+    },
+    {
+      "name": "identity excluding hole",
+      "seconds": 0.05333140003494918
+    },
+    {
+      "name": "zero identity",
+      "seconds": 0.01440989994443953
+    },
+    {
+      "name": "constant false",
+      "seconds": 0.017487599980086088
+    },
+    {
+      "name": "pole and break",
+      "seconds": 0.10194329998921603
+    },
+    {
+      "name": "nested division domain",
+      "seconds": 0.041245700092986226
+    },
+    {
+      "name": "cancellation through zero product",
+      "seconds": 0.03450639999937266
+    },
+    {
+      "name": "two extrema",
+      "seconds": 0.1308163000503555
+    },
+    {
+      "name": "stationary inflection",
+      "seconds": 0.025369100039824843
+    },
+    {
+      "name": "negative power",
+      "seconds": 0.0894791999598965
+    },
+    {
+      "name": "slant asymptote",
+      "seconds": 1.235218600020744
+    },
+    {
+      "name": "sixth degree",
+      "seconds": 0.06052499997895211
+    },
+    {
+      "name": "decimal coefficients",
+      "seconds": 0.06738050002604723
+    },
+    {
+      "name": "superscript",
+      "seconds": 0.11980700003914535
+    },
+    {
+      "name": "reject sinh(x)"
+    },
+    {
+      "name": "reject x^7"
+    },
+    {
+      "name": "reject x^999999"
+    },
+    {
+      "name": "reject __import__(\"os\")"
+    },
+    {
+      "name": "reject x+y"
+    },
+    {
+      "name": "reject 1/0"
+    },
+    {
+      "name": "reject x==1"
+    },
+    {
+      "name": "reject x^(1/2)"
+    },
+    {
+      "name": "English"
+    }
+  ]
+}

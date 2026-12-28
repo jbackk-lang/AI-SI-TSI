@@ -2,3 +2,23 @@
 * text=auto
 *.bat text eol=crlf
 *.ps1 text eol=crlf
+TSI_lokalna/app/code/manager/manager_deployment/composite_selection_artifacts_verification_direct_250.pt filter=lfs diff=lfs merge=lfs -text
+TSI_lokalna/app/code/manager/polish_encoder_safe/model.safetensors filter=lfs diff=lfs merge=lfs -text
+TSI_lokalna/app/code/tsi_core/artifacts/constrained_relational_head_cache/cache.pt filter=lfs diff=lfs merge=lfs -text
+TSI_lokalna/app/code/tsi_core/artifacts/expanded_protection_cache/cache.pt filter=lfs diff=lfs merge=lfs -text
+TSI_lokalna/python/Lib/site-packages/ctranslate2/ctranslate2.dll filter=lfs diff=lfs merge=lfs -text
+TSI_lokalna/python/Lib/site-packages/torch/lib/torch_cpu.dll filter=lfs diff=lfs merge=lfs -text
+TSI_lokalna/tsi_general/artifacts/truth_readout/candidate.pt filter=lfs diff=lfs merge=lfs -text
+TSI_lokalna/tsi_general/data/meaning_network/network.sqlite filter=lfs diff=lfs merge=lfs -text
+TSI_lokalna/tsi_general/data/offline_dictionary/dictionary.sqlite filter=lfs diff=lfs merge=lfs -text
+TSI_lokalna/tsi_native/tsi_rebuild_20261028/data/inflections/forms.before-context-commands.sqlite filter=lfs diff=lfs merge=lfs -text
+TSI_lokalna/tsi_native/tsi_rebuild_20261028/data/inflections/forms.sqlite filter=lfs diff=lfs merge=lfs -text
+TSI_lokalna/tsi_native/tsi_rebuild_20261028/runs/dictionary-semantics-joint-20261102-3/snapshots/step-00005217-19d0523b/checkpoint.pt filter=lfs diff=lfs merge=lfs -text
+*.bin filter=lfs diff=lfs merge=lfs -text
+*.onnx filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
+*.7z filter=lfs diff=lfs merge=lfs -text
+*.safetensors filter=lfs diff=lfs merge=lfs -text
+*.gguf filter=lfs diff=lfs merge=lfs -text
+*.pt filter=lfs diff=lfs merge=lfs -text
+*.pth filter=lfs diff=lfs merge=lfs -text

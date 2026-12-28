@@ -1,0 +1,30 @@
+{
+  "schema": "tsi.quantities/1",
+  "cases": [
+    "nom",
+    "gen",
+    "dat",
+    "acc",
+    "inst",
+    "loc",
+    "voc"
+  ],
+  "lemmas": {
+    "0": "zero",
+    "1": "jeden",
+    "2": "dwa",
+    "3": "trzy",
+    "4": "cztery",
+    "5": "pięć",
+    "6": "sześć",
+    "7": "siedem",
+    "8": "osiem",
+    "9": "dziewięć",
+    "10": "dziesięć"
+  },
+  "variant_policy": "unmarked, then full spelling, then stable lexical order",
+  "sources": [
+    "https://rjp.pan.pl/skladnia-liczebnikow-2/",
+    "https://zpe.gov.pl/a/odmiana-liczebnika-i-zaimka/DlpSOS6eM"
+  ]
+}

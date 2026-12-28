@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "protected_modules": {
+    "fact_memory": {
+      "path": "artifacts/best/null_gate_75.pt",
+      "sha256": "a1541e9d69858769b62f4dea3365cbde7579bb61f56936abde38f9fbb286a57f",
+      "trainable_when_attaching_new_module": false
+    },
+    "logic": {
+      "path": "artifacts/best/logic_100.pt",
+      "sha256": "118fa47d275974bbe54534aeee6d7f564bec7c99dd7843fa92ba5f020aa44e09",
+      "trainable_when_attaching_new_module": false
+    }
+  },
+  "currently_trainable": "instruction_bridge",
+  "future_decision_core": "Learned module selection and result assessment; not yet implemented",
+  "new_knowledge": "Separate candidate memory until validated; consolidation requires regression checks",
+  "activation": "Fresh independent tests plus preserved correct prior responses and backups",
+  "language_direction": {
+    "shared_semantics": "Operator and argument identifiers before frozen memory/logic",
+    "Polish": "In training",
+    "English": "Planned separate learned input adapter; no full-sentence translator required for this task scope",
+    "integration_requires": "Preserve Polish tests and frozen factual/logical modules"
+  }
+}

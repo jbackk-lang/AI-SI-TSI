@@ -1,0 +1,97 @@
+{
+  "schema": "tsi.quantum_linear/1",
+  "implementation_sha256": "0c02c3787e5cf2a927f5458ea4178aaeca999663f4d5252d14758389c815b67c",
+  "numpy_version": "2.5.3",
+  "hardware_used": false,
+  "experimental": true,
+  "scope": "VQLS-like ideal statevector prototype; 1–4 real unknowns. No QPU, BCOW, Carleman, measurement readout or speedup claim. Classical values recovered from full simulator amplitudes, not measurements.",
+  "source": "https://arxiv.org/abs/1909.05820",
+  "linear_system": {
+    "A": [
+      [
+        "1",
+        "1"
+      ],
+      [
+        "1",
+        "-1"
+      ]
+    ],
+    "b": [
+      "13",
+      "3"
+    ],
+    "variables": [
+      "x",
+      "y"
+    ],
+    "equations": [
+      "x + y = 13",
+      "x - y = 3"
+    ],
+    "origin": "tsi_recognized_model",
+    "rank": 2,
+    "augmented_rank": 2,
+    "sha256": "44dc4e9b0bf9318a15ffc48afca803cd7e367ca80218105a800307c0556e079d"
+  },
+  "classical": {
+    "solution": {
+      "x": "8",
+      "y": "5"
+    },
+    "original_residuals": [
+      "0",
+      "0"
+    ],
+    "seconds": 0.0008788999984972179
+  },
+  "condition_number": 1.0000000000000004,
+  "status": "verified",
+  "vqls": {
+    "candidate": [
+      7.99999996192409,
+      5.000000060921457
+    ],
+    "state": [
+      0.8479982999690496,
+      0.5299989464608416
+    ],
+    "scale": 9.433981132056603,
+    "relative_residual": 7.615182147790126e-09,
+    "cost": 1.1102230246251565e-16,
+    "parameters": [
+      2.4069618707499183,
+      -1.891375904441839,
+      0.6016126796094097
+    ],
+    "qubits": 1,
+    "padded_dimension": 2,
+    "evaluations": 141,
+    "attempts": [
+      {
+        "attempt": 1,
+        "iterations": 5,
+        "cost": 1.1102230246251565e-16,
+        "relative_residual": 7.615182147790126e-09
+      }
+    ],
+    "gates": "3 layers of RY; alternating CNOT for two qubits",
+    "backend": "ideal_numpy_statevector",
+    "cost_evaluation": "exact classical matrix-vector product; no Hadamard-test circuit",
+    "shots": 0,
+    "seed": 17,
+    "seconds": 0.07774400000926107
+  },
+  "verification": {
+    "accepted": true,
+    "original_residuals": [
+      2.284554678766426e-08,
+      -9.899736763685496e-08
+    ],
+    "relative_solution_error": 7.615182132820829e-09,
+    "reader_domain_matches": true,
+    "tolerance": 1e-06,
+    "classical_solution_used_by_optimizer": false
+  },
+  "seconds_total": 0.7214686999795958
+}

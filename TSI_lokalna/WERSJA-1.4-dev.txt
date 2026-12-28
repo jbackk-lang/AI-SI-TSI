@@ -1,0 +1,4 @@
+TSI 1.4-dev — Chronoproces
+Windows x64. Uruchom START.bat.
+Chronoproces: pojedynczy krok odczytu ze sprawdzeniem wyniku.
+Wagi pochodzą z TSI 1.3. W tej wersji nie prowadzono treningu.

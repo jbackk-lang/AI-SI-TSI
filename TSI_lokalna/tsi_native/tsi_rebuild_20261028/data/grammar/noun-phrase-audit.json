@@ -1,0 +1,2231 @@
+{
+  "exact": 20,
+  "total": 20,
+  "outputs": [
+    {
+      "request": {
+        "data": {
+          "subject": "Ola",
+          "predicate": "czytać",
+          "object": {
+            "lemma": "książka",
+            "adjectives": [
+              "nowy"
+            ],
+            "quantity": 0
+          }
+        }
+      },
+      "expected": [
+        "Ola czyta zero nowych książek."
+      ],
+      "response": {
+        "text": "Ola czyta zero nowych książek.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          36,
+          126,
+          105,
+          118,
+          115,
+          36,
+          114,
+          115,
+          123,
+          125,
+          103,
+          108,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          105,
+          111,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 32,
+        "planned_tokens": 32,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "306224efe0a1e160aec066ac99ecd0f57549a0c2f2bce6ac8044bdc6de25c32d",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Ola",
+          "predicate": "czyta",
+          "object": "zero nowych książek"
+        },
+        "grammatical_agreement": {
+          "number": "sg",
+          "person": 3,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "acc",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "Ola",
+          "predicate": "czytać",
+          "object": {
+            "lemma": "książka",
+            "adjectives": [
+              "nowy"
+            ],
+            "quantity": 1
+          }
+        }
+      },
+      "expected": [
+        "Ola czyta jedną nową książkę."
+      ],
+      "response": {
+        "text": "Ola czyta jedną nową książkę.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          36,
+          110,
+          105,
+          104,
+          114,
+          200,
+          137,
+          36,
+          114,
+          115,
+          123,
+          200,
+          137,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          111,
+          200,
+          157,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 34,
+        "planned_tokens": 34,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "02f162e9f0b8726058ff9f63ab72d7b7eac04d4549bb50614cb7b852d620976b",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Ola",
+          "predicate": "czyta",
+          "object": "jedną nową książkę"
+        },
+        "grammatical_agreement": {
+          "number": "sg",
+          "person": 3,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "acc",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "Ola",
+          "predicate": "czytać",
+          "object": {
+            "lemma": "książka",
+            "adjectives": [
+              "nowy"
+            ],
+            "quantity": 2
+          }
+        }
+      },
+      "expected": [
+        "Ola czyta dwie nowe książki."
+      ],
+      "response": {
+        "text": "Ola czyta dwie nowe książki.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          36,
+          104,
+          123,
+          109,
+          105,
+          36,
+          114,
+          115,
+          123,
+          105,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          111,
+          109,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 30,
+        "planned_tokens": 30,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "39f10f9edb0889e62c2e8c6307dc8de3d6a10b348505974e8461980a18de0782",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Ola",
+          "predicate": "czyta",
+          "object": "dwie nowe książki"
+        },
+        "grammatical_agreement": {
+          "number": "sg",
+          "person": 3,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "acc",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "Ola",
+          "predicate": "czytać",
+          "object": {
+            "lemma": "książka",
+            "adjectives": [
+              "nowy"
+            ],
+            "quantity": 3
+          }
+        }
+      },
+      "expected": [
+        "Ola czyta trzy nowe książki."
+      ],
+      "response": {
+        "text": "Ola czyta trzy nowe książki.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          36,
+          120,
+          118,
+          126,
+          125,
+          36,
+          114,
+          115,
+          123,
+          105,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          111,
+          109,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 30,
+        "planned_tokens": 30,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "9d354205a3bdaed62c1afc485b8944f6828c7e1d64b7357d62882bbf367dcead",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Ola",
+          "predicate": "czyta",
+          "object": "trzy nowe książki"
+        },
+        "grammatical_agreement": {
+          "number": "sg",
+          "person": 3,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "acc",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "Ola",
+          "predicate": "czytać",
+          "object": {
+            "lemma": "książka",
+            "adjectives": [
+              "nowy"
+            ],
+            "quantity": 4
+          }
+        }
+      },
+      "expected": [
+        "Ola czyta cztery nowe książki."
+      ],
+      "response": {
+        "text": "Ola czyta cztery nowe książki.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          36,
+          103,
+          126,
+          120,
+          105,
+          118,
+          125,
+          36,
+          114,
+          115,
+          123,
+          105,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          111,
+          109,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 32,
+        "planned_tokens": 32,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "efe98750265d179bd1450169c224824ce756497317e0357a0f57d7c15fdf7ac1",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Ola",
+          "predicate": "czyta",
+          "object": "cztery nowe książki"
+        },
+        "grammatical_agreement": {
+          "number": "sg",
+          "person": 3,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "acc",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "Ola",
+          "predicate": "czytać",
+          "object": {
+            "lemma": "książka",
+            "adjectives": [
+              "nowy"
+            ],
+            "quantity": 5
+          }
+        }
+      },
+      "expected": [
+        "Ola czyta pięć nowych książek."
+      ],
+      "response": {
+        "text": "Ola czyta pięć nowych książek.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          36,
+          116,
+          109,
+          200,
+          157,
+          200,
+          139,
+          36,
+          114,
+          115,
+          123,
+          125,
+          103,
+          108,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          105,
+          111,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 34,
+        "planned_tokens": 34,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "362cf29725b1dbd4fa21f50290db261b5af9bfe0df57831f46701b1dea34183e",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Ola",
+          "predicate": "czyta",
+          "object": "pięć nowych książek"
+        },
+        "grammatical_agreement": {
+          "number": "sg",
+          "person": 3,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "acc",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "Ola",
+          "predicate": "czytać",
+          "object": {
+            "lemma": "książka",
+            "adjectives": [
+              "nowy"
+            ],
+            "quantity": 6
+          }
+        }
+      },
+      "expected": [
+        "Ola czyta sześć nowych książek."
+      ],
+      "response": {
+        "text": "Ola czyta sześć nowych książek.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          36,
+          119,
+          126,
+          105,
+          201,
+          159,
+          200,
+          139,
+          36,
+          114,
+          115,
+          123,
+          125,
+          103,
+          108,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          105,
+          111,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 35,
+        "planned_tokens": 35,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "f2b35ab104e4a598e53127f2ccadec759f3095a753b6ffb51145cbe4e62357b5",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Ola",
+          "predicate": "czyta",
+          "object": "sześć nowych książek"
+        },
+        "grammatical_agreement": {
+          "number": "sg",
+          "person": 3,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "acc",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "Ola",
+          "predicate": "czytać",
+          "object": {
+            "lemma": "książka",
+            "adjectives": [
+              "nowy"
+            ],
+            "quantity": 7
+          }
+        }
+      },
+      "expected": [
+        "Ola czyta siedem nowych książek."
+      ],
+      "response": {
+        "text": "Ola czyta siedem nowych książek.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          36,
+          119,
+          109,
+          105,
+          104,
+          105,
+          113,
+          36,
+          114,
+          115,
+          123,
+          125,
+          103,
+          108,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          105,
+          111,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 34,
+        "planned_tokens": 34,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "4206d67017767b2d5c5b1d4f699f397d26a7b1c4b9de9e9cf9a418eb7abece23",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Ola",
+          "predicate": "czyta",
+          "object": "siedem nowych książek"
+        },
+        "grammatical_agreement": {
+          "number": "sg",
+          "person": 3,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "acc",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "Ola",
+          "predicate": "czytać",
+          "object": {
+            "lemma": "książka",
+            "adjectives": [
+              "nowy"
+            ],
+            "quantity": 8
+          }
+        }
+      },
+      "expected": [
+        "Ola czyta osiem nowych książek."
+      ],
+      "response": {
+        "text": "Ola czyta osiem nowych książek.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          36,
+          115,
+          119,
+          109,
+          105,
+          113,
+          36,
+          114,
+          115,
+          123,
+          125,
+          103,
+          108,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          105,
+          111,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 33,
+        "planned_tokens": 33,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "e86746700f69de7f7b81f6ba57ad64e0d675f14fb4f0dc9bb3adab61c1198d47",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Ola",
+          "predicate": "czyta",
+          "object": "osiem nowych książek"
+        },
+        "grammatical_agreement": {
+          "number": "sg",
+          "person": 3,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "acc",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "Ola",
+          "predicate": "czytać",
+          "object": {
+            "lemma": "książka",
+            "adjectives": [
+              "nowy"
+            ],
+            "quantity": 9
+          }
+        }
+      },
+      "expected": [
+        "Ola czyta dziewięć nowych książek."
+      ],
+      "response": {
+        "text": "Ola czyta dziewięć nowych książek.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          36,
+          104,
+          126,
+          109,
+          105,
+          123,
+          109,
+          200,
+          157,
+          200,
+          139,
+          36,
+          114,
+          115,
+          123,
+          125,
+          103,
+          108,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          105,
+          111,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 38,
+        "planned_tokens": 38,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "f2fa22080ef949bff4448d6a316080aa4296fdf2ee02a633c63e85dc0aa97470",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Ola",
+          "predicate": "czyta",
+          "object": "dziewięć nowych książek"
+        },
+        "grammatical_agreement": {
+          "number": "sg",
+          "person": 3,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "acc",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "Ola",
+          "predicate": "czytać",
+          "object": {
+            "lemma": "książka",
+            "adjectives": [
+              "nowy"
+            ],
+            "quantity": 10
+          }
+        }
+      },
+      "expected": [
+        "Ola czyta dziesięć nowych książek."
+      ],
+      "response": {
+        "text": "Ola czyta dziesięć nowych książek.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          36,
+          104,
+          126,
+          109,
+          105,
+          119,
+          109,
+          200,
+          157,
+          200,
+          139,
+          36,
+          114,
+          115,
+          123,
+          125,
+          103,
+          108,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          105,
+          111,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 38,
+        "planned_tokens": 38,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "2e74df995f2d9e6814b9b464c50056d69792b47bcba877da1cb1ef9b55044793",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Ola",
+          "predicate": "czyta",
+          "object": "dziesięć nowych książek"
+        },
+        "grammatical_agreement": {
+          "number": "sg",
+          "person": 3,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "acc",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "Ola",
+          "predicate": "czytać",
+          "object": {
+            "lemma": "książka",
+            "adjectives": [
+              "nowy"
+            ]
+          }
+        }
+      },
+      "expected": [
+        "Ola czyta nową książkę."
+      ],
+      "response": {
+        "text": "Ola czyta nową książkę.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          36,
+          114,
+          115,
+          123,
+          200,
+          137,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          111,
+          200,
+          157,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 27,
+        "planned_tokens": 27,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "2475796229ef717f81633be01ec4d07c92d7068115955df4f3034b6e11f2de1e",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Ola",
+          "predicate": "czyta",
+          "object": "nową książkę"
+        },
+        "grammatical_agreement": {
+          "number": "sg",
+          "person": 3,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "acc",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "Ola",
+          "predicate": "czytać",
+          "object": {
+            "lemma": "książka",
+            "adjectives": [
+              "nowy"
+            ],
+            "quantity": 2
+          }
+        },
+        "negative": true
+      },
+      "expected": [
+        "Ola nie czyta dwóch nowych książek."
+      ],
+      "response": {
+        "text": "Ola nie czyta dwóch nowych książek.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          114,
+          109,
+          105,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          36,
+          104,
+          123,
+          199,
+          183,
+          103,
+          108,
+          36,
+          114,
+          115,
+          123,
+          125,
+          103,
+          108,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          105,
+          111,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 38,
+        "planned_tokens": 38,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "dcf02d4753de98c229a721a70524bc76252f48d4d7f9de927f70ee7f131486f6",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Ola",
+          "predicate": "nie czyta",
+          "object": "dwóch nowych książek"
+        },
+        "grammatical_agreement": {
+          "number": "sg",
+          "person": 3,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "gen",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "Ola",
+          "predicate": "czytać",
+          "object": {
+            "lemma": "książka",
+            "adjectives": [
+              "nowy"
+            ],
+            "quantity": 5
+          }
+        },
+        "negative": true
+      },
+      "expected": [
+        "Ola nie czyta pięciu nowych książek."
+      ],
+      "response": {
+        "text": "Ola nie czyta pięciu nowych książek.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          114,
+          109,
+          105,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          36,
+          116,
+          109,
+          200,
+          157,
+          103,
+          109,
+          121,
+          36,
+          114,
+          115,
+          123,
+          125,
+          103,
+          108,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          105,
+          111,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 39,
+        "planned_tokens": 39,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "bdac9151596f4b5870073c36acaf091701a0788ec28f60c384f07984ebccd149",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Ola",
+          "predicate": "nie czyta",
+          "object": "pięciu nowych książek"
+        },
+        "grammatical_agreement": {
+          "number": "sg",
+          "person": 3,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "gen",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "Ola",
+          "predicate": "widzieć",
+          "object": {
+            "lemma": "lekarz",
+            "adjectives": [
+              "nowy"
+            ],
+            "quantity": 2
+          }
+        }
+      },
+      "expected": [
+        "Ola widzi dwóch nowych lekarzy."
+      ],
+      "response": {
+        "text": "Ola widzi dwóch nowych lekarzy.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          123,
+          109,
+          104,
+          126,
+          109,
+          36,
+          104,
+          123,
+          199,
+          183,
+          103,
+          108,
+          36,
+          114,
+          115,
+          123,
+          125,
+          103,
+          108,
+          36,
+          112,
+          105,
+          111,
+          101,
+          118,
+          126,
+          125,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 32,
+        "planned_tokens": 32,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "f141db8554f9ee8d3a88759bad51f592b1d4a2f112ed6af4e0147b684dc0e310",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Ola",
+          "predicate": "widzi",
+          "object": "dwóch nowych lekarzy"
+        },
+        "grammatical_agreement": {
+          "number": "sg",
+          "person": 3,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "acc",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "Ola",
+          "predicate": "widzieć",
+          "object": {
+            "lemma": "dziecko",
+            "adjectives": [
+              "mały"
+            ],
+            "quantity": 2
+          }
+        }
+      },
+      "expected": [
+        "Ola widzi dwoje małych dzieci."
+      ],
+      "response": {
+        "text": "Ola widzi dwoje małych dzieci.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          123,
+          109,
+          104,
+          126,
+          109,
+          36,
+          104,
+          123,
+          115,
+          110,
+          105,
+          36,
+          113,
+          101,
+          201,
+          134,
+          125,
+          103,
+          108,
+          36,
+          104,
+          126,
+          109,
+          105,
+          103,
+          109,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 31,
+        "planned_tokens": 31,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "3a81ffe0cf7d7f4b42fa0e767ed19088345485cd468b3d599d0352ae126c5dc5",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Ola",
+          "predicate": "widzi",
+          "object": "dwoje małych dzieci"
+        },
+        "grammatical_agreement": {
+          "number": "sg",
+          "person": 3,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "acc",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "Ola",
+          "predicate": "pomagać",
+          "object": {
+            "lemma": "lekarka",
+            "adjectives": [
+              "nowy"
+            ],
+            "quantity": 2
+          }
+        }
+      },
+      "expected": [
+        "Ola pomaga dwom nowym lekarkom.",
+        "Ola pomaga dwóm nowym lekarkom.",
+        "Ola pomaga dwu nowym lekarkom."
+      ],
+      "response": {
+        "text": "Ola pomaga dwom nowym lekarkom.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          116,
+          115,
+          113,
+          101,
+          107,
+          101,
+          36,
+          104,
+          123,
+          115,
+          113,
+          36,
+          114,
+          115,
+          123,
+          125,
+          113,
+          36,
+          112,
+          105,
+          111,
+          101,
+          118,
+          111,
+          115,
+          113,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 31,
+        "planned_tokens": 31,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "722261239c2dea1962c658d4258b09000a7d4ccc15bc22eb4cf65d4cbfdf32d9",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Ola",
+          "predicate": "pomaga",
+          "object": "dwom nowym lekarkom"
+        },
+        "grammatical_agreement": {
+          "number": "sg",
+          "person": 3,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "dat",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": {
+            "lemma": "książka",
+            "adjectives": [
+              "nowy"
+            ],
+            "quantity": 2
+          },
+          "predicate": "leżeć"
+        }
+      },
+      "expected": [
+        "Dwie nowe książki leżą."
+      ],
+      "response": {
+        "text": "Dwie nowe książki leżą.",
+        "termination": "model_eos",
+        "token_ids": [
+          72,
+          123,
+          109,
+          105,
+          36,
+          114,
+          115,
+          123,
+          105,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          111,
+          109,
+          36,
+          112,
+          105,
+          201,
+          192,
+          200,
+          137,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 27,
+        "planned_tokens": 27,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "d3c1f87c2264b76933b37f6eeed096defa101ecd629f5ff95971ecdb54052d33",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate"
+            ],
+            "dependencies": [
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Dwie nowe książki",
+          "predicate": "leżą"
+        },
+        "grammatical_agreement": {
+          "number": "pl",
+          "person": 3,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": null,
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": {
+            "lemma": "książka",
+            "adjectives": [
+              "nowy"
+            ],
+            "quantity": 5
+          },
+          "predicate": "leżeć"
+        }
+      },
+      "expected": [
+        "Pięć nowych książek leży."
+      ],
+      "response": {
+        "text": "Pięć nowych książek leży.",
+        "termination": "model_eos",
+        "token_ids": [
+          84,
+          109,
+          200,
+          157,
+          200,
+          139,
+          36,
+          114,
+          115,
+          123,
+          125,
+          103,
+          108,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          105,
+          111,
+          36,
+          112,
+          105,
+          201,
+          192,
+          125,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 30,
+        "planned_tokens": 30,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "190419e50c1f0eebb33e70ebb74a0f42dec6ec8f925529f26d9a626d84e27581",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate"
+            ],
+            "dependencies": [
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Pięć nowych książek",
+          "predicate": "leży"
+        },
+        "grammatical_agreement": {
+          "number": "sg",
+          "person": 3,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": null,
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": {
+            "lemma": "dziecko",
+            "adjectives": [
+              "mały"
+            ],
+            "quantity": 2
+          },
+          "predicate": "czytać"
+        }
+      },
+      "expected": [
+        "Dwoje małych dzieci czyta."
+      ],
+      "response": {
+        "text": "Dwoje małych dzieci czyta.",
+        "termination": "model_eos",
+        "token_ids": [
+          72,
+          123,
+          115,
+          110,
+          105,
+          36,
+          113,
+          101,
+          201,
+          134,
+          125,
+          103,
+          108,
+          36,
+          104,
+          126,
+          109,
+          105,
+          103,
+          109,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 27,
+        "planned_tokens": 27,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "1137a208d8482f8c32d458e82089d3e2d2811a8abfc1ff2298504e90c3598f70",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate"
+            ],
+            "dependencies": [
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Dwoje małych dzieci",
+          "predicate": "czyta"
+        },
+        "grammatical_agreement": {
+          "number": "sg",
+          "person": 3,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": null,
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    }
+  ],
+  "grammar_verified": true,
+  "logic_verified": true,
+  "loaded_default_runtime": true
+}

@@ -1,0 +1,10 @@
+{
+  "passed": 5,
+  "checks": [
+    "mistake creates practice",
+    "exact answer check",
+    "different coefficients",
+    "spaced review",
+    "progress survives reload"
+  ]
+}

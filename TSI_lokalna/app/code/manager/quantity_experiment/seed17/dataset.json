@@ -1,0 +1,5186 @@
+[
+  {
+    "id": 0,
+    "slots": [
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "text": "promień wynosi 2 cm .",
+    "meaning": {
+      "entity": "radius",
+      "value": 2,
+      "unit": "cm",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 1,
+    "slots": [
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "text": "wartość promienia to 2 cm .",
+    "meaning": {
+      "entity": "radius",
+      "value": 2,
+      "unit": "cm",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 2,
+    "slots": [
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "text": "promień wynosi 3 cm .",
+    "meaning": {
+      "entity": "radius",
+      "value": 3,
+      "unit": "cm",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 3,
+    "slots": [
+      0,
+      2,
+      0,
+      0,
+      1
+    ],
+    "text": "wartość promienia to 3 cm .",
+    "meaning": {
+      "entity": "radius",
+      "value": 3,
+      "unit": "cm",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 4,
+    "slots": [
+      0,
+      3,
+      0,
+      0,
+      0
+    ],
+    "text": "promień wynosi 7 cm .",
+    "meaning": {
+      "entity": "radius",
+      "value": 7,
+      "unit": "cm",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 5,
+    "slots": [
+      0,
+      3,
+      0,
+      0,
+      1
+    ],
+    "text": "wartość promienia to 7 cm .",
+    "meaning": {
+      "entity": "radius",
+      "value": 7,
+      "unit": "cm",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 6,
+    "slots": [
+      0,
+      4,
+      0,
+      0,
+      0
+    ],
+    "text": "promień wynosi 12 cm .",
+    "meaning": {
+      "entity": "radius",
+      "value": 12,
+      "unit": "cm",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 7,
+    "slots": [
+      0,
+      4,
+      0,
+      0,
+      1
+    ],
+    "text": "wartość promienia to 12 cm .",
+    "meaning": {
+      "entity": "radius",
+      "value": 12,
+      "unit": "cm",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 8,
+    "slots": [
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "text": "ile wynosi promień w cm ?",
+    "meaning": {
+      "entity": "radius",
+      "value": null,
+      "unit": "cm",
+      "mode": "question"
+    },
+    "split": "test"
+  },
+  {
+    "id": 9,
+    "slots": [
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość promienia w cm ?",
+    "meaning": {
+      "entity": "radius",
+      "value": null,
+      "unit": "cm",
+      "mode": "question"
+    },
+    "split": "train"
+  },
+  {
+    "id": 10,
+    "slots": [
+      0,
+      0,
+      0,
+      2,
+      0
+    ],
+    "text": "brakuje promienia . podaj promień w cm .",
+    "meaning": {
+      "entity": "radius",
+      "value": null,
+      "unit": "cm",
+      "mode": "clarification"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 11,
+    "slots": [
+      0,
+      0,
+      0,
+      2,
+      1
+    ],
+    "text": "podaj wartość promienia w cm .",
+    "meaning": {
+      "entity": "radius",
+      "value": null,
+      "unit": "cm",
+      "mode": "clarification"
+    },
+    "split": "train"
+  },
+  {
+    "id": 12,
+    "slots": [
+      0,
+      1,
+      8,
+      0,
+      0
+    ],
+    "text": "promień wynosi 2 m .",
+    "meaning": {
+      "entity": "radius",
+      "value": 2,
+      "unit": "m",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 13,
+    "slots": [
+      0,
+      1,
+      8,
+      0,
+      1
+    ],
+    "text": "wartość promienia to 2 m .",
+    "meaning": {
+      "entity": "radius",
+      "value": 2,
+      "unit": "m",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 14,
+    "slots": [
+      0,
+      2,
+      8,
+      0,
+      0
+    ],
+    "text": "promień wynosi 3 m .",
+    "meaning": {
+      "entity": "radius",
+      "value": 3,
+      "unit": "m",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 15,
+    "slots": [
+      0,
+      2,
+      8,
+      0,
+      1
+    ],
+    "text": "wartość promienia to 3 m .",
+    "meaning": {
+      "entity": "radius",
+      "value": 3,
+      "unit": "m",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 16,
+    "slots": [
+      0,
+      3,
+      8,
+      0,
+      0
+    ],
+    "text": "promień wynosi 7 m .",
+    "meaning": {
+      "entity": "radius",
+      "value": 7,
+      "unit": "m",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 17,
+    "slots": [
+      0,
+      3,
+      8,
+      0,
+      1
+    ],
+    "text": "wartość promienia to 7 m .",
+    "meaning": {
+      "entity": "radius",
+      "value": 7,
+      "unit": "m",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 18,
+    "slots": [
+      0,
+      4,
+      8,
+      0,
+      0
+    ],
+    "text": "promień wynosi 12 m .",
+    "meaning": {
+      "entity": "radius",
+      "value": 12,
+      "unit": "m",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 19,
+    "slots": [
+      0,
+      4,
+      8,
+      0,
+      1
+    ],
+    "text": "wartość promienia to 12 m .",
+    "meaning": {
+      "entity": "radius",
+      "value": 12,
+      "unit": "m",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 20,
+    "slots": [
+      0,
+      0,
+      8,
+      1,
+      0
+    ],
+    "text": "ile wynosi promień w m ?",
+    "meaning": {
+      "entity": "radius",
+      "value": null,
+      "unit": "m",
+      "mode": "question"
+    },
+    "split": "train"
+  },
+  {
+    "id": 21,
+    "slots": [
+      0,
+      0,
+      8,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość promienia w m ?",
+    "meaning": {
+      "entity": "radius",
+      "value": null,
+      "unit": "m",
+      "mode": "question"
+    },
+    "split": "train"
+  },
+  {
+    "id": 22,
+    "slots": [
+      0,
+      0,
+      8,
+      2,
+      0
+    ],
+    "text": "brakuje promienia . podaj promień w m .",
+    "meaning": {
+      "entity": "radius",
+      "value": null,
+      "unit": "m",
+      "mode": "clarification"
+    },
+    "split": "train"
+  },
+  {
+    "id": 23,
+    "slots": [
+      0,
+      0,
+      8,
+      2,
+      1
+    ],
+    "text": "podaj wartość promienia w m .",
+    "meaning": {
+      "entity": "radius",
+      "value": null,
+      "unit": "m",
+      "mode": "clarification"
+    },
+    "split": "test"
+  },
+  {
+    "id": 24,
+    "slots": [
+      0,
+      1,
+      13,
+      0,
+      0
+    ],
+    "text": "promień wynosi 2 mm .",
+    "meaning": {
+      "entity": "radius",
+      "value": 2,
+      "unit": "mm",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 25,
+    "slots": [
+      0,
+      1,
+      13,
+      0,
+      1
+    ],
+    "text": "wartość promienia to 2 mm .",
+    "meaning": {
+      "entity": "radius",
+      "value": 2,
+      "unit": "mm",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 26,
+    "slots": [
+      0,
+      2,
+      13,
+      0,
+      0
+    ],
+    "text": "promień wynosi 3 mm .",
+    "meaning": {
+      "entity": "radius",
+      "value": 3,
+      "unit": "mm",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 27,
+    "slots": [
+      0,
+      2,
+      13,
+      0,
+      1
+    ],
+    "text": "wartość promienia to 3 mm .",
+    "meaning": {
+      "entity": "radius",
+      "value": 3,
+      "unit": "mm",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 28,
+    "slots": [
+      0,
+      3,
+      13,
+      0,
+      0
+    ],
+    "text": "promień wynosi 7 mm .",
+    "meaning": {
+      "entity": "radius",
+      "value": 7,
+      "unit": "mm",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 29,
+    "slots": [
+      0,
+      3,
+      13,
+      0,
+      1
+    ],
+    "text": "wartość promienia to 7 mm .",
+    "meaning": {
+      "entity": "radius",
+      "value": 7,
+      "unit": "mm",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 30,
+    "slots": [
+      0,
+      4,
+      13,
+      0,
+      0
+    ],
+    "text": "promień wynosi 12 mm .",
+    "meaning": {
+      "entity": "radius",
+      "value": 12,
+      "unit": "mm",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 31,
+    "slots": [
+      0,
+      4,
+      13,
+      0,
+      1
+    ],
+    "text": "wartość promienia to 12 mm .",
+    "meaning": {
+      "entity": "radius",
+      "value": 12,
+      "unit": "mm",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 32,
+    "slots": [
+      0,
+      0,
+      13,
+      1,
+      0
+    ],
+    "text": "ile wynosi promień w mm ?",
+    "meaning": {
+      "entity": "radius",
+      "value": null,
+      "unit": "mm",
+      "mode": "question"
+    },
+    "split": "train"
+  },
+  {
+    "id": 33,
+    "slots": [
+      0,
+      0,
+      13,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość promienia w mm ?",
+    "meaning": {
+      "entity": "radius",
+      "value": null,
+      "unit": "mm",
+      "mode": "question"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 34,
+    "slots": [
+      0,
+      0,
+      13,
+      2,
+      0
+    ],
+    "text": "brakuje promienia . podaj promień w mm .",
+    "meaning": {
+      "entity": "radius",
+      "value": null,
+      "unit": "mm",
+      "mode": "clarification"
+    },
+    "split": "train"
+  },
+  {
+    "id": 35,
+    "slots": [
+      0,
+      0,
+      13,
+      2,
+      1
+    ],
+    "text": "podaj wartość promienia w mm .",
+    "meaning": {
+      "entity": "radius",
+      "value": null,
+      "unit": "mm",
+      "mode": "clarification"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 36,
+    "slots": [
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "text": "wysokość wynosi 2 cm .",
+    "meaning": {
+      "entity": "height",
+      "value": 2,
+      "unit": "cm",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 37,
+    "slots": [
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "text": "wartość wysokości to 2 cm .",
+    "meaning": {
+      "entity": "height",
+      "value": 2,
+      "unit": "cm",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 38,
+    "slots": [
+      1,
+      2,
+      0,
+      0,
+      0
+    ],
+    "text": "wysokość wynosi 3 cm .",
+    "meaning": {
+      "entity": "height",
+      "value": 3,
+      "unit": "cm",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 39,
+    "slots": [
+      1,
+      2,
+      0,
+      0,
+      1
+    ],
+    "text": "wartość wysokości to 3 cm .",
+    "meaning": {
+      "entity": "height",
+      "value": 3,
+      "unit": "cm",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 40,
+    "slots": [
+      1,
+      3,
+      0,
+      0,
+      0
+    ],
+    "text": "wysokość wynosi 7 cm .",
+    "meaning": {
+      "entity": "height",
+      "value": 7,
+      "unit": "cm",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 41,
+    "slots": [
+      1,
+      3,
+      0,
+      0,
+      1
+    ],
+    "text": "wartość wysokości to 7 cm .",
+    "meaning": {
+      "entity": "height",
+      "value": 7,
+      "unit": "cm",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 42,
+    "slots": [
+      1,
+      4,
+      0,
+      0,
+      0
+    ],
+    "text": "wysokość wynosi 12 cm .",
+    "meaning": {
+      "entity": "height",
+      "value": 12,
+      "unit": "cm",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 43,
+    "slots": [
+      1,
+      4,
+      0,
+      0,
+      1
+    ],
+    "text": "wartość wysokości to 12 cm .",
+    "meaning": {
+      "entity": "height",
+      "value": 12,
+      "unit": "cm",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 44,
+    "slots": [
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "text": "ile wynosi wysokość w cm ?",
+    "meaning": {
+      "entity": "height",
+      "value": null,
+      "unit": "cm",
+      "mode": "question"
+    },
+    "split": "train"
+  },
+  {
+    "id": 45,
+    "slots": [
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość wysokości w cm ?",
+    "meaning": {
+      "entity": "height",
+      "value": null,
+      "unit": "cm",
+      "mode": "question"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 46,
+    "slots": [
+      1,
+      0,
+      0,
+      2,
+      0
+    ],
+    "text": "brakuje wysokości . podaj wysokość w cm .",
+    "meaning": {
+      "entity": "height",
+      "value": null,
+      "unit": "cm",
+      "mode": "clarification"
+    },
+    "split": "train"
+  },
+  {
+    "id": 47,
+    "slots": [
+      1,
+      0,
+      0,
+      2,
+      1
+    ],
+    "text": "podaj wartość wysokości w cm .",
+    "meaning": {
+      "entity": "height",
+      "value": null,
+      "unit": "cm",
+      "mode": "clarification"
+    },
+    "split": "train"
+  },
+  {
+    "id": 48,
+    "slots": [
+      1,
+      1,
+      8,
+      0,
+      0
+    ],
+    "text": "wysokość wynosi 2 m .",
+    "meaning": {
+      "entity": "height",
+      "value": 2,
+      "unit": "m",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 49,
+    "slots": [
+      1,
+      1,
+      8,
+      0,
+      1
+    ],
+    "text": "wartość wysokości to 2 m .",
+    "meaning": {
+      "entity": "height",
+      "value": 2,
+      "unit": "m",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 50,
+    "slots": [
+      1,
+      2,
+      8,
+      0,
+      0
+    ],
+    "text": "wysokość wynosi 3 m .",
+    "meaning": {
+      "entity": "height",
+      "value": 3,
+      "unit": "m",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 51,
+    "slots": [
+      1,
+      2,
+      8,
+      0,
+      1
+    ],
+    "text": "wartość wysokości to 3 m .",
+    "meaning": {
+      "entity": "height",
+      "value": 3,
+      "unit": "m",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 52,
+    "slots": [
+      1,
+      3,
+      8,
+      0,
+      0
+    ],
+    "text": "wysokość wynosi 7 m .",
+    "meaning": {
+      "entity": "height",
+      "value": 7,
+      "unit": "m",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 53,
+    "slots": [
+      1,
+      3,
+      8,
+      0,
+      1
+    ],
+    "text": "wartość wysokości to 7 m .",
+    "meaning": {
+      "entity": "height",
+      "value": 7,
+      "unit": "m",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 54,
+    "slots": [
+      1,
+      4,
+      8,
+      0,
+      0
+    ],
+    "text": "wysokość wynosi 12 m .",
+    "meaning": {
+      "entity": "height",
+      "value": 12,
+      "unit": "m",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 55,
+    "slots": [
+      1,
+      4,
+      8,
+      0,
+      1
+    ],
+    "text": "wartość wysokości to 12 m .",
+    "meaning": {
+      "entity": "height",
+      "value": 12,
+      "unit": "m",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 56,
+    "slots": [
+      1,
+      0,
+      8,
+      1,
+      0
+    ],
+    "text": "ile wynosi wysokość w m ?",
+    "meaning": {
+      "entity": "height",
+      "value": null,
+      "unit": "m",
+      "mode": "question"
+    },
+    "split": "test"
+  },
+  {
+    "id": 57,
+    "slots": [
+      1,
+      0,
+      8,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość wysokości w m ?",
+    "meaning": {
+      "entity": "height",
+      "value": null,
+      "unit": "m",
+      "mode": "question"
+    },
+    "split": "train"
+  },
+  {
+    "id": 58,
+    "slots": [
+      1,
+      0,
+      8,
+      2,
+      0
+    ],
+    "text": "brakuje wysokości . podaj wysokość w m .",
+    "meaning": {
+      "entity": "height",
+      "value": null,
+      "unit": "m",
+      "mode": "clarification"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 59,
+    "slots": [
+      1,
+      0,
+      8,
+      2,
+      1
+    ],
+    "text": "podaj wartość wysokości w m .",
+    "meaning": {
+      "entity": "height",
+      "value": null,
+      "unit": "m",
+      "mode": "clarification"
+    },
+    "split": "train"
+  },
+  {
+    "id": 60,
+    "slots": [
+      1,
+      1,
+      13,
+      0,
+      0
+    ],
+    "text": "wysokość wynosi 2 mm .",
+    "meaning": {
+      "entity": "height",
+      "value": 2,
+      "unit": "mm",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 61,
+    "slots": [
+      1,
+      1,
+      13,
+      0,
+      1
+    ],
+    "text": "wartość wysokości to 2 mm .",
+    "meaning": {
+      "entity": "height",
+      "value": 2,
+      "unit": "mm",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 62,
+    "slots": [
+      1,
+      2,
+      13,
+      0,
+      0
+    ],
+    "text": "wysokość wynosi 3 mm .",
+    "meaning": {
+      "entity": "height",
+      "value": 3,
+      "unit": "mm",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 63,
+    "slots": [
+      1,
+      2,
+      13,
+      0,
+      1
+    ],
+    "text": "wartość wysokości to 3 mm .",
+    "meaning": {
+      "entity": "height",
+      "value": 3,
+      "unit": "mm",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 64,
+    "slots": [
+      1,
+      3,
+      13,
+      0,
+      0
+    ],
+    "text": "wysokość wynosi 7 mm .",
+    "meaning": {
+      "entity": "height",
+      "value": 7,
+      "unit": "mm",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 65,
+    "slots": [
+      1,
+      3,
+      13,
+      0,
+      1
+    ],
+    "text": "wartość wysokości to 7 mm .",
+    "meaning": {
+      "entity": "height",
+      "value": 7,
+      "unit": "mm",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 66,
+    "slots": [
+      1,
+      4,
+      13,
+      0,
+      0
+    ],
+    "text": "wysokość wynosi 12 mm .",
+    "meaning": {
+      "entity": "height",
+      "value": 12,
+      "unit": "mm",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 67,
+    "slots": [
+      1,
+      4,
+      13,
+      0,
+      1
+    ],
+    "text": "wartość wysokości to 12 mm .",
+    "meaning": {
+      "entity": "height",
+      "value": 12,
+      "unit": "mm",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 68,
+    "slots": [
+      1,
+      0,
+      13,
+      1,
+      0
+    ],
+    "text": "ile wynosi wysokość w mm ?",
+    "meaning": {
+      "entity": "height",
+      "value": null,
+      "unit": "mm",
+      "mode": "question"
+    },
+    "split": "train"
+  },
+  {
+    "id": 69,
+    "slots": [
+      1,
+      0,
+      13,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość wysokości w mm ?",
+    "meaning": {
+      "entity": "height",
+      "value": null,
+      "unit": "mm",
+      "mode": "question"
+    },
+    "split": "train"
+  },
+  {
+    "id": 70,
+    "slots": [
+      1,
+      0,
+      13,
+      2,
+      0
+    ],
+    "text": "brakuje wysokości . podaj wysokość w mm .",
+    "meaning": {
+      "entity": "height",
+      "value": null,
+      "unit": "mm",
+      "mode": "clarification"
+    },
+    "split": "train"
+  },
+  {
+    "id": 71,
+    "slots": [
+      1,
+      0,
+      13,
+      2,
+      1
+    ],
+    "text": "podaj wartość wysokości w mm .",
+    "meaning": {
+      "entity": "height",
+      "value": null,
+      "unit": "mm",
+      "mode": "clarification"
+    },
+    "split": "test"
+  },
+  {
+    "id": 72,
+    "slots": [
+      2,
+      1,
+      0,
+      0,
+      0
+    ],
+    "text": "bok wynosi 2 cm .",
+    "meaning": {
+      "entity": "side",
+      "value": 2,
+      "unit": "cm",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 73,
+    "slots": [
+      2,
+      1,
+      0,
+      0,
+      1
+    ],
+    "text": "wartość boku to 2 cm .",
+    "meaning": {
+      "entity": "side",
+      "value": 2,
+      "unit": "cm",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 74,
+    "slots": [
+      2,
+      2,
+      0,
+      0,
+      0
+    ],
+    "text": "bok wynosi 3 cm .",
+    "meaning": {
+      "entity": "side",
+      "value": 3,
+      "unit": "cm",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 75,
+    "slots": [
+      2,
+      2,
+      0,
+      0,
+      1
+    ],
+    "text": "wartość boku to 3 cm .",
+    "meaning": {
+      "entity": "side",
+      "value": 3,
+      "unit": "cm",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 76,
+    "slots": [
+      2,
+      3,
+      0,
+      0,
+      0
+    ],
+    "text": "bok wynosi 7 cm .",
+    "meaning": {
+      "entity": "side",
+      "value": 7,
+      "unit": "cm",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 77,
+    "slots": [
+      2,
+      3,
+      0,
+      0,
+      1
+    ],
+    "text": "wartość boku to 7 cm .",
+    "meaning": {
+      "entity": "side",
+      "value": 7,
+      "unit": "cm",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 78,
+    "slots": [
+      2,
+      4,
+      0,
+      0,
+      0
+    ],
+    "text": "bok wynosi 12 cm .",
+    "meaning": {
+      "entity": "side",
+      "value": 12,
+      "unit": "cm",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 79,
+    "slots": [
+      2,
+      4,
+      0,
+      0,
+      1
+    ],
+    "text": "wartość boku to 12 cm .",
+    "meaning": {
+      "entity": "side",
+      "value": 12,
+      "unit": "cm",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 80,
+    "slots": [
+      2,
+      0,
+      0,
+      1,
+      0
+    ],
+    "text": "ile wynosi bok w cm ?",
+    "meaning": {
+      "entity": "side",
+      "value": null,
+      "unit": "cm",
+      "mode": "question"
+    },
+    "split": "train"
+  },
+  {
+    "id": 81,
+    "slots": [
+      2,
+      0,
+      0,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość boku w cm ?",
+    "meaning": {
+      "entity": "side",
+      "value": null,
+      "unit": "cm",
+      "mode": "question"
+    },
+    "split": "test"
+  },
+  {
+    "id": 82,
+    "slots": [
+      2,
+      0,
+      0,
+      2,
+      0
+    ],
+    "text": "brakuje boku . podaj bok w cm .",
+    "meaning": {
+      "entity": "side",
+      "value": null,
+      "unit": "cm",
+      "mode": "clarification"
+    },
+    "split": "train"
+  },
+  {
+    "id": 83,
+    "slots": [
+      2,
+      0,
+      0,
+      2,
+      1
+    ],
+    "text": "podaj wartość boku w cm .",
+    "meaning": {
+      "entity": "side",
+      "value": null,
+      "unit": "cm",
+      "mode": "clarification"
+    },
+    "split": "test"
+  },
+  {
+    "id": 84,
+    "slots": [
+      2,
+      1,
+      8,
+      0,
+      0
+    ],
+    "text": "bok wynosi 2 m .",
+    "meaning": {
+      "entity": "side",
+      "value": 2,
+      "unit": "m",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 85,
+    "slots": [
+      2,
+      1,
+      8,
+      0,
+      1
+    ],
+    "text": "wartość boku to 2 m .",
+    "meaning": {
+      "entity": "side",
+      "value": 2,
+      "unit": "m",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 86,
+    "slots": [
+      2,
+      2,
+      8,
+      0,
+      0
+    ],
+    "text": "bok wynosi 3 m .",
+    "meaning": {
+      "entity": "side",
+      "value": 3,
+      "unit": "m",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 87,
+    "slots": [
+      2,
+      2,
+      8,
+      0,
+      1
+    ],
+    "text": "wartość boku to 3 m .",
+    "meaning": {
+      "entity": "side",
+      "value": 3,
+      "unit": "m",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 88,
+    "slots": [
+      2,
+      3,
+      8,
+      0,
+      0
+    ],
+    "text": "bok wynosi 7 m .",
+    "meaning": {
+      "entity": "side",
+      "value": 7,
+      "unit": "m",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 89,
+    "slots": [
+      2,
+      3,
+      8,
+      0,
+      1
+    ],
+    "text": "wartość boku to 7 m .",
+    "meaning": {
+      "entity": "side",
+      "value": 7,
+      "unit": "m",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 90,
+    "slots": [
+      2,
+      4,
+      8,
+      0,
+      0
+    ],
+    "text": "bok wynosi 12 m .",
+    "meaning": {
+      "entity": "side",
+      "value": 12,
+      "unit": "m",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 91,
+    "slots": [
+      2,
+      4,
+      8,
+      0,
+      1
+    ],
+    "text": "wartość boku to 12 m .",
+    "meaning": {
+      "entity": "side",
+      "value": 12,
+      "unit": "m",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 92,
+    "slots": [
+      2,
+      0,
+      8,
+      1,
+      0
+    ],
+    "text": "ile wynosi bok w m ?",
+    "meaning": {
+      "entity": "side",
+      "value": null,
+      "unit": "m",
+      "mode": "question"
+    },
+    "split": "train"
+  },
+  {
+    "id": 93,
+    "slots": [
+      2,
+      0,
+      8,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość boku w m ?",
+    "meaning": {
+      "entity": "side",
+      "value": null,
+      "unit": "m",
+      "mode": "question"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 94,
+    "slots": [
+      2,
+      0,
+      8,
+      2,
+      0
+    ],
+    "text": "brakuje boku . podaj bok w m .",
+    "meaning": {
+      "entity": "side",
+      "value": null,
+      "unit": "m",
+      "mode": "clarification"
+    },
+    "split": "train"
+  },
+  {
+    "id": 95,
+    "slots": [
+      2,
+      0,
+      8,
+      2,
+      1
+    ],
+    "text": "podaj wartość boku w m .",
+    "meaning": {
+      "entity": "side",
+      "value": null,
+      "unit": "m",
+      "mode": "clarification"
+    },
+    "split": "train"
+  },
+  {
+    "id": 96,
+    "slots": [
+      2,
+      1,
+      13,
+      0,
+      0
+    ],
+    "text": "bok wynosi 2 mm .",
+    "meaning": {
+      "entity": "side",
+      "value": 2,
+      "unit": "mm",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 97,
+    "slots": [
+      2,
+      1,
+      13,
+      0,
+      1
+    ],
+    "text": "wartość boku to 2 mm .",
+    "meaning": {
+      "entity": "side",
+      "value": 2,
+      "unit": "mm",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 98,
+    "slots": [
+      2,
+      2,
+      13,
+      0,
+      0
+    ],
+    "text": "bok wynosi 3 mm .",
+    "meaning": {
+      "entity": "side",
+      "value": 3,
+      "unit": "mm",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 99,
+    "slots": [
+      2,
+      2,
+      13,
+      0,
+      1
+    ],
+    "text": "wartość boku to 3 mm .",
+    "meaning": {
+      "entity": "side",
+      "value": 3,
+      "unit": "mm",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 100,
+    "slots": [
+      2,
+      3,
+      13,
+      0,
+      0
+    ],
+    "text": "bok wynosi 7 mm .",
+    "meaning": {
+      "entity": "side",
+      "value": 7,
+      "unit": "mm",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 101,
+    "slots": [
+      2,
+      3,
+      13,
+      0,
+      1
+    ],
+    "text": "wartość boku to 7 mm .",
+    "meaning": {
+      "entity": "side",
+      "value": 7,
+      "unit": "mm",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 102,
+    "slots": [
+      2,
+      4,
+      13,
+      0,
+      0
+    ],
+    "text": "bok wynosi 12 mm .",
+    "meaning": {
+      "entity": "side",
+      "value": 12,
+      "unit": "mm",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 103,
+    "slots": [
+      2,
+      4,
+      13,
+      0,
+      1
+    ],
+    "text": "wartość boku to 12 mm .",
+    "meaning": {
+      "entity": "side",
+      "value": 12,
+      "unit": "mm",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 104,
+    "slots": [
+      2,
+      0,
+      13,
+      1,
+      0
+    ],
+    "text": "ile wynosi bok w mm ?",
+    "meaning": {
+      "entity": "side",
+      "value": null,
+      "unit": "mm",
+      "mode": "question"
+    },
+    "split": "test"
+  },
+  {
+    "id": 105,
+    "slots": [
+      2,
+      0,
+      13,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość boku w mm ?",
+    "meaning": {
+      "entity": "side",
+      "value": null,
+      "unit": "mm",
+      "mode": "question"
+    },
+    "split": "train"
+  },
+  {
+    "id": 106,
+    "slots": [
+      2,
+      0,
+      13,
+      2,
+      0
+    ],
+    "text": "brakuje boku . podaj bok w mm .",
+    "meaning": {
+      "entity": "side",
+      "value": null,
+      "unit": "mm",
+      "mode": "clarification"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 107,
+    "slots": [
+      2,
+      0,
+      13,
+      2,
+      1
+    ],
+    "text": "podaj wartość boku w mm .",
+    "meaning": {
+      "entity": "side",
+      "value": null,
+      "unit": "mm",
+      "mode": "clarification"
+    },
+    "split": "train"
+  },
+  {
+    "id": 108,
+    "slots": [
+      3,
+      1,
+      3,
+      0,
+      0
+    ],
+    "text": "masa wynosi 2 g .",
+    "meaning": {
+      "entity": "mass",
+      "value": 2,
+      "unit": "g",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 109,
+    "slots": [
+      3,
+      1,
+      3,
+      0,
+      1
+    ],
+    "text": "wartość masy to 2 g .",
+    "meaning": {
+      "entity": "mass",
+      "value": 2,
+      "unit": "g",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 110,
+    "slots": [
+      3,
+      2,
+      3,
+      0,
+      0
+    ],
+    "text": "masa wynosi 3 g .",
+    "meaning": {
+      "entity": "mass",
+      "value": 3,
+      "unit": "g",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 111,
+    "slots": [
+      3,
+      2,
+      3,
+      0,
+      1
+    ],
+    "text": "wartość masy to 3 g .",
+    "meaning": {
+      "entity": "mass",
+      "value": 3,
+      "unit": "g",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 112,
+    "slots": [
+      3,
+      3,
+      3,
+      0,
+      0
+    ],
+    "text": "masa wynosi 7 g .",
+    "meaning": {
+      "entity": "mass",
+      "value": 7,
+      "unit": "g",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 113,
+    "slots": [
+      3,
+      3,
+      3,
+      0,
+      1
+    ],
+    "text": "wartość masy to 7 g .",
+    "meaning": {
+      "entity": "mass",
+      "value": 7,
+      "unit": "g",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 114,
+    "slots": [
+      3,
+      4,
+      3,
+      0,
+      0
+    ],
+    "text": "masa wynosi 12 g .",
+    "meaning": {
+      "entity": "mass",
+      "value": 12,
+      "unit": "g",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 115,
+    "slots": [
+      3,
+      4,
+      3,
+      0,
+      1
+    ],
+    "text": "wartość masy to 12 g .",
+    "meaning": {
+      "entity": "mass",
+      "value": 12,
+      "unit": "g",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 116,
+    "slots": [
+      3,
+      0,
+      3,
+      1,
+      0
+    ],
+    "text": "ile wynosi masa w g ?",
+    "meaning": {
+      "entity": "mass",
+      "value": null,
+      "unit": "g",
+      "mode": "question"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 117,
+    "slots": [
+      3,
+      0,
+      3,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość masy w g ?",
+    "meaning": {
+      "entity": "mass",
+      "value": null,
+      "unit": "g",
+      "mode": "question"
+    },
+    "split": "train"
+  },
+  {
+    "id": 118,
+    "slots": [
+      3,
+      0,
+      3,
+      2,
+      0
+    ],
+    "text": "brakuje masy . podaj masa w g .",
+    "meaning": {
+      "entity": "mass",
+      "value": null,
+      "unit": "g",
+      "mode": "clarification"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 119,
+    "slots": [
+      3,
+      0,
+      3,
+      2,
+      1
+    ],
+    "text": "podaj wartość masy w g .",
+    "meaning": {
+      "entity": "mass",
+      "value": null,
+      "unit": "g",
+      "mode": "clarification"
+    },
+    "split": "train"
+  },
+  {
+    "id": 120,
+    "slots": [
+      3,
+      1,
+      5,
+      0,
+      0
+    ],
+    "text": "masa wynosi 2 kg .",
+    "meaning": {
+      "entity": "mass",
+      "value": 2,
+      "unit": "kg",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 121,
+    "slots": [
+      3,
+      1,
+      5,
+      0,
+      1
+    ],
+    "text": "wartość masy to 2 kg .",
+    "meaning": {
+      "entity": "mass",
+      "value": 2,
+      "unit": "kg",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 122,
+    "slots": [
+      3,
+      2,
+      5,
+      0,
+      0
+    ],
+    "text": "masa wynosi 3 kg .",
+    "meaning": {
+      "entity": "mass",
+      "value": 3,
+      "unit": "kg",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 123,
+    "slots": [
+      3,
+      2,
+      5,
+      0,
+      1
+    ],
+    "text": "wartość masy to 3 kg .",
+    "meaning": {
+      "entity": "mass",
+      "value": 3,
+      "unit": "kg",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 124,
+    "slots": [
+      3,
+      3,
+      5,
+      0,
+      0
+    ],
+    "text": "masa wynosi 7 kg .",
+    "meaning": {
+      "entity": "mass",
+      "value": 7,
+      "unit": "kg",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 125,
+    "slots": [
+      3,
+      3,
+      5,
+      0,
+      1
+    ],
+    "text": "wartość masy to 7 kg .",
+    "meaning": {
+      "entity": "mass",
+      "value": 7,
+      "unit": "kg",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 126,
+    "slots": [
+      3,
+      4,
+      5,
+      0,
+      0
+    ],
+    "text": "masa wynosi 12 kg .",
+    "meaning": {
+      "entity": "mass",
+      "value": 12,
+      "unit": "kg",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 127,
+    "slots": [
+      3,
+      4,
+      5,
+      0,
+      1
+    ],
+    "text": "wartość masy to 12 kg .",
+    "meaning": {
+      "entity": "mass",
+      "value": 12,
+      "unit": "kg",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 128,
+    "slots": [
+      3,
+      0,
+      5,
+      1,
+      0
+    ],
+    "text": "ile wynosi masa w kg ?",
+    "meaning": {
+      "entity": "mass",
+      "value": null,
+      "unit": "kg",
+      "mode": "question"
+    },
+    "split": "train"
+  },
+  {
+    "id": 129,
+    "slots": [
+      3,
+      0,
+      5,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość masy w kg ?",
+    "meaning": {
+      "entity": "mass",
+      "value": null,
+      "unit": "kg",
+      "mode": "question"
+    },
+    "split": "test"
+  },
+  {
+    "id": 130,
+    "slots": [
+      3,
+      0,
+      5,
+      2,
+      0
+    ],
+    "text": "brakuje masy . podaj masa w kg .",
+    "meaning": {
+      "entity": "mass",
+      "value": null,
+      "unit": "kg",
+      "mode": "clarification"
+    },
+    "split": "train"
+  },
+  {
+    "id": 131,
+    "slots": [
+      3,
+      0,
+      5,
+      2,
+      1
+    ],
+    "text": "podaj wartość masy w kg .",
+    "meaning": {
+      "entity": "mass",
+      "value": null,
+      "unit": "kg",
+      "mode": "clarification"
+    },
+    "split": "test"
+  },
+  {
+    "id": 132,
+    "slots": [
+      3,
+      1,
+      10,
+      0,
+      0
+    ],
+    "text": "masa wynosi 2 mg .",
+    "meaning": {
+      "entity": "mass",
+      "value": 2,
+      "unit": "mg",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 133,
+    "slots": [
+      3,
+      1,
+      10,
+      0,
+      1
+    ],
+    "text": "wartość masy to 2 mg .",
+    "meaning": {
+      "entity": "mass",
+      "value": 2,
+      "unit": "mg",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 134,
+    "slots": [
+      3,
+      2,
+      10,
+      0,
+      0
+    ],
+    "text": "masa wynosi 3 mg .",
+    "meaning": {
+      "entity": "mass",
+      "value": 3,
+      "unit": "mg",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 135,
+    "slots": [
+      3,
+      2,
+      10,
+      0,
+      1
+    ],
+    "text": "wartość masy to 3 mg .",
+    "meaning": {
+      "entity": "mass",
+      "value": 3,
+      "unit": "mg",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 136,
+    "slots": [
+      3,
+      3,
+      10,
+      0,
+      0
+    ],
+    "text": "masa wynosi 7 mg .",
+    "meaning": {
+      "entity": "mass",
+      "value": 7,
+      "unit": "mg",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 137,
+    "slots": [
+      3,
+      3,
+      10,
+      0,
+      1
+    ],
+    "text": "wartość masy to 7 mg .",
+    "meaning": {
+      "entity": "mass",
+      "value": 7,
+      "unit": "mg",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 138,
+    "slots": [
+      3,
+      4,
+      10,
+      0,
+      0
+    ],
+    "text": "masa wynosi 12 mg .",
+    "meaning": {
+      "entity": "mass",
+      "value": 12,
+      "unit": "mg",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 139,
+    "slots": [
+      3,
+      4,
+      10,
+      0,
+      1
+    ],
+    "text": "wartość masy to 12 mg .",
+    "meaning": {
+      "entity": "mass",
+      "value": 12,
+      "unit": "mg",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 140,
+    "slots": [
+      3,
+      0,
+      10,
+      1,
+      0
+    ],
+    "text": "ile wynosi masa w mg ?",
+    "meaning": {
+      "entity": "mass",
+      "value": null,
+      "unit": "mg",
+      "mode": "question"
+    },
+    "split": "train"
+  },
+  {
+    "id": 141,
+    "slots": [
+      3,
+      0,
+      10,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość masy w mg ?",
+    "meaning": {
+      "entity": "mass",
+      "value": null,
+      "unit": "mg",
+      "mode": "question"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 142,
+    "slots": [
+      3,
+      0,
+      10,
+      2,
+      0
+    ],
+    "text": "brakuje masy . podaj masa w mg .",
+    "meaning": {
+      "entity": "mass",
+      "value": null,
+      "unit": "mg",
+      "mode": "clarification"
+    },
+    "split": "train"
+  },
+  {
+    "id": 143,
+    "slots": [
+      3,
+      0,
+      10,
+      2,
+      1
+    ],
+    "text": "podaj wartość masy w mg .",
+    "meaning": {
+      "entity": "mass",
+      "value": null,
+      "unit": "mg",
+      "mode": "clarification"
+    },
+    "split": "train"
+  },
+  {
+    "id": 144,
+    "slots": [
+      4,
+      1,
+      9,
+      0,
+      0
+    ],
+    "text": "prędkość wynosi 2 m/s .",
+    "meaning": {
+      "entity": "speed",
+      "value": 2,
+      "unit": "m/s",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 145,
+    "slots": [
+      4,
+      1,
+      9,
+      0,
+      1
+    ],
+    "text": "wartość prędkości to 2 m/s .",
+    "meaning": {
+      "entity": "speed",
+      "value": 2,
+      "unit": "m/s",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 146,
+    "slots": [
+      4,
+      2,
+      9,
+      0,
+      0
+    ],
+    "text": "prędkość wynosi 3 m/s .",
+    "meaning": {
+      "entity": "speed",
+      "value": 3,
+      "unit": "m/s",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 147,
+    "slots": [
+      4,
+      2,
+      9,
+      0,
+      1
+    ],
+    "text": "wartość prędkości to 3 m/s .",
+    "meaning": {
+      "entity": "speed",
+      "value": 3,
+      "unit": "m/s",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 148,
+    "slots": [
+      4,
+      3,
+      9,
+      0,
+      0
+    ],
+    "text": "prędkość wynosi 7 m/s .",
+    "meaning": {
+      "entity": "speed",
+      "value": 7,
+      "unit": "m/s",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 149,
+    "slots": [
+      4,
+      3,
+      9,
+      0,
+      1
+    ],
+    "text": "wartość prędkości to 7 m/s .",
+    "meaning": {
+      "entity": "speed",
+      "value": 7,
+      "unit": "m/s",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 150,
+    "slots": [
+      4,
+      4,
+      9,
+      0,
+      0
+    ],
+    "text": "prędkość wynosi 12 m/s .",
+    "meaning": {
+      "entity": "speed",
+      "value": 12,
+      "unit": "m/s",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 151,
+    "slots": [
+      4,
+      4,
+      9,
+      0,
+      1
+    ],
+    "text": "wartość prędkości to 12 m/s .",
+    "meaning": {
+      "entity": "speed",
+      "value": 12,
+      "unit": "m/s",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 152,
+    "slots": [
+      4,
+      0,
+      9,
+      1,
+      0
+    ],
+    "text": "ile wynosi prędkość w m/s ?",
+    "meaning": {
+      "entity": "speed",
+      "value": null,
+      "unit": "m/s",
+      "mode": "question"
+    },
+    "split": "train"
+  },
+  {
+    "id": 153,
+    "slots": [
+      4,
+      0,
+      9,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość prędkości w m/s ?",
+    "meaning": {
+      "entity": "speed",
+      "value": null,
+      "unit": "m/s",
+      "mode": "question"
+    },
+    "split": "train"
+  },
+  {
+    "id": 154,
+    "slots": [
+      4,
+      0,
+      9,
+      2,
+      0
+    ],
+    "text": "brakuje prędkości . podaj prędkość w m/s .",
+    "meaning": {
+      "entity": "speed",
+      "value": null,
+      "unit": "m/s",
+      "mode": "clarification"
+    },
+    "split": "test"
+  },
+  {
+    "id": 155,
+    "slots": [
+      4,
+      0,
+      9,
+      2,
+      1
+    ],
+    "text": "podaj wartość prędkości w m/s .",
+    "meaning": {
+      "entity": "speed",
+      "value": null,
+      "unit": "m/s",
+      "mode": "clarification"
+    },
+    "split": "train"
+  },
+  {
+    "id": 156,
+    "slots": [
+      4,
+      1,
+      6,
+      0,
+      0
+    ],
+    "text": "prędkość wynosi 2 km/h .",
+    "meaning": {
+      "entity": "speed",
+      "value": 2,
+      "unit": "km/h",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 157,
+    "slots": [
+      4,
+      1,
+      6,
+      0,
+      1
+    ],
+    "text": "wartość prędkości to 2 km/h .",
+    "meaning": {
+      "entity": "speed",
+      "value": 2,
+      "unit": "km/h",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 158,
+    "slots": [
+      4,
+      2,
+      6,
+      0,
+      0
+    ],
+    "text": "prędkość wynosi 3 km/h .",
+    "meaning": {
+      "entity": "speed",
+      "value": 3,
+      "unit": "km/h",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 159,
+    "slots": [
+      4,
+      2,
+      6,
+      0,
+      1
+    ],
+    "text": "wartość prędkości to 3 km/h .",
+    "meaning": {
+      "entity": "speed",
+      "value": 3,
+      "unit": "km/h",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 160,
+    "slots": [
+      4,
+      3,
+      6,
+      0,
+      0
+    ],
+    "text": "prędkość wynosi 7 km/h .",
+    "meaning": {
+      "entity": "speed",
+      "value": 7,
+      "unit": "km/h",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 161,
+    "slots": [
+      4,
+      3,
+      6,
+      0,
+      1
+    ],
+    "text": "wartość prędkości to 7 km/h .",
+    "meaning": {
+      "entity": "speed",
+      "value": 7,
+      "unit": "km/h",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 162,
+    "slots": [
+      4,
+      4,
+      6,
+      0,
+      0
+    ],
+    "text": "prędkość wynosi 12 km/h .",
+    "meaning": {
+      "entity": "speed",
+      "value": 12,
+      "unit": "km/h",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 163,
+    "slots": [
+      4,
+      4,
+      6,
+      0,
+      1
+    ],
+    "text": "wartość prędkości to 12 km/h .",
+    "meaning": {
+      "entity": "speed",
+      "value": 12,
+      "unit": "km/h",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 164,
+    "slots": [
+      4,
+      0,
+      6,
+      1,
+      0
+    ],
+    "text": "ile wynosi prędkość w km/h ?",
+    "meaning": {
+      "entity": "speed",
+      "value": null,
+      "unit": "km/h",
+      "mode": "question"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 165,
+    "slots": [
+      4,
+      0,
+      6,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość prędkości w km/h ?",
+    "meaning": {
+      "entity": "speed",
+      "value": null,
+      "unit": "km/h",
+      "mode": "question"
+    },
+    "split": "train"
+  },
+  {
+    "id": 166,
+    "slots": [
+      4,
+      0,
+      6,
+      2,
+      0
+    ],
+    "text": "brakuje prędkości . podaj prędkość w km/h .",
+    "meaning": {
+      "entity": "speed",
+      "value": null,
+      "unit": "km/h",
+      "mode": "clarification"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 167,
+    "slots": [
+      4,
+      0,
+      6,
+      2,
+      1
+    ],
+    "text": "podaj wartość prędkości w km/h .",
+    "meaning": {
+      "entity": "speed",
+      "value": null,
+      "unit": "km/h",
+      "mode": "clarification"
+    },
+    "split": "train"
+  },
+  {
+    "id": 168,
+    "slots": [
+      4,
+      1,
+      1,
+      0,
+      0
+    ],
+    "text": "prędkość wynosi 2 cm/s .",
+    "meaning": {
+      "entity": "speed",
+      "value": 2,
+      "unit": "cm/s",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 169,
+    "slots": [
+      4,
+      1,
+      1,
+      0,
+      1
+    ],
+    "text": "wartość prędkości to 2 cm/s .",
+    "meaning": {
+      "entity": "speed",
+      "value": 2,
+      "unit": "cm/s",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 170,
+    "slots": [
+      4,
+      2,
+      1,
+      0,
+      0
+    ],
+    "text": "prędkość wynosi 3 cm/s .",
+    "meaning": {
+      "entity": "speed",
+      "value": 3,
+      "unit": "cm/s",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 171,
+    "slots": [
+      4,
+      2,
+      1,
+      0,
+      1
+    ],
+    "text": "wartość prędkości to 3 cm/s .",
+    "meaning": {
+      "entity": "speed",
+      "value": 3,
+      "unit": "cm/s",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 172,
+    "slots": [
+      4,
+      3,
+      1,
+      0,
+      0
+    ],
+    "text": "prędkość wynosi 7 cm/s .",
+    "meaning": {
+      "entity": "speed",
+      "value": 7,
+      "unit": "cm/s",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 173,
+    "slots": [
+      4,
+      3,
+      1,
+      0,
+      1
+    ],
+    "text": "wartość prędkości to 7 cm/s .",
+    "meaning": {
+      "entity": "speed",
+      "value": 7,
+      "unit": "cm/s",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 174,
+    "slots": [
+      4,
+      4,
+      1,
+      0,
+      0
+    ],
+    "text": "prędkość wynosi 12 cm/s .",
+    "meaning": {
+      "entity": "speed",
+      "value": 12,
+      "unit": "cm/s",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 175,
+    "slots": [
+      4,
+      4,
+      1,
+      0,
+      1
+    ],
+    "text": "wartość prędkości to 12 cm/s .",
+    "meaning": {
+      "entity": "speed",
+      "value": 12,
+      "unit": "cm/s",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 176,
+    "slots": [
+      4,
+      0,
+      1,
+      1,
+      0
+    ],
+    "text": "ile wynosi prędkość w cm/s ?",
+    "meaning": {
+      "entity": "speed",
+      "value": null,
+      "unit": "cm/s",
+      "mode": "question"
+    },
+    "split": "train"
+  },
+  {
+    "id": 177,
+    "slots": [
+      4,
+      0,
+      1,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość prędkości w cm/s ?",
+    "meaning": {
+      "entity": "speed",
+      "value": null,
+      "unit": "cm/s",
+      "mode": "question"
+    },
+    "split": "test"
+  },
+  {
+    "id": 178,
+    "slots": [
+      4,
+      0,
+      1,
+      2,
+      0
+    ],
+    "text": "brakuje prędkości . podaj prędkość w cm/s .",
+    "meaning": {
+      "entity": "speed",
+      "value": null,
+      "unit": "cm/s",
+      "mode": "clarification"
+    },
+    "split": "train"
+  },
+  {
+    "id": 179,
+    "slots": [
+      4,
+      0,
+      1,
+      2,
+      1
+    ],
+    "text": "podaj wartość prędkości w cm/s .",
+    "meaning": {
+      "entity": "speed",
+      "value": null,
+      "unit": "cm/s",
+      "mode": "clarification"
+    },
+    "split": "test"
+  },
+  {
+    "id": 180,
+    "slots": [
+      5,
+      1,
+      7,
+      0,
+      0
+    ],
+    "text": "objętość wynosi 2 l .",
+    "meaning": {
+      "entity": "volume",
+      "value": 2,
+      "unit": "l",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 181,
+    "slots": [
+      5,
+      1,
+      7,
+      0,
+      1
+    ],
+    "text": "wartość objętości to 2 l .",
+    "meaning": {
+      "entity": "volume",
+      "value": 2,
+      "unit": "l",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 182,
+    "slots": [
+      5,
+      2,
+      7,
+      0,
+      0
+    ],
+    "text": "objętość wynosi 3 l .",
+    "meaning": {
+      "entity": "volume",
+      "value": 3,
+      "unit": "l",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 183,
+    "slots": [
+      5,
+      2,
+      7,
+      0,
+      1
+    ],
+    "text": "wartość objętości to 3 l .",
+    "meaning": {
+      "entity": "volume",
+      "value": 3,
+      "unit": "l",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 184,
+    "slots": [
+      5,
+      3,
+      7,
+      0,
+      0
+    ],
+    "text": "objętość wynosi 7 l .",
+    "meaning": {
+      "entity": "volume",
+      "value": 7,
+      "unit": "l",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 185,
+    "slots": [
+      5,
+      3,
+      7,
+      0,
+      1
+    ],
+    "text": "wartość objętości to 7 l .",
+    "meaning": {
+      "entity": "volume",
+      "value": 7,
+      "unit": "l",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 186,
+    "slots": [
+      5,
+      4,
+      7,
+      0,
+      0
+    ],
+    "text": "objętość wynosi 12 l .",
+    "meaning": {
+      "entity": "volume",
+      "value": 12,
+      "unit": "l",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 187,
+    "slots": [
+      5,
+      4,
+      7,
+      0,
+      1
+    ],
+    "text": "wartość objętości to 12 l .",
+    "meaning": {
+      "entity": "volume",
+      "value": 12,
+      "unit": "l",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 188,
+    "slots": [
+      5,
+      0,
+      7,
+      1,
+      0
+    ],
+    "text": "ile wynosi objętość w l ?",
+    "meaning": {
+      "entity": "volume",
+      "value": null,
+      "unit": "l",
+      "mode": "question"
+    },
+    "split": "train"
+  },
+  {
+    "id": 189,
+    "slots": [
+      5,
+      0,
+      7,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość objętości w l ?",
+    "meaning": {
+      "entity": "volume",
+      "value": null,
+      "unit": "l",
+      "mode": "question"
+    },
+    "split": "test"
+  },
+  {
+    "id": 190,
+    "slots": [
+      5,
+      0,
+      7,
+      2,
+      0
+    ],
+    "text": "brakuje objętości . podaj objętość w l .",
+    "meaning": {
+      "entity": "volume",
+      "value": null,
+      "unit": "l",
+      "mode": "clarification"
+    },
+    "split": "train"
+  },
+  {
+    "id": 191,
+    "slots": [
+      5,
+      0,
+      7,
+      2,
+      1
+    ],
+    "text": "podaj wartość objętości w l .",
+    "meaning": {
+      "entity": "volume",
+      "value": null,
+      "unit": "l",
+      "mode": "clarification"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 192,
+    "slots": [
+      5,
+      1,
+      12,
+      0,
+      0
+    ],
+    "text": "objętość wynosi 2 ml .",
+    "meaning": {
+      "entity": "volume",
+      "value": 2,
+      "unit": "ml",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 193,
+    "slots": [
+      5,
+      1,
+      12,
+      0,
+      1
+    ],
+    "text": "wartość objętości to 2 ml .",
+    "meaning": {
+      "entity": "volume",
+      "value": 2,
+      "unit": "ml",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 194,
+    "slots": [
+      5,
+      2,
+      12,
+      0,
+      0
+    ],
+    "text": "objętość wynosi 3 ml .",
+    "meaning": {
+      "entity": "volume",
+      "value": 3,
+      "unit": "ml",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 195,
+    "slots": [
+      5,
+      2,
+      12,
+      0,
+      1
+    ],
+    "text": "wartość objętości to 3 ml .",
+    "meaning": {
+      "entity": "volume",
+      "value": 3,
+      "unit": "ml",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 196,
+    "slots": [
+      5,
+      3,
+      12,
+      0,
+      0
+    ],
+    "text": "objętość wynosi 7 ml .",
+    "meaning": {
+      "entity": "volume",
+      "value": 7,
+      "unit": "ml",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 197,
+    "slots": [
+      5,
+      3,
+      12,
+      0,
+      1
+    ],
+    "text": "wartość objętości to 7 ml .",
+    "meaning": {
+      "entity": "volume",
+      "value": 7,
+      "unit": "ml",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 198,
+    "slots": [
+      5,
+      4,
+      12,
+      0,
+      0
+    ],
+    "text": "objętość wynosi 12 ml .",
+    "meaning": {
+      "entity": "volume",
+      "value": 12,
+      "unit": "ml",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 199,
+    "slots": [
+      5,
+      4,
+      12,
+      0,
+      1
+    ],
+    "text": "wartość objętości to 12 ml .",
+    "meaning": {
+      "entity": "volume",
+      "value": 12,
+      "unit": "ml",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 200,
+    "slots": [
+      5,
+      0,
+      12,
+      1,
+      0
+    ],
+    "text": "ile wynosi objętość w ml ?",
+    "meaning": {
+      "entity": "volume",
+      "value": null,
+      "unit": "ml",
+      "mode": "question"
+    },
+    "split": "train"
+  },
+  {
+    "id": 201,
+    "slots": [
+      5,
+      0,
+      12,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość objętości w ml ?",
+    "meaning": {
+      "entity": "volume",
+      "value": null,
+      "unit": "ml",
+      "mode": "question"
+    },
+    "split": "train"
+  },
+  {
+    "id": 202,
+    "slots": [
+      5,
+      0,
+      12,
+      2,
+      0
+    ],
+    "text": "brakuje objętości . podaj objętość w ml .",
+    "meaning": {
+      "entity": "volume",
+      "value": null,
+      "unit": "ml",
+      "mode": "clarification"
+    },
+    "split": "test"
+  },
+  {
+    "id": 203,
+    "slots": [
+      5,
+      0,
+      12,
+      2,
+      1
+    ],
+    "text": "podaj wartość objętości w ml .",
+    "meaning": {
+      "entity": "volume",
+      "value": null,
+      "unit": "ml",
+      "mode": "clarification"
+    },
+    "split": "train"
+  },
+  {
+    "id": 204,
+    "slots": [
+      5,
+      1,
+      16,
+      0,
+      0
+    ],
+    "text": "objętość wynosi 2 m³ .",
+    "meaning": {
+      "entity": "volume",
+      "value": 2,
+      "unit": "m³",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 205,
+    "slots": [
+      5,
+      1,
+      16,
+      0,
+      1
+    ],
+    "text": "wartość objętości to 2 m³ .",
+    "meaning": {
+      "entity": "volume",
+      "value": 2,
+      "unit": "m³",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 206,
+    "slots": [
+      5,
+      2,
+      16,
+      0,
+      0
+    ],
+    "text": "objętość wynosi 3 m³ .",
+    "meaning": {
+      "entity": "volume",
+      "value": 3,
+      "unit": "m³",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 207,
+    "slots": [
+      5,
+      2,
+      16,
+      0,
+      1
+    ],
+    "text": "wartość objętości to 3 m³ .",
+    "meaning": {
+      "entity": "volume",
+      "value": 3,
+      "unit": "m³",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 208,
+    "slots": [
+      5,
+      3,
+      16,
+      0,
+      0
+    ],
+    "text": "objętość wynosi 7 m³ .",
+    "meaning": {
+      "entity": "volume",
+      "value": 7,
+      "unit": "m³",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 209,
+    "slots": [
+      5,
+      3,
+      16,
+      0,
+      1
+    ],
+    "text": "wartość objętości to 7 m³ .",
+    "meaning": {
+      "entity": "volume",
+      "value": 7,
+      "unit": "m³",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 210,
+    "slots": [
+      5,
+      4,
+      16,
+      0,
+      0
+    ],
+    "text": "objętość wynosi 12 m³ .",
+    "meaning": {
+      "entity": "volume",
+      "value": 12,
+      "unit": "m³",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 211,
+    "slots": [
+      5,
+      4,
+      16,
+      0,
+      1
+    ],
+    "text": "wartość objętości to 12 m³ .",
+    "meaning": {
+      "entity": "volume",
+      "value": 12,
+      "unit": "m³",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 212,
+    "slots": [
+      5,
+      0,
+      16,
+      1,
+      0
+    ],
+    "text": "ile wynosi objętość w m³ ?",
+    "meaning": {
+      "entity": "volume",
+      "value": null,
+      "unit": "m³",
+      "mode": "question"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 213,
+    "slots": [
+      5,
+      0,
+      16,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość objętości w m³ ?",
+    "meaning": {
+      "entity": "volume",
+      "value": null,
+      "unit": "m³",
+      "mode": "question"
+    },
+    "split": "train"
+  },
+  {
+    "id": 214,
+    "slots": [
+      5,
+      0,
+      16,
+      2,
+      0
+    ],
+    "text": "brakuje objętości . podaj objętość w m³ .",
+    "meaning": {
+      "entity": "volume",
+      "value": null,
+      "unit": "m³",
+      "mode": "clarification"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 215,
+    "slots": [
+      5,
+      0,
+      16,
+      2,
+      1
+    ],
+    "text": "podaj wartość objętości w m³ .",
+    "meaning": {
+      "entity": "volume",
+      "value": null,
+      "unit": "m³",
+      "mode": "clarification"
+    },
+    "split": "train"
+  },
+  {
+    "id": 216,
+    "slots": [
+      6,
+      1,
+      17,
+      0,
+      0
+    ],
+    "text": "czas wynosi 2 s .",
+    "meaning": {
+      "entity": "time",
+      "value": 2,
+      "unit": "s",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 217,
+    "slots": [
+      6,
+      1,
+      17,
+      0,
+      1
+    ],
+    "text": "wartość czasu to 2 s .",
+    "meaning": {
+      "entity": "time",
+      "value": 2,
+      "unit": "s",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 218,
+    "slots": [
+      6,
+      2,
+      17,
+      0,
+      0
+    ],
+    "text": "czas wynosi 3 s .",
+    "meaning": {
+      "entity": "time",
+      "value": 3,
+      "unit": "s",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 219,
+    "slots": [
+      6,
+      2,
+      17,
+      0,
+      1
+    ],
+    "text": "wartość czasu to 3 s .",
+    "meaning": {
+      "entity": "time",
+      "value": 3,
+      "unit": "s",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 220,
+    "slots": [
+      6,
+      3,
+      17,
+      0,
+      0
+    ],
+    "text": "czas wynosi 7 s .",
+    "meaning": {
+      "entity": "time",
+      "value": 7,
+      "unit": "s",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 221,
+    "slots": [
+      6,
+      3,
+      17,
+      0,
+      1
+    ],
+    "text": "wartość czasu to 7 s .",
+    "meaning": {
+      "entity": "time",
+      "value": 7,
+      "unit": "s",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 222,
+    "slots": [
+      6,
+      4,
+      17,
+      0,
+      0
+    ],
+    "text": "czas wynosi 12 s .",
+    "meaning": {
+      "entity": "time",
+      "value": 12,
+      "unit": "s",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 223,
+    "slots": [
+      6,
+      4,
+      17,
+      0,
+      1
+    ],
+    "text": "wartość czasu to 12 s .",
+    "meaning": {
+      "entity": "time",
+      "value": 12,
+      "unit": "s",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 224,
+    "slots": [
+      6,
+      0,
+      17,
+      1,
+      0
+    ],
+    "text": "ile wynosi czas w s ?",
+    "meaning": {
+      "entity": "time",
+      "value": null,
+      "unit": "s",
+      "mode": "question"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 225,
+    "slots": [
+      6,
+      0,
+      17,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość czasu w s ?",
+    "meaning": {
+      "entity": "time",
+      "value": null,
+      "unit": "s",
+      "mode": "question"
+    },
+    "split": "train"
+  },
+  {
+    "id": 226,
+    "slots": [
+      6,
+      0,
+      17,
+      2,
+      0
+    ],
+    "text": "brakuje czasu . podaj czas w s .",
+    "meaning": {
+      "entity": "time",
+      "value": null,
+      "unit": "s",
+      "mode": "clarification"
+    },
+    "split": "train"
+  },
+  {
+    "id": 227,
+    "slots": [
+      6,
+      0,
+      17,
+      2,
+      1
+    ],
+    "text": "podaj wartość czasu w s .",
+    "meaning": {
+      "entity": "time",
+      "value": null,
+      "unit": "s",
+      "mode": "clarification"
+    },
+    "split": "train"
+  },
+  {
+    "id": 228,
+    "slots": [
+      6,
+      1,
+      11,
+      0,
+      0
+    ],
+    "text": "czas wynosi 2 min .",
+    "meaning": {
+      "entity": "time",
+      "value": 2,
+      "unit": "min",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 229,
+    "slots": [
+      6,
+      1,
+      11,
+      0,
+      1
+    ],
+    "text": "wartość czasu to 2 min .",
+    "meaning": {
+      "entity": "time",
+      "value": 2,
+      "unit": "min",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 230,
+    "slots": [
+      6,
+      2,
+      11,
+      0,
+      0
+    ],
+    "text": "czas wynosi 3 min .",
+    "meaning": {
+      "entity": "time",
+      "value": 3,
+      "unit": "min",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 231,
+    "slots": [
+      6,
+      2,
+      11,
+      0,
+      1
+    ],
+    "text": "wartość czasu to 3 min .",
+    "meaning": {
+      "entity": "time",
+      "value": 3,
+      "unit": "min",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 232,
+    "slots": [
+      6,
+      3,
+      11,
+      0,
+      0
+    ],
+    "text": "czas wynosi 7 min .",
+    "meaning": {
+      "entity": "time",
+      "value": 7,
+      "unit": "min",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 233,
+    "slots": [
+      6,
+      3,
+      11,
+      0,
+      1
+    ],
+    "text": "wartość czasu to 7 min .",
+    "meaning": {
+      "entity": "time",
+      "value": 7,
+      "unit": "min",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 234,
+    "slots": [
+      6,
+      4,
+      11,
+      0,
+      0
+    ],
+    "text": "czas wynosi 12 min .",
+    "meaning": {
+      "entity": "time",
+      "value": 12,
+      "unit": "min",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 235,
+    "slots": [
+      6,
+      4,
+      11,
+      0,
+      1
+    ],
+    "text": "wartość czasu to 12 min .",
+    "meaning": {
+      "entity": "time",
+      "value": 12,
+      "unit": "min",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 236,
+    "slots": [
+      6,
+      0,
+      11,
+      1,
+      0
+    ],
+    "text": "ile wynosi czas w min ?",
+    "meaning": {
+      "entity": "time",
+      "value": null,
+      "unit": "min",
+      "mode": "question"
+    },
+    "split": "train"
+  },
+  {
+    "id": 237,
+    "slots": [
+      6,
+      0,
+      11,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość czasu w min ?",
+    "meaning": {
+      "entity": "time",
+      "value": null,
+      "unit": "min",
+      "mode": "question"
+    },
+    "split": "test"
+  },
+  {
+    "id": 238,
+    "slots": [
+      6,
+      0,
+      11,
+      2,
+      0
+    ],
+    "text": "brakuje czasu . podaj czas w min .",
+    "meaning": {
+      "entity": "time",
+      "value": null,
+      "unit": "min",
+      "mode": "clarification"
+    },
+    "split": "train"
+  },
+  {
+    "id": 239,
+    "slots": [
+      6,
+      0,
+      11,
+      2,
+      1
+    ],
+    "text": "podaj wartość czasu w min .",
+    "meaning": {
+      "entity": "time",
+      "value": null,
+      "unit": "min",
+      "mode": "clarification"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 240,
+    "slots": [
+      6,
+      1,
+      4,
+      0,
+      0
+    ],
+    "text": "czas wynosi 2 h .",
+    "meaning": {
+      "entity": "time",
+      "value": 2,
+      "unit": "h",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 241,
+    "slots": [
+      6,
+      1,
+      4,
+      0,
+      1
+    ],
+    "text": "wartość czasu to 2 h .",
+    "meaning": {
+      "entity": "time",
+      "value": 2,
+      "unit": "h",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 242,
+    "slots": [
+      6,
+      2,
+      4,
+      0,
+      0
+    ],
+    "text": "czas wynosi 3 h .",
+    "meaning": {
+      "entity": "time",
+      "value": 3,
+      "unit": "h",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 243,
+    "slots": [
+      6,
+      2,
+      4,
+      0,
+      1
+    ],
+    "text": "wartość czasu to 3 h .",
+    "meaning": {
+      "entity": "time",
+      "value": 3,
+      "unit": "h",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 244,
+    "slots": [
+      6,
+      3,
+      4,
+      0,
+      0
+    ],
+    "text": "czas wynosi 7 h .",
+    "meaning": {
+      "entity": "time",
+      "value": 7,
+      "unit": "h",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 245,
+    "slots": [
+      6,
+      3,
+      4,
+      0,
+      1
+    ],
+    "text": "wartość czasu to 7 h .",
+    "meaning": {
+      "entity": "time",
+      "value": 7,
+      "unit": "h",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 246,
+    "slots": [
+      6,
+      4,
+      4,
+      0,
+      0
+    ],
+    "text": "czas wynosi 12 h .",
+    "meaning": {
+      "entity": "time",
+      "value": 12,
+      "unit": "h",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 247,
+    "slots": [
+      6,
+      4,
+      4,
+      0,
+      1
+    ],
+    "text": "wartość czasu to 12 h .",
+    "meaning": {
+      "entity": "time",
+      "value": 12,
+      "unit": "h",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 248,
+    "slots": [
+      6,
+      0,
+      4,
+      1,
+      0
+    ],
+    "text": "ile wynosi czas w h ?",
+    "meaning": {
+      "entity": "time",
+      "value": null,
+      "unit": "h",
+      "mode": "question"
+    },
+    "split": "train"
+  },
+  {
+    "id": 249,
+    "slots": [
+      6,
+      0,
+      4,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość czasu w h ?",
+    "meaning": {
+      "entity": "time",
+      "value": null,
+      "unit": "h",
+      "mode": "question"
+    },
+    "split": "train"
+  },
+  {
+    "id": 250,
+    "slots": [
+      6,
+      0,
+      4,
+      2,
+      0
+    ],
+    "text": "brakuje czasu . podaj czas w h .",
+    "meaning": {
+      "entity": "time",
+      "value": null,
+      "unit": "h",
+      "mode": "clarification"
+    },
+    "split": "test"
+  },
+  {
+    "id": 251,
+    "slots": [
+      6,
+      0,
+      4,
+      2,
+      1
+    ],
+    "text": "podaj wartość czasu w h .",
+    "meaning": {
+      "entity": "time",
+      "value": null,
+      "unit": "h",
+      "mode": "clarification"
+    },
+    "split": "train"
+  },
+  {
+    "id": 252,
+    "slots": [
+      7,
+      1,
+      2,
+      0,
+      0
+    ],
+    "text": "pole wynosi 2 cm² .",
+    "meaning": {
+      "entity": "area",
+      "value": 2,
+      "unit": "cm²",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 253,
+    "slots": [
+      7,
+      1,
+      2,
+      0,
+      1
+    ],
+    "text": "wartość pola to 2 cm² .",
+    "meaning": {
+      "entity": "area",
+      "value": 2,
+      "unit": "cm²",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 254,
+    "slots": [
+      7,
+      2,
+      2,
+      0,
+      0
+    ],
+    "text": "pole wynosi 3 cm² .",
+    "meaning": {
+      "entity": "area",
+      "value": 3,
+      "unit": "cm²",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 255,
+    "slots": [
+      7,
+      2,
+      2,
+      0,
+      1
+    ],
+    "text": "wartość pola to 3 cm² .",
+    "meaning": {
+      "entity": "area",
+      "value": 3,
+      "unit": "cm²",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 256,
+    "slots": [
+      7,
+      3,
+      2,
+      0,
+      0
+    ],
+    "text": "pole wynosi 7 cm² .",
+    "meaning": {
+      "entity": "area",
+      "value": 7,
+      "unit": "cm²",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 257,
+    "slots": [
+      7,
+      3,
+      2,
+      0,
+      1
+    ],
+    "text": "wartość pola to 7 cm² .",
+    "meaning": {
+      "entity": "area",
+      "value": 7,
+      "unit": "cm²",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 258,
+    "slots": [
+      7,
+      4,
+      2,
+      0,
+      0
+    ],
+    "text": "pole wynosi 12 cm² .",
+    "meaning": {
+      "entity": "area",
+      "value": 12,
+      "unit": "cm²",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 259,
+    "slots": [
+      7,
+      4,
+      2,
+      0,
+      1
+    ],
+    "text": "wartość pola to 12 cm² .",
+    "meaning": {
+      "entity": "area",
+      "value": 12,
+      "unit": "cm²",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 260,
+    "slots": [
+      7,
+      0,
+      2,
+      1,
+      0
+    ],
+    "text": "ile wynosi pole w cm² ?",
+    "meaning": {
+      "entity": "area",
+      "value": null,
+      "unit": "cm²",
+      "mode": "question"
+    },
+    "split": "test"
+  },
+  {
+    "id": 261,
+    "slots": [
+      7,
+      0,
+      2,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość pola w cm² ?",
+    "meaning": {
+      "entity": "area",
+      "value": null,
+      "unit": "cm²",
+      "mode": "question"
+    },
+    "split": "train"
+  },
+  {
+    "id": 262,
+    "slots": [
+      7,
+      0,
+      2,
+      2,
+      0
+    ],
+    "text": "brakuje pola . podaj pole w cm² .",
+    "meaning": {
+      "entity": "area",
+      "value": null,
+      "unit": "cm²",
+      "mode": "clarification"
+    },
+    "split": "test"
+  },
+  {
+    "id": 263,
+    "slots": [
+      7,
+      0,
+      2,
+      2,
+      1
+    ],
+    "text": "podaj wartość pola w cm² .",
+    "meaning": {
+      "entity": "area",
+      "value": null,
+      "unit": "cm²",
+      "mode": "clarification"
+    },
+    "split": "train"
+  },
+  {
+    "id": 264,
+    "slots": [
+      7,
+      1,
+      15,
+      0,
+      0
+    ],
+    "text": "pole wynosi 2 m² .",
+    "meaning": {
+      "entity": "area",
+      "value": 2,
+      "unit": "m²",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 265,
+    "slots": [
+      7,
+      1,
+      15,
+      0,
+      1
+    ],
+    "text": "wartość pola to 2 m² .",
+    "meaning": {
+      "entity": "area",
+      "value": 2,
+      "unit": "m²",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 266,
+    "slots": [
+      7,
+      2,
+      15,
+      0,
+      0
+    ],
+    "text": "pole wynosi 3 m² .",
+    "meaning": {
+      "entity": "area",
+      "value": 3,
+      "unit": "m²",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 267,
+    "slots": [
+      7,
+      2,
+      15,
+      0,
+      1
+    ],
+    "text": "wartość pola to 3 m² .",
+    "meaning": {
+      "entity": "area",
+      "value": 3,
+      "unit": "m²",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 268,
+    "slots": [
+      7,
+      3,
+      15,
+      0,
+      0
+    ],
+    "text": "pole wynosi 7 m² .",
+    "meaning": {
+      "entity": "area",
+      "value": 7,
+      "unit": "m²",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 269,
+    "slots": [
+      7,
+      3,
+      15,
+      0,
+      1
+    ],
+    "text": "wartość pola to 7 m² .",
+    "meaning": {
+      "entity": "area",
+      "value": 7,
+      "unit": "m²",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 270,
+    "slots": [
+      7,
+      4,
+      15,
+      0,
+      0
+    ],
+    "text": "pole wynosi 12 m² .",
+    "meaning": {
+      "entity": "area",
+      "value": 12,
+      "unit": "m²",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 271,
+    "slots": [
+      7,
+      4,
+      15,
+      0,
+      1
+    ],
+    "text": "wartość pola to 12 m² .",
+    "meaning": {
+      "entity": "area",
+      "value": 12,
+      "unit": "m²",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 272,
+    "slots": [
+      7,
+      0,
+      15,
+      1,
+      0
+    ],
+    "text": "ile wynosi pole w m² ?",
+    "meaning": {
+      "entity": "area",
+      "value": null,
+      "unit": "m²",
+      "mode": "question"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 273,
+    "slots": [
+      7,
+      0,
+      15,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość pola w m² ?",
+    "meaning": {
+      "entity": "area",
+      "value": null,
+      "unit": "m²",
+      "mode": "question"
+    },
+    "split": "train"
+  },
+  {
+    "id": 274,
+    "slots": [
+      7,
+      0,
+      15,
+      2,
+      0
+    ],
+    "text": "brakuje pola . podaj pole w m² .",
+    "meaning": {
+      "entity": "area",
+      "value": null,
+      "unit": "m²",
+      "mode": "clarification"
+    },
+    "split": "train"
+  },
+  {
+    "id": 275,
+    "slots": [
+      7,
+      0,
+      15,
+      2,
+      1
+    ],
+    "text": "podaj wartość pola w m² .",
+    "meaning": {
+      "entity": "area",
+      "value": null,
+      "unit": "m²",
+      "mode": "clarification"
+    },
+    "split": "train"
+  },
+  {
+    "id": 276,
+    "slots": [
+      7,
+      1,
+      14,
+      0,
+      0
+    ],
+    "text": "pole wynosi 2 mm² .",
+    "meaning": {
+      "entity": "area",
+      "value": 2,
+      "unit": "mm²",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 277,
+    "slots": [
+      7,
+      1,
+      14,
+      0,
+      1
+    ],
+    "text": "wartość pola to 2 mm² .",
+    "meaning": {
+      "entity": "area",
+      "value": 2,
+      "unit": "mm²",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 278,
+    "slots": [
+      7,
+      2,
+      14,
+      0,
+      0
+    ],
+    "text": "pole wynosi 3 mm² .",
+    "meaning": {
+      "entity": "area",
+      "value": 3,
+      "unit": "mm²",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 279,
+    "slots": [
+      7,
+      2,
+      14,
+      0,
+      1
+    ],
+    "text": "wartość pola to 3 mm² .",
+    "meaning": {
+      "entity": "area",
+      "value": 3,
+      "unit": "mm²",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 280,
+    "slots": [
+      7,
+      3,
+      14,
+      0,
+      0
+    ],
+    "text": "pole wynosi 7 mm² .",
+    "meaning": {
+      "entity": "area",
+      "value": 7,
+      "unit": "mm²",
+      "mode": "statement"
+    },
+    "split": "test"
+  },
+  {
+    "id": 281,
+    "slots": [
+      7,
+      3,
+      14,
+      0,
+      1
+    ],
+    "text": "wartość pola to 7 mm² .",
+    "meaning": {
+      "entity": "area",
+      "value": 7,
+      "unit": "mm²",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 282,
+    "slots": [
+      7,
+      4,
+      14,
+      0,
+      0
+    ],
+    "text": "pole wynosi 12 mm² .",
+    "meaning": {
+      "entity": "area",
+      "value": 12,
+      "unit": "mm²",
+      "mode": "statement"
+    },
+    "split": "validation"
+  },
+  {
+    "id": 283,
+    "slots": [
+      7,
+      4,
+      14,
+      0,
+      1
+    ],
+    "text": "wartość pola to 12 mm² .",
+    "meaning": {
+      "entity": "area",
+      "value": 12,
+      "unit": "mm²",
+      "mode": "statement"
+    },
+    "split": "train"
+  },
+  {
+    "id": 284,
+    "slots": [
+      7,
+      0,
+      14,
+      1,
+      0
+    ],
+    "text": "ile wynosi pole w mm² ?",
+    "meaning": {
+      "entity": "area",
+      "value": null,
+      "unit": "mm²",
+      "mode": "question"
+    },
+    "split": "train"
+  },
+  {
+    "id": 285,
+    "slots": [
+      7,
+      0,
+      14,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość pola w mm² ?",
+    "meaning": {
+      "entity": "area",
+      "value": null,
+      "unit": "mm²",
+      "mode": "question"
+    },
+    "split": "test"
+  },
+  {
+    "id": 286,
+    "slots": [
+      7,
+      0,
+      14,
+      2,
+      0
+    ],
+    "text": "brakuje pola . podaj pole w mm² .",
+    "meaning": {
+      "entity": "area",
+      "value": null,
+      "unit": "mm²",
+      "mode": "clarification"
+    },
+    "split": "train"
+  },
+  {
+    "id": 287,
+    "slots": [
+      7,
+      0,
+      14,
+      2,
+      1
+    ],
+    "text": "podaj wartość pola w mm² .",
+    "meaning": {
+      "entity": "area",
+      "value": null,
+      "unit": "mm²",
+      "mode": "clarification"
+    },
+    "split": "validation"
+  }
+]

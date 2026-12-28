@@ -1,0 +1,58 @@
+{
+  "schema": "tsi.context-questions/1",
+  "cases": [
+    "nom",
+    "gen",
+    "dat",
+    "acc",
+    "inst",
+    "loc",
+    "voc"
+  ],
+  "questions": {
+    "kto": {
+      "role": "subject",
+      "cases": [
+        "nom"
+      ]
+    },
+    "co": {
+      "role": "object",
+      "cases": [
+        "acc"
+      ]
+    },
+    "kogo": {
+      "role": "object",
+      "cases": [
+        "gen",
+        "acc"
+      ]
+    },
+    "czego": {
+      "role": "object",
+      "cases": [
+        "gen"
+      ]
+    },
+    "komu": {
+      "role": "object",
+      "cases": [
+        "dat"
+      ]
+    },
+    "kim": {
+      "role": "object",
+      "cases": [
+        "inst"
+      ]
+    },
+    "czym": {
+      "role": "object",
+      "cases": [
+        "inst"
+      ]
+    }
+  },
+  "scope": "case questions about complete simple contextual statements"
+}

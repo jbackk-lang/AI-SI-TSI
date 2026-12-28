@@ -1,0 +1,13 @@
+{
+  "passed": 8,
+  "checks": [
+    "defaults",
+    "edit persistence",
+    "load edited formula",
+    "new row",
+    "reset defaults",
+    "preserve own rows",
+    "delete",
+    "English and no browser errors"
+  ]
+}

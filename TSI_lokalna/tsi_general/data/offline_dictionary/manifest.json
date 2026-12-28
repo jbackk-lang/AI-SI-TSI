@@ -1,0 +1,16 @@
+{
+  "name": "Polski Wikisłownik via Wiktextract/Kaikki",
+  "source_index": "https://kaikki.org/dictionary/rawdata.html",
+  "download_url": "https://kaikki.org/dictionary/downloads/pl/pl-extract.jsonl.gz",
+  "language": "pl",
+  "entries": 125720,
+  "distinct_words": 114215,
+  "forms": 1437842,
+  "database_bytes": 157716480,
+  "download_sha256": "c9e18a8b17e1489b8d1837c4c9597dc40cd9b2a6a98c924e63f5cc1f5aeb4d10",
+  "license_notice": "Wiktionary contributors; preserve attribution and applicable Wikimedia text reuse terms. See source article history and https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+  "extractor": "Wiktextract / Kaikki; Tatu Ylonen (2022), Wiktionary as Machine-Readable Structured Data",
+  "offline": true,
+  "neural_weights_trained": false,
+  "sha256": "c8e19882be69bb1e7089e84fa4d6134ff0317fa3e0623e3a97c393a4ba40e3d0"
+}

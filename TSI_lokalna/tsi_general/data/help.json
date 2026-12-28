@@ -1,0 +1,70 @@
+{
+  "title": "Pomoc TSI",
+  "intro": "Zadaj pytanie lub wybierz przykład. Własne dokumenty dodasz w sekcji „Dokumenty, nagrania i pamięć”.",
+  "keyboard": "Enter wysyła. Shift+Enter dodaje nowy wiersz.",
+  "sections": [
+    {
+      "id": "wiedza",
+      "title": "Zapytaj i rozmawiaj",
+      "items": [
+        {
+          "label": "Znaczenie słowa",
+          "mode": "auto",
+          "example": "Czym jest osmoza?"
+        },
+        {
+          "label": "Fakt z bazy",
+          "mode": "auto",
+          "example": "Do jakiej kategorii należy wodór?"
+        },
+        {
+          "label": "Dopytanie",
+          "mode": "auto",
+          "example": "Na zimnej szklance są krople. Nie wiem, skąd się wzięły."
+        }
+      ]
+    },
+    {
+      "id": "matematyka",
+      "title": "Policz lub wyjaśnij",
+      "items": [
+        {
+          "label": "Całka",
+          "mode": "auto",
+          "example": "Oblicz całkę od 0 do 2 z x² dx."
+        },
+        {
+          "label": "Wartości własne",
+          "mode": "auto",
+          "example": "Wyznacz wartości własne macierzy [[4,1],[2,3]]."
+        },
+        {
+          "label": "Pojęcie z matematyki",
+          "mode": "auto",
+          "example": "Czym jest zbieżność jednostajna?"
+        }
+      ]
+    },
+    {
+      "id": "material",
+      "title": "Użyj własnych danych",
+      "items": [
+        {
+          "label": "Przeczytaj tekst",
+          "mode": "auto",
+          "example": "Przeczytaj: Spotkanie odbędzie się w piątek. Sala nie jest jeszcze potwierdzona."
+        },
+        {
+          "label": "Pytanie do tekstu",
+          "mode": "auto",
+          "example": "Kiedy odbędzie się spotkanie?"
+        },
+        {
+          "label": "Zapisz i wróć do notatki",
+          "mode": "auto",
+          "example": "Zapamiętaj: spotkanie = piątek."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,637 @@
+{
+  "schema": "tsi.controlled_writer_experiment/1",
+  "seed": 20261017,
+  "epochs": 216,
+  "training_loss": 0.0009945170022547245,
+  "parameters": 12548,
+  "baseline_test": {
+    "total": 12,
+    "exact": 0,
+    "meaning_preserved": 0,
+    "cases": [
+      {
+        "split": "test",
+        "expected": "pomiń pokrywkę",
+        "generated": "<pad> pomiń <pad> pomiń pomiń dekiel dno <pad>",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "split": "test",
+        "expected": "pokrywkę uwzględnij",
+        "generated": "pomiń pomiń <pad> pomiń <pad> pomiń dekiel dno",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "split": "test",
+        "expected": "nie usuwaj pokrywki",
+        "generated": "pomiń pomiń <pad> pomiń pomiń <pad> pomiń dekiel",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "split": "test",
+        "expected": "pokrywki nie pomijaj",
+        "generated": "pomiń pomiń <pad> pomiń <pad> pomiń dekiel dno",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "split": "test",
+        "expected": "uwzględnij dekiel",
+        "generated": "pomiń <pad> pomiń pomiń <pad> pomiń dekiel dno",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "split": "test",
+        "expected": "dekiel dodaj",
+        "generated": "pomiń pomiń <pad> pomiń <pad> pomiń dekiel dno",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "split": "test",
+        "expected": "nie pomijaj dekla",
+        "generated": "pomiń pomiń <pad> pomiń <pad> pomiń dekiel dno",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "split": "test",
+        "expected": "wieka nie uwzględniaj",
+        "generated": "uwzględnij uwzględnij dodawaj dno <pad> pomiń pomiń <pad>",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "split": "test",
+        "expected": "dodaj wieko",
+        "generated": "<pad> pomiń <pad> pomiń pomiń dekiel dno <pad>",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "split": "test",
+        "expected": "dno usuń",
+        "generated": "uwzględniaj dno <pad> pomiń pomiń <pad> pomiń dekiel",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "split": "test",
+        "expected": "nie uwzględniaj dna",
+        "generated": "pomiń <pad> pomiń pomiń <pad> pomiń dekiel dno",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "split": "test",
+        "expected": "dna nie dodawaj",
+        "generated": "uwzględnij dodawaj dno <pad> pomiń pomiń <pad> pomiń",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      }
+    ]
+  },
+  "train": {
+    "total": 52,
+    "exact": 52,
+    "meaning_preserved": 52,
+    "cases": [
+      {
+        "split": "train",
+        "expected": "usuń pokrywkę",
+        "generated": "usuń pokrywkę",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "pokrywkę pomiń",
+        "generated": "pokrywkę pomiń",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "pokrywkę usuń",
+        "generated": "pokrywkę usuń",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "nie dodawaj pokrywki",
+        "generated": "nie dodawaj pokrywki",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "nie uwzględniaj pokrywki",
+        "generated": "nie uwzględniaj pokrywki",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "pokrywki nie dodawaj",
+        "generated": "pokrywki nie dodawaj",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "pokrywki nie uwzględniaj",
+        "generated": "pokrywki nie uwzględniaj",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "dodaj pokrywkę",
+        "generated": "dodaj pokrywkę",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "uwzględnij pokrywkę",
+        "generated": "uwzględnij pokrywkę",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "pokrywkę dodaj",
+        "generated": "pokrywkę dodaj",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "nie pomijaj pokrywki",
+        "generated": "nie pomijaj pokrywki",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "pokrywki nie usuwaj",
+        "generated": "pokrywki nie usuwaj",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "pomiń dekiel",
+        "generated": "pomiń dekiel",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "usuń dekiel",
+        "generated": "usuń dekiel",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "dekiel pomiń",
+        "generated": "dekiel pomiń",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "dekiel usuń",
+        "generated": "dekiel usuń",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "nie dodawaj dekla",
+        "generated": "nie dodawaj dekla",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "nie uwzględniaj dekla",
+        "generated": "nie uwzględniaj dekla",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "dekla nie dodawaj",
+        "generated": "dekla nie dodawaj",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "dekla nie uwzględniaj",
+        "generated": "dekla nie uwzględniaj",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "dodaj dekiel",
+        "generated": "dodaj dekiel",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "dekiel uwzględnij",
+        "generated": "dekiel uwzględnij",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "nie usuwaj dekla",
+        "generated": "nie usuwaj dekla",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "dekla nie pomijaj",
+        "generated": "dekla nie pomijaj",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "dekla nie usuwaj",
+        "generated": "dekla nie usuwaj",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "pomiń wieko",
+        "generated": "pomiń wieko",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "usuń wieko",
+        "generated": "usuń wieko",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "wieko pomiń",
+        "generated": "wieko pomiń",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "wieko usuń",
+        "generated": "wieko usuń",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "nie dodawaj wieka",
+        "generated": "nie dodawaj wieka",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "nie uwzględniaj wieka",
+        "generated": "nie uwzględniaj wieka",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "wieka nie dodawaj",
+        "generated": "wieka nie dodawaj",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "uwzględnij wieko",
+        "generated": "uwzględnij wieko",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "wieko dodaj",
+        "generated": "wieko dodaj",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "wieko uwzględnij",
+        "generated": "wieko uwzględnij",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "nie pomijaj wieka",
+        "generated": "nie pomijaj wieka",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "nie usuwaj wieka",
+        "generated": "nie usuwaj wieka",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "wieka nie pomijaj",
+        "generated": "wieka nie pomijaj",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "wieka nie usuwaj",
+        "generated": "wieka nie usuwaj",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "pomiń dno",
+        "generated": "pomiń dno",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "usuń dno",
+        "generated": "usuń dno",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "dno pomiń",
+        "generated": "dno pomiń",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "nie dodawaj dna",
+        "generated": "nie dodawaj dna",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "dna nie uwzględniaj",
+        "generated": "dna nie uwzględniaj",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "dodaj dno",
+        "generated": "dodaj dno",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "uwzględnij dno",
+        "generated": "uwzględnij dno",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "dno dodaj",
+        "generated": "dno dodaj",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "dno uwzględnij",
+        "generated": "dno uwzględnij",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "nie pomijaj dna",
+        "generated": "nie pomijaj dna",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "nie usuwaj dna",
+        "generated": "nie usuwaj dna",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "dna nie pomijaj",
+        "generated": "dna nie pomijaj",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "train",
+        "expected": "dna nie usuwaj",
+        "generated": "dna nie usuwaj",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      }
+    ]
+  },
+  "test": {
+    "total": 12,
+    "exact": 12,
+    "meaning_preserved": 12,
+    "cases": [
+      {
+        "split": "test",
+        "expected": "pomiń pokrywkę",
+        "generated": "pomiń pokrywkę",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "test",
+        "expected": "pokrywkę uwzględnij",
+        "generated": "pokrywkę uwzględnij",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "test",
+        "expected": "nie usuwaj pokrywki",
+        "generated": "nie usuwaj pokrywki",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "test",
+        "expected": "pokrywki nie pomijaj",
+        "generated": "pokrywki nie pomijaj",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "test",
+        "expected": "uwzględnij dekiel",
+        "generated": "uwzględnij dekiel",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "test",
+        "expected": "dekiel dodaj",
+        "generated": "dekiel dodaj",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "test",
+        "expected": "nie pomijaj dekla",
+        "generated": "nie pomijaj dekla",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "test",
+        "expected": "wieka nie uwzględniaj",
+        "generated": "wieka nie uwzględniaj",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "test",
+        "expected": "dodaj wieko",
+        "generated": "dodaj wieko",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "test",
+        "expected": "dno usuń",
+        "generated": "dno usuń",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "test",
+        "expected": "nie uwzględniaj dna",
+        "generated": "nie uwzględniaj dna",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "split": "test",
+        "expected": "dna nie dodawaj",
+        "generated": "dna nie dodawaj",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      }
+    ]
+  },
+  "limits": "Synthetic controlled Polish imperatives, compositional split only; not a full language model, no audio/TTS, not deployed to active TSI. Test was not used for stopping."
+}

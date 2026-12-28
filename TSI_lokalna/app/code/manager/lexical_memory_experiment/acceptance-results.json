@@ -1,0 +1,2597 @@
+{
+  "stats": {
+    "concepts": 67,
+    "forms": 310,
+    "features": 13,
+    "word_sense_shape": [
+      310,
+      67
+    ],
+    "sense_feature_shape": [
+      67,
+      13
+    ],
+    "float32_matrix_bytes": 86564,
+    "packed_matrix_bytes": 3008,
+    "matrix_size_reduction": 28.777925531914892,
+    "scope": "Rozmiary samych macierzy, bez indeksu słów, definicji, kodu i środowiska Python. Kwantyzacja jest bezstratna dla jawnych wartości 0/1 i -1/0/1."
+  },
+  "cases": 41,
+  "correct": 41,
+  "quantization_exact": true,
+  "elapsed_seconds": 0.48678349994588643,
+  "sense_cases": 13,
+  "sense_correct": 13,
+  "baseline_dictionary_sense_correct": 2,
+  "results": [
+    {
+      "text": "Oblicz pole prostokąta.",
+      "expected": "area",
+      "kind": "sense",
+      "actual": [
+        "area"
+      ],
+      "correct": true,
+      "baseline_correct": true,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "Oblicz pole prostokąta.",
+        "mentions": [
+          {
+            "text": "pole",
+            "start": 7,
+            "end": 11,
+            "candidates": [
+              "area",
+              "field_agriculture",
+              "field_physics"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": "area",
+            "method": "context_features",
+            "context_scores": {
+              "area": 1,
+              "field_agriculture": 0,
+              "field_physics": 0
+            }
+          },
+          {
+            "text": "prostokąta",
+            "start": 12,
+            "end": 22,
+            "candidates": [
+              "rectangle"
+            ],
+            "token_index": 2,
+            "token_end": 3,
+            "sense": "rectangle",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [],
+        "constraints": {},
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": false,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "text": "Jakie jest pole elektryczne?",
+      "expected": "field_physics",
+      "kind": "sense",
+      "actual": [
+        "field_physics"
+      ],
+      "correct": true,
+      "baseline_correct": false,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "Jakie jest pole elektryczne?",
+        "mentions": [
+          {
+            "text": "pole",
+            "start": 11,
+            "end": 15,
+            "candidates": [
+              "area",
+              "field_agriculture",
+              "field_physics"
+            ],
+            "token_index": 2,
+            "token_end": 3,
+            "sense": "field_physics",
+            "method": "context_features",
+            "context_scores": {
+              "area": 0,
+              "field_agriculture": 0,
+              "field_physics": 1
+            }
+          },
+          {
+            "text": "elektryczne",
+            "start": 16,
+            "end": 27,
+            "candidates": [
+              "context_physics"
+            ],
+            "token_index": 3,
+            "token_end": 4,
+            "sense": "context_physics",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [],
+        "constraints": {},
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": false,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "text": "To pole obsiano pszenicą.",
+      "expected": "field_agriculture",
+      "kind": "sense",
+      "actual": [
+        "field_agriculture"
+      ],
+      "correct": true,
+      "baseline_correct": false,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "To pole obsiano pszenicą.",
+        "mentions": [
+          {
+            "text": "pole",
+            "start": 3,
+            "end": 7,
+            "candidates": [
+              "area",
+              "field_agriculture",
+              "field_physics"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": "field_agriculture",
+            "method": "context_features",
+            "context_scores": {
+              "area": 0,
+              "field_agriculture": 2,
+              "field_physics": 0
+            }
+          },
+          {
+            "text": "obsiano",
+            "start": 8,
+            "end": 15,
+            "candidates": [
+              "context_agriculture"
+            ],
+            "token_index": 2,
+            "token_end": 3,
+            "sense": "context_agriculture",
+            "method": "explicit_form"
+          },
+          {
+            "text": "pszenicą",
+            "start": 16,
+            "end": 24,
+            "candidates": [
+              "context_agriculture"
+            ],
+            "token_index": 3,
+            "token_end": 4,
+            "sense": "context_agriculture",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [],
+        "constraints": {},
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": false,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "text": "Pole kwadratu jest nieznane.",
+      "expected": "area",
+      "kind": "sense",
+      "actual": [
+        "area"
+      ],
+      "correct": true,
+      "baseline_correct": true,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "Pole kwadratu jest nieznane.",
+        "mentions": [
+          {
+            "text": "Pole",
+            "start": 0,
+            "end": 4,
+            "candidates": [
+              "area",
+              "field_agriculture",
+              "field_physics"
+            ],
+            "token_index": 0,
+            "token_end": 1,
+            "sense": "area",
+            "method": "context_features",
+            "context_scores": {
+              "area": 1,
+              "field_agriculture": 0,
+              "field_physics": 0
+            }
+          },
+          {
+            "text": "kwadratu",
+            "start": 5,
+            "end": 13,
+            "candidates": [
+              "square"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": "square",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [],
+        "constraints": {},
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": false,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "text": "To pole magnetyczne.",
+      "expected": "field_physics",
+      "kind": "sense",
+      "actual": [
+        "field_physics"
+      ],
+      "correct": true,
+      "baseline_correct": false,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "To pole magnetyczne.",
+        "mentions": [
+          {
+            "text": "pole",
+            "start": 3,
+            "end": 7,
+            "candidates": [
+              "area",
+              "field_agriculture",
+              "field_physics"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": "field_physics",
+            "method": "context_features",
+            "context_scores": {
+              "area": 0,
+              "field_agriculture": 0,
+              "field_physics": 1
+            }
+          },
+          {
+            "text": "magnetyczne",
+            "start": 8,
+            "end": 19,
+            "candidates": [
+              "context_physics"
+            ],
+            "token_index": 2,
+            "token_end": 3,
+            "sense": "context_physics",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [],
+        "constraints": {},
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": false,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "text": "Pole rolne ma granice.",
+      "expected": "field_agriculture",
+      "kind": "sense",
+      "actual": [
+        "field_agriculture"
+      ],
+      "correct": true,
+      "baseline_correct": false,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "Pole rolne ma granice.",
+        "mentions": [
+          {
+            "text": "Pole",
+            "start": 0,
+            "end": 4,
+            "candidates": [
+              "area",
+              "field_agriculture",
+              "field_physics"
+            ],
+            "token_index": 0,
+            "token_end": 1,
+            "sense": "field_agriculture",
+            "method": "context_features",
+            "context_scores": {
+              "area": 0,
+              "field_agriculture": 1,
+              "field_physics": 0
+            }
+          },
+          {
+            "text": "rolne",
+            "start": 5,
+            "end": 10,
+            "candidates": [
+              "context_agriculture"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": "context_agriculture",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [],
+        "constraints": {},
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": false,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "text": "Wyznacz pierwiastek równania.",
+      "expected": "root_math",
+      "kind": "sense",
+      "actual": [
+        "root_math"
+      ],
+      "correct": true,
+      "baseline_correct": false,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "Wyznacz pierwiastek równania.",
+        "mentions": [
+          {
+            "text": "pierwiastek",
+            "start": 8,
+            "end": 19,
+            "candidates": [
+              "element_chemistry",
+              "root_math"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": "root_math",
+            "method": "context_features",
+            "context_scores": {
+              "element_chemistry": 0,
+              "root_math": 1
+            }
+          },
+          {
+            "text": "równania",
+            "start": 20,
+            "end": 28,
+            "candidates": [
+              "context_mathematics"
+            ],
+            "token_index": 2,
+            "token_end": 3,
+            "sense": "context_mathematics",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [],
+        "constraints": {},
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": false,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "text": "Pierwiastek chemiczny ma atomy.",
+      "expected": "element_chemistry",
+      "kind": "sense",
+      "actual": [
+        "element_chemistry"
+      ],
+      "correct": true,
+      "baseline_correct": false,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "Pierwiastek chemiczny ma atomy.",
+        "mentions": [
+          {
+            "text": "Pierwiastek",
+            "start": 0,
+            "end": 11,
+            "candidates": [
+              "element_chemistry",
+              "root_math"
+            ],
+            "token_index": 0,
+            "token_end": 1,
+            "sense": "element_chemistry",
+            "method": "context_features",
+            "context_scores": {
+              "element_chemistry": 2,
+              "root_math": 0
+            }
+          },
+          {
+            "text": "chemiczny",
+            "start": 12,
+            "end": 21,
+            "candidates": [
+              "context_chemistry"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": "context_chemistry",
+            "method": "explicit_form"
+          },
+          {
+            "text": "atomy",
+            "start": 25,
+            "end": 30,
+            "candidates": [
+              "context_chemistry"
+            ],
+            "token_index": 3,
+            "token_end": 4,
+            "sense": "context_chemistry",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [],
+        "constraints": {},
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": false,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "text": "Oblicz pierwiastek kwadratowy z 9.",
+      "expected": "root_math",
+      "kind": "sense",
+      "actual": [
+        "root_math"
+      ],
+      "correct": true,
+      "baseline_correct": false,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "Oblicz pierwiastek kwadratowy z 9.",
+        "mentions": [
+          {
+            "text": "pierwiastek",
+            "start": 7,
+            "end": 18,
+            "candidates": [
+              "element_chemistry",
+              "root_math"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": "root_math",
+            "method": "context_features",
+            "context_scores": {
+              "element_chemistry": 0,
+              "root_math": 1
+            }
+          },
+          {
+            "text": "kwadratowy",
+            "start": 19,
+            "end": 29,
+            "candidates": [
+              "context_mathematics"
+            ],
+            "token_index": 2,
+            "token_end": 3,
+            "sense": "context_mathematics",
+            "method": "explicit_form"
+          },
+          {
+            "text": "z",
+            "start": 30,
+            "end": 31,
+            "candidates": [
+              "include"
+            ],
+            "token_index": 3,
+            "token_end": 4,
+            "sense": "include",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [],
+        "constraints": {},
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": false,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "text": "Pierwiastek ma liczbę atomową.",
+      "expected": "element_chemistry",
+      "kind": "sense",
+      "actual": [
+        "element_chemistry"
+      ],
+      "correct": true,
+      "baseline_correct": false,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "Pierwiastek ma liczbę atomową.",
+        "mentions": [
+          {
+            "text": "Pierwiastek",
+            "start": 0,
+            "end": 11,
+            "candidates": [
+              "element_chemistry",
+              "root_math"
+            ],
+            "token_index": 0,
+            "token_end": 1,
+            "sense": "element_chemistry",
+            "method": "context_features",
+            "context_scores": {
+              "element_chemistry": 1,
+              "root_math": 0
+            }
+          },
+          {
+            "text": "atomową",
+            "start": 22,
+            "end": 29,
+            "candidates": [
+              "context_chemistry"
+            ],
+            "token_index": 3,
+            "token_end": 4,
+            "sense": "context_chemistry",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [],
+        "constraints": {},
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": false,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "text": "Pokaż pole.",
+      "expected": "ambiguous",
+      "kind": "sense",
+      "actual": [
+        "ambiguous"
+      ],
+      "correct": true,
+      "baseline_correct": false,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "Pokaż pole.",
+        "mentions": [
+          {
+            "text": "pole",
+            "start": 6,
+            "end": 10,
+            "candidates": [
+              "area",
+              "field_agriculture",
+              "field_physics"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": null,
+            "method": "ambiguous",
+            "context_scores": {
+              "area": 0,
+              "field_agriculture": 0,
+              "field_physics": 0
+            }
+          }
+        ],
+        "events": [],
+        "constraints": {},
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": true,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "text": "Wyznacz pierwiastek.",
+      "expected": "ambiguous",
+      "kind": "sense",
+      "actual": [
+        "ambiguous"
+      ],
+      "correct": true,
+      "baseline_correct": false,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "Wyznacz pierwiastek.",
+        "mentions": [
+          {
+            "text": "pierwiastek",
+            "start": 8,
+            "end": 19,
+            "candidates": [
+              "element_chemistry",
+              "root_math"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": null,
+            "method": "ambiguous",
+            "context_scores": {
+              "element_chemistry": 0,
+              "root_math": 0
+            }
+          }
+        ],
+        "events": [],
+        "constraints": {},
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": true,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "text": "Pole prostokąta. Dalej pole magnetyczne.",
+      "expected": "two_fields",
+      "kind": "sense",
+      "actual": [
+        "area",
+        "field_physics"
+      ],
+      "correct": true,
+      "baseline_correct": false,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "Pole prostokąta. Dalej pole magnetyczne.",
+        "mentions": [
+          {
+            "text": "Pole",
+            "start": 0,
+            "end": 4,
+            "candidates": [
+              "area",
+              "field_agriculture",
+              "field_physics"
+            ],
+            "token_index": 0,
+            "token_end": 1,
+            "sense": "area",
+            "method": "context_features",
+            "context_scores": {
+              "area": 1,
+              "field_agriculture": 0,
+              "field_physics": 0
+            }
+          },
+          {
+            "text": "prostokąta",
+            "start": 5,
+            "end": 15,
+            "candidates": [
+              "rectangle"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": "rectangle",
+            "method": "explicit_form"
+          },
+          {
+            "text": "pole",
+            "start": 23,
+            "end": 27,
+            "candidates": [
+              "area",
+              "field_agriculture",
+              "field_physics"
+            ],
+            "token_index": 4,
+            "token_end": 5,
+            "sense": "field_physics",
+            "method": "context_features",
+            "context_scores": {
+              "area": 0,
+              "field_agriculture": 0,
+              "field_physics": 1
+            }
+          },
+          {
+            "text": "magnetyczne",
+            "start": 28,
+            "end": 39,
+            "candidates": [
+              "context_physics"
+            ],
+            "token_index": 5,
+            "token_end": 6,
+            "sense": "context_physics",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [],
+        "constraints": {},
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": false,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "kind": "polarity",
+      "text": "z pokrywką",
+      "target": "top",
+      "expected": true,
+      "actual": [
+        true
+      ],
+      "correct": true,
+      "baseline_correct": null,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "z pokrywką",
+        "mentions": [
+          {
+            "text": "z",
+            "start": 0,
+            "end": 1,
+            "candidates": [
+              "include"
+            ],
+            "token_index": 0,
+            "token_end": 1,
+            "sense": "include",
+            "method": "explicit_form"
+          },
+          {
+            "text": "pokrywką",
+            "start": 2,
+            "end": 10,
+            "candidates": [
+              "top"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": "top",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [
+          {
+            "operator_source": "prefix",
+            "revised": false,
+            "inherited_scope": false,
+            "target": "top",
+            "included": true,
+            "text": "pokrywką",
+            "start": 2,
+            "end": 10,
+            "operator_sign": 1,
+            "negations": 0
+          }
+        ],
+        "constraints": {
+          "top": true
+        },
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": false,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "kind": "polarity",
+      "text": "z wiekiem",
+      "target": "top",
+      "expected": true,
+      "actual": [
+        true
+      ],
+      "correct": true,
+      "baseline_correct": null,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "z wiekiem",
+        "mentions": [
+          {
+            "text": "z",
+            "start": 0,
+            "end": 1,
+            "candidates": [
+              "include"
+            ],
+            "token_index": 0,
+            "token_end": 1,
+            "sense": "include",
+            "method": "explicit_form"
+          },
+          {
+            "text": "wiekiem",
+            "start": 2,
+            "end": 9,
+            "candidates": [
+              "top"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": "top",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [
+          {
+            "operator_source": "prefix",
+            "revised": false,
+            "inherited_scope": false,
+            "target": "top",
+            "included": true,
+            "text": "wiekiem",
+            "start": 2,
+            "end": 9,
+            "operator_sign": 1,
+            "negations": 0
+          }
+        ],
+        "constraints": {
+          "top": true
+        },
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": false,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "kind": "polarity",
+      "text": "z deklem",
+      "target": "top",
+      "expected": true,
+      "actual": [
+        true
+      ],
+      "correct": true,
+      "baseline_correct": null,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "z deklem",
+        "mentions": [
+          {
+            "text": "z",
+            "start": 0,
+            "end": 1,
+            "candidates": [
+              "include"
+            ],
+            "token_index": 0,
+            "token_end": 1,
+            "sense": "include",
+            "method": "explicit_form"
+          },
+          {
+            "text": "deklem",
+            "start": 2,
+            "end": 8,
+            "candidates": [
+              "top"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": "top",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [
+          {
+            "operator_source": "prefix",
+            "revised": false,
+            "inherited_scope": false,
+            "target": "top",
+            "included": true,
+            "text": "deklem",
+            "start": 2,
+            "end": 8,
+            "operator_sign": 1,
+            "negations": 0
+          }
+        ],
+        "constraints": {
+          "top": true
+        },
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": false,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "kind": "polarity",
+      "text": "bez pokrywki",
+      "target": "top",
+      "expected": false,
+      "actual": [
+        false
+      ],
+      "correct": true,
+      "baseline_correct": null,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "bez pokrywki",
+        "mentions": [
+          {
+            "text": "bez",
+            "start": 0,
+            "end": 3,
+            "candidates": [
+              "exclude"
+            ],
+            "token_index": 0,
+            "token_end": 1,
+            "sense": "exclude",
+            "method": "explicit_form"
+          },
+          {
+            "text": "pokrywki",
+            "start": 4,
+            "end": 12,
+            "candidates": [
+              "top"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": "top",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [
+          {
+            "operator_source": "prefix",
+            "revised": false,
+            "inherited_scope": false,
+            "target": "top",
+            "included": false,
+            "text": "pokrywki",
+            "start": 4,
+            "end": 12,
+            "operator_sign": -1,
+            "negations": 0
+          }
+        ],
+        "constraints": {
+          "top": false
+        },
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": false,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "kind": "polarity",
+      "text": "bez wieka",
+      "target": "top",
+      "expected": false,
+      "actual": [
+        false
+      ],
+      "correct": true,
+      "baseline_correct": null,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "bez wieka",
+        "mentions": [
+          {
+            "text": "bez",
+            "start": 0,
+            "end": 3,
+            "candidates": [
+              "exclude"
+            ],
+            "token_index": 0,
+            "token_end": 1,
+            "sense": "exclude",
+            "method": "explicit_form"
+          },
+          {
+            "text": "wieka",
+            "start": 4,
+            "end": 9,
+            "candidates": [
+              "top"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": "top",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [
+          {
+            "operator_source": "prefix",
+            "revised": false,
+            "inherited_scope": false,
+            "target": "top",
+            "included": false,
+            "text": "wieka",
+            "start": 4,
+            "end": 9,
+            "operator_sign": -1,
+            "negations": 0
+          }
+        ],
+        "constraints": {
+          "top": false
+        },
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": false,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "kind": "polarity",
+      "text": "bez dekla",
+      "target": "top",
+      "expected": false,
+      "actual": [
+        false
+      ],
+      "correct": true,
+      "baseline_correct": null,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "bez dekla",
+        "mentions": [
+          {
+            "text": "bez",
+            "start": 0,
+            "end": 3,
+            "candidates": [
+              "exclude"
+            ],
+            "token_index": 0,
+            "token_end": 1,
+            "sense": "exclude",
+            "method": "explicit_form"
+          },
+          {
+            "text": "dekla",
+            "start": 4,
+            "end": 9,
+            "candidates": [
+              "top"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": "top",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [
+          {
+            "operator_source": "prefix",
+            "revised": false,
+            "inherited_scope": false,
+            "target": "top",
+            "included": false,
+            "text": "dekla",
+            "start": 4,
+            "end": 9,
+            "operator_sign": -1,
+            "negations": 0
+          }
+        ],
+        "constraints": {
+          "top": false
+        },
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": false,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "kind": "polarity",
+      "text": "dodaj pokrywkę",
+      "target": "top",
+      "expected": true,
+      "actual": [
+        true
+      ],
+      "correct": true,
+      "baseline_correct": null,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "dodaj pokrywkę",
+        "mentions": [
+          {
+            "text": "dodaj",
+            "start": 0,
+            "end": 5,
+            "candidates": [
+              "include"
+            ],
+            "token_index": 0,
+            "token_end": 1,
+            "sense": "include",
+            "method": "explicit_form"
+          },
+          {
+            "text": "pokrywkę",
+            "start": 6,
+            "end": 14,
+            "candidates": [
+              "top"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": "top",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [
+          {
+            "operator_source": "prefix",
+            "revised": false,
+            "inherited_scope": false,
+            "target": "top",
+            "included": true,
+            "text": "pokrywkę",
+            "start": 6,
+            "end": 14,
+            "operator_sign": 1,
+            "negations": 0
+          }
+        ],
+        "constraints": {
+          "top": true
+        },
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": false,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "kind": "polarity",
+      "text": "dodaj wieko",
+      "target": "top",
+      "expected": true,
+      "actual": [
+        true
+      ],
+      "correct": true,
+      "baseline_correct": null,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "dodaj wieko",
+        "mentions": [
+          {
+            "text": "dodaj",
+            "start": 0,
+            "end": 5,
+            "candidates": [
+              "include"
+            ],
+            "token_index": 0,
+            "token_end": 1,
+            "sense": "include",
+            "method": "explicit_form"
+          },
+          {
+            "text": "wieko",
+            "start": 6,
+            "end": 11,
+            "candidates": [
+              "top"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": "top",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [
+          {
+            "operator_source": "prefix",
+            "revised": false,
+            "inherited_scope": false,
+            "target": "top",
+            "included": true,
+            "text": "wieko",
+            "start": 6,
+            "end": 11,
+            "operator_sign": 1,
+            "negations": 0
+          }
+        ],
+        "constraints": {
+          "top": true
+        },
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": false,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "kind": "polarity",
+      "text": "dodaj dekiel",
+      "target": "top",
+      "expected": true,
+      "actual": [
+        true
+      ],
+      "correct": true,
+      "baseline_correct": null,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "dodaj dekiel",
+        "mentions": [
+          {
+            "text": "dodaj",
+            "start": 0,
+            "end": 5,
+            "candidates": [
+              "include"
+            ],
+            "token_index": 0,
+            "token_end": 1,
+            "sense": "include",
+            "method": "explicit_form"
+          },
+          {
+            "text": "dekiel",
+            "start": 6,
+            "end": 12,
+            "candidates": [
+              "top"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": "top",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [
+          {
+            "operator_source": "prefix",
+            "revised": false,
+            "inherited_scope": false,
+            "target": "top",
+            "included": true,
+            "text": "dekiel",
+            "start": 6,
+            "end": 12,
+            "operator_sign": 1,
+            "negations": 0
+          }
+        ],
+        "constraints": {
+          "top": true
+        },
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": false,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "kind": "polarity",
+      "text": "pomiń pokrywkę",
+      "target": "top",
+      "expected": false,
+      "actual": [
+        false
+      ],
+      "correct": true,
+      "baseline_correct": null,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "pomiń pokrywkę",
+        "mentions": [
+          {
+            "text": "pomiń",
+            "start": 0,
+            "end": 5,
+            "candidates": [
+              "exclude"
+            ],
+            "token_index": 0,
+            "token_end": 1,
+            "sense": "exclude",
+            "method": "explicit_form"
+          },
+          {
+            "text": "pokrywkę",
+            "start": 6,
+            "end": 14,
+            "candidates": [
+              "top"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": "top",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [
+          {
+            "operator_source": "prefix",
+            "revised": false,
+            "inherited_scope": false,
+            "target": "top",
+            "included": false,
+            "text": "pokrywkę",
+            "start": 6,
+            "end": 14,
+            "operator_sign": -1,
+            "negations": 0
+          }
+        ],
+        "constraints": {
+          "top": false
+        },
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": false,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "kind": "polarity",
+      "text": "pomiń wieko",
+      "target": "top",
+      "expected": false,
+      "actual": [
+        false
+      ],
+      "correct": true,
+      "baseline_correct": null,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "pomiń wieko",
+        "mentions": [
+          {
+            "text": "pomiń",
+            "start": 0,
+            "end": 5,
+            "candidates": [
+              "exclude"
+            ],
+            "token_index": 0,
+            "token_end": 1,
+            "sense": "exclude",
+            "method": "explicit_form"
+          },
+          {
+            "text": "wieko",
+            "start": 6,
+            "end": 11,
+            "candidates": [
+              "top"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": "top",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [
+          {
+            "operator_source": "prefix",
+            "revised": false,
+            "inherited_scope": false,
+            "target": "top",
+            "included": false,
+            "text": "wieko",
+            "start": 6,
+            "end": 11,
+            "operator_sign": -1,
+            "negations": 0
+          }
+        ],
+        "constraints": {
+          "top": false
+        },
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": false,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "kind": "polarity",
+      "text": "pomiń dekiel",
+      "target": "top",
+      "expected": false,
+      "actual": [
+        false
+      ],
+      "correct": true,
+      "baseline_correct": null,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "pomiń dekiel",
+        "mentions": [
+          {
+            "text": "pomiń",
+            "start": 0,
+            "end": 5,
+            "candidates": [
+              "exclude"
+            ],
+            "token_index": 0,
+            "token_end": 1,
+            "sense": "exclude",
+            "method": "explicit_form"
+          },
+          {
+            "text": "dekiel",
+            "start": 6,
+            "end": 12,
+            "candidates": [
+              "top"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": "top",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [
+          {
+            "operator_source": "prefix",
+            "revised": false,
+            "inherited_scope": false,
+            "target": "top",
+            "included": false,
+            "text": "dekiel",
+            "start": 6,
+            "end": 12,
+            "operator_sign": -1,
+            "negations": 0
+          }
+        ],
+        "constraints": {
+          "top": false
+        },
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": false,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "kind": "polarity",
+      "text": "nie pomijaj pokrywki",
+      "target": "top",
+      "expected": true,
+      "actual": [
+        true
+      ],
+      "correct": true,
+      "baseline_correct": null,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "nie pomijaj pokrywki",
+        "mentions": [
+          {
+            "text": "nie",
+            "start": 0,
+            "end": 3,
+            "candidates": [
+              "negation"
+            ],
+            "token_index": 0,
+            "token_end": 1,
+            "sense": "negation",
+            "method": "explicit_form"
+          },
+          {
+            "text": "pomijaj",
+            "start": 4,
+            "end": 11,
+            "candidates": [
+              "exclude"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": "exclude",
+            "method": "explicit_form"
+          },
+          {
+            "text": "pokrywki",
+            "start": 12,
+            "end": 20,
+            "candidates": [
+              "top"
+            ],
+            "token_index": 2,
+            "token_end": 3,
+            "sense": "top",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [
+          {
+            "operator_source": "prefix",
+            "revised": false,
+            "inherited_scope": false,
+            "target": "top",
+            "included": true,
+            "text": "pokrywki",
+            "start": 12,
+            "end": 20,
+            "operator_sign": -1,
+            "negations": 1
+          }
+        ],
+        "constraints": {
+          "top": true
+        },
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": false,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "kind": "polarity",
+      "text": "nie pomijaj wieka",
+      "target": "top",
+      "expected": true,
+      "actual": [
+        true
+      ],
+      "correct": true,
+      "baseline_correct": null,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "nie pomijaj wieka",
+        "mentions": [
+          {
+            "text": "nie",
+            "start": 0,
+            "end": 3,
+            "candidates": [
+              "negation"
+            ],
+            "token_index": 0,
+            "token_end": 1,
+            "sense": "negation",
+            "method": "explicit_form"
+          },
+          {
+            "text": "pomijaj",
+            "start": 4,
+            "end": 11,
+            "candidates": [
+              "exclude"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": "exclude",
+            "method": "explicit_form"
+          },
+          {
+            "text": "wieka",
+            "start": 12,
+            "end": 17,
+            "candidates": [
+              "top"
+            ],
+            "token_index": 2,
+            "token_end": 3,
+            "sense": "top",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [
+          {
+            "operator_source": "prefix",
+            "revised": false,
+            "inherited_scope": false,
+            "target": "top",
+            "included": true,
+            "text": "wieka",
+            "start": 12,
+            "end": 17,
+            "operator_sign": -1,
+            "negations": 1
+          }
+        ],
+        "constraints": {
+          "top": true
+        },
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": false,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "kind": "polarity",
+      "text": "nie pomijaj dekla",
+      "target": "top",
+      "expected": true,
+      "actual": [
+        true
+      ],
+      "correct": true,
+      "baseline_correct": null,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "nie pomijaj dekla",
+        "mentions": [
+          {
+            "text": "nie",
+            "start": 0,
+            "end": 3,
+            "candidates": [
+              "negation"
+            ],
+            "token_index": 0,
+            "token_end": 1,
+            "sense": "negation",
+            "method": "explicit_form"
+          },
+          {
+            "text": "pomijaj",
+            "start": 4,
+            "end": 11,
+            "candidates": [
+              "exclude"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": "exclude",
+            "method": "explicit_form"
+          },
+          {
+            "text": "dekla",
+            "start": 12,
+            "end": 17,
+            "candidates": [
+              "top"
+            ],
+            "token_index": 2,
+            "token_end": 3,
+            "sense": "top",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [
+          {
+            "operator_source": "prefix",
+            "revised": false,
+            "inherited_scope": false,
+            "target": "top",
+            "included": true,
+            "text": "dekla",
+            "start": 12,
+            "end": 17,
+            "operator_sign": -1,
+            "negations": 1
+          }
+        ],
+        "constraints": {
+          "top": true
+        },
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": false,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "kind": "polarity",
+      "text": "nie dodawaj pokrywki",
+      "target": "top",
+      "expected": false,
+      "actual": [
+        false
+      ],
+      "correct": true,
+      "baseline_correct": null,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "nie dodawaj pokrywki",
+        "mentions": [
+          {
+            "text": "nie",
+            "start": 0,
+            "end": 3,
+            "candidates": [
+              "negation"
+            ],
+            "token_index": 0,
+            "token_end": 1,
+            "sense": "negation",
+            "method": "explicit_form"
+          },
+          {
+            "text": "dodawaj",
+            "start": 4,
+            "end": 11,
+            "candidates": [
+              "include"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": "include",
+            "method": "explicit_form"
+          },
+          {
+            "text": "pokrywki",
+            "start": 12,
+            "end": 20,
+            "candidates": [
+              "top"
+            ],
+            "token_index": 2,
+            "token_end": 3,
+            "sense": "top",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [
+          {
+            "operator_source": "prefix",
+            "revised": false,
+            "inherited_scope": false,
+            "target": "top",
+            "included": false,
+            "text": "pokrywki",
+            "start": 12,
+            "end": 20,
+            "operator_sign": 1,
+            "negations": 1
+          }
+        ],
+        "constraints": {
+          "top": false
+        },
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": false,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "kind": "polarity",
+      "text": "nie dodawaj wieka",
+      "target": "top",
+      "expected": false,
+      "actual": [
+        false
+      ],
+      "correct": true,
+      "baseline_correct": null,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "nie dodawaj wieka",
+        "mentions": [
+          {
+            "text": "nie",
+            "start": 0,
+            "end": 3,
+            "candidates": [
+              "negation"
+            ],
+            "token_index": 0,
+            "token_end": 1,
+            "sense": "negation",
+            "method": "explicit_form"
+          },
+          {
+            "text": "dodawaj",
+            "start": 4,
+            "end": 11,
+            "candidates": [
+              "include"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": "include",
+            "method": "explicit_form"
+          },
+          {
+            "text": "wieka",
+            "start": 12,
+            "end": 17,
+            "candidates": [
+              "top"
+            ],
+            "token_index": 2,
+            "token_end": 3,
+            "sense": "top",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [
+          {
+            "operator_source": "prefix",
+            "revised": false,
+            "inherited_scope": false,
+            "target": "top",
+            "included": false,
+            "text": "wieka",
+            "start": 12,
+            "end": 17,
+            "operator_sign": 1,
+            "negations": 1
+          }
+        ],
+        "constraints": {
+          "top": false
+        },
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": false,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "kind": "polarity",
+      "text": "nie dodawaj dekla",
+      "target": "top",
+      "expected": false,
+      "actual": [
+        false
+      ],
+      "correct": true,
+      "baseline_correct": null,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "nie dodawaj dekla",
+        "mentions": [
+          {
+            "text": "nie",
+            "start": 0,
+            "end": 3,
+            "candidates": [
+              "negation"
+            ],
+            "token_index": 0,
+            "token_end": 1,
+            "sense": "negation",
+            "method": "explicit_form"
+          },
+          {
+            "text": "dodawaj",
+            "start": 4,
+            "end": 11,
+            "candidates": [
+              "include"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": "include",
+            "method": "explicit_form"
+          },
+          {
+            "text": "dekla",
+            "start": 12,
+            "end": 17,
+            "candidates": [
+              "top"
+            ],
+            "token_index": 2,
+            "token_end": 3,
+            "sense": "top",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [
+          {
+            "operator_source": "prefix",
+            "revised": false,
+            "inherited_scope": false,
+            "target": "top",
+            "included": false,
+            "text": "dekla",
+            "start": 12,
+            "end": 17,
+            "operator_sign": 1,
+            "negations": 1
+          }
+        ],
+        "constraints": {
+          "top": false
+        },
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": false,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "kind": "polarity",
+      "text": "nie bez pokrywki",
+      "target": "top",
+      "expected": true,
+      "actual": [
+        true
+      ],
+      "correct": true,
+      "baseline_correct": null,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "nie bez pokrywki",
+        "mentions": [
+          {
+            "text": "nie",
+            "start": 0,
+            "end": 3,
+            "candidates": [
+              "negation"
+            ],
+            "token_index": 0,
+            "token_end": 1,
+            "sense": "negation",
+            "method": "explicit_form"
+          },
+          {
+            "text": "bez",
+            "start": 4,
+            "end": 7,
+            "candidates": [
+              "exclude"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": "exclude",
+            "method": "explicit_form"
+          },
+          {
+            "text": "pokrywki",
+            "start": 8,
+            "end": 16,
+            "candidates": [
+              "top"
+            ],
+            "token_index": 2,
+            "token_end": 3,
+            "sense": "top",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [
+          {
+            "operator_source": "prefix",
+            "revised": false,
+            "inherited_scope": false,
+            "target": "top",
+            "included": true,
+            "text": "pokrywki",
+            "start": 8,
+            "end": 16,
+            "operator_sign": -1,
+            "negations": 1
+          }
+        ],
+        "constraints": {
+          "top": true
+        },
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": false,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "kind": "polarity",
+      "text": "nie bez wieka",
+      "target": "top",
+      "expected": true,
+      "actual": [
+        true
+      ],
+      "correct": true,
+      "baseline_correct": null,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "nie bez wieka",
+        "mentions": [
+          {
+            "text": "nie",
+            "start": 0,
+            "end": 3,
+            "candidates": [
+              "negation"
+            ],
+            "token_index": 0,
+            "token_end": 1,
+            "sense": "negation",
+            "method": "explicit_form"
+          },
+          {
+            "text": "bez",
+            "start": 4,
+            "end": 7,
+            "candidates": [
+              "exclude"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": "exclude",
+            "method": "explicit_form"
+          },
+          {
+            "text": "wieka",
+            "start": 8,
+            "end": 13,
+            "candidates": [
+              "top"
+            ],
+            "token_index": 2,
+            "token_end": 3,
+            "sense": "top",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [
+          {
+            "operator_source": "prefix",
+            "revised": false,
+            "inherited_scope": false,
+            "target": "top",
+            "included": true,
+            "text": "wieka",
+            "start": 8,
+            "end": 13,
+            "operator_sign": -1,
+            "negations": 1
+          }
+        ],
+        "constraints": {
+          "top": true
+        },
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": false,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "kind": "polarity",
+      "text": "nie bez dekla",
+      "target": "top",
+      "expected": true,
+      "actual": [
+        true
+      ],
+      "correct": true,
+      "baseline_correct": null,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "nie bez dekla",
+        "mentions": [
+          {
+            "text": "nie",
+            "start": 0,
+            "end": 3,
+            "candidates": [
+              "negation"
+            ],
+            "token_index": 0,
+            "token_end": 1,
+            "sense": "negation",
+            "method": "explicit_form"
+          },
+          {
+            "text": "bez",
+            "start": 4,
+            "end": 7,
+            "candidates": [
+              "exclude"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": "exclude",
+            "method": "explicit_form"
+          },
+          {
+            "text": "dekla",
+            "start": 8,
+            "end": 13,
+            "candidates": [
+              "top"
+            ],
+            "token_index": 2,
+            "token_end": 3,
+            "sense": "top",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [
+          {
+            "operator_source": "prefix",
+            "revised": false,
+            "inherited_scope": false,
+            "target": "top",
+            "included": true,
+            "text": "dekla",
+            "start": 8,
+            "end": 13,
+            "operator_sign": -1,
+            "negations": 1
+          }
+        ],
+        "constraints": {
+          "top": true
+        },
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": false,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "kind": "polarity",
+      "text": "uwzględnij pokrywkę",
+      "target": "top",
+      "expected": true,
+      "actual": [
+        true
+      ],
+      "correct": true,
+      "baseline_correct": null,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "uwzględnij pokrywkę",
+        "mentions": [
+          {
+            "text": "uwzględnij",
+            "start": 0,
+            "end": 10,
+            "candidates": [
+              "include"
+            ],
+            "token_index": 0,
+            "token_end": 1,
+            "sense": "include",
+            "method": "explicit_form"
+          },
+          {
+            "text": "pokrywkę",
+            "start": 11,
+            "end": 19,
+            "candidates": [
+              "top"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": "top",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [
+          {
+            "operator_source": "prefix",
+            "revised": false,
+            "inherited_scope": false,
+            "target": "top",
+            "included": true,
+            "text": "pokrywkę",
+            "start": 11,
+            "end": 19,
+            "operator_sign": 1,
+            "negations": 0
+          }
+        ],
+        "constraints": {
+          "top": true
+        },
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": false,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "kind": "polarity",
+      "text": "uwzględnij wieko",
+      "target": "top",
+      "expected": true,
+      "actual": [
+        true
+      ],
+      "correct": true,
+      "baseline_correct": null,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "uwzględnij wieko",
+        "mentions": [
+          {
+            "text": "uwzględnij",
+            "start": 0,
+            "end": 10,
+            "candidates": [
+              "include"
+            ],
+            "token_index": 0,
+            "token_end": 1,
+            "sense": "include",
+            "method": "explicit_form"
+          },
+          {
+            "text": "wieko",
+            "start": 11,
+            "end": 16,
+            "candidates": [
+              "top"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": "top",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [
+          {
+            "operator_source": "prefix",
+            "revised": false,
+            "inherited_scope": false,
+            "target": "top",
+            "included": true,
+            "text": "wieko",
+            "start": 11,
+            "end": 16,
+            "operator_sign": 1,
+            "negations": 0
+          }
+        ],
+        "constraints": {
+          "top": true
+        },
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": false,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "kind": "polarity",
+      "text": "uwzględnij dekiel",
+      "target": "top",
+      "expected": true,
+      "actual": [
+        true
+      ],
+      "correct": true,
+      "baseline_correct": null,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "uwzględnij dekiel",
+        "mentions": [
+          {
+            "text": "uwzględnij",
+            "start": 0,
+            "end": 10,
+            "candidates": [
+              "include"
+            ],
+            "token_index": 0,
+            "token_end": 1,
+            "sense": "include",
+            "method": "explicit_form"
+          },
+          {
+            "text": "dekiel",
+            "start": 11,
+            "end": 17,
+            "candidates": [
+              "top"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": "top",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [
+          {
+            "operator_source": "prefix",
+            "revised": false,
+            "inherited_scope": false,
+            "target": "top",
+            "included": true,
+            "text": "dekiel",
+            "start": 11,
+            "end": 17,
+            "operator_sign": 1,
+            "negations": 0
+          }
+        ],
+        "constraints": {
+          "top": true
+        },
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": false,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "text": "oblicz pole magiczne",
+      "expected": "unresolved",
+      "kind": "control",
+      "actual": true,
+      "correct": true,
+      "baseline_correct": null,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "oblicz pole magiczne",
+        "mentions": [
+          {
+            "text": "pole",
+            "start": 7,
+            "end": 11,
+            "candidates": [
+              "area",
+              "field_agriculture",
+              "field_physics"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": null,
+            "method": "ambiguous",
+            "context_scores": {
+              "area": 0,
+              "field_agriculture": 0,
+              "field_physics": 0
+            }
+          }
+        ],
+        "events": [],
+        "constraints": {},
+        "unknown_words": [
+          {
+            "text": "magiczne",
+            "start": 12,
+            "end": 20
+          }
+        ],
+        "issues": [],
+        "needs_clarification": true,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "text": "pierwiastek nowego rodzaju",
+      "expected": "unresolved",
+      "kind": "control",
+      "actual": true,
+      "correct": true,
+      "baseline_correct": null,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "pierwiastek nowego rodzaju",
+        "mentions": [
+          {
+            "text": "pierwiastek",
+            "start": 0,
+            "end": 11,
+            "candidates": [
+              "element_chemistry",
+              "root_math"
+            ],
+            "token_index": 0,
+            "token_end": 1,
+            "sense": null,
+            "method": "ambiguous",
+            "context_scores": {
+              "element_chemistry": 0,
+              "root_math": 0
+            }
+          }
+        ],
+        "events": [],
+        "constraints": {},
+        "unknown_words": [],
+        "issues": [],
+        "needs_clarification": true,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "text": "bez niewiadomki",
+      "expected": "unresolved",
+      "kind": "control",
+      "actual": true,
+      "correct": true,
+      "baseline_correct": null,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "bez niewiadomki",
+        "mentions": [
+          {
+            "text": "bez",
+            "start": 0,
+            "end": 3,
+            "candidates": [
+              "exclude"
+            ],
+            "token_index": 0,
+            "token_end": 1,
+            "sense": "exclude",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [],
+        "constraints": {},
+        "unknown_words": [
+          {
+            "text": "niewiadomki",
+            "start": 4,
+            "end": 15
+          }
+        ],
+        "issues": [],
+        "needs_clarification": true,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    },
+    {
+      "text": "nie nie dodawaj pokrywki",
+      "expected": "unresolved",
+      "kind": "control",
+      "actual": true,
+      "correct": true,
+      "baseline_correct": null,
+      "response": {
+        "schema": "tsi.lexical_matrix/1",
+        "input": "nie nie dodawaj pokrywki",
+        "mentions": [
+          {
+            "text": "nie",
+            "start": 0,
+            "end": 3,
+            "candidates": [
+              "negation"
+            ],
+            "token_index": 0,
+            "token_end": 1,
+            "sense": "negation",
+            "method": "explicit_form"
+          },
+          {
+            "text": "nie",
+            "start": 4,
+            "end": 7,
+            "candidates": [
+              "negation"
+            ],
+            "token_index": 1,
+            "token_end": 2,
+            "sense": "negation",
+            "method": "explicit_form"
+          },
+          {
+            "text": "dodawaj",
+            "start": 8,
+            "end": 15,
+            "candidates": [
+              "include"
+            ],
+            "token_index": 2,
+            "token_end": 3,
+            "sense": "include",
+            "method": "explicit_form"
+          },
+          {
+            "text": "pokrywki",
+            "start": 16,
+            "end": 24,
+            "candidates": [
+              "top"
+            ],
+            "token_index": 3,
+            "token_end": 4,
+            "sense": "top",
+            "method": "explicit_form"
+          }
+        ],
+        "events": [
+          {
+            "operator_source": "prefix",
+            "revised": false,
+            "inherited_scope": false,
+            "target": "top",
+            "included": null,
+            "text": "pokrywki",
+            "start": 16,
+            "end": 24,
+            "operator_sign": 1,
+            "negations": 2
+          }
+        ],
+        "constraints": {
+          "top": null
+        },
+        "unknown_words": [],
+        "issues": [
+          {
+            "kind": "negation_scope",
+            "start": 16,
+            "message": "Wielokrotna negacja wymaga doprecyzowania."
+          }
+        ],
+        "needs_clarification": true,
+        "quantized": true,
+        "scope": "Jawna pamięć znaczeń i kontrolowany kontekst; nie pełna interpretacja zadania ani wyuczony model języka."
+      }
+    }
+  ]
+}

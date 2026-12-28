@@ -1,0 +1,950 @@
+{
+  "exact": 7,
+  "total": 7,
+  "controls_exact": 4,
+  "controls_total": 4,
+  "logic_verified": true,
+  "reference_rules_verified": true,
+  "outputs": [
+    {
+      "clauses": [
+        {
+          "data": {
+            "subject": {
+              "entity": "ola"
+            },
+            "predicate": "spać"
+          }
+        },
+        {
+          "data": {
+            "subject": {
+              "pronoun": "ona"
+            },
+            "predicate": "czytać"
+          }
+        }
+      ],
+      "expected": "Ola śpi. Ona czyta.",
+      "response": {
+        "text": "Ola śpi. Ona czyta.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          201,
+          159,
+          116,
+          109,
+          50,
+          36,
+          83,
+          114,
+          101,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 20,
+        "planned_tokens": 20,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "c13bd90bba8a96ed10597aa852a890b15696685a9cfb9aad27003a5382846537",
+        "clauses": [
+          {
+            "fields": [
+              "clause0_subject",
+              "clause0_predicate"
+            ],
+            "dependencies": [
+              [
+                "clause0_subject",
+                "clause0_predicate"
+              ]
+            ]
+          },
+          {
+            "fields": [
+              "clause1_subject",
+              "clause1_predicate"
+            ],
+            "dependencies": [
+              [
+                "clause1_subject",
+                "clause1_predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "reference_bindings": [
+          {
+            "clause": 1,
+            "role": "subject",
+            "pronoun": "ona",
+            "referent": "ola",
+            "candidates": [
+              "ola"
+            ]
+          }
+        ],
+        "reference_scope": "current_request",
+        "clause_agreement": [
+          {
+            "number": "sg",
+            "person": 3,
+            "tense": "present",
+            "mood": "indicative"
+          },
+          {
+            "number": "sg",
+            "person": 3,
+            "tense": "present",
+            "mood": "indicative"
+          }
+        ]
+      },
+      "exact": true
+    },
+    {
+      "clauses": [
+        {
+          "data": {
+            "subject": {
+              "entity": "ewa"
+            },
+            "predicate": "spać"
+          }
+        },
+        {
+          "data": {
+            "subject": {
+              "pronoun": "ona"
+            },
+            "predicate": "czytać"
+          }
+        }
+      ],
+      "expected": "Ewa śpi. Ona czyta.",
+      "response": {
+        "text": "Ewa śpi. Ona czyta.",
+        "termination": "model_eos",
+        "token_ids": [
+          73,
+          123,
+          101,
+          36,
+          201,
+          159,
+          116,
+          109,
+          50,
+          36,
+          83,
+          114,
+          101,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 20,
+        "planned_tokens": 20,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "6ea40ef6ef0454d8b1882faa310182d3c1db26ce9c875747cf38ef847dc882db",
+        "clauses": [
+          {
+            "fields": [
+              "clause0_subject",
+              "clause0_predicate"
+            ],
+            "dependencies": [
+              [
+                "clause0_subject",
+                "clause0_predicate"
+              ]
+            ]
+          },
+          {
+            "fields": [
+              "clause1_subject",
+              "clause1_predicate"
+            ],
+            "dependencies": [
+              [
+                "clause1_subject",
+                "clause1_predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "reference_bindings": [
+          {
+            "clause": 1,
+            "role": "subject",
+            "pronoun": "ona",
+            "referent": "ewa",
+            "candidates": [
+              "ewa"
+            ]
+          }
+        ],
+        "reference_scope": "current_request",
+        "clause_agreement": [
+          {
+            "number": "sg",
+            "person": 3,
+            "tense": "present",
+            "mood": "indicative"
+          },
+          {
+            "number": "sg",
+            "person": 3,
+            "tense": "present",
+            "mood": "indicative"
+          }
+        ]
+      },
+      "exact": true
+    },
+    {
+      "clauses": [
+        {
+          "data": {
+            "subject": {
+              "entity": "kot"
+            },
+            "predicate": "spać"
+          }
+        },
+        {
+          "data": {
+            "subject": {
+              "pronoun": "on"
+            },
+            "predicate": "spać"
+          }
+        }
+      ],
+      "expected": "Kot śpi. On śpi.",
+      "response": {
+        "text": "Kot śpi. On śpi.",
+        "termination": "model_eos",
+        "token_ids": [
+          79,
+          115,
+          120,
+          36,
+          201,
+          159,
+          116,
+          109,
+          50,
+          36,
+          83,
+          114,
+          36,
+          201,
+          159,
+          116,
+          109,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 18,
+        "planned_tokens": 18,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "f7f49f7b5fc39f3fc204b7bd975b596e32d83493344a145f1657e3d540335baf",
+        "clauses": [
+          {
+            "fields": [
+              "clause0_subject",
+              "clause0_predicate"
+            ],
+            "dependencies": [
+              [
+                "clause0_subject",
+                "clause0_predicate"
+              ]
+            ]
+          },
+          {
+            "fields": [
+              "clause1_subject",
+              "clause1_predicate"
+            ],
+            "dependencies": [
+              [
+                "clause1_subject",
+                "clause1_predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "reference_bindings": [
+          {
+            "clause": 1,
+            "role": "subject",
+            "pronoun": "on",
+            "referent": "kot",
+            "candidates": [
+              "kot"
+            ]
+          }
+        ],
+        "reference_scope": "current_request",
+        "clause_agreement": [
+          {
+            "number": "sg",
+            "person": 3,
+            "tense": "present",
+            "mood": "indicative"
+          },
+          {
+            "number": "sg",
+            "person": 3,
+            "tense": "present",
+            "mood": "indicative"
+          }
+        ]
+      },
+      "exact": true
+    },
+    {
+      "clauses": [
+        {
+          "data": {
+            "subject": {
+              "entity": "ola"
+            },
+            "predicate": "spać"
+          }
+        },
+        {
+          "data": {
+            "subject": {
+              "pronoun": "ona"
+            },
+            "predicate": "czytać"
+          },
+          "connector": ", ponieważ ",
+          "options": {
+            "tense": "past"
+          }
+        }
+      ],
+      "expected": "Ola śpi, ponieważ ona czytała.",
+      "response": {
+        "text": "Ola śpi, ponieważ ona czytała.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          201,
+          159,
+          116,
+          109,
+          48,
+          36,
+          116,
+          115,
+          114,
+          109,
+          105,
+          123,
+          101,
+          201,
+          192,
+          36,
+          115,
+          114,
+          101,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          201,
+          134,
+          101,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 33,
+        "planned_tokens": 33,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "6d976880339bd4036b82c9bdf67aa19450a239caed5d6d3851a8dc51a62ea3c1",
+        "clauses": [
+          {
+            "fields": [
+              "clause0_subject",
+              "clause0_predicate"
+            ],
+            "dependencies": [
+              [
+                "clause0_subject",
+                "clause0_predicate"
+              ]
+            ]
+          },
+          {
+            "fields": [
+              "clause1_subject",
+              "clause1_predicate"
+            ],
+            "dependencies": [
+              [
+                "clause1_subject",
+                "clause1_predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "reference_bindings": [
+          {
+            "clause": 1,
+            "role": "subject",
+            "pronoun": "ona",
+            "referent": "ola",
+            "candidates": [
+              "ola"
+            ]
+          }
+        ],
+        "reference_scope": "current_request",
+        "clause_agreement": [
+          {
+            "number": "sg",
+            "person": 3,
+            "tense": "present",
+            "mood": "indicative"
+          },
+          {
+            "number": "sg",
+            "person": 3,
+            "tense": "past",
+            "mood": "indicative"
+          }
+        ]
+      },
+      "exact": true
+    },
+    {
+      "clauses": [
+        {
+          "data": {
+            "subject": {
+              "entity": "ola"
+            },
+            "predicate": "widzieć",
+            "object": {
+              "entity": "ewa"
+            }
+          }
+        },
+        {
+          "data": {
+            "subject": {
+              "pronoun": "ona",
+              "referent": "ola"
+            },
+            "predicate": "czytać"
+          }
+        }
+      ],
+      "expected": "Ola widzi Ewę. Ona czyta.",
+      "response": {
+        "text": "Ola widzi Ewę. Ona czyta.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          123,
+          109,
+          104,
+          126,
+          109,
+          36,
+          73,
+          123,
+          200,
+          157,
+          50,
+          36,
+          83,
+          114,
+          101,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 26,
+        "planned_tokens": 26,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "dbe5eb675e2af023119dfd9af07eaca21149062fe80af59634af3a1c320c696d",
+        "clauses": [
+          {
+            "fields": [
+              "clause0_subject",
+              "clause0_predicate",
+              "clause0_object"
+            ],
+            "dependencies": [
+              [
+                "clause0_predicate",
+                "clause0_object"
+              ],
+              [
+                "clause0_subject",
+                "clause0_object"
+              ],
+              [
+                "clause0_subject",
+                "clause0_predicate"
+              ]
+            ]
+          },
+          {
+            "fields": [
+              "clause1_subject",
+              "clause1_predicate"
+            ],
+            "dependencies": [
+              [
+                "clause1_subject",
+                "clause1_predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "reference_bindings": [
+          {
+            "clause": 1,
+            "role": "subject",
+            "pronoun": "ona",
+            "referent": "ola",
+            "candidates": [
+              "ola",
+              "ewa"
+            ]
+          }
+        ],
+        "reference_scope": "current_request",
+        "clause_agreement": [
+          {
+            "number": "sg",
+            "person": 3,
+            "tense": "present",
+            "mood": "indicative"
+          },
+          {
+            "number": "sg",
+            "person": 3,
+            "tense": "present",
+            "mood": "indicative"
+          }
+        ]
+      },
+      "exact": true
+    },
+    {
+      "clauses": [
+        {
+          "data": {
+            "subject": {
+              "entity": "ola"
+            },
+            "predicate": "widzieć",
+            "object": {
+              "entity": "ewa"
+            }
+          }
+        },
+        {
+          "data": {
+            "subject": {
+              "pronoun": "ona",
+              "referent": "ewa"
+            },
+            "predicate": "czytać"
+          }
+        }
+      ],
+      "expected": "Ola widzi Ewę. Ona czyta.",
+      "response": {
+        "text": "Ola widzi Ewę. Ona czyta.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          123,
+          109,
+          104,
+          126,
+          109,
+          36,
+          73,
+          123,
+          200,
+          157,
+          50,
+          36,
+          83,
+          114,
+          101,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 26,
+        "planned_tokens": 26,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "dbe5eb675e2af023119dfd9af07eaca21149062fe80af59634af3a1c320c696d",
+        "clauses": [
+          {
+            "fields": [
+              "clause0_subject",
+              "clause0_predicate",
+              "clause0_object"
+            ],
+            "dependencies": [
+              [
+                "clause0_predicate",
+                "clause0_object"
+              ],
+              [
+                "clause0_subject",
+                "clause0_object"
+              ],
+              [
+                "clause0_subject",
+                "clause0_predicate"
+              ]
+            ]
+          },
+          {
+            "fields": [
+              "clause1_subject",
+              "clause1_predicate"
+            ],
+            "dependencies": [
+              [
+                "clause1_subject",
+                "clause1_predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "reference_bindings": [
+          {
+            "clause": 1,
+            "role": "subject",
+            "pronoun": "ona",
+            "referent": "ewa",
+            "candidates": [
+              "ola",
+              "ewa"
+            ]
+          }
+        ],
+        "reference_scope": "current_request",
+        "clause_agreement": [
+          {
+            "number": "sg",
+            "person": 3,
+            "tense": "present",
+            "mood": "indicative"
+          },
+          {
+            "number": "sg",
+            "person": 3,
+            "tense": "present",
+            "mood": "indicative"
+          }
+        ]
+      },
+      "exact": true
+    },
+    {
+      "clauses": [
+        {
+          "data": {
+            "subject": {
+              "entity": "ola"
+            },
+            "predicate": "widzieć",
+            "object": {
+              "entity": "kot"
+            }
+          }
+        },
+        {
+          "data": {
+            "subject": {
+              "pronoun": "on"
+            },
+            "predicate": "spać"
+          }
+        }
+      ],
+      "expected": "Ola widzi kota. On śpi.",
+      "response": {
+        "text": "Ola widzi kota. On śpi.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          123,
+          109,
+          104,
+          126,
+          109,
+          36,
+          111,
+          115,
+          120,
+          101,
+          50,
+          36,
+          83,
+          114,
+          36,
+          201,
+          159,
+          116,
+          109,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 24,
+        "planned_tokens": 24,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "df1d67820c06f0a2edd24c1ef34af50102276fce976bdc7659963b3c991980c6",
+        "clauses": [
+          {
+            "fields": [
+              "clause0_subject",
+              "clause0_predicate",
+              "clause0_object"
+            ],
+            "dependencies": [
+              [
+                "clause0_predicate",
+                "clause0_object"
+              ],
+              [
+                "clause0_subject",
+                "clause0_object"
+              ],
+              [
+                "clause0_subject",
+                "clause0_predicate"
+              ]
+            ]
+          },
+          {
+            "fields": [
+              "clause1_subject",
+              "clause1_predicate"
+            ],
+            "dependencies": [
+              [
+                "clause1_subject",
+                "clause1_predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "reference_bindings": [
+          {
+            "clause": 1,
+            "role": "subject",
+            "pronoun": "on",
+            "referent": "kot",
+            "candidates": [
+              "kot"
+            ]
+          }
+        ],
+        "reference_scope": "current_request",
+        "clause_agreement": [
+          {
+            "number": "sg",
+            "person": 3,
+            "tense": "present",
+            "mood": "indicative"
+          },
+          {
+            "number": "sg",
+            "person": 3,
+            "tense": "present",
+            "mood": "indicative"
+          }
+        ]
+      },
+      "exact": true
+    }
+  ],
+  "controls": [
+    {
+      "response": {
+        "status": "needs_clarification",
+        "text": "",
+        "reason": "reference_missing",
+        "candidates": [],
+        "pronoun": "ona",
+        "clause": 0
+      },
+      "exact": true
+    },
+    {
+      "response": {
+        "status": "needs_clarification",
+        "text": "",
+        "reason": "reference_ambiguous",
+        "candidates": [
+          "ola",
+          "ewa"
+        ],
+        "pronoun": "ona",
+        "clause": 1
+      },
+      "exact": true
+    },
+    {
+      "response": {
+        "status": "needs_clarification",
+        "text": "",
+        "reason": "reference_not_active_or_incompatible",
+        "referent": "ola",
+        "candidates": [],
+        "clause": 1
+      },
+      "exact": true
+    },
+    {
+      "response": {
+        "status": "needs_clarification",
+        "text": "",
+        "reason": "reference_missing",
+        "candidates": [],
+        "pronoun": "ona",
+        "clause": 0
+      },
+      "exact": true
+    }
+  ],
+  "scope": "explicit clause roles and entity registry"
+}

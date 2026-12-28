@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "active_model_id": "TSI-004-H256-P670250-S10150-eca7fc73",
+  "meaning": {
+    "H": "GRU hidden width per direction; H0 means no extra expansion core",
+    "P": "complete frontend parameters, shared memory excluded",
+    "S": "training step from checkpoint",
+    "suffix": "first8hexSHA, distinguishes differentweights at samearchitecture/step"
+  },
+  "models": [
+    {
+      "id": "TSI-001-H0-P72641-S50-c8180d90",
+      "status": "base_small",
+      "model_kind": "word_lexical_attention",
+      "expansion_width_per_direction": null,
+      "native_parser_parameters": 72641,
+      "shared_memory_parameters": 108725,
+      "logic_parameters": 5363,
+      "total_parameters_shared_base_once": 186729,
+      "training_step": 50,
+      "sha256": "c8180d90a5c585422fddb8e1c4e1f1f90d640b10edc9113aaab5048440ce4957",
+      "checkpoint_path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\best\\word_operator_control_50.pt",
+      "checkpoint_bytes": 331901,
+      "weights_float32_bytes": 290564,
+      "scope": "P counts complete language/vector frontend excluding shared memory; H is additional GRU width per direction, not dimension96; S storedcheckpointstep, not growth count"
+    },
+    {
+      "id": "TSI-002-H128-P273194-S9000-e154e261",
+      "status": "archived_transfer_source",
+      "model_kind": "word_vector_geometry_core",
+      "expansion_width_per_direction": 128,
+      "native_parser_parameters": 273194,
+      "shared_memory_parameters": 108725,
+      "logic_parameters": 5363,
+      "total_parameters_shared_base_once": 387282,
+      "training_step": 9000,
+      "sha256": "e154e2613161c3d7d628de4851972f5b28bced067b1a8787e336fafa3065ce27",
+      "checkpoint_path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\direct_vector_core_balanced_fifth\\step_9000.pt",
+      "checkpoint_bytes": 2941538,
+      "weights_float32_bytes": 1092776,
+      "scope": "P counts complete language/vector frontend excluding shared memory; H is additional GRU width per direction, not dimension96; S storedcheckpointstep, not growth count"
+    },
+    {
+      "id": "TSI-003-H256-P670250-S2500-2507a98f",
+      "status": "capacity_transfer",
+      "model_kind": "word_vector_geometry_core",
+      "expansion_width_per_direction": 256,
+      "native_parser_parameters": 670250,
+      "shared_memory_parameters": 108725,
+      "logic_parameters": 5363,
+      "total_parameters_shared_base_once": 784338,
+      "training_step": 2500,
+      "sha256": "2507a98f3a31724d545503fd976f123a02bec22c10c39bef3e1b2e1858dfcca5",
+      "checkpoint_path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\best\\word_vector_geometry_256_lossless_transfer.pt",
+      "checkpoint_bytes": 7690645,
+      "weights_float32_bytes": 2681000,
+      "scope": "P counts complete language/vector frontend excluding shared memory; H is additional GRU width per direction, not dimension96; S storedcheckpointstep, not growth count"
+    },
+    {
+      "id": "TSI-004-H256-P670250-S10150-eca7fc73",
+      "status": "active",
+      "model_kind": "word_vector_geometry_core",
+      "expansion_width_per_direction": 256,
+      "native_parser_parameters": 670250,
+      "shared_memory_parameters": 108725,
+      "logic_parameters": 5363,
+      "total_parameters_shared_base_once": 784338,
+      "training_step": 10150,
+      "sha256": "eca7fc73051524cc82ec1a59e96aa2ba300143acb51e669e1ec884ce8cb00a5e",
+      "checkpoint_path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\best\\word_vector_geometry_256_10150.pt",
+      "checkpoint_bytes": 7687989,
+      "weights_float32_bytes": 2681000,
+      "scope": "P counts complete language/vector frontend excluding shared memory; H is additional GRU width per direction, not dimension96; S storedcheckpointstep, not growth count"
+    },
+    {
+      "id": "TSI-005-H256-P670250-S10650-381348db",
+      "status": "training_candidate",
+      "model_kind": "word_vector_geometry_core",
+      "expansion_width_per_direction": 256,
+      "native_parser_parameters": 670250,
+      "shared_memory_parameters": 108725,
+      "logic_parameters": 5363,
+      "total_parameters_shared_base_once": 784338,
+      "training_step": 10650,
+      "sha256": "381348dba8b5ee3f573763843bc28581e85dde2f214b8ae78cd126f3de1088ec",
+      "checkpoint_path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\direct_vector_core_large256_followup\\step_10650.pt",
+      "checkpoint_bytes": 7687989,
+      "weights_float32_bytes": 2681000,
+      "scope": "P counts complete language/vector frontend excluding shared memory; H is additional GRU width per direction, not dimension96; S storedcheckpointstep, not growth count"
+    }
+  ],
+  "policy": "Neverrename referencedcheckpointpaths; identity storedsidecar. Future checkpoints register sameparameters and SHA. Medium source retainedonly forlarge transferlineage, nevertrain."
+}

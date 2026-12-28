@@ -1,0 +1,4 @@
+from pathlib import Path
+import json,torch
+from system import TSISystem
+R=Path(__file__).parent.resolve();torch.set_num_threads(1);m=TSISystem();lf=dict(payloads=[[.1]*96,[0.]*96,[0.]*96],roles=[0,1,2]);rf=dict(payloads=[[.2]*96,[0.]*96,[0.]*96],roles=[0,1,2]);a=m.english_vector_action_reply('please add the two vectors for me',lf,rf);obs=a['numeric_observations'];assert obs['result_length']==float(torch.tensor(a['vector']).norm());assert a['verified']==False;assert torch.isfinite(torch.tensor(list(obs.values())[:3])).all();(R.parents[1]/'outputs/TSI_AKCJA_OBSERWACJE_NUMERYCZNE.json').write_text(json.dumps(dict(status='runtime_verified',observations=obs,length_contract=a['length_relation_contract'],scope='Observations only, no deterministic relation classification'),indent=2));print(json.dumps(obs))

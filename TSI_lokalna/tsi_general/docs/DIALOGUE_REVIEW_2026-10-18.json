@@ -1,0 +1,452 @@
+[
+  {
+    "session": "dostawa",
+    "input": "Przeczytaj: Odbiór paczki zaplanowano na wtorek. Magazyn nie pracuje w niedzielę.",
+    "status": "conversation_result",
+    "answer": "Przeczytałem tekst. Możesz o niego zapytać albo poprosić o skrót lub zmianę.",
+    "dialogue": {
+      "intent": "context",
+      "topic": "Przeczytaj",
+      "recipient": "",
+      "missing": [],
+      "method": "local_semantic_dialogue_v1"
+    },
+    "records": []
+  },
+  {
+    "session": "dostawa",
+    "input": "Kiedy zaplanowano odbiór paczki?",
+    "status": "conversation_result",
+    "answer": "W podanym tekście:\n„Odbiór paczki zaplanowano na wtorek.”",
+    "dialogue": {
+      "intent": "grounded_question",
+      "topic": "Przeczytaj",
+      "recipient": "",
+      "missing": [],
+      "method": "local_semantic_dialogue_v1"
+    },
+    "records": []
+  },
+  {
+    "session": "dostawa",
+    "input": "Czy magazyn pracuje w niedzielę?",
+    "status": "conversation_result",
+    "answer": "W podanym tekście:\n„Magazyn nie pracuje w niedzielę.”",
+    "dialogue": {
+      "intent": "grounded_question",
+      "topic": "Przeczytaj",
+      "recipient": "",
+      "missing": [],
+      "method": "local_semantic_dialogue_v1"
+    },
+    "records": []
+  },
+  {
+    "session": "dostawa",
+    "input": "Kto zamówił paczkę?",
+    "status": "needs_clarification",
+    "answer": "Nie znajduję w podanym tekście fragmentu odpowiadającego na to pytanie. Wskaż, o który fragment chodzi, albo podaj dodatkowe informacje.",
+    "dialogue": {
+      "intent": "grounded_question",
+      "topic": "Przeczytaj",
+      "recipient": "",
+      "missing": [],
+      "method": "local_semantic_dialogue_v1"
+    },
+    "records": []
+  },
+  {
+    "session": "administracja",
+    "input": "Czy możesz przygotować wiadomość do administracji?",
+    "status": "needs_clarification",
+    "answer": "Co chcesz przekazać w wiadomości? Podaj treść; możesz też wskazać odbiorcę.",
+    "dialogue": {
+      "intent": "message",
+      "topic": "Czy możesz przygotować wiadomość do administracji?",
+      "recipient": "administracji",
+      "missing": [
+        "text"
+      ],
+      "method": "local_semantic_dialogue_v1"
+    },
+    "records": []
+  },
+  {
+    "session": "administracja",
+    "input": "Na klatce schodowej nie działa światło. Proszę o sprawdzenie instalacji.",
+    "status": "conversation_result",
+    "answer": "Na klatce schodowej nie działa światło. Proszę o sprawdzenie instalacji.",
+    "dialogue": {
+      "intent": "message",
+      "topic": "Czy możesz przygotować wiadomość do administracji?",
+      "recipient": "administracji",
+      "missing": [],
+      "method": "local_semantic_dialogue_v1"
+    },
+    "records": []
+  },
+  {
+    "session": "administracja",
+    "input": "Bardziej formalnie",
+    "status": "conversation_result",
+    "answer": "Dzień dobry,\n\nNa klatce schodowej nie działa światło. Proszę o sprawdzenie instalacji.\n\nZ poważaniem",
+    "dialogue": {
+      "intent": "message",
+      "topic": "Czy możesz przygotować wiadomość do administracji?",
+      "recipient": "administracji",
+      "missing": [],
+      "method": "local_semantic_dialogue_v1"
+    },
+    "records": []
+  },
+  {
+    "session": "administracja",
+    "input": "Zmień światło na oświetlenie",
+    "status": "conversation_result",
+    "answer": "Dzień dobry,\n\nNa klatce schodowej nie działa oświetlenie. Proszę o sprawdzenie instalacji.\n\nZ poważaniem",
+    "dialogue": {
+      "intent": "message",
+      "topic": "Czy możesz przygotować wiadomość do administracji?",
+      "recipient": "administracji",
+      "missing": [],
+      "method": "local_semantic_dialogue_v1"
+    },
+    "records": []
+  },
+  {
+    "session": "administracja",
+    "input": "Cofnij",
+    "status": "conversation_result",
+    "answer": "Dzień dobry,\n\nNa klatce schodowej nie działa światło. Proszę o sprawdzenie instalacji.\n\nZ poważaniem",
+    "dialogue": {
+      "intent": "undo",
+      "topic": "Czy możesz przygotować wiadomość do administracji?",
+      "recipient": "administracji",
+      "missing": [],
+      "method": "local_semantic_dialogue_v1"
+    },
+    "records": []
+  },
+  {
+    "session": "administracja",
+    "input": "Dlaczego?",
+    "status": "conversation_result",
+    "answer": "Zmieniłem powitanie i zakończenie wiadomości. Treść pozostawiłem bez zmian.",
+    "dialogue": {
+      "intent": "explain",
+      "topic": "Czy możesz przygotować wiadomość do administracji?",
+      "recipient": "administracji",
+      "missing": [],
+      "method": "local_semantic_dialogue_v1"
+    },
+    "records": []
+  },
+  {
+    "session": "ogrod",
+    "input": "Przygotuj listę zadań: sprawdzić wilgotność ziemi; nie podlewać mokrych donic; usunąć suche liście",
+    "status": "conversation_result",
+    "answer": "1. sprawdzić wilgotność ziemi\n2. nie podlewać mokrych donic\n3. usunąć suche liście",
+    "dialogue": {
+      "intent": "plan",
+      "topic": "Przygotuj listę zadań",
+      "recipient": "",
+      "missing": [],
+      "method": "local_semantic_dialogue_v1"
+    },
+    "records": []
+  },
+  {
+    "session": "ogrod",
+    "input": "Dlaczego?",
+    "status": "conversation_result",
+    "answer": "Ułożyłem podane zadania w numerowaną listę. Nie ustalałem terminów ani zależności, których nie podano.",
+    "dialogue": {
+      "intent": "explain",
+      "topic": "Przygotuj listę zadań",
+      "recipient": "",
+      "missing": [],
+      "method": "local_semantic_dialogue_v1"
+    },
+    "records": []
+  },
+  {
+    "session": "ogrod",
+    "input": "W punktach",
+    "status": "conversation_result",
+    "answer": "• sprawdzić wilgotność ziemi\n• nie podlewać mokrych donic\n• usunąć suche liście",
+    "dialogue": {
+      "intent": "list",
+      "topic": "Przygotuj listę zadań",
+      "recipient": "",
+      "missing": [],
+      "method": "local_semantic_dialogue_v1"
+    },
+    "records": []
+  },
+  {
+    "session": "remont",
+    "input": "Streść: Remont dachu wymaga zgody wspólnoty. Wspólnota nie zatwierdziła kosztorysu. Kosztorys przewiduje wymianę pokrycia. Prace nie mogą ruszyć bez zgody.",
+    "status": "conversation_result",
+    "answer": "Remont dachu wymaga zgody wspólnoty. Prace nie mogą ruszyć bez zgody.",
+    "dialogue": {
+      "intent": "summary",
+      "topic": "Streść",
+      "recipient": "",
+      "missing": [],
+      "method": "local_semantic_dialogue_v1"
+    },
+    "records": []
+  },
+  {
+    "session": "remont",
+    "input": "Dlaczego?",
+    "status": "conversation_result",
+    "answer": "Wybrałem zdania z podanego tekstu na podstawie powtarzających się tematów. Zachowałem ich brzmienie i kolejność. To skrót, więc nie obejmuje wszystkich szczegółów.",
+    "dialogue": {
+      "intent": "explain",
+      "topic": "Streść",
+      "recipient": "",
+      "missing": [],
+      "method": "local_semantic_dialogue_v1"
+    },
+    "records": []
+  },
+  {
+    "session": "remont",
+    "input": "Zmień kosztorysu na budżetu",
+    "status": "needs_clarification",
+    "answer": "Nie znajduję w ostatnim tekście fragmentu „kosztorysu”. Podaj dokładny fragment do zmiany.",
+    "dialogue": {
+      "intent": "revise",
+      "topic": "Streść",
+      "recipient": "",
+      "missing": [],
+      "method": "local_semantic_dialogue_v1"
+    },
+    "records": []
+  },
+  {
+    "session": "remont",
+    "input": "Nowy temat",
+    "status": "conversation_result",
+    "answer": "Zaczynamy nowy temat. O czym chcesz porozmawiać?",
+    "dialogue": {
+      "intent": "reset",
+      "topic": "",
+      "recipient": "",
+      "missing": [],
+      "method": "local_semantic_dialogue_v1"
+    },
+    "records": []
+  },
+  {
+    "session": "remont",
+    "input": "Cofnij",
+    "status": "conversation_result",
+    "answer": "Nie mam wcześniejszej wersji tekstu do przywrócenia.",
+    "dialogue": {
+      "intent": "undo",
+      "topic": "",
+      "recipient": "",
+      "missing": [],
+      "method": "local_semantic_dialogue_v1"
+    },
+    "records": []
+  },
+  {
+    "session": "pamiec",
+    "input": "Zapamiętaj, że przegląd roweru umówiono w warsztacie przy rynku.",
+    "status": "conversation_result",
+    "answer": "Zapamiętałem: przegląd roweru umówiono w warsztacie przy rynku.",
+    "dialogue": {
+      "intent": "remember",
+      "topic": "",
+      "recipient": "",
+      "missing": [],
+      "method": "local_semantic_dialogue_v1"
+    },
+    "records": []
+  },
+  {
+    "session": "pamiec",
+    "input": "Co pamiętasz o przeglądzie roweru?",
+    "status": "conversation_result",
+    "answer": "przegląd roweru umówiono w warsztacie przy rynku.",
+    "dialogue": {
+      "intent": "recall",
+      "topic": "",
+      "recipient": "",
+      "missing": [],
+      "method": "local_semantic_dialogue_v1"
+    },
+    "records": [
+      {
+        "id": "ca7c934f02a58b297a611415f80e69c264617c6e905b1072b60a1049fbeb2151",
+        "kind": "user_note",
+        "title": "przegląd roweru umówiono w warsztacie przy rynku.",
+        "body": "przegląd roweru umówiono w warsztacie przy rynku.",
+        "metadata": {
+          "status": "user_provided",
+          "origin": "dialogue"
+        },
+        "created": "2026-10-18T08:33:20.100737+00:00"
+      }
+    ]
+  },
+  {
+    "session": "pamiec",
+    "input": "Co pamiętasz o moim samochodzie?",
+    "status": "conversation_result",
+    "answer": "Nie mam zapisanej notatki na ten temat. Co chcesz zapamiętać?",
+    "dialogue": {
+      "intent": "recall",
+      "topic": "",
+      "recipient": "",
+      "missing": [],
+      "method": "local_semantic_dialogue_v1"
+    },
+    "records": []
+  },
+  {
+    "session": "granice",
+    "input": "Co umiesz?",
+    "status": "conversation_result",
+    "answer": "Pomagam opracować podany tekst: streścić go, ułożyć w punkty, przygotować wiadomość i poprawiać kolejne wersje. Mogę zapisywać i odnajdywać notatki oraz korzystać z dokumentów, dat i narzędzi matematycznych. Napisz, co chcesz uzyskać; jeśli zabraknie treści, dopytam.",
+    "dialogue": {
+      "intent": "capabilities",
+      "topic": "",
+      "recipient": "",
+      "missing": [],
+      "method": "local_semantic_dialogue_v1"
+    },
+    "records": []
+  },
+  {
+    "session": "granice",
+    "input": "Wyjaśnij zjawisko fotosyntezy.",
+    "status": "needs_clarification",
+    "answer": "Nie mam jeszcze podstaw, by samodzielnie wyjaśnić ten temat. Wklej materiał przez „Przeczytaj: …”; mogę znaleźć odnoszące się do pytania fragmenty i przygotować skrót.",
+    "dialogue": {
+      "intent": "explain_topic",
+      "topic": "",
+      "recipient": "",
+      "missing": [],
+      "method": "local_semantic_dialogue_v1"
+    },
+    "records": []
+  },
+  {
+    "session": "granice",
+    "input": "Napisz opowiadanie o podróży w czasie.",
+    "status": "needs_clarification",
+    "answer": "Nie potrafię jeszcze samodzielnie stworzyć takiej wypowiedzi. Mogę opracować podany szkic: skrócić go, ułożyć w punkty lub wprowadzić wskazane poprawki.",
+    "dialogue": {
+      "intent": "compose",
+      "topic": "",
+      "recipient": "",
+      "missing": [],
+      "method": "local_semantic_dialogue_v1"
+    },
+    "records": []
+  },
+  {
+    "session": "granice",
+    "input": "Kto wygra jutro mecz?",
+    "status": "needs_clarification",
+    "answer": "Nie mam jeszcze odpowiedniego sposobu wykonania tej prośby. Mogę opracować podany tekst, przygotować wiadomość, uporządkować zadania lub wyszukać notatkę. Do pracy z tekstem użyj np. „Przeczytaj: …” lub „Streść: …”.",
+    "dialogue": {
+      "intent": "unsupported",
+      "topic": "",
+      "recipient": "",
+      "missing": [],
+      "method": "local_semantic_dialogue_v1"
+    },
+    "records": []
+  },
+  {
+    "session": "wybor",
+    "input": "Ułóż plan",
+    "status": "needs_clarification",
+    "answer": "Jakie zadania mam ułożyć w plan? Wymień je, rozdzielając średnikami.",
+    "dialogue": {
+      "intent": "plan",
+      "topic": "Ułóż plan",
+      "recipient": "",
+      "missing": [
+        "text"
+      ],
+      "method": "local_semantic_dialogue_v1"
+    },
+    "records": []
+  },
+  {
+    "session": "wybor",
+    "input": "Nowy temat",
+    "status": "conversation_result",
+    "answer": "Zaczynamy nowy temat. O czym chcesz porozmawiać?",
+    "dialogue": {
+      "intent": "reset",
+      "topic": "",
+      "recipient": "",
+      "missing": [],
+      "method": "local_semantic_dialogue_v1"
+    },
+    "records": []
+  },
+  {
+    "session": "wybor",
+    "input": "Przygotuj wiadomość: Nie potwierdzam udziału w wyjeździe.",
+    "status": "conversation_result",
+    "answer": "Nie potwierdzam udziału w wyjeździe.",
+    "dialogue": {
+      "intent": "message",
+      "topic": "Przygotuj wiadomość",
+      "recipient": "",
+      "missing": [],
+      "method": "local_semantic_dialogue_v1"
+    },
+    "records": []
+  },
+  {
+    "session": "wybor",
+    "input": "Mniej formalnie",
+    "status": "conversation_result",
+    "answer": "Cześć,\n\nNie potwierdzam udziału w wyjeździe.",
+    "dialogue": {
+      "intent": "message",
+      "topic": "Przygotuj wiadomość",
+      "recipient": "",
+      "missing": [],
+      "method": "local_semantic_dialogue_v1"
+    },
+    "records": []
+  },
+  {
+    "session": "wybor",
+    "input": "Zmień potwierdzam na odwołuję",
+    "status": "conversation_result",
+    "answer": "Cześć,\n\nNie odwołuję udziału w wyjeździe.",
+    "dialogue": {
+      "intent": "message",
+      "topic": "Przygotuj wiadomość",
+      "recipient": "",
+      "missing": [],
+      "method": "local_semantic_dialogue_v1"
+    },
+    "records": []
+  },
+  {
+    "session": "wybor",
+    "input": "Cofnij",
+    "status": "conversation_result",
+    "answer": "Cześć,\n\nNie potwierdzam udziału w wyjeździe.",
+    "dialogue": {
+      "intent": "undo",
+      "topic": "Przygotuj wiadomość",
+      "recipient": "",
+      "missing": [],
+      "method": "local_semantic_dialogue_v1"
+    },
+    "records": []
+  }
+]

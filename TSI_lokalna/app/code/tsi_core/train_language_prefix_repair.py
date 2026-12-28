@@ -1,0 +1,81 @@
+from pathlib import Path
+import json,random,torch
+from torch.nn import functional as F
+from language import InstructionBridge,encode_sentences,LANGUAGE_OPERATORS
+ROOT=Path(__file__).parent;STORE=ROOT/'artifacts/language_prefix_repair';STORE.mkdir(exist_ok=True)
+if list(STORE.glob('step_*.pt')):raise RuntimeError('Existing trial; inspect before resume')
+torch.set_num_threads(1);torch.manual_seed(918342);r=random.Random(6729184)
+model=InstructionBridge();previous=torch.load(ROOT/'artifacts/best/language_variation_250.pt',weights_only=True,map_location='cpu');model.load_state_dict(previous['weights']);optimizer=torch.optim.AdamW(model.parameters(),lr=.0005);optimizer.load_state_dict(previous['optimizer']);torch.set_rng_state(previous['torch_rng'])
+for group in optimizer.param_groups:group['lr']=.0005
+auxiliary=torch.nn.Linear(128,2);optimizer.add_param_group(dict(params=auxiliary.parameters(),lr=.0005));hidden={}
+model.arguments.register_forward_pre_hook(lambda module,inputs:hidden.update(sequence=inputs[0]))
+templates={
+ 'READ':['Podaj wartość {a}.','Jaka jest wartość {a}?','Odczytaj {a}.','Ile wynosi stan {a}?'],
+ 'NOT':['Podaj negację {a}.','Oblicz nie {a}.','Nie {a}.','Zaprzecz {a}.'],
+ 'AND':['Oblicz {a} i {b}.','Podaj {a} oraz {b}.','Koniunkcja {a} i {b}.','Czy {a} i {b}?'],
+ 'OR':['Oblicz {a} lub {b}.','Podaj alternatywę {a} lub {b}.','Alternatywa {a} i {b}.','Czy {a} lub {b}?'],
+ 'XOR':['Oblicz {a} albo {b}.','Podaj xor {a} i {b}.','Wyłącznie jedno: {a} albo {b}.','Alternatywa wykluczająca {a} i {b}.'],
+ 'IMPLIES':['Jeżeli {a}, to {b}.','Podaj implikację {a} do {b}.','Czy {a} implikuje {b}?','Oblicz: jeśli {a}, wtedy {b}.'],
+ 'EQUIV':['Czy {a} jest równoważne {b}?','Podaj równoważność {a} i {b}.','Oblicz {a} wtedy i tylko wtedy gdy {b}.','Równoważność {a} oraz {b}.']}
+heldout={
+ 'READ':'Powiedz mi, jaka jest wartość {a}.','NOT':'Jaki jest wynik negacji {a}?','AND':'Jaki wynik daje {a} oraz {b}?','OR':'Jaki wynik daje {a} lub {b}?','XOR':'Jaki wynik daje {a} albo {b}?','IMPLIES':'Jeśli {a}, to {b}.','EQUIV':'Czy zachodzi równoważność {a} oraz {b}?'}
+bodies={
+ 'READ':['wartość {a}','stan {a}','jaka jest wartość {a}'],
+ 'NOT':['negację {a}','nie {a}','zaprzeczenie {a}'],
+ 'AND':['{a} i {b}','{a} oraz {b}','koniunkcję {a} i {b}'],
+ 'OR':['{a} lub {b}','alternatywę {a} i {b}'],
+ 'XOR':['{a} albo {b}','xor {a} i {b}','alternatywę wykluczającą {a} i {b}'],
+ 'IMPLIES':['jeśli {a}, to {b}','implikację {a} do {b}','{a} implikuje {b}'],
+ 'EQUIV':['równoważność {a} i {b}','{a} wtedy i tylko wtedy gdy {b}','{a} jest równoważne {b}']}
+prefixes=['','Proszę, podaj ','Oblicz ','Sprawdź: ','Powiedz mi, ','Jaki wynik daje ','Czy możesz podać ','Określ ','Rozstrzygnij: ']
+suffixes=['.','?',' proszę.',' teraz.',' dla podanych faktów.']
+newforms={op:'Na tej podstawie, proszę ustal jaki jest wynik: '+bodies[op][0]+' dla tych danych?' for op in LANGUAGE_OPERATORS}
+outer=['Proszę ','Czy możesz ','Z podanych faktów, ','Dla tych danych ','Na tej podstawie, ']
+verbs=['określ, ','podaj ','ustal ','sprawdź ','powiedz mi, ']
+frames=['jaki wynik daje ','jaki jest wynik: ','wartość logiczną: ','wynik operacji: ','']
+abc='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';reserved=set();training_names=set(json.loads((ROOT/'artifacts/language_variation/training_names_seen.json').read_text()))
+def row(op,a,b,template,group):
+ text=template.format(a=a,b=b);start=text.index(a);end=start+len(a)-1
+ if op in ['READ','NOT']:spans=[start,end,start,end]
+ else:other=text.index(b);spans=[start,end,other,other+len(b)-1]
+ return dict(text=text,operator=LANGUAGE_OPERATORS.index(op),spans=spans,group=group,a=a,b=b)
+tests=[]
+for op in LANGUAGE_OPERATORS:
+ for i in range(24):
+  a='probe'+''.join(r.choices(abc,k=6));b='query'+''.join(r.choices(abc,k=6));reserved.update([a,b])
+  tests.append(row(op,a,b,templates[op][i%4],'new_names_known_forms'));tests.append(row(op,a,b,heldout[op],'previously_heldout_forms_now_development'));tests.append(row(op,a,b,newforms[op],'new_combinations_of_known_phrases'))
+(STORE/'monitor_frozen.json').write_text(json.dumps(tests,ensure_ascii=False),encoding='utf-8')
+def word():
+ for attempt in range(10000):
+  name=''.join(r.choices(abc,k=r.randrange(3,13)))
+  if name not in reserved:training_names.add(name);return name
+ raise RuntimeError('Training name generation exhausted')
+def evaluate():
+ groups={};model.eval()
+ with torch.no_grad():
+  for i in range(0,len(tests),64):
+   rows=tests[i:i+64];op,span=model(encode_sentences([x['text'] for x in rows]));op=op.argmax(-1);span=span.argmax(-1)
+   for k,x in enumerate(rows):
+    g=groups.setdefault(x['group'],dict(n=0,operator=0,arguments=0,exact=0));g['n']+=1;o=int(op[k])==x['operator'];a=span[k].tolist()==x['spans'];g['operator']+=o;g['arguments']+=a;g['exact']+=o and a
+ return groups
+report=dict(state='running',parameters=sum(p.numel() for p in model.parameters()),training_only_auxiliary_parameters=sum(p.numel() for p in auxiliary.parameters()),checks=[],scope='Operator plus two name spans; frozen memory and logic are not trained here')
+for step in range(1,301):
+ rows=[]
+ for j in range(56):
+  op=LANGUAGE_OPERATORS[j%7];a=word();b=word()
+  while a in b or b in a:b=word()
+  if j%3==0:template=r.choice(templates[op])
+  elif j%3==1:template=r.choice(prefixes)+r.choice(bodies[op])+r.choice(suffixes)
+  else:template=r.choice(outer)+r.choice(verbs)+r.choice(frames)+r.choice(bodies[op])+r.choice(suffixes)
+  rows.append(row(op,a,b,template,'train'))
+ model.train();tokens=encode_sentences([x['text'] for x in rows]);operator,spans=model(tokens);gold=torch.tensor([x['operator'] for x in rows]);boundaries=torch.tensor([x['spans'] for x in rows]);optimizer.zero_grad();loss=F.cross_entropy(operator,gold)+F.cross_entropy(spans.reshape(-1,tokens.shape[1]),boundaries.reshape(-1))
+ auxiliary_logits=auxiliary(hidden['sequence']);tags=torch.zeros_like(tokens)
+ for i,x in enumerate(rows):
+  for begin,end in [x['spans'][:2],x['spans'][2:]]:tags[i,begin:end+1]=1
+ valid=tokens.ne(0);counts=torch.bincount(tags[valid],minlength=2).float();weights=counts.sum()/counts.clamp_min(1)/2
+ loss+=.2*F.cross_entropy(auxiliary_logits[valid],tags[valid],weight=weights)
+ assert torch.isfinite(loss);loss.backward();assert all(p.grad is None or torch.isfinite(p.grad).all() for p in model.parameters());torch.nn.utils.clip_grad_norm_(model.parameters(),1);optimizer.step();assert all(torch.isfinite(p).all() for p in model.parameters())
+ path=STORE/f'step_{step}.pt';tmp=path.with_suffix('.tmp');torch.save(dict(weights=model.state_dict(),auxiliary_weights=auxiliary.state_dict(),optimizer=optimizer.state_dict(),step=step,torch_rng=torch.get_rng_state(),rng=r.getstate(),operators=LANGUAGE_OPERATORS,model_kind='instruction_bridge',max_instruction=160,source='artifacts/best/language_variation_250.pt'),tmp);tmp.replace(path)
+ if step%50==0:
+  entry=dict(step=step,groups=evaluate(),loss=float(loss.detach()));report['checks'].append(entry);print(entry,flush=True);(ROOT.parents[1]/'outputs/TSI_JEZYK_NAPRAWA_WSTEPU.json').write_text(json.dumps(report,indent=2),encoding='utf-8')
+report['state']='completed_requires_fresh_end_to_end_test';(STORE/'training_names_seen.json').write_text(json.dumps(sorted(training_names)),encoding='utf-8');(ROOT.parents[1]/'outputs/TSI_JEZYK_NAPRAWA_WSTEPU.json').write_text(json.dumps(report,indent=2),encoding='utf-8')

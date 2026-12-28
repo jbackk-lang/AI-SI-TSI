@@ -1,0 +1,2010 @@
+{
+  "exact": 20,
+  "total": 20,
+  "outputs": [
+    {
+      "request": {
+        "data": {
+          "subject": "Ola",
+          "predicate": "czytać",
+          "object": "książka"
+        },
+        "negative": false
+      },
+      "expected": "Ola czyta książkę.",
+      "response": {
+        "text": "Ola czyta książkę.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          111,
+          200,
+          157,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 21,
+        "planned_tokens": 21,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "3a8a6567f562644e138a1d902b00a5ffa3b087fd2f5f95b9d5e85bef547c7f21",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Ola",
+          "predicate": "czyta",
+          "object": "książkę"
+        },
+        "grammatical_agreement": {
+          "number": "sg",
+          "person": 3,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "acc",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "Ola",
+          "predicate": "czytać",
+          "object": "książka"
+        },
+        "negative": true
+      },
+      "expected": "Ola nie czyta książki.",
+      "response": {
+        "text": "Ola nie czyta książki.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          114,
+          109,
+          105,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          111,
+          109,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 24,
+        "planned_tokens": 24,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "b3b43a1b5885af50f6ab75d25d164c7964bbd26298d18407ecfa499bd4f23062",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Ola",
+          "predicate": "nie czyta",
+          "object": "książki"
+        },
+        "grammatical_agreement": {
+          "number": "sg",
+          "person": 3,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "gen",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "ja",
+          "predicate": "czytać",
+          "object": "książka"
+        },
+        "negative": false
+      },
+      "expected": "Ja czytam książkę.",
+      "response": {
+        "text": "Ja czytam książkę.",
+        "termination": "model_eos",
+        "token_ids": [
+          78,
+          101,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          113,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          111,
+          200,
+          157,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 21,
+        "planned_tokens": 21,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "6bd5a372dd26175d9fb7905763d12b13ab3ca086d5b0c94e40184d8996302c0b",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Ja",
+          "predicate": "czytam",
+          "object": "książkę"
+        },
+        "grammatical_agreement": {
+          "number": "sg",
+          "person": 1,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "acc",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "ja",
+          "predicate": "czytać",
+          "object": "książka"
+        },
+        "negative": true
+      },
+      "expected": "Ja nie czytam książki.",
+      "response": {
+        "text": "Ja nie czytam książki.",
+        "termination": "model_eos",
+        "token_ids": [
+          78,
+          101,
+          36,
+          114,
+          109,
+          105,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          113,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          111,
+          109,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 24,
+        "planned_tokens": 24,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "5a04610255eb4ec1c15fb8fff4456ff4104138de3afa7e54c24a2f94c98b54a2",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Ja",
+          "predicate": "nie czytam",
+          "object": "książki"
+        },
+        "grammatical_agreement": {
+          "number": "sg",
+          "person": 1,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "gen",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "ty",
+          "predicate": "czytać",
+          "object": "książka"
+        },
+        "negative": false
+      },
+      "expected": "Ty czytasz książkę.",
+      "response": {
+        "text": "Ty czytasz książkę.",
+        "termination": "model_eos",
+        "token_ids": [
+          88,
+          125,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          119,
+          126,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          111,
+          200,
+          157,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 22,
+        "planned_tokens": 22,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "ca39d7f708576482eb4465002b57341cfb80dcd49d5e85d4cd9e979ff7632680",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Ty",
+          "predicate": "czytasz",
+          "object": "książkę"
+        },
+        "grammatical_agreement": {
+          "number": "sg",
+          "person": 2,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "acc",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "ty",
+          "predicate": "czytać",
+          "object": "książka"
+        },
+        "negative": true
+      },
+      "expected": "Ty nie czytasz książki.",
+      "response": {
+        "text": "Ty nie czytasz książki.",
+        "termination": "model_eos",
+        "token_ids": [
+          88,
+          125,
+          36,
+          114,
+          109,
+          105,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          119,
+          126,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          111,
+          109,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 25,
+        "planned_tokens": 25,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "c578353a412735b9124793f3d7613997c8da4d819c360917d4b8367b5aad8c0f",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Ty",
+          "predicate": "nie czytasz",
+          "object": "książki"
+        },
+        "grammatical_agreement": {
+          "number": "sg",
+          "person": 2,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "gen",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "my",
+          "predicate": "czytać",
+          "object": "książka"
+        },
+        "negative": false
+      },
+      "expected": "My czytamy książkę.",
+      "response": {
+        "text": "My czytamy książkę.",
+        "termination": "model_eos",
+        "token_ids": [
+          81,
+          125,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          113,
+          125,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          111,
+          200,
+          157,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 22,
+        "planned_tokens": 22,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "8113c00e7499fa53e38ecf3a05e630dd3b8c7688a327ae61a0cc088a9777bf13",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "My",
+          "predicate": "czytamy",
+          "object": "książkę"
+        },
+        "grammatical_agreement": {
+          "number": "pl",
+          "person": 1,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "acc",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "my",
+          "predicate": "czytać",
+          "object": "książka"
+        },
+        "negative": true
+      },
+      "expected": "My nie czytamy książki.",
+      "response": {
+        "text": "My nie czytamy książki.",
+        "termination": "model_eos",
+        "token_ids": [
+          81,
+          125,
+          36,
+          114,
+          109,
+          105,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          113,
+          125,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          111,
+          109,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 25,
+        "planned_tokens": 25,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "51a0ecddae1df4c8b4d5ced4478b34a3b98b8d9e47ee0048bccc905d52b56f2d",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "My",
+          "predicate": "nie czytamy",
+          "object": "książki"
+        },
+        "grammatical_agreement": {
+          "number": "pl",
+          "person": 1,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "gen",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "wy",
+          "predicate": "czytać",
+          "object": "książka"
+        },
+        "negative": false
+      },
+      "expected": "Wy czytacie książkę.",
+      "response": {
+        "text": "Wy czytacie książkę.",
+        "termination": "model_eos",
+        "token_ids": [
+          91,
+          125,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          103,
+          109,
+          105,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          111,
+          200,
+          157,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 23,
+        "planned_tokens": 23,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "e7a4fbc120a826ace7e9cf6c3ad30e6eb1c220536c2014aa9522bcbed1470f6c",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Wy",
+          "predicate": "czytacie",
+          "object": "książkę"
+        },
+        "grammatical_agreement": {
+          "number": "pl",
+          "person": 2,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "acc",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "wy",
+          "predicate": "czytać",
+          "object": "książka"
+        },
+        "negative": true
+      },
+      "expected": "Wy nie czytacie książki.",
+      "response": {
+        "text": "Wy nie czytacie książki.",
+        "termination": "model_eos",
+        "token_ids": [
+          91,
+          125,
+          36,
+          114,
+          109,
+          105,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          103,
+          109,
+          105,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          111,
+          109,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 26,
+        "planned_tokens": 26,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "687f04044f617d1b5f5b20bd1d5544fca97811fdba3b00a0e6f5c9575cc449fd",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Wy",
+          "predicate": "nie czytacie",
+          "object": "książki"
+        },
+        "grammatical_agreement": {
+          "number": "pl",
+          "person": 2,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "gen",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "dzieci",
+          "predicate": "czytać",
+          "object": "książka"
+        },
+        "negative": false
+      },
+      "expected": "Dzieci czytają książkę.",
+      "response": {
+        "text": "Dzieci czytają książkę.",
+        "termination": "model_eos",
+        "token_ids": [
+          72,
+          126,
+          109,
+          105,
+          103,
+          109,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          110,
+          200,
+          137,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          111,
+          200,
+          157,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 27,
+        "planned_tokens": 27,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "eef8654ead5c0ba19173be103abc28d10902bfb9eade4fb7027b4fd53b06477d",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Dzieci",
+          "predicate": "czytają",
+          "object": "książkę"
+        },
+        "grammatical_agreement": {
+          "number": "pl",
+          "person": 3,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "acc",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "dzieci",
+          "predicate": "czytać",
+          "object": "książka"
+        },
+        "negative": true
+      },
+      "expected": "Dzieci nie czytają książki.",
+      "response": {
+        "text": "Dzieci nie czytają książki.",
+        "termination": "model_eos",
+        "token_ids": [
+          72,
+          126,
+          109,
+          105,
+          103,
+          109,
+          36,
+          114,
+          109,
+          105,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          110,
+          200,
+          137,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          111,
+          109,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 30,
+        "planned_tokens": 30,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "5f1168369905228c2b0dbfb09acdaa879abdd62d33ac4cb005a4feaa7159560d",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Dzieci",
+          "predicate": "nie czytają",
+          "object": "książki"
+        },
+        "grammatical_agreement": {
+          "number": "pl",
+          "person": 3,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "gen",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "Ola",
+          "predicate": "szukać",
+          "object": "książka"
+        }
+      },
+      "expected": "Ola szuka książki.",
+      "response": {
+        "text": "Ola szuka książki.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          119,
+          126,
+          121,
+          111,
+          101,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          111,
+          109,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 20,
+        "planned_tokens": 20,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "ca9a588071cb3da7e7650f702d42439625594d10e7088fc54f925d24df9ff064",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Ola",
+          "predicate": "szuka",
+          "object": "książki"
+        },
+        "grammatical_agreement": {
+          "number": "sg",
+          "person": 3,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "gen",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "Ola",
+          "predicate": "pomagać",
+          "object": "dziecko"
+        }
+      },
+      "expected": "Ola pomaga dziecku.",
+      "response": {
+        "text": "Ola pomaga dziecku.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          116,
+          115,
+          113,
+          101,
+          107,
+          101,
+          36,
+          104,
+          126,
+          109,
+          105,
+          103,
+          111,
+          121,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 19,
+        "planned_tokens": 19,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "bd532fb8e601f9fdef3889dd264cd9e934afa6828c1acdaffe81fd68ba0add7a",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Ola",
+          "predicate": "pomaga",
+          "object": "dziecku"
+        },
+        "grammatical_agreement": {
+          "number": "sg",
+          "person": 3,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "dat",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "Ola",
+          "predicate": "pomagać",
+          "object": "dziecko"
+        },
+        "negative": true
+      },
+      "expected": "Ola nie pomaga dziecku.",
+      "response": {
+        "text": "Ola nie pomaga dziecku.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          114,
+          109,
+          105,
+          36,
+          116,
+          115,
+          113,
+          101,
+          107,
+          101,
+          36,
+          104,
+          126,
+          109,
+          105,
+          103,
+          111,
+          121,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 23,
+        "planned_tokens": 23,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "9cb9c4aca5e2906e07ae291e17f82c9286c9e5b61c2a7e120d2ecaadba30859d",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Ola",
+          "predicate": "nie pomaga",
+          "object": "dziecku"
+        },
+        "grammatical_agreement": {
+          "number": "sg",
+          "person": 3,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "dat",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": [
+            "Ola",
+            "Jan"
+          ],
+          "predicate": "czytać",
+          "object": "książka"
+        }
+      },
+      "expected": "Ola i Jan czytają książkę.",
+      "response": {
+        "text": "Ola i Jan czytają książkę.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          109,
+          36,
+          78,
+          101,
+          114,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          110,
+          200,
+          137,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          111,
+          200,
+          157,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 30,
+        "planned_tokens": 30,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "f965b21705f2c100d8c19d271bfcd3200fff4b4c6283fe952ae0ae4c458c9c0c",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Ola i Jan",
+          "predicate": "czytają",
+          "object": "książkę"
+        },
+        "grammatical_agreement": {
+          "number": "pl",
+          "person": 3,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "acc",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": [
+            "ja",
+            "Ola"
+          ],
+          "predicate": "czytać",
+          "object": "książka"
+        }
+      },
+      "expected": "Ja i Ola czytamy książkę.",
+      "response": {
+        "text": "Ja i Ola czytamy książkę.",
+        "termination": "model_eos",
+        "token_ids": [
+          78,
+          101,
+          36,
+          109,
+          36,
+          83,
+          112,
+          101,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          113,
+          125,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          111,
+          200,
+          157,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 28,
+        "planned_tokens": 28,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "c158d98e21fa63b32092d47ed06fd000685daba0efe305927454f35b9e38ba53",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Ja i Ola",
+          "predicate": "czytamy",
+          "object": "książkę"
+        },
+        "grammatical_agreement": {
+          "number": "pl",
+          "person": 1,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "acc",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "Ola",
+          "predicate": "spać"
+        }
+      },
+      "expected": "Ola śpi.",
+      "response": {
+        "text": "Ola śpi.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          201,
+          159,
+          116,
+          109,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 9,
+        "planned_tokens": 9,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "f86ca39dfb4feddac04407a14538ea50d74099bd46f85dea1347d4eac5f74cdb",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate"
+            ],
+            "dependencies": [
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Ola",
+          "predicate": "śpi"
+        },
+        "grammatical_agreement": {
+          "number": "sg",
+          "person": 3,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": null,
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "Ola",
+          "predicate": "kupować",
+          "object": "książka"
+        },
+        "object_number": "pl"
+      },
+      "expected": "Ola kupuje książki.",
+      "response": {
+        "text": "Ola kupuje książki.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          111,
+          121,
+          116,
+          121,
+          110,
+          105,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          111,
+          109,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 21,
+        "planned_tokens": 21,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "f8e200ad78a7d519ec5a16d9d11d9ff3960244c78817b51116e325bcf740a106",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Ola",
+          "predicate": "kupuje",
+          "object": "książki"
+        },
+        "grammatical_agreement": {
+          "number": "sg",
+          "person": 3,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "acc",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "Ola",
+          "predicate": "czytać",
+          "object": "książka"
+        },
+        "negative": true,
+        "object_number": "pl"
+      },
+      "expected": "Ola nie czyta książek.",
+      "response": {
+        "text": "Ola nie czyta książek.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          114,
+          109,
+          105,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          105,
+          111,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 24,
+        "planned_tokens": 24,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "3614ecd4ba235a2b58337b4f6e230337594b01059ea99d03ccc94e327503371d",
+        "clauses": [
+          {
+            "fields": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "dependencies": [
+              [
+                "predicate",
+                "object"
+              ],
+              [
+                "subject",
+                "object"
+              ],
+              [
+                "subject",
+                "predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "automatic_agreement": true,
+        "selected_forms": {
+          "subject": "Ola",
+          "predicate": "nie czyta",
+          "object": "książek"
+        },
+        "grammatical_agreement": {
+          "number": "sg",
+          "person": 3,
+          "tense": "present",
+          "mood": "indicative"
+        },
+        "object_case": "gen",
+        "grammar_sha256": "fbbda10bbee948de069586239cf303cde3476b9454a7cb8a1a7a7ea8349afb05",
+        "native_morphology_engine_used": false
+      },
+      "exact": true
+    }
+  ],
+  "clarification_exact": 4,
+  "clarification_total": 4,
+  "checks": [
+    {
+      "request": {
+        "data": {
+          "subject": "Ola",
+          "predicate": "czytać",
+          "object": "książka"
+        },
+        "person": 2
+      },
+      "response": {
+        "status": "needs_clarification",
+        "text": "",
+        "field": "predicate",
+        "reason": "person_conflicts_with_subject",
+        "expected_person": 3,
+        "native_morphology_engine_used": false
+      },
+      "expected": "needs_clarification",
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "Ola",
+          "predicate": "czytać",
+          "object": "książka"
+        },
+        "tense": "unknown"
+      },
+      "response": {
+        "status": "needs_grammar_rule",
+        "field": "predicate",
+        "reason": "tense_not_enabled",
+        "tense": "unknown",
+        "text": "",
+        "native_morphology_engine_used": false
+      },
+      "expected": "needs_grammar_rule",
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "Ola",
+          "predicate": "pomagać",
+          "object": "Jan"
+        }
+      },
+      "response": {
+        "status": "needs_clarification",
+        "text": "",
+        "field": "object",
+        "reason": "number_ambiguous",
+        "candidates": [
+          "pl",
+          "sg"
+        ],
+        "native_morphology_engine_used": false
+      },
+      "expected": "needs_clarification",
+      "exact": true
+    },
+    {
+      "request": {
+        "data": {
+          "subject": "Qzxnowe",
+          "predicate": "czytać",
+          "object": "książka"
+        }
+      },
+      "response": {
+        "status": "needs_inflection_data",
+        "text": "",
+        "field": "subject",
+        "reason": "unknown_nominative",
+        "value": "Qzxnowe",
+        "native_morphology_engine_used": false
+      },
+      "expected": "needs_inflection_data",
+      "exact": true
+    }
+  ],
+  "native_morphology_imported": false,
+  "logic_verified": true,
+  "grammar_verified": true,
+  "loaded_default_runtime": true
+}

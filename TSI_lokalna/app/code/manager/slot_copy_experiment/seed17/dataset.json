@@ -1,0 +1,578 @@
+[
+  {
+    "plan": [
+      0,
+      0,
+      0
+    ],
+    "text": "promień wynosi <value> <unit> .",
+    "split": "test"
+  },
+  {
+    "plan": [
+      0,
+      0,
+      1
+    ],
+    "text": "wartość promienia to <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      0,
+      1,
+      0
+    ],
+    "text": "ile wynosi promień w <unit> ?",
+    "split": "validation"
+  },
+  {
+    "plan": [
+      0,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość promienia w <unit> ?",
+    "split": "train"
+  },
+  {
+    "plan": [
+      0,
+      2,
+      0
+    ],
+    "text": "brakuje promienia . podaj promień w <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      0,
+      2,
+      1
+    ],
+    "text": "podaj wartość promienia w <unit> .",
+    "split": "test"
+  },
+  {
+    "plan": [
+      0,
+      3,
+      0
+    ],
+    "text": "promień nie wynosi <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      0,
+      3,
+      1
+    ],
+    "text": "wartość promienia nie jest równa <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      1,
+      0,
+      0
+    ],
+    "text": "wysokość wynosi <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      1,
+      0,
+      1
+    ],
+    "text": "wartość wysokości to <value> <unit> .",
+    "split": "validation"
+  },
+  {
+    "plan": [
+      1,
+      1,
+      0
+    ],
+    "text": "ile wynosi wysokość w <unit> ?",
+    "split": "test"
+  },
+  {
+    "plan": [
+      1,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość wysokości w <unit> ?",
+    "split": "train"
+  },
+  {
+    "plan": [
+      1,
+      2,
+      0
+    ],
+    "text": "brakuje wysokości . podaj wysokość w <unit> .",
+    "split": "validation"
+  },
+  {
+    "plan": [
+      1,
+      2,
+      1
+    ],
+    "text": "podaj wartość wysokości w <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      1,
+      3,
+      0
+    ],
+    "text": "wysokość nie wynosi <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      1,
+      3,
+      1
+    ],
+    "text": "wartość wysokości nie jest równa <value> <unit> .",
+    "split": "test"
+  },
+  {
+    "plan": [
+      2,
+      0,
+      0
+    ],
+    "text": "bok wynosi <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      2,
+      0,
+      1
+    ],
+    "text": "wartość boku to <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      2,
+      1,
+      0
+    ],
+    "text": "ile wynosi bok w <unit> ?",
+    "split": "train"
+  },
+  {
+    "plan": [
+      2,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość boku w <unit> ?",
+    "split": "validation"
+  },
+  {
+    "plan": [
+      2,
+      2,
+      0
+    ],
+    "text": "brakuje boku . podaj bok w <unit> .",
+    "split": "test"
+  },
+  {
+    "plan": [
+      2,
+      2,
+      1
+    ],
+    "text": "podaj wartość boku w <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      2,
+      3,
+      0
+    ],
+    "text": "bok nie wynosi <value> <unit> .",
+    "split": "validation"
+  },
+  {
+    "plan": [
+      2,
+      3,
+      1
+    ],
+    "text": "wartość boku nie jest równa <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      3,
+      0,
+      0
+    ],
+    "text": "masa wynosi <value> <unit> .",
+    "split": "test"
+  },
+  {
+    "plan": [
+      3,
+      0,
+      1
+    ],
+    "text": "wartość masy to <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      3,
+      1,
+      0
+    ],
+    "text": "ile wynosi masa w <unit> ?",
+    "split": "train"
+  },
+  {
+    "plan": [
+      3,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość masy w <unit> ?",
+    "split": "train"
+  },
+  {
+    "plan": [
+      3,
+      2,
+      0
+    ],
+    "text": "brakuje masy . podaj masa w <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      3,
+      2,
+      1
+    ],
+    "text": "podaj wartość masy w <unit> .",
+    "split": "validation"
+  },
+  {
+    "plan": [
+      3,
+      3,
+      0
+    ],
+    "text": "masa nie wynosi <value> <unit> .",
+    "split": "test"
+  },
+  {
+    "plan": [
+      3,
+      3,
+      1
+    ],
+    "text": "wartość masy nie jest równa <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      4,
+      0,
+      0
+    ],
+    "text": "prędkość wynosi <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      4,
+      0,
+      1
+    ],
+    "text": "wartość prędkości to <value> <unit> .",
+    "split": "validation"
+  },
+  {
+    "plan": [
+      4,
+      1,
+      0
+    ],
+    "text": "ile wynosi prędkość w <unit> ?",
+    "split": "test"
+  },
+  {
+    "plan": [
+      4,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość prędkości w <unit> ?",
+    "split": "train"
+  },
+  {
+    "plan": [
+      4,
+      2,
+      0
+    ],
+    "text": "brakuje prędkości . podaj prędkość w <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      4,
+      2,
+      1
+    ],
+    "text": "podaj wartość prędkości w <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      4,
+      3,
+      0
+    ],
+    "text": "prędkość nie wynosi <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      4,
+      3,
+      1
+    ],
+    "text": "wartość prędkości nie jest równa <value> <unit> .",
+    "split": "validation"
+  },
+  {
+    "plan": [
+      5,
+      0,
+      0
+    ],
+    "text": "objętość wynosi <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      5,
+      0,
+      1
+    ],
+    "text": "wartość objętości to <value> <unit> .",
+    "split": "test"
+  },
+  {
+    "plan": [
+      5,
+      1,
+      0
+    ],
+    "text": "ile wynosi objętość w <unit> ?",
+    "split": "train"
+  },
+  {
+    "plan": [
+      5,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość objętości w <unit> ?",
+    "split": "validation"
+  },
+  {
+    "plan": [
+      5,
+      2,
+      0
+    ],
+    "text": "brakuje objętości . podaj objętość w <unit> .",
+    "split": "test"
+  },
+  {
+    "plan": [
+      5,
+      2,
+      1
+    ],
+    "text": "podaj wartość objętości w <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      5,
+      3,
+      0
+    ],
+    "text": "objętość nie wynosi <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      5,
+      3,
+      1
+    ],
+    "text": "wartość objętości nie jest równa <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      6,
+      0,
+      0
+    ],
+    "text": "czas wynosi <value> <unit> .",
+    "split": "validation"
+  },
+  {
+    "plan": [
+      6,
+      0,
+      1
+    ],
+    "text": "wartość czasu to <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      6,
+      1,
+      0
+    ],
+    "text": "ile wynosi czas w <unit> ?",
+    "split": "train"
+  },
+  {
+    "plan": [
+      6,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość czasu w <unit> ?",
+    "split": "test"
+  },
+  {
+    "plan": [
+      6,
+      2,
+      0
+    ],
+    "text": "brakuje czasu . podaj czas w <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      6,
+      2,
+      1
+    ],
+    "text": "podaj wartość czasu w <unit> .",
+    "split": "validation"
+  },
+  {
+    "plan": [
+      6,
+      3,
+      0
+    ],
+    "text": "czas nie wynosi <value> <unit> .",
+    "split": "test"
+  },
+  {
+    "plan": [
+      6,
+      3,
+      1
+    ],
+    "text": "wartość czasu nie jest równa <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      7,
+      0,
+      0
+    ],
+    "text": "pole wynosi <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      7,
+      0,
+      1
+    ],
+    "text": "wartość pola to <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      7,
+      1,
+      0
+    ],
+    "text": "ile wynosi pole w <unit> ?",
+    "split": "validation"
+  },
+  {
+    "plan": [
+      7,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość pola w <unit> ?",
+    "split": "train"
+  },
+  {
+    "plan": [
+      7,
+      2,
+      0
+    ],
+    "text": "brakuje pola . podaj pole w <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      7,
+      2,
+      1
+    ],
+    "text": "podaj wartość pola w <unit> .",
+    "split": "test"
+  },
+  {
+    "plan": [
+      7,
+      3,
+      0
+    ],
+    "text": "pole nie wynosi <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      7,
+      3,
+      1
+    ],
+    "text": "wartość pola nie jest równa <value> <unit> .",
+    "split": "validation"
+  }
+]

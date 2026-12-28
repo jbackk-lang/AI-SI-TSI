@@ -1,0 +1,161 @@
+{
+  "model_id": "TSI-SHARED-EVIDENCE-bc8e21c9",
+  "sha256": "bc8e21c91fd1667e22b0075e84b6decbccf1bb97dc9a5caf1bd1cddfa485475c",
+  "parameters": 266907,
+  "parent_model": "TSI-SHARED-EVIDENCE-e33cfcce",
+  "parent_sha256": "e33cfcce8f602ba3caa18bc88994cf7c5270765745a449d9135ab70196e885c8",
+  "selected_step": 350,
+  "initial_dev": {
+    "n": 480,
+    "correct": 434,
+    "loss": 0.30908344984054564
+  },
+  "training_n": 3840,
+  "dev_n": 480,
+  "test": {
+    "n": 960,
+    "correct": 960,
+    "loss": 0.0005692498564409713
+  },
+  "parent_on_new_test": {
+    "n": 960,
+    "correct": 884,
+    "loss": 0.2521456517279148
+  },
+  "previous_evidence_baseline": 713,
+  "previous_evidence_after": 720,
+  "previous_evidence_n": 720,
+  "by_domain": {
+    "subject_tutor": {
+      "n": 320,
+      "correct": 320
+    },
+    "budget_manager": {
+      "n": 320,
+      "correct": 320
+    },
+    "signal_analyst": {
+      "n": 320,
+      "correct": 320
+    }
+  },
+  "by_class": {
+    "0": {
+      "n": 240,
+      "correct": 240
+    },
+    "1": {
+      "n": 240,
+      "correct": 240
+    },
+    "2": {
+      "n": 240,
+      "correct": 240
+    },
+    "3": {
+      "n": 240,
+      "correct": 240
+    }
+  },
+  "retention_baseline": 640,
+  "retention_after": 640,
+  "retention_n": 640,
+  "gates": {
+    "test_at_least_99_percent": true,
+    "each_domain_at_least_99_percent": true,
+    "each_class_at_least_99_percent": true,
+    "retention_not_lower": true,
+    "previous_evidence_retention_not_lower": true,
+    "new_test_not_lower_than_parent": true
+  },
+  "qualified": true,
+  "history": [
+    {
+      "step": 25,
+      "dev_correct": 478,
+      "dev_n": 480,
+      "dev_loss": 0.017997467952469984
+    },
+    {
+      "step": 50,
+      "dev_correct": 478,
+      "dev_n": 480,
+      "dev_loss": 0.008935535512864589
+    },
+    {
+      "step": 75,
+      "dev_correct": 480,
+      "dev_n": 480,
+      "dev_loss": 0.0028806672741969424
+    },
+    {
+      "step": 100,
+      "dev_correct": 480,
+      "dev_n": 480,
+      "dev_loss": 0.0029005018373330434
+    },
+    {
+      "step": 125,
+      "dev_correct": 480,
+      "dev_n": 480,
+      "dev_loss": 0.0016707830286274354
+    },
+    {
+      "step": 150,
+      "dev_correct": 480,
+      "dev_n": 480,
+      "dev_loss": 0.0014190750817457834
+    },
+    {
+      "step": 175,
+      "dev_correct": 480,
+      "dev_n": 480,
+      "dev_loss": 0.0013023225124925374
+    },
+    {
+      "step": 200,
+      "dev_correct": 480,
+      "dev_n": 480,
+      "dev_loss": 0.0011442952401315174
+    },
+    {
+      "step": 225,
+      "dev_correct": 480,
+      "dev_n": 480,
+      "dev_loss": 0.0009613975494479139
+    },
+    {
+      "step": 250,
+      "dev_correct": 480,
+      "dev_n": 480,
+      "dev_loss": 0.0008503395443161328
+    },
+    {
+      "step": 275,
+      "dev_correct": 480,
+      "dev_n": 480,
+      "dev_loss": 0.0007452814374119043
+    },
+    {
+      "step": 300,
+      "dev_correct": 480,
+      "dev_n": 480,
+      "dev_loss": 0.0006713352592972418
+    },
+    {
+      "step": 325,
+      "dev_correct": 480,
+      "dev_n": 480,
+      "dev_loss": 0.0006167913243795435
+    },
+    {
+      "step": 350,
+      "dev_correct": 480,
+      "dev_n": 480,
+      "dev_loss": 0.0005653560588446756
+    }
+  ],
+  "seconds": 349.7156867980957,
+  "data_sha256": "e61a9ba0d9250c2c1bce9cbc45e40701fd8ac7e0e5ba7530d34d8dc2c5d0a897",
+  "scope": "Synthetic explicit typed facts; no raw language, independent numerical analysis or full-role qualification."
+}

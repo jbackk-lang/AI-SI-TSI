@@ -1,0 +1,212 @@
+[
+  {
+    "id": "unique",
+    "title": "Usuń duplikaty, zachowując kolejność",
+    "code": "def solve(items):\n    return list(dict.fromkeys(items))",
+    "source": "https://docs.python.org/3/tutorial/datastructures.html",
+    "train": [
+      "usuń duplikaty z listy",
+      "unikalne elementy zachowaj kolejność",
+      "remove duplicates preserve order",
+      "deduplicate sequence keeping order",
+      "lista bez duplikatów i bez zmiany kolejności",
+      "wyeliminuj powtórzenia elementów",
+      "unique values first occurrence",
+      "remove repeated values without reordering"
+    ],
+    "evaluation": [
+      "lista bez powtórzeń w tej samej kolejności",
+      "keep original order and remove repeated items"
+    ],
+    "scope": "Fixed reviewed example; not arbitrary generated code."
+  },
+  {
+    "id": "frequency",
+    "title": "Policz wystąpienia elementów",
+    "code": "from collections import Counter\ndef solve(items):\n    return dict(Counter(items))",
+    "source": "https://docs.python.org/3/library/collections.html",
+    "train": [
+      "policz wystąpienia elementów",
+      "częstotliwość elementów listy",
+      "count occurrences in list",
+      "frequency counts of elements",
+      "zlicz ile razy każdy element pojawia się w tablicy",
+      "słownik liczby wystąpień",
+      "count each distinct value",
+      "how often values occur"
+    ],
+    "evaluation": [
+      "ile razy występuje każdy element",
+      "count how often each value appears"
+    ],
+    "scope": "Fixed reviewed example; not arbitrary generated code."
+  },
+  {
+    "id": "sort",
+    "title": "Posortuj liczby rosnąco",
+    "code": "def solve(items):\n    return sorted(items)",
+    "source": "https://docs.python.org/3/tutorial/datastructures.html",
+    "train": [
+      "posortuj liczby rosnąco",
+      "sortowanie listy liczb",
+      "sort numbers ascending",
+      "ascending numeric sort",
+      "liczby od małej do dużej sortowanie",
+      "sort rosnący liczb całkowitych",
+      "sort sequence increasing order",
+      "order integers smallest first"
+    ],
+    "evaluation": [
+      "ułóż liczby od najmniejszej do największej",
+      "sort a sequence of integers"
+    ],
+    "scope": "Fixed reviewed example; not arbitrary generated code."
+  },
+  {
+    "id": "palindrome",
+    "title": "Sprawdź palindrom, ignorując wielkość liter i znaki",
+    "code": "def solve(text):\n    cleaned = \"\".join(c.casefold() for c in text if c.isalnum())\n    return cleaned == cleaned[::-1]",
+    "source": "https://docs.python.org/3/library/stdtypes.html",
+    "train": [
+      "sprawdź czy tekst jest palindromem",
+      "palindrom ignoruj interpunkcję",
+      "check palindrome ignoring case",
+      "palindrome text punctuation",
+      "napis od tyłu taki sam jak od przodu palindrom",
+      "czy tekst w obie strony jest jednakowy",
+      "check string reads same backwards",
+      "palindromic string ignoring spaces"
+    ],
+    "evaluation": [
+      "czy napis czytany odwrotnie jest taki sam",
+      "test a string for palindrome"
+    ],
+    "scope": "Fixed reviewed example; not arbitrary generated code."
+  },
+  {
+    "id": "factorial",
+    "title": "Oblicz silnię nieujemnej liczby całkowitej",
+    "code": "def solve(n):\n    if type(n) is not int or n < 0:\n        raise ValueError(\"Oczekiwano nieujemnej liczby całkowitej\")\n    result = 1\n    for value in range(2, n + 1):\n        result *= value\n    return result",
+    "source": "https://docs.python.org/3/tutorial/controlflow.html",
+    "train": [
+      "oblicz silnię liczby",
+      "silnia iteracyjna",
+      "calculate factorial",
+      "iterative factorial nonnegative integer",
+      "iloczyn liczb od 1 do n silnia",
+      "silnia funkcja dla n",
+      "factorial multiplication one through n",
+      "compute n factorial"
+    ],
+    "evaluation": [
+      "funkcja wyznaczająca silnię n",
+      "find factorial of an integer"
+    ],
+    "scope": "Fixed reviewed example; not arbitrary generated code."
+  },
+  {
+    "id": "prime",
+    "title": "Sprawdź pierwszość liczby całkowitej",
+    "code": "from math import isqrt\ndef solve(n):\n    if type(n) is not int:\n        raise ValueError(\"Oczekiwano liczby całkowitej\")\n    if n < 2:\n        return False\n    return all(n % divisor for divisor in range(2, isqrt(n) + 1))",
+    "source": "https://docs.python.org/3/tutorial/controlflow.html",
+    "train": [
+      "sprawdź liczbę pierwszą",
+      "czy liczba jest pierwsza",
+      "test primality",
+      "check prime number",
+      "liczba pierwsza dwa dzielniki",
+      "czy liczba ma dzielniki inne niż jeden i ona sama",
+      "is integer prime or composite",
+      "primality test for integer"
+    ],
+    "evaluation": [
+      "test czy liczba ma tylko dwa dzielniki",
+      "is this integer a prime"
+    ],
+    "scope": "Fixed reviewed example; not arbitrary generated code."
+  },
+  {
+    "id": "flatten",
+    "title": "Spłaszcz listę o jeden poziom",
+    "code": "def solve(groups):\n    return [item for group in groups for item in group]",
+    "source": "https://docs.python.org/3/tutorial/datastructures.html",
+    "train": [
+      "spłaszcz listę o jeden poziom",
+      "połącz zagnieżdżone listy",
+      "flatten nested lists one level",
+      "flatten list of lists",
+      "lista list do płaskiej listy",
+      "spłaszczenie zagnieżdżenia",
+      "concatenate sublists into one flat list",
+      "flatten nested sequences"
+    ],
+    "evaluation": [
+      "zamień listę list na pojedynczą listę",
+      "flatten one level of nested sequences"
+    ],
+    "scope": "Fixed reviewed example; not arbitrary generated code."
+  },
+  {
+    "id": "chunks",
+    "title": "Podziel listę na porcje",
+    "code": "def solve(items, size):\n    if type(size) is not int or size <= 0:\n        raise ValueError(\"Rozmiar musi być dodatnią liczbą całkowitą\")\n    return [items[i:i + size] for i in range(0, len(items), size)]",
+    "source": "https://docs.python.org/3/tutorial/datastructures.html",
+    "train": [
+      "podziel listę na porcje",
+      "lista w paczkach o zadanym rozmiarze",
+      "split list into chunks",
+      "chunk a sequence by size",
+      "dziel listę na grupy po n elementów",
+      "porcje z listy po trzy elementy",
+      "divide sequence into groups of n",
+      "split items into batches"
+    ],
+    "evaluation": [
+      "podział elementów na grupy po n",
+      "divide a list into fixed size chunks"
+    ],
+    "scope": "Fixed reviewed example; not arbitrary generated code."
+  },
+  {
+    "id": "json",
+    "title": "Odczytaj JSON z tekstu",
+    "code": "import json\ndef solve(text):\n    return json.loads(text)",
+    "source": "https://docs.python.org/3/library/json.html",
+    "train": [
+      "odczytaj JSON z tekstu",
+      "dekodowanie JSON",
+      "parse JSON string",
+      "decode JSON text",
+      "napis JSON do obiektu Python",
+      "deserializacja json dokumentu",
+      "JSON text into dictionary",
+      "load JSON into Python objects"
+    ],
+    "evaluation": [
+      "zamień napis JSON na słownik",
+      "load a JSON document from a string"
+    ],
+    "scope": "Fixed reviewed example; not arbitrary generated code."
+  },
+  {
+    "id": "binary",
+    "title": "Znajdź indeks w posortowanej liście przez bisekcję",
+    "code": "from bisect import bisect_left\ndef solve(items, target):\n    index = bisect_left(items, target)\n    return index if index < len(items) and items[index] == target else -1",
+    "source": "https://docs.python.org/3/library/bisect.html",
+    "train": [
+      "wyszukiwanie binarne w posortowanej liście",
+      "znajdź indeks bisekcją",
+      "binary search sorted list",
+      "bisect index search",
+      "szukaj przez dzielenie przedziału na połowy",
+      "binarne szukanie elementu w uporządkowanej tablicy",
+      "search sorted integers by halving interval",
+      "locate target using bisection"
+    ],
+    "evaluation": [
+      "szukaj elementu dzieląc zakres na połowy",
+      "find value index with binary search"
+    ],
+    "scope": "Fixed reviewed example; not arbitrary generated code."
+  }
+]

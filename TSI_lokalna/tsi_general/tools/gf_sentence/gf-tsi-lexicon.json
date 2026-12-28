@@ -1,0 +1,1484 @@
+{
+  "nouns": {
+    "samolot": {
+      "symbol": "RglAirplaneN",
+      "gf": "airplane_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/samolot"
+      ]
+    },
+    "zwierzę": {
+      "symbol": "RglAnimalN",
+      "gf": "animal_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/zwierz%C4%99"
+      ]
+    },
+    "mieszkanie": {
+      "symbol": "RglApartmentN",
+      "gf": "apartment_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/mieszkanie"
+      ]
+    },
+    "jabłko": {
+      "symbol": "RglAppleN",
+      "gf": "apple_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/jab%C5%82ko"
+      ]
+    },
+    "sztuka": {
+      "symbol": "RglArtN",
+      "gf": "art_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/sztuka"
+      ]
+    },
+    "popiół": {
+      "symbol": "RglAshesN",
+      "gf": "ashes_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/popi%C3%B3%C5%82"
+      ]
+    },
+    "niemowlę": {
+      "symbol": "RglBabyN",
+      "gf": "baby_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/niemowl%C4%99"
+      ]
+    },
+    "bank": {
+      "symbol": "RglBankN",
+      "gf": "bank_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/bank"
+      ]
+    },
+    "kora": {
+      "symbol": "RglBarkN",
+      "gf": "bark_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/kora"
+      ]
+    },
+    "piwo": {
+      "symbol": "RglBeerN",
+      "gf": "beer_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/piwo"
+      ]
+    },
+    "brzuch": {
+      "symbol": "RglBellyN",
+      "gf": "belly_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/brzuch"
+      ]
+    },
+    "rower": {
+      "symbol": "RglBikeN",
+      "gf": "bike_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/rower"
+      ]
+    },
+    "ptak": {
+      "symbol": "RglBirdN",
+      "gf": "bird_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/ptak"
+      ]
+    },
+    "krew": {
+      "symbol": "RglBloodN",
+      "gf": "blood_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/krew"
+      ]
+    },
+    "łódź": {
+      "symbol": "RglBoatN",
+      "gf": "boat_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/%C5%82%C3%B3d%C5%BA"
+      ]
+    },
+    "kość": {
+      "symbol": "RglBoneN",
+      "gf": "bone_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/ko%C5%9B%C4%87"
+      ]
+    },
+    "but": {
+      "symbol": "RglBootN",
+      "gf": "boot_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/but"
+      ]
+    },
+    "szef": {
+      "symbol": "RglBossN",
+      "gf": "boss_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/szef"
+      ]
+    },
+    "chłopiec": {
+      "symbol": "RglBoyN",
+      "gf": "boy_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/ch%C5%82opiec"
+      ]
+    },
+    "chleb": {
+      "symbol": "RglBreadN",
+      "gf": "bread_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/chleb"
+      ]
+    },
+    "pierś": {
+      "symbol": "RglBreastN",
+      "gf": "breast_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/pier%C5%9B"
+      ]
+    },
+    "masło": {
+      "symbol": "RglButterN",
+      "gf": "butter_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/mas%C5%82o"
+      ]
+    },
+    "kamera": {
+      "symbol": "RglCameraN",
+      "gf": "camera_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/kamera"
+      ]
+    },
+    "czapka": {
+      "symbol": "RglCapN",
+      "gf": "cap_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/czapka"
+      ]
+    },
+    "samochód": {
+      "symbol": "RglCarN",
+      "gf": "car_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/samoch%C3%B3d"
+      ]
+    },
+    "dywan": {
+      "symbol": "RglCarpetN",
+      "gf": "carpet_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/dywan"
+      ]
+    },
+    "sufit": {
+      "symbol": "RglCeilingN",
+      "gf": "ceiling_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/sufit"
+      ]
+    },
+    "krzesło": {
+      "symbol": "RglChairN",
+      "gf": "chair_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/krzes%C5%82o"
+      ]
+    },
+    "ser": {
+      "symbol": "RglCheeseN",
+      "gf": "cheese_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/ser"
+      ]
+    },
+    "dziecko": {
+      "symbol": "RglChildN",
+      "gf": "child_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/dziecko"
+      ]
+    },
+    "kościół": {
+      "symbol": "RglChurchN",
+      "gf": "church_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/ko%C5%9Bci%C3%B3%C5%82"
+      ]
+    },
+    "miasto": {
+      "symbol": "RglCityN",
+      "gf": "city_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/miasto"
+      ]
+    },
+    "chmura": {
+      "symbol": "RglCloudN",
+      "gf": "cloud_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/chmura"
+      ]
+    },
+    "płaszcz": {
+      "symbol": "RglCoatN",
+      "gf": "coat_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/p%C5%82aszcz"
+      ]
+    },
+    "komputer": {
+      "symbol": "RglComputerN",
+      "gf": "computer_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/komputer"
+      ]
+    },
+    "kraj": {
+      "symbol": "RglCountryN",
+      "gf": "country_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/kraj"
+      ]
+    },
+    "kuzyn": {
+      "symbol": "RglCousinN",
+      "gf": "cousin_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/kuzyn"
+      ]
+    },
+    "krowa": {
+      "symbol": "RglCowN",
+      "gf": "cow_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/krowa"
+      ]
+    },
+    "dzień": {
+      "symbol": "RglDayN",
+      "gf": "day_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/dzie%C5%84"
+      ]
+    },
+    "lekarz": {
+      "symbol": "RglDoctorN",
+      "gf": "doctor_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/lekarz"
+      ]
+    },
+    "kurz": {
+      "symbol": "RglDustN",
+      "gf": "dust_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/kurz"
+      ]
+    },
+    "ucho": {
+      "symbol": "RglEarN",
+      "gf": "ear_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/ucho"
+      ]
+    },
+    "ziemia": {
+      "symbol": "RglEarthN",
+      "gf": "earth_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/ziemia"
+      ]
+    },
+    "jajko": {
+      "symbol": "RglEggN",
+      "gf": "egg_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/jajko"
+      ]
+    },
+    "wróg": {
+      "symbol": "RglEnemyN",
+      "gf": "enemy_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/wr%C3%B3g"
+      ]
+    },
+    "oko": {
+      "symbol": "RglEyeN",
+      "gf": "eye_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/oko"
+      ]
+    },
+    "fabryka": {
+      "symbol": "RglFactoryN",
+      "gf": "factory_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/fabryka"
+      ]
+    },
+    "tłuszcz": {
+      "symbol": "RglFatN",
+      "gf": "fat_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/t%C5%82uszcz"
+      ]
+    },
+    "sprężyna": {
+      "symbol": "RglFeatherN",
+      "gf": "feather_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/spr%C4%99%C5%BCyna"
+      ]
+    },
+    "paznokieć": {
+      "symbol": "RglFingernailN",
+      "gf": "fingernail_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/paznokie%C4%87"
+      ]
+    },
+    "ogień": {
+      "symbol": "RglFireN",
+      "gf": "fire_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/ogie%C5%84"
+      ]
+    },
+    "ryba": {
+      "symbol": "RglFishN",
+      "gf": "fish_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/Ryba",
+        "https://pl.wiktionary.org/wiki/ryba"
+      ]
+    },
+    "podłoga": {
+      "symbol": "RglFloorN",
+      "gf": "floor_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/pod%C5%82oga"
+      ]
+    },
+    "kwiat": {
+      "symbol": "RglFlowerN",
+      "gf": "flower_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/kwiat"
+      ]
+    },
+    "mgła": {
+      "symbol": "RglFogN",
+      "gf": "fog_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/mg%C5%82a"
+      ]
+    },
+    "stopa": {
+      "symbol": "RglFootN",
+      "gf": "foot_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/stopa"
+      ]
+    },
+    "lodówka": {
+      "symbol": "RglFridgeN",
+      "gf": "fridge_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/lod%C3%B3wka"
+      ]
+    },
+    "przyjaciel": {
+      "symbol": "RglFriendN",
+      "gf": "friend_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/przyjaciel"
+      ]
+    },
+    "owoc": {
+      "symbol": "RglFruitN",
+      "gf": "fruit_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/owoc"
+      ]
+    },
+    "dziewczyna": {
+      "symbol": "RglGirlN",
+      "gf": "girl_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/dziewczyna"
+      ]
+    },
+    "rękawica": {
+      "symbol": "RglGloveN",
+      "gf": "glove_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/r%C4%99kawica"
+      ]
+    },
+    "złoto": {
+      "symbol": "RglGoldN",
+      "gf": "gold_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/z%C5%82oto"
+      ]
+    },
+    "gramatyka": {
+      "symbol": "RglGrammarN",
+      "gf": "grammar_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/gramatyka"
+      ]
+    },
+    "trawa": {
+      "symbol": "RglGrassN",
+      "gf": "grass_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/trawa"
+      ]
+    },
+    "włos": {
+      "symbol": "RglHairN",
+      "gf": "hair_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/w%C5%82os"
+      ]
+    },
+    "ręka": {
+      "symbol": "RglHandN",
+      "gf": "hand_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/r%C4%99ka"
+      ]
+    },
+    "port": {
+      "symbol": "RglHarbourN",
+      "gf": "harbour_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/port"
+      ]
+    },
+    "kapelusz": {
+      "symbol": "RglHatN",
+      "gf": "hat_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/kapelusz"
+      ]
+    },
+    "głowa": {
+      "symbol": "RglHeadN",
+      "gf": "head_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/g%C5%82owa"
+      ]
+    },
+    "serce": {
+      "symbol": "RglHeartN",
+      "gf": "heart_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/serce"
+      ]
+    },
+    "wzgórze": {
+      "symbol": "RglHillN",
+      "gf": "hill_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/wzg%C3%B3rze"
+      ]
+    },
+    "róg": {
+      "symbol": "RglHornN",
+      "gf": "horn_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/r%C3%B3g"
+      ]
+    },
+    "koń": {
+      "symbol": "RglHorseN",
+      "gf": "horse_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/ko%C5%84"
+      ]
+    },
+    "mąż": {
+      "symbol": "RglHusbandN",
+      "gf": "husband_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/m%C4%85%C5%BC"
+      ]
+    },
+    "lód": {
+      "symbol": "RglIceN",
+      "gf": "ice_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/l%C3%B3d"
+      ]
+    },
+    "przemysł": {
+      "symbol": "RglIndustryN",
+      "gf": "industry_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/przemys%C5%82"
+      ]
+    },
+    "żelazo": {
+      "symbol": "RglIronN",
+      "gf": "iron_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/%C5%BCelazo"
+      ]
+    },
+    "król": {
+      "symbol": "RglKingN",
+      "gf": "king_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/kr%C3%B3l"
+      ]
+    },
+    "kolano": {
+      "symbol": "RglKneeN",
+      "gf": "knee_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/kolano"
+      ]
+    },
+    "jezioro": {
+      "symbol": "RglLakeN",
+      "gf": "lake_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/jezioro"
+      ]
+    },
+    "lampa": {
+      "symbol": "RglLampN",
+      "gf": "lamp_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/lampa"
+      ]
+    },
+    "język": {
+      "symbol": "RglLanguageN",
+      "gf": "language_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/j%C4%99zyk"
+      ]
+    },
+    "liść": {
+      "symbol": "RglLeafN",
+      "gf": "leaf_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/li%C5%9B%C4%87"
+      ]
+    },
+    "skóra": {
+      "symbol": "RglLeatherN",
+      "gf": "leather_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/sk%C3%B3ra"
+      ]
+    },
+    "noga": {
+      "symbol": "RglLegN",
+      "gf": "leg_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/noga"
+      ]
+    },
+    "wątroba": {
+      "symbol": "RglLiverN",
+      "gf": "liver_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/w%C4%85troba"
+      ]
+    },
+    "wesz": {
+      "symbol": "RglLouseN",
+      "gf": "louse_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/wesz"
+      ]
+    },
+    "miłość": {
+      "symbol": "RglLoveN",
+      "gf": "love_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/mi%C5%82o%C5%9B%C4%87"
+      ]
+    },
+    "mężczyzna": {
+      "symbol": "RglManN",
+      "gf": "man_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/m%C4%99%C5%BCczyzna"
+      ]
+    },
+    "mięso": {
+      "symbol": "RglMeatN",
+      "gf": "meat_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/mi%C4%99so"
+      ]
+    },
+    "mleko": {
+      "symbol": "RglMilkN",
+      "gf": "milk_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/mleko"
+      ]
+    },
+    "księżyc": {
+      "symbol": "RglMoonN",
+      "gf": "moon_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/ksi%C4%99%C5%BCyc"
+      ]
+    },
+    "góra": {
+      "symbol": "RglMountainN",
+      "gf": "mountain_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/g%C3%B3ra"
+      ]
+    },
+    "muzyka": {
+      "symbol": "RglMusicN",
+      "gf": "music_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/muzyka"
+      ]
+    },
+    "imię": {
+      "symbol": "RglNameN",
+      "gf": "name_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/imi%C4%99"
+      ]
+    },
+    "szyja": {
+      "symbol": "RglNeckN",
+      "gf": "neck_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/szyja"
+      ]
+    },
+    "gazeta": {
+      "symbol": "RglNewspaperN",
+      "gf": "newspaper_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/gazeta"
+      ]
+    },
+    "noc": {
+      "symbol": "RglNightN",
+      "gf": "night_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/noc"
+      ]
+    },
+    "nos": {
+      "symbol": "RglNoseN",
+      "gf": "nose_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/nos"
+      ]
+    },
+    "liczba": {
+      "symbol": "RglNumberN",
+      "gf": "number_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/liczba"
+      ]
+    },
+    "olej": {
+      "symbol": "RglOilN",
+      "gf": "oil_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/olej"
+      ]
+    },
+    "papier": {
+      "symbol": "RglPaperN",
+      "gf": "paper_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/papier"
+      ]
+    },
+    "pokój": {
+      "symbol": "RglPeaceN",
+      "gf": "peace_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/pok%C3%B3j"
+      ]
+    },
+    "ołówek": {
+      "symbol": "RglPenN",
+      "gf": "pen_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/o%C5%82%C3%B3wek"
+      ]
+    },
+    "osoba": {
+      "symbol": "RglPersonN",
+      "gf": "person_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/osoba"
+      ]
+    },
+    "planeta": {
+      "symbol": "RglPlanetN",
+      "gf": "planet_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/planeta"
+      ]
+    },
+    "plastik": {
+      "symbol": "RglPlasticN",
+      "gf": "plastic_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/plastik"
+      ]
+    },
+    "policjant": {
+      "symbol": "RglPolicemanN",
+      "gf": "policeman_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/policjant"
+      ]
+    },
+    "ksiądz": {
+      "symbol": "RglPriestN",
+      "gf": "priest_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/ksi%C4%85dz"
+      ]
+    },
+    "królowa": {
+      "symbol": "RglQueenN",
+      "gf": "queen_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/kr%C3%B3lowa"
+      ]
+    },
+    "pytanie": {
+      "symbol": "RglQuestionN",
+      "gf": "question_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/pytanie"
+      ]
+    },
+    "radio": {
+      "symbol": "RglRadioN",
+      "gf": "radio_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/radio"
+      ]
+    },
+    "deszcz": {
+      "symbol": "RglRainN",
+      "gf": "rain_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/deszcz"
+      ]
+    },
+    "powód": {
+      "symbol": "RglReasonN",
+      "gf": "reason_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/pow%C3%B3d"
+      ]
+    },
+    "religia": {
+      "symbol": "RglReligionN",
+      "gf": "religion_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/religia"
+      ]
+    },
+    "restauracja": {
+      "symbol": "RglRestaurantN",
+      "gf": "restaurant_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/restauracja"
+      ]
+    },
+    "rzeka": {
+      "symbol": "RglRiverN",
+      "gf": "river_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/rzeka"
+      ]
+    },
+    "droga": {
+      "symbol": "RglRoadN",
+      "gf": "road_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/droga"
+      ]
+    },
+    "skała": {
+      "symbol": "RglRockN",
+      "gf": "rock_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/ska%C5%82a"
+      ]
+    },
+    "dach": {
+      "symbol": "RglRoofN",
+      "gf": "roof_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/dach"
+      ]
+    },
+    "korzeń": {
+      "symbol": "RglRootN",
+      "gf": "root_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/korze%C5%84"
+      ]
+    },
+    "lina": {
+      "symbol": "RglRopeN",
+      "gf": "rope_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/lina"
+      ]
+    },
+    "gumka": {
+      "symbol": "RglRubberN",
+      "gf": "rubber_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/gumka"
+      ]
+    },
+    "reguła": {
+      "symbol": "RglRuleN",
+      "gf": "rule_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/regu%C5%82a"
+      ]
+    },
+    "sól": {
+      "symbol": "RglSaltN",
+      "gf": "salt_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/s%C3%B3l"
+      ]
+    },
+    "piasek": {
+      "symbol": "RglSandN",
+      "gf": "sand_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/piasek"
+      ]
+    },
+    "szkoła": {
+      "symbol": "RglSchoolN",
+      "gf": "school_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/szko%C5%82a"
+      ]
+    },
+    "nauka": {
+      "symbol": "RglScienceN",
+      "gf": "science_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/nauka"
+      ]
+    },
+    "morze": {
+      "symbol": "RglSeaN",
+      "gf": "sea_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/morze"
+      ]
+    },
+    "nasienie": {
+      "symbol": "RglSeedN",
+      "gf": "seed_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/nasienie"
+      ]
+    },
+    "owca": {
+      "symbol": "RglSheepN",
+      "gf": "sheep_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/owca"
+      ]
+    },
+    "statek": {
+      "symbol": "RglShipN",
+      "gf": "ship_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/statek"
+      ]
+    },
+    "koszula": {
+      "symbol": "RglShirtN",
+      "gf": "shirt_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/koszula"
+      ]
+    },
+    "sklep": {
+      "symbol": "RglShopN",
+      "gf": "shop_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/sklep"
+      ]
+    },
+    "srebro": {
+      "symbol": "RglSilverN",
+      "gf": "silver_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/srebro"
+      ]
+    },
+    "siostra": {
+      "symbol": "RglSisterN",
+      "gf": "sister_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/siostra"
+      ]
+    },
+    "niebo": {
+      "symbol": "RglSkyN",
+      "gf": "sky_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/niebo"
+      ]
+    },
+    "dym": {
+      "symbol": "RglSmokeN",
+      "gf": "smoke_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/dym"
+      ]
+    },
+    "wąż": {
+      "symbol": "RglSnakeN",
+      "gf": "snake_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/w%C4%85%C5%BC"
+      ]
+    },
+    "śnieg": {
+      "symbol": "RglSnowN",
+      "gf": "snow_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/%C5%9Bnieg"
+      ]
+    },
+    "skarpetka": {
+      "symbol": "RglSockN",
+      "gf": "sock_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/skarpetka"
+      ]
+    },
+    "piosenka": {
+      "symbol": "RglSongN",
+      "gf": "song_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/piosenka"
+      ]
+    },
+    "gwiazda": {
+      "symbol": "RglStarN",
+      "gf": "star_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/gwiazda"
+      ]
+    },
+    "stal": {
+      "symbol": "RglSteelN",
+      "gf": "steel_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/stal"
+      ]
+    },
+    "patyk": {
+      "symbol": "RglStickN",
+      "gf": "stick_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/patyk"
+      ]
+    },
+    "kamień": {
+      "symbol": "RglStoneN",
+      "gf": "stone_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/kamie%C5%84"
+      ]
+    },
+    "piec": {
+      "symbol": "RglStoveN",
+      "gf": "stove_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/piec"
+      ]
+    },
+    "student": {
+      "symbol": "RglStudentN",
+      "gf": "student_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/student"
+      ]
+    },
+    "słońce": {
+      "symbol": "RglSunN",
+      "gf": "sun_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/s%C5%82o%C5%84ce"
+      ]
+    },
+    "stół": {
+      "symbol": "RglTableN",
+      "gf": "table_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/st%C3%B3%C5%82"
+      ]
+    },
+    "ogon": {
+      "symbol": "RglTailN",
+      "gf": "tail_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/ogon"
+      ]
+    },
+    "nauczyciel": {
+      "symbol": "RglTeacherN",
+      "gf": "teacher_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/nauczyciel"
+      ]
+    },
+    "telewizja": {
+      "symbol": "RglTelevisionN",
+      "gf": "television_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/telewizja"
+      ]
+    },
+    "ząb": {
+      "symbol": "RglToothN",
+      "gf": "tooth_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/z%C4%85b"
+      ]
+    },
+    "pociąg": {
+      "symbol": "RglTrainN",
+      "gf": "train_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/poci%C4%85g"
+      ]
+    },
+    "drzewo": {
+      "symbol": "RglTreeN",
+      "gf": "tree_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/drzewo"
+      ]
+    },
+    "uniwersytet": {
+      "symbol": "RglUniversityN",
+      "gf": "university_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/uniwersytet"
+      ]
+    },
+    "wieś": {
+      "symbol": "RglVillageN",
+      "gf": "village_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/wie%C5%9B"
+      ]
+    },
+    "wojna": {
+      "symbol": "RglWarN",
+      "gf": "war_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/wojna"
+      ]
+    },
+    "woda": {
+      "symbol": "RglWaterN",
+      "gf": "water_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/woda"
+      ]
+    },
+    "żona": {
+      "symbol": "RglWifeN",
+      "gf": "wife_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/%C5%BCona"
+      ]
+    },
+    "wiatr": {
+      "symbol": "RglWindN",
+      "gf": "wind_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/wiatr"
+      ]
+    },
+    "okno": {
+      "symbol": "RglWindowN",
+      "gf": "window_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/okno"
+      ]
+    },
+    "wino": {
+      "symbol": "RglWineN",
+      "gf": "wine_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/wino"
+      ]
+    },
+    "skrzydło": {
+      "symbol": "RglWingN",
+      "gf": "wing_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/skrzyd%C5%82o"
+      ]
+    },
+    "kobieta": {
+      "symbol": "RglWomanN",
+      "gf": "woman_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/kobieta"
+      ]
+    },
+    "drewno": {
+      "symbol": "RglWoodN",
+      "gf": "wood_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/drewno"
+      ]
+    },
+    "robak": {
+      "symbol": "RglWormN",
+      "gf": "worm_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/robak"
+      ]
+    },
+    "rok": {
+      "symbol": "RglYearN",
+      "gf": "year_N",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/rok"
+      ]
+    }
+  },
+  "adjectives": {
+    "zły": {
+      "symbol": "RglBadA",
+      "gf": "bad_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/z%C5%82y"
+      ]
+    },
+    "piękny": {
+      "symbol": "RglBeautifulA",
+      "gf": "beautiful_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/pi%C4%99kny"
+      ]
+    },
+    "czarny": {
+      "symbol": "RglBlackA",
+      "gf": "black_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/czarny"
+      ]
+    },
+    "niebieski": {
+      "symbol": "RglBlueA",
+      "gf": "blue_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/niebieski"
+      ]
+    },
+    "szeroki": {
+      "symbol": "RglBroadA",
+      "gf": "broad_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/szeroki"
+      ]
+    },
+    "brązowy": {
+      "symbol": "RglBrownA",
+      "gf": "brown_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/br%C4%85zowy"
+      ]
+    },
+    "poprawny": {
+      "symbol": "RglCorrectA",
+      "gf": "correct_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/poprawny"
+      ]
+    },
+    "czysty": {
+      "symbol": "RglCleanA",
+      "gf": "clean_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/czysty"
+      ]
+    },
+    "mądry": {
+      "symbol": "RglCleverA",
+      "gf": "clever_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/m%C4%85dry"
+      ]
+    },
+    "zimny": {
+      "symbol": "RglColdA",
+      "gf": "cold_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/zimny"
+      ]
+    },
+    "brudny": {
+      "symbol": "RglDirtyA",
+      "gf": "dirty_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/brudny"
+      ]
+    },
+    "suchy": {
+      "symbol": "RglDryA",
+      "gf": "dry_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/suchy"
+      ]
+    },
+    "tępy": {
+      "symbol": "RglDullA",
+      "gf": "dull_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/t%C4%99py"
+      ]
+    },
+    "pełny": {
+      "symbol": "RglFullA",
+      "gf": "full_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/pe%C5%82ny"
+      ]
+    },
+    "dobry": {
+      "symbol": "RglGoodA",
+      "gf": "good_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/dobry"
+      ]
+    },
+    "zielony": {
+      "symbol": "RglGreenA",
+      "gf": "green_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/zielony"
+      ]
+    },
+    "gorący": {
+      "symbol": "RglHotA",
+      "gf": "hot_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/gor%C4%85cy"
+      ]
+    },
+    "ważny": {
+      "symbol": "RglImportantA",
+      "gf": "important_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/wa%C5%BCny"
+      ]
+    },
+    "długi": {
+      "symbol": "RglLongA",
+      "gf": "long_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/d%C5%82ugi"
+      ]
+    },
+    "wąski": {
+      "symbol": "RglNarrowA",
+      "gf": "narrow_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/w%C4%85ski"
+      ]
+    },
+    "nowy": {
+      "symbol": "RglNewA",
+      "gf": "new_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/nowy"
+      ]
+    },
+    "czerwony": {
+      "symbol": "RglRedA",
+      "gf": "red_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/czerwony"
+      ]
+    },
+    "krótki": {
+      "symbol": "RglShortA",
+      "gf": "short_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/kr%C3%B3tki"
+      ]
+    },
+    "głupi": {
+      "symbol": "RglStupidA",
+      "gf": "stupid_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/g%C5%82upi"
+      ]
+    },
+    "gruby": {
+      "symbol": "RglThickA",
+      "gf": "thick_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/gruby"
+      ]
+    },
+    "cienki": {
+      "symbol": "RglThinA",
+      "gf": "thin_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/cienki"
+      ]
+    },
+    "brzydki": {
+      "symbol": "RglUglyA",
+      "gf": "ugly_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/brzydki"
+      ]
+    },
+    "ciepły": {
+      "symbol": "RglWarmA",
+      "gf": "warm_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/ciep%C5%82y"
+      ]
+    },
+    "biały": {
+      "symbol": "RglWhiteA",
+      "gf": "white_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/bia%C5%82y"
+      ]
+    },
+    "żółty": {
+      "symbol": "RglYellowA",
+      "gf": "yellow_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/%C5%BC%C3%B3%C5%82ty"
+      ]
+    },
+    "młody": {
+      "symbol": "RglYoungA",
+      "gf": "young_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/m%C5%82ody"
+      ]
+    },
+    "pusty": {
+      "symbol": "RglEmptyA",
+      "gf": "empty_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/pusty"
+      ]
+    },
+    "gotowy": {
+      "symbol": "RglReadyA",
+      "gf": "ready_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/gotowy"
+      ]
+    },
+    "niepewny": {
+      "symbol": "RglUncertainA",
+      "gf": "uncertain_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/niepewny"
+      ]
+    },
+    "ciężki": {
+      "symbol": "RglHeavyA",
+      "gf": "heavy_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/ci%C4%99%C5%BCki"
+      ]
+    },
+    "bliski": {
+      "symbol": "RglNearA",
+      "gf": "near_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/bliski"
+      ]
+    },
+    "zepsuty": {
+      "symbol": "RglRottenA",
+      "gf": "rotten_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/zepsuty"
+      ]
+    },
+    "okrągły": {
+      "symbol": "RglRoundA",
+      "gf": "round_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/okr%C4%85g%C5%82y"
+      ]
+    },
+    "ostry": {
+      "symbol": "RglSharpA",
+      "gf": "sharp_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/ostry"
+      ]
+    },
+    "gładki": {
+      "symbol": "RglSmoothA",
+      "gf": "smooth_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/g%C5%82adki"
+      ]
+    },
+    "prosty": {
+      "symbol": "RglStraightA",
+      "gf": "straight_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/prosty"
+      ]
+    },
+    "mokry": {
+      "symbol": "RglWetA",
+      "gf": "wet_A",
+      "tsi_sources": [
+        "https://pl.wiktionary.org/wiki/mokry"
+      ]
+    }
+  }
+}

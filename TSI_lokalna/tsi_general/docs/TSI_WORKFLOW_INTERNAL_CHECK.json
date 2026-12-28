@@ -1,0 +1,8 @@
+{
+  "internal_workflow": "passed",
+  "pause_and_new_instance_resume": "passed",
+  "prior_core_response_unchanged": true,
+  "shared_model": "TSI-SHARED-EVIDENCE-bc8e21c9",
+  "native_model": "TSI-NATIVE-H512-P2054186-9deec43d",
+  "executions": 2
+}

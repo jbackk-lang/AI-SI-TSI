@@ -1,0 +1,3724 @@
+[
+  {
+    "session": "role",
+    "input": "Przeczytaj: Alicja daje zieloną książkę Oskarowi.",
+    "answer": "Przeczytałem tekst. Możesz o niego zapytać albo poprosić o skrót lub zmianę.",
+    "status": "conversation_result",
+    "meaning_state": null,
+    "details": {
+      "meaning_matrix": {
+        "frames": [
+          {
+            "actor": "alicja",
+            "action": "przekazuje",
+            "action_lemma": "dawać",
+            "object": "ksiazka",
+            "recipient": "oskar",
+            "time": "",
+            "location": "",
+            "tense": "present",
+            "modal": "actual",
+            "negated": false,
+            "condition": "",
+            "source": "Alicja daje zieloną książkę Oskarowi.",
+            "question_slot": "",
+            "aspect": "imperf",
+            "actor_number": "sg",
+            "object_number": "sg",
+            "recipient_number": "sg",
+            "prepositions": [],
+            "case_assignments": [
+              {
+                "role": "actor",
+                "surface": "Alicja",
+                "lemma": "Alicja",
+                "case": "nom",
+                "number": "sg",
+                "gender": "f",
+                "source": "Morfeusz/SGJP",
+                "modifiers": [],
+                "alternatives": [
+                  {
+                    "role": "actor",
+                    "surface": "Alicja",
+                    "lemma": "Alicja",
+                    "case": "nom",
+                    "number": "sg",
+                    "gender": "f",
+                    "source": "Morfeusz/SGJP",
+                    "modifiers": []
+                  }
+                ]
+              },
+              {
+                "role": "object",
+                "surface": "zieloną książkę",
+                "lemma": "książka",
+                "case": "acc",
+                "number": "sg",
+                "gender": "f",
+                "source": "Morfeusz/SGJP",
+                "modifiers": [
+                  [
+                    "zielony",
+                    "pos"
+                  ]
+                ],
+                "alternatives": [
+                  {
+                    "role": "object",
+                    "surface": "zieloną książkę",
+                    "lemma": "książka",
+                    "case": "acc",
+                    "number": "sg",
+                    "gender": "f",
+                    "source": "Morfeusz/SGJP",
+                    "modifiers": [
+                      [
+                        "zielony",
+                        "pos"
+                      ]
+                    ]
+                  }
+                ]
+              },
+              {
+                "role": "recipient",
+                "surface": "Oskarowi",
+                "lemma": "Oskar",
+                "case": "dat",
+                "number": "sg",
+                "gender": "m1",
+                "source": "Morfeusz/SGJP",
+                "modifiers": [],
+                "alternatives": [
+                  {
+                    "role": "recipient",
+                    "surface": "Oskarowi",
+                    "lemma": "Oskar",
+                    "case": "dat",
+                    "number": "sg",
+                    "gender": "m1",
+                    "source": "Morfeusz/SGJP",
+                    "modifiers": []
+                  }
+                ]
+              }
+            ],
+            "role_modifiers": {
+              "actor": [],
+              "object": [
+                [
+                  "zielony",
+                  "pos"
+                ]
+              ],
+              "recipient": []
+            },
+            "rule_trace": {
+              "verb": "dawać",
+              "case_vector": [
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              "negation_transform": false,
+              "case_columns": [
+                "nom",
+                "gen",
+                "dat",
+                "acc",
+                "inst",
+                "loc",
+                "voc"
+              ]
+            }
+          }
+        ],
+        "unparsed": [],
+        "conflicts": [],
+        "complete": true,
+        "scope": "bounded_relational_frames_v1",
+        "provenance": "user_text"
+      }
+    }
+  },
+  {
+    "session": "role",
+    "input": "Komu Alicja daje zieloną książkę?",
+    "answer": "Oskar.\n„Alicja daje zieloną książkę Oskarowi.”",
+    "status": "conversation_result",
+    "meaning_state": "supported",
+    "details": {
+      "meaning_validation": {
+        "state": "supported",
+        "answer": "Oskar.\n„Alicja daje zieloną książkę Oskarowi.”",
+        "evidence": [
+          "Alicja daje zieloną książkę Oskarowi."
+        ],
+        "matrix": {
+          "frames": [
+            {
+              "actor": "alicja",
+              "action": "przekazuje",
+              "action_lemma": "dawać",
+              "object": "ksiazka",
+              "recipient": "oskar",
+              "time": "",
+              "location": "",
+              "tense": "present",
+              "modal": "actual",
+              "negated": false,
+              "condition": "",
+              "source": "Alicja daje zieloną książkę Oskarowi.",
+              "question_slot": "",
+              "aspect": "imperf",
+              "actor_number": "sg",
+              "object_number": "sg",
+              "recipient_number": "sg",
+              "prepositions": [],
+              "case_assignments": [
+                {
+                  "role": "actor",
+                  "surface": "Alicja",
+                  "lemma": "Alicja",
+                  "case": "nom",
+                  "number": "sg",
+                  "gender": "f",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": [],
+                  "alternatives": [
+                    {
+                      "role": "actor",
+                      "surface": "Alicja",
+                      "lemma": "Alicja",
+                      "case": "nom",
+                      "number": "sg",
+                      "gender": "f",
+                      "source": "Morfeusz/SGJP",
+                      "modifiers": []
+                    }
+                  ]
+                },
+                {
+                  "role": "object",
+                  "surface": "zieloną książkę",
+                  "lemma": "książka",
+                  "case": "acc",
+                  "number": "sg",
+                  "gender": "f",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": [
+                    [
+                      "zielony",
+                      "pos"
+                    ]
+                  ],
+                  "alternatives": [
+                    {
+                      "role": "object",
+                      "surface": "zieloną książkę",
+                      "lemma": "książka",
+                      "case": "acc",
+                      "number": "sg",
+                      "gender": "f",
+                      "source": "Morfeusz/SGJP",
+                      "modifiers": [
+                        [
+                          "zielony",
+                          "pos"
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "role": "recipient",
+                  "surface": "Oskarowi",
+                  "lemma": "Oskar",
+                  "case": "dat",
+                  "number": "sg",
+                  "gender": "m1",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": [],
+                  "alternatives": [
+                    {
+                      "role": "recipient",
+                      "surface": "Oskarowi",
+                      "lemma": "Oskar",
+                      "case": "dat",
+                      "number": "sg",
+                      "gender": "m1",
+                      "source": "Morfeusz/SGJP",
+                      "modifiers": []
+                    }
+                  ]
+                }
+              ],
+              "role_modifiers": {
+                "actor": [],
+                "object": [
+                  [
+                    "zielony",
+                    "pos"
+                  ]
+                ],
+                "recipient": []
+              },
+              "rule_trace": {
+                "verb": "dawać",
+                "case_vector": [
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "negation_transform": false,
+                "case_columns": [
+                  "nom",
+                  "gen",
+                  "dat",
+                  "acc",
+                  "inst",
+                  "loc",
+                  "voc"
+                ]
+              }
+            }
+          ],
+          "unparsed": [],
+          "conflicts": [],
+          "complete": true,
+          "scope": "bounded_relational_frames_v1",
+          "provenance": "user_text"
+        },
+        "query": {
+          "actor": "alicja",
+          "action": "przekazuje",
+          "action_lemma": "dawać",
+          "object": "ksiazka",
+          "recipient": "*",
+          "time": "",
+          "location": "",
+          "tense": "present",
+          "modal": "actual",
+          "negated": false,
+          "condition": "",
+          "source": "Komu Alicja daje zieloną książkę?",
+          "question_slot": "recipient",
+          "aspect": "imperf",
+          "actor_number": "sg",
+          "object_number": "sg",
+          "recipient_number": "",
+          "prepositions": [],
+          "case_assignments": [
+            {
+              "role": "actor",
+              "surface": "Alicja",
+              "lemma": "Alicja",
+              "case": "nom",
+              "number": "sg",
+              "gender": "f",
+              "source": "Morfeusz/SGJP",
+              "modifiers": [],
+              "alternatives": [
+                {
+                  "role": "actor",
+                  "surface": "Alicja",
+                  "lemma": "Alicja",
+                  "case": "nom",
+                  "number": "sg",
+                  "gender": "f",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": []
+                }
+              ]
+            },
+            {
+              "role": "object",
+              "surface": "zieloną książkę",
+              "lemma": "książka",
+              "case": "acc",
+              "number": "sg",
+              "gender": "f",
+              "source": "Morfeusz/SGJP",
+              "modifiers": [
+                [
+                  "zielony",
+                  "pos"
+                ]
+              ],
+              "alternatives": [
+                {
+                  "role": "object",
+                  "surface": "zieloną książkę",
+                  "lemma": "książka",
+                  "case": "acc",
+                  "number": "sg",
+                  "gender": "f",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": [
+                    [
+                      "zielony",
+                      "pos"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          "role_modifiers": {
+            "actor": [],
+            "object": [
+              [
+                "zielony",
+                "pos"
+              ]
+            ]
+          },
+          "rule_trace": {
+            "verb": "dawać",
+            "case_vector": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "negation_transform": false,
+            "case_columns": [
+              "nom",
+              "gen",
+              "dat",
+              "acc",
+              "inst",
+              "loc",
+              "voc"
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "session": "role",
+    "input": "Czy Oskar daje zieloną książkę Alicji?",
+    "answer": "Nie mam potwierdzenia tej wersji. Sprawdź wykonawcę, odbiorcę, obiekt, czas oraz to, czy mowa o możliwości czy o wykonanym działaniu.",
+    "status": "needs_clarification",
+    "meaning_state": "unknown",
+    "details": {
+      "meaning_validation": {
+        "state": "unknown",
+        "answer": "Nie mam potwierdzenia tej wersji. Sprawdź wykonawcę, odbiorcę, obiekt, czas oraz to, czy mowa o możliwości czy o wykonanym działaniu.",
+        "evidence": [],
+        "matrix": {
+          "frames": [
+            {
+              "actor": "alicja",
+              "action": "przekazuje",
+              "action_lemma": "dawać",
+              "object": "ksiazka",
+              "recipient": "oskar",
+              "time": "",
+              "location": "",
+              "tense": "present",
+              "modal": "actual",
+              "negated": false,
+              "condition": "",
+              "source": "Alicja daje zieloną książkę Oskarowi.",
+              "question_slot": "",
+              "aspect": "imperf",
+              "actor_number": "sg",
+              "object_number": "sg",
+              "recipient_number": "sg",
+              "prepositions": [],
+              "case_assignments": [
+                {
+                  "role": "actor",
+                  "surface": "Alicja",
+                  "lemma": "Alicja",
+                  "case": "nom",
+                  "number": "sg",
+                  "gender": "f",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": [],
+                  "alternatives": [
+                    {
+                      "role": "actor",
+                      "surface": "Alicja",
+                      "lemma": "Alicja",
+                      "case": "nom",
+                      "number": "sg",
+                      "gender": "f",
+                      "source": "Morfeusz/SGJP",
+                      "modifiers": []
+                    }
+                  ]
+                },
+                {
+                  "role": "object",
+                  "surface": "zieloną książkę",
+                  "lemma": "książka",
+                  "case": "acc",
+                  "number": "sg",
+                  "gender": "f",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": [
+                    [
+                      "zielony",
+                      "pos"
+                    ]
+                  ],
+                  "alternatives": [
+                    {
+                      "role": "object",
+                      "surface": "zieloną książkę",
+                      "lemma": "książka",
+                      "case": "acc",
+                      "number": "sg",
+                      "gender": "f",
+                      "source": "Morfeusz/SGJP",
+                      "modifiers": [
+                        [
+                          "zielony",
+                          "pos"
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "role": "recipient",
+                  "surface": "Oskarowi",
+                  "lemma": "Oskar",
+                  "case": "dat",
+                  "number": "sg",
+                  "gender": "m1",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": [],
+                  "alternatives": [
+                    {
+                      "role": "recipient",
+                      "surface": "Oskarowi",
+                      "lemma": "Oskar",
+                      "case": "dat",
+                      "number": "sg",
+                      "gender": "m1",
+                      "source": "Morfeusz/SGJP",
+                      "modifiers": []
+                    }
+                  ]
+                }
+              ],
+              "role_modifiers": {
+                "actor": [],
+                "object": [
+                  [
+                    "zielony",
+                    "pos"
+                  ]
+                ],
+                "recipient": []
+              },
+              "rule_trace": {
+                "verb": "dawać",
+                "case_vector": [
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "negation_transform": false,
+                "case_columns": [
+                  "nom",
+                  "gen",
+                  "dat",
+                  "acc",
+                  "inst",
+                  "loc",
+                  "voc"
+                ]
+              }
+            }
+          ],
+          "unparsed": [],
+          "conflicts": [],
+          "complete": true,
+          "scope": "bounded_relational_frames_v1",
+          "provenance": "user_text"
+        },
+        "query": {
+          "actor": "oskar",
+          "action": "przekazuje",
+          "action_lemma": "dawać",
+          "object": "ksiazka",
+          "recipient": "alicja",
+          "time": "",
+          "location": "",
+          "tense": "present",
+          "modal": "actual",
+          "negated": false,
+          "condition": "",
+          "source": "Czy Oskar daje zieloną książkę Alicji?",
+          "question_slot": "",
+          "aspect": "imperf",
+          "actor_number": "sg",
+          "object_number": "sg",
+          "recipient_number": "sg",
+          "prepositions": [],
+          "case_assignments": [
+            {
+              "role": "actor",
+              "surface": "Oskar",
+              "lemma": "Oskar",
+              "case": "nom",
+              "number": "sg",
+              "gender": "m1",
+              "source": "Morfeusz/SGJP",
+              "modifiers": [],
+              "alternatives": [
+                {
+                  "role": "actor",
+                  "surface": "Oskar",
+                  "lemma": "Oskar",
+                  "case": "nom",
+                  "number": "sg",
+                  "gender": "m1",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": []
+                }
+              ]
+            },
+            {
+              "role": "object",
+              "surface": "zieloną książkę",
+              "lemma": "książka",
+              "case": "acc",
+              "number": "sg",
+              "gender": "f",
+              "source": "Morfeusz/SGJP",
+              "modifiers": [
+                [
+                  "zielony",
+                  "pos"
+                ]
+              ],
+              "alternatives": [
+                {
+                  "role": "object",
+                  "surface": "zieloną książkę",
+                  "lemma": "książka",
+                  "case": "acc",
+                  "number": "sg",
+                  "gender": "f",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": [
+                    [
+                      "zielony",
+                      "pos"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "role": "recipient",
+              "surface": "Alicji",
+              "lemma": "Alicja",
+              "case": "dat",
+              "number": "sg",
+              "gender": "f",
+              "source": "Morfeusz/SGJP",
+              "modifiers": [],
+              "alternatives": [
+                {
+                  "role": "recipient",
+                  "surface": "Alicji",
+                  "lemma": "Alicja",
+                  "case": "dat",
+                  "number": "sg",
+                  "gender": "f",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": []
+                }
+              ]
+            }
+          ],
+          "role_modifiers": {
+            "actor": [],
+            "object": [
+              [
+                "zielony",
+                "pos"
+              ]
+            ],
+            "recipient": []
+          },
+          "rule_trace": {
+            "verb": "dawać",
+            "case_vector": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "negation_transform": false,
+            "case_columns": [
+              "nom",
+              "gen",
+              "dat",
+              "acc",
+              "inst",
+              "loc",
+              "voc"
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "session": "role",
+    "input": "Pokaż zależności",
+    "answer": "Wykonawca: Alicja; Czynność: dawać; Obiekt: książka; Odbiorca: Oskar; przeczenie: nie; tryb: opis czynności; czas gramatyczny: teraźniejszy; aspekt: niedokonany",
+    "status": "conversation_result",
+    "meaning_state": null,
+    "details": {
+      "meaning_matrix": {
+        "frames": [
+          {
+            "actor": "alicja",
+            "action": "przekazuje",
+            "action_lemma": "dawać",
+            "object": "ksiazka",
+            "recipient": "oskar",
+            "time": "",
+            "location": "",
+            "tense": "present",
+            "modal": "actual",
+            "negated": false,
+            "condition": "",
+            "source": "Alicja daje zieloną książkę Oskarowi.",
+            "question_slot": "",
+            "aspect": "imperf",
+            "actor_number": "sg",
+            "object_number": "sg",
+            "recipient_number": "sg",
+            "prepositions": [],
+            "case_assignments": [
+              {
+                "role": "actor",
+                "surface": "Alicja",
+                "lemma": "Alicja",
+                "case": "nom",
+                "number": "sg",
+                "gender": "f",
+                "source": "Morfeusz/SGJP",
+                "modifiers": [],
+                "alternatives": [
+                  {
+                    "role": "actor",
+                    "surface": "Alicja",
+                    "lemma": "Alicja",
+                    "case": "nom",
+                    "number": "sg",
+                    "gender": "f",
+                    "source": "Morfeusz/SGJP",
+                    "modifiers": []
+                  }
+                ]
+              },
+              {
+                "role": "object",
+                "surface": "zieloną książkę",
+                "lemma": "książka",
+                "case": "acc",
+                "number": "sg",
+                "gender": "f",
+                "source": "Morfeusz/SGJP",
+                "modifiers": [
+                  [
+                    "zielony",
+                    "pos"
+                  ]
+                ],
+                "alternatives": [
+                  {
+                    "role": "object",
+                    "surface": "zieloną książkę",
+                    "lemma": "książka",
+                    "case": "acc",
+                    "number": "sg",
+                    "gender": "f",
+                    "source": "Morfeusz/SGJP",
+                    "modifiers": [
+                      [
+                        "zielony",
+                        "pos"
+                      ]
+                    ]
+                  }
+                ]
+              },
+              {
+                "role": "recipient",
+                "surface": "Oskarowi",
+                "lemma": "Oskar",
+                "case": "dat",
+                "number": "sg",
+                "gender": "m1",
+                "source": "Morfeusz/SGJP",
+                "modifiers": [],
+                "alternatives": [
+                  {
+                    "role": "recipient",
+                    "surface": "Oskarowi",
+                    "lemma": "Oskar",
+                    "case": "dat",
+                    "number": "sg",
+                    "gender": "m1",
+                    "source": "Morfeusz/SGJP",
+                    "modifiers": []
+                  }
+                ]
+              }
+            ],
+            "role_modifiers": {
+              "actor": [],
+              "object": [
+                [
+                  "zielony",
+                  "pos"
+                ]
+              ],
+              "recipient": []
+            },
+            "rule_trace": {
+              "verb": "dawać",
+              "case_vector": [
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              "negation_transform": false,
+              "case_columns": [
+                "nom",
+                "gen",
+                "dat",
+                "acc",
+                "inst",
+                "loc",
+                "voc"
+              ]
+            }
+          }
+        ],
+        "unparsed": [],
+        "conflicts": [],
+        "complete": true,
+        "scope": "bounded_relational_frames_v1",
+        "provenance": "user_text"
+      }
+    }
+  },
+  {
+    "session": "negacja",
+    "input": "Przeczytaj: Anna nie czyta książki.",
+    "answer": "Przeczytałem tekst. Możesz o niego zapytać albo poprosić o skrót lub zmianę.",
+    "status": "conversation_result",
+    "meaning_state": null,
+    "details": {
+      "meaning_matrix": {
+        "frames": [
+          {
+            "actor": "anna",
+            "action": "czyta",
+            "action_lemma": "czytać",
+            "object": "ksiazka",
+            "recipient": "",
+            "time": "",
+            "location": "",
+            "tense": "present",
+            "modal": "actual",
+            "negated": true,
+            "condition": "",
+            "source": "Anna nie czyta książki.",
+            "question_slot": "",
+            "aspect": "imperf",
+            "actor_number": "sg",
+            "object_number": "sg",
+            "recipient_number": "",
+            "prepositions": [],
+            "case_assignments": [
+              {
+                "role": "actor",
+                "surface": "Anna",
+                "lemma": "Anna",
+                "case": "nom",
+                "number": "sg",
+                "gender": "f",
+                "source": "Morfeusz/SGJP",
+                "modifiers": [],
+                "alternatives": [
+                  {
+                    "role": "actor",
+                    "surface": "Anna",
+                    "lemma": "Anna",
+                    "case": "nom",
+                    "number": "sg",
+                    "gender": "f",
+                    "source": "Morfeusz/SGJP",
+                    "modifiers": []
+                  }
+                ]
+              },
+              {
+                "role": "object",
+                "surface": "książki",
+                "lemma": "książka",
+                "case": "gen",
+                "number": "sg",
+                "gender": "f",
+                "source": "Morfeusz/SGJP",
+                "modifiers": [],
+                "alternatives": [
+                  {
+                    "role": "object",
+                    "surface": "książki",
+                    "lemma": "książka",
+                    "case": "gen",
+                    "number": "sg",
+                    "gender": "f",
+                    "source": "Morfeusz/SGJP",
+                    "modifiers": []
+                  }
+                ]
+              }
+            ],
+            "role_modifiers": {
+              "actor": [],
+              "object": []
+            },
+            "rule_trace": {
+              "verb": "czytać",
+              "case_vector": [
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "negation_transform": true,
+              "case_columns": [
+                "nom",
+                "gen",
+                "dat",
+                "acc",
+                "inst",
+                "loc",
+                "voc"
+              ]
+            }
+          }
+        ],
+        "unparsed": [],
+        "conflicts": [],
+        "complete": true,
+        "scope": "bounded_relational_frames_v1",
+        "provenance": "user_text"
+      }
+    }
+  },
+  {
+    "session": "negacja",
+    "input": "Czy Anna czyta książkę?",
+    "answer": "Nie, podany tekst mówi przeciwnie.\n„Anna nie czyta książki.”",
+    "status": "conversation_result",
+    "meaning_state": "contradicted",
+    "details": {
+      "meaning_validation": {
+        "state": "contradicted",
+        "answer": "Nie, podany tekst mówi przeciwnie.\n„Anna nie czyta książki.”",
+        "evidence": [
+          "Anna nie czyta książki."
+        ],
+        "matrix": {
+          "frames": [
+            {
+              "actor": "anna",
+              "action": "czyta",
+              "action_lemma": "czytać",
+              "object": "ksiazka",
+              "recipient": "",
+              "time": "",
+              "location": "",
+              "tense": "present",
+              "modal": "actual",
+              "negated": true,
+              "condition": "",
+              "source": "Anna nie czyta książki.",
+              "question_slot": "",
+              "aspect": "imperf",
+              "actor_number": "sg",
+              "object_number": "sg",
+              "recipient_number": "",
+              "prepositions": [],
+              "case_assignments": [
+                {
+                  "role": "actor",
+                  "surface": "Anna",
+                  "lemma": "Anna",
+                  "case": "nom",
+                  "number": "sg",
+                  "gender": "f",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": [],
+                  "alternatives": [
+                    {
+                      "role": "actor",
+                      "surface": "Anna",
+                      "lemma": "Anna",
+                      "case": "nom",
+                      "number": "sg",
+                      "gender": "f",
+                      "source": "Morfeusz/SGJP",
+                      "modifiers": []
+                    }
+                  ]
+                },
+                {
+                  "role": "object",
+                  "surface": "książki",
+                  "lemma": "książka",
+                  "case": "gen",
+                  "number": "sg",
+                  "gender": "f",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": [],
+                  "alternatives": [
+                    {
+                      "role": "object",
+                      "surface": "książki",
+                      "lemma": "książka",
+                      "case": "gen",
+                      "number": "sg",
+                      "gender": "f",
+                      "source": "Morfeusz/SGJP",
+                      "modifiers": []
+                    }
+                  ]
+                }
+              ],
+              "role_modifiers": {
+                "actor": [],
+                "object": []
+              },
+              "rule_trace": {
+                "verb": "czytać",
+                "case_vector": [
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "negation_transform": true,
+                "case_columns": [
+                  "nom",
+                  "gen",
+                  "dat",
+                  "acc",
+                  "inst",
+                  "loc",
+                  "voc"
+                ]
+              }
+            }
+          ],
+          "unparsed": [],
+          "conflicts": [],
+          "complete": true,
+          "scope": "bounded_relational_frames_v1",
+          "provenance": "user_text"
+        },
+        "query": {
+          "actor": "anna",
+          "action": "czyta",
+          "action_lemma": "czytać",
+          "object": "ksiazka",
+          "recipient": "",
+          "time": "",
+          "location": "",
+          "tense": "present",
+          "modal": "actual",
+          "negated": false,
+          "condition": "",
+          "source": "Czy Anna czyta książkę?",
+          "question_slot": "",
+          "aspect": "imperf",
+          "actor_number": "sg",
+          "object_number": "sg",
+          "recipient_number": "",
+          "prepositions": [],
+          "case_assignments": [
+            {
+              "role": "actor",
+              "surface": "Anna",
+              "lemma": "Anna",
+              "case": "nom",
+              "number": "sg",
+              "gender": "f",
+              "source": "Morfeusz/SGJP",
+              "modifiers": [],
+              "alternatives": [
+                {
+                  "role": "actor",
+                  "surface": "Anna",
+                  "lemma": "Anna",
+                  "case": "nom",
+                  "number": "sg",
+                  "gender": "f",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": []
+                }
+              ]
+            },
+            {
+              "role": "object",
+              "surface": "książkę",
+              "lemma": "książka",
+              "case": "acc",
+              "number": "sg",
+              "gender": "f",
+              "source": "Morfeusz/SGJP",
+              "modifiers": [],
+              "alternatives": [
+                {
+                  "role": "object",
+                  "surface": "książkę",
+                  "lemma": "książka",
+                  "case": "acc",
+                  "number": "sg",
+                  "gender": "f",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": []
+                }
+              ]
+            }
+          ],
+          "role_modifiers": {
+            "actor": [],
+            "object": []
+          },
+          "rule_trace": {
+            "verb": "czytać",
+            "case_vector": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "negation_transform": false,
+            "case_columns": [
+              "nom",
+              "gen",
+              "dat",
+              "acc",
+              "inst",
+              "loc",
+              "voc"
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "session": "aspekt",
+    "input": "Przeczytaj: Anna czytała książkę.",
+    "answer": "Przeczytałem tekst. Możesz o niego zapytać albo poprosić o skrót lub zmianę.",
+    "status": "conversation_result",
+    "meaning_state": null,
+    "details": {
+      "meaning_matrix": {
+        "frames": [
+          {
+            "actor": "anna",
+            "action": "czyta",
+            "action_lemma": "czytać",
+            "object": "ksiazka",
+            "recipient": "",
+            "time": "",
+            "location": "",
+            "tense": "past",
+            "modal": "actual",
+            "negated": false,
+            "condition": "",
+            "source": "Anna czytała książkę.",
+            "question_slot": "",
+            "aspect": "imperf",
+            "actor_number": "sg",
+            "object_number": "sg",
+            "recipient_number": "",
+            "prepositions": [],
+            "case_assignments": [
+              {
+                "role": "actor",
+                "surface": "Anna",
+                "lemma": "Anna",
+                "case": "nom",
+                "number": "sg",
+                "gender": "f",
+                "source": "Morfeusz/SGJP",
+                "modifiers": [],
+                "alternatives": [
+                  {
+                    "role": "actor",
+                    "surface": "Anna",
+                    "lemma": "Anna",
+                    "case": "nom",
+                    "number": "sg",
+                    "gender": "f",
+                    "source": "Morfeusz/SGJP",
+                    "modifiers": []
+                  }
+                ]
+              },
+              {
+                "role": "object",
+                "surface": "książkę",
+                "lemma": "książka",
+                "case": "acc",
+                "number": "sg",
+                "gender": "f",
+                "source": "Morfeusz/SGJP",
+                "modifiers": [],
+                "alternatives": [
+                  {
+                    "role": "object",
+                    "surface": "książkę",
+                    "lemma": "książka",
+                    "case": "acc",
+                    "number": "sg",
+                    "gender": "f",
+                    "source": "Morfeusz/SGJP",
+                    "modifiers": []
+                  }
+                ]
+              }
+            ],
+            "role_modifiers": {
+              "actor": [],
+              "object": []
+            },
+            "rule_trace": {
+              "verb": "czytać",
+              "case_vector": [
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              "negation_transform": false,
+              "case_columns": [
+                "nom",
+                "gen",
+                "dat",
+                "acc",
+                "inst",
+                "loc",
+                "voc"
+              ]
+            }
+          }
+        ],
+        "unparsed": [],
+        "conflicts": [],
+        "complete": true,
+        "scope": "bounded_relational_frames_v1",
+        "provenance": "user_text"
+      }
+    }
+  },
+  {
+    "session": "aspekt",
+    "input": "Czy Anna przeczytała książkę?",
+    "answer": "Nie mam w podanym tekście potwierdzenia tej czynności i jej warunków.",
+    "status": "needs_clarification",
+    "meaning_state": "unknown",
+    "details": {
+      "meaning_validation": {
+        "state": "unknown",
+        "answer": "Nie mam w podanym tekście potwierdzenia tej czynności i jej warunków.",
+        "evidence": [],
+        "matrix": {
+          "frames": [
+            {
+              "actor": "anna",
+              "action": "czyta",
+              "action_lemma": "czytać",
+              "object": "ksiazka",
+              "recipient": "",
+              "time": "",
+              "location": "",
+              "tense": "past",
+              "modal": "actual",
+              "negated": false,
+              "condition": "",
+              "source": "Anna czytała książkę.",
+              "question_slot": "",
+              "aspect": "imperf",
+              "actor_number": "sg",
+              "object_number": "sg",
+              "recipient_number": "",
+              "prepositions": [],
+              "case_assignments": [
+                {
+                  "role": "actor",
+                  "surface": "Anna",
+                  "lemma": "Anna",
+                  "case": "nom",
+                  "number": "sg",
+                  "gender": "f",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": [],
+                  "alternatives": [
+                    {
+                      "role": "actor",
+                      "surface": "Anna",
+                      "lemma": "Anna",
+                      "case": "nom",
+                      "number": "sg",
+                      "gender": "f",
+                      "source": "Morfeusz/SGJP",
+                      "modifiers": []
+                    }
+                  ]
+                },
+                {
+                  "role": "object",
+                  "surface": "książkę",
+                  "lemma": "książka",
+                  "case": "acc",
+                  "number": "sg",
+                  "gender": "f",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": [],
+                  "alternatives": [
+                    {
+                      "role": "object",
+                      "surface": "książkę",
+                      "lemma": "książka",
+                      "case": "acc",
+                      "number": "sg",
+                      "gender": "f",
+                      "source": "Morfeusz/SGJP",
+                      "modifiers": []
+                    }
+                  ]
+                }
+              ],
+              "role_modifiers": {
+                "actor": [],
+                "object": []
+              },
+              "rule_trace": {
+                "verb": "czytać",
+                "case_vector": [
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "negation_transform": false,
+                "case_columns": [
+                  "nom",
+                  "gen",
+                  "dat",
+                  "acc",
+                  "inst",
+                  "loc",
+                  "voc"
+                ]
+              }
+            }
+          ],
+          "unparsed": [],
+          "conflicts": [],
+          "complete": true,
+          "scope": "bounded_relational_frames_v1",
+          "provenance": "user_text"
+        },
+        "query": {
+          "actor": "anna",
+          "action": "przeczytal",
+          "action_lemma": "przeczytać",
+          "object": "ksiazka",
+          "recipient": "",
+          "time": "",
+          "location": "",
+          "tense": "past",
+          "modal": "actual",
+          "negated": false,
+          "condition": "",
+          "source": "Czy Anna przeczytała książkę?",
+          "question_slot": "",
+          "aspect": "perf",
+          "actor_number": "sg",
+          "object_number": "sg",
+          "recipient_number": "",
+          "prepositions": [],
+          "case_assignments": [
+            {
+              "role": "actor",
+              "surface": "Anna",
+              "lemma": "Anna",
+              "case": "nom",
+              "number": "sg",
+              "gender": "f",
+              "source": "Morfeusz/SGJP",
+              "modifiers": [],
+              "alternatives": [
+                {
+                  "role": "actor",
+                  "surface": "Anna",
+                  "lemma": "Anna",
+                  "case": "nom",
+                  "number": "sg",
+                  "gender": "f",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": []
+                }
+              ]
+            },
+            {
+              "role": "object",
+              "surface": "książkę",
+              "lemma": "książka",
+              "case": "acc",
+              "number": "sg",
+              "gender": "f",
+              "source": "Morfeusz/SGJP",
+              "modifiers": [],
+              "alternatives": [
+                {
+                  "role": "object",
+                  "surface": "książkę",
+                  "lemma": "książka",
+                  "case": "acc",
+                  "number": "sg",
+                  "gender": "f",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": []
+                }
+              ]
+            }
+          ],
+          "role_modifiers": {
+            "actor": [],
+            "object": []
+          },
+          "rule_trace": {
+            "verb": "przeczytać",
+            "case_vector": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "negation_transform": false,
+            "case_columns": [
+              "nom",
+              "gen",
+              "dat",
+              "acc",
+              "inst",
+              "loc",
+              "voc"
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "session": "warunek",
+    "input": "Przeczytaj: Jeśli pada deszcz, Anna wysyła list.",
+    "answer": "Przeczytałem tekst. Możesz o niego zapytać albo poprosić o skrót lub zmianę.",
+    "status": "conversation_result",
+    "meaning_state": null,
+    "details": {
+      "meaning_matrix": {
+        "frames": [
+          {
+            "actor": "anna",
+            "action": "wysyla",
+            "action_lemma": "wysyłać",
+            "object": "list",
+            "recipient": "",
+            "time": "",
+            "location": "",
+            "tense": "present",
+            "modal": "actual",
+            "negated": false,
+            "condition": "pada deszcz",
+            "source": "Jeśli pada deszcz, Anna wysyła list.",
+            "question_slot": "",
+            "aspect": "imperf",
+            "actor_number": "sg",
+            "object_number": "sg",
+            "recipient_number": "",
+            "prepositions": [],
+            "case_assignments": [
+              {
+                "role": "actor",
+                "surface": "Anna",
+                "lemma": "Anna",
+                "case": "nom",
+                "number": "sg",
+                "gender": "f",
+                "source": "Morfeusz/SGJP",
+                "modifiers": [],
+                "alternatives": [
+                  {
+                    "role": "actor",
+                    "surface": "Anna",
+                    "lemma": "Anna",
+                    "case": "nom",
+                    "number": "sg",
+                    "gender": "f",
+                    "source": "Morfeusz/SGJP",
+                    "modifiers": []
+                  }
+                ]
+              },
+              {
+                "role": "object",
+                "surface": "list",
+                "lemma": "list",
+                "case": "acc",
+                "number": "sg",
+                "gender": "m3",
+                "source": "Morfeusz/SGJP",
+                "modifiers": [],
+                "alternatives": [
+                  {
+                    "role": "object",
+                    "surface": "list",
+                    "lemma": "list",
+                    "case": "acc",
+                    "number": "sg",
+                    "gender": "m3",
+                    "source": "Morfeusz/SGJP",
+                    "modifiers": []
+                  }
+                ]
+              }
+            ],
+            "role_modifiers": {
+              "actor": [],
+              "object": []
+            },
+            "rule_trace": {
+              "verb": "wysyłać",
+              "case_vector": [
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              "negation_transform": false,
+              "case_columns": [
+                "nom",
+                "gen",
+                "dat",
+                "acc",
+                "inst",
+                "loc",
+                "voc"
+              ]
+            }
+          }
+        ],
+        "unparsed": [],
+        "conflicts": [],
+        "complete": true,
+        "scope": "bounded_relational_frames_v1",
+        "provenance": "user_text"
+      }
+    }
+  },
+  {
+    "session": "warunek",
+    "input": "Czy Anna wysyła list?",
+    "answer": "To zdanie jest warunkowe. Nie potwierdza, że zdarzenie zaszło. Warunek: pada deszcz.",
+    "status": "needs_clarification",
+    "meaning_state": "conditional",
+    "details": {
+      "meaning_validation": {
+        "state": "conditional",
+        "answer": "To zdanie jest warunkowe. Nie potwierdza, że zdarzenie zaszło. Warunek: pada deszcz.",
+        "evidence": [
+          "Jeśli pada deszcz, Anna wysyła list."
+        ],
+        "matrix": {
+          "frames": [
+            {
+              "actor": "anna",
+              "action": "wysyla",
+              "action_lemma": "wysyłać",
+              "object": "list",
+              "recipient": "",
+              "time": "",
+              "location": "",
+              "tense": "present",
+              "modal": "actual",
+              "negated": false,
+              "condition": "pada deszcz",
+              "source": "Jeśli pada deszcz, Anna wysyła list.",
+              "question_slot": "",
+              "aspect": "imperf",
+              "actor_number": "sg",
+              "object_number": "sg",
+              "recipient_number": "",
+              "prepositions": [],
+              "case_assignments": [
+                {
+                  "role": "actor",
+                  "surface": "Anna",
+                  "lemma": "Anna",
+                  "case": "nom",
+                  "number": "sg",
+                  "gender": "f",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": [],
+                  "alternatives": [
+                    {
+                      "role": "actor",
+                      "surface": "Anna",
+                      "lemma": "Anna",
+                      "case": "nom",
+                      "number": "sg",
+                      "gender": "f",
+                      "source": "Morfeusz/SGJP",
+                      "modifiers": []
+                    }
+                  ]
+                },
+                {
+                  "role": "object",
+                  "surface": "list",
+                  "lemma": "list",
+                  "case": "acc",
+                  "number": "sg",
+                  "gender": "m3",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": [],
+                  "alternatives": [
+                    {
+                      "role": "object",
+                      "surface": "list",
+                      "lemma": "list",
+                      "case": "acc",
+                      "number": "sg",
+                      "gender": "m3",
+                      "source": "Morfeusz/SGJP",
+                      "modifiers": []
+                    }
+                  ]
+                }
+              ],
+              "role_modifiers": {
+                "actor": [],
+                "object": []
+              },
+              "rule_trace": {
+                "verb": "wysyłać",
+                "case_vector": [
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "negation_transform": false,
+                "case_columns": [
+                  "nom",
+                  "gen",
+                  "dat",
+                  "acc",
+                  "inst",
+                  "loc",
+                  "voc"
+                ]
+              }
+            }
+          ],
+          "unparsed": [],
+          "conflicts": [],
+          "complete": true,
+          "scope": "bounded_relational_frames_v1",
+          "provenance": "user_text"
+        },
+        "query": {
+          "actor": "anna",
+          "action": "wysyla",
+          "action_lemma": "wysyłać",
+          "object": "list",
+          "recipient": "",
+          "time": "",
+          "location": "",
+          "tense": "present",
+          "modal": "actual",
+          "negated": false,
+          "condition": "",
+          "source": "Czy Anna wysyła list?",
+          "question_slot": "",
+          "aspect": "imperf",
+          "actor_number": "sg",
+          "object_number": "sg",
+          "recipient_number": "",
+          "prepositions": [],
+          "case_assignments": [
+            {
+              "role": "actor",
+              "surface": "Anna",
+              "lemma": "Anna",
+              "case": "nom",
+              "number": "sg",
+              "gender": "f",
+              "source": "Morfeusz/SGJP",
+              "modifiers": [],
+              "alternatives": [
+                {
+                  "role": "actor",
+                  "surface": "Anna",
+                  "lemma": "Anna",
+                  "case": "nom",
+                  "number": "sg",
+                  "gender": "f",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": []
+                }
+              ]
+            },
+            {
+              "role": "object",
+              "surface": "list",
+              "lemma": "list",
+              "case": "acc",
+              "number": "sg",
+              "gender": "m3",
+              "source": "Morfeusz/SGJP",
+              "modifiers": [],
+              "alternatives": [
+                {
+                  "role": "object",
+                  "surface": "list",
+                  "lemma": "list",
+                  "case": "acc",
+                  "number": "sg",
+                  "gender": "m3",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": []
+                }
+              ]
+            }
+          ],
+          "role_modifiers": {
+            "actor": [],
+            "object": []
+          },
+          "rule_trace": {
+            "verb": "wysyłać",
+            "case_vector": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "negation_transform": false,
+            "case_columns": [
+              "nom",
+              "gen",
+              "dat",
+              "acc",
+              "inst",
+              "loc",
+              "voc"
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "session": "mozliwosc",
+    "input": "Przeczytaj: Anna może wysłać list.",
+    "answer": "Przeczytałem tekst. Możesz o niego zapytać albo poprosić o skrót lub zmianę.",
+    "status": "conversation_result",
+    "meaning_state": null,
+    "details": {
+      "meaning_matrix": {
+        "frames": [
+          {
+            "actor": "anna",
+            "action": "wysyla",
+            "action_lemma": "wysłać",
+            "object": "list",
+            "recipient": "",
+            "time": "",
+            "location": "",
+            "tense": "present",
+            "modal": "mozliwosc",
+            "negated": false,
+            "condition": "",
+            "source": "Anna może wysłać list.",
+            "question_slot": "",
+            "aspect": "perf",
+            "actor_number": "sg",
+            "object_number": "sg",
+            "recipient_number": "",
+            "prepositions": [],
+            "case_assignments": [
+              {
+                "role": "actor",
+                "surface": "Anna",
+                "lemma": "Anna",
+                "case": "nom",
+                "number": "sg",
+                "gender": "f",
+                "source": "Morfeusz/SGJP",
+                "modifiers": [],
+                "alternatives": [
+                  {
+                    "role": "actor",
+                    "surface": "Anna",
+                    "lemma": "Anna",
+                    "case": "nom",
+                    "number": "sg",
+                    "gender": "f",
+                    "source": "Morfeusz/SGJP",
+                    "modifiers": []
+                  }
+                ]
+              },
+              {
+                "role": "object",
+                "surface": "list",
+                "lemma": "list",
+                "case": "acc",
+                "number": "sg",
+                "gender": "m3",
+                "source": "Morfeusz/SGJP",
+                "modifiers": [],
+                "alternatives": [
+                  {
+                    "role": "object",
+                    "surface": "list",
+                    "lemma": "list",
+                    "case": "acc",
+                    "number": "sg",
+                    "gender": "m3",
+                    "source": "Morfeusz/SGJP",
+                    "modifiers": []
+                  }
+                ]
+              }
+            ],
+            "role_modifiers": {
+              "actor": [],
+              "object": []
+            },
+            "rule_trace": {
+              "verb": "wysłać",
+              "case_vector": [
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              "negation_transform": false,
+              "case_columns": [
+                "nom",
+                "gen",
+                "dat",
+                "acc",
+                "inst",
+                "loc",
+                "voc"
+              ]
+            }
+          }
+        ],
+        "unparsed": [],
+        "conflicts": [],
+        "complete": true,
+        "scope": "bounded_relational_frames_v1",
+        "provenance": "user_text"
+      }
+    }
+  },
+  {
+    "session": "mozliwosc",
+    "input": "Czy Anna wysyła list?",
+    "answer": "Nie mam potwierdzenia tej wersji. Sprawdź wykonawcę, odbiorcę, obiekt, czas oraz to, czy mowa o możliwości czy o wykonanym działaniu.",
+    "status": "needs_clarification",
+    "meaning_state": "unknown",
+    "details": {
+      "meaning_validation": {
+        "state": "unknown",
+        "answer": "Nie mam potwierdzenia tej wersji. Sprawdź wykonawcę, odbiorcę, obiekt, czas oraz to, czy mowa o możliwości czy o wykonanym działaniu.",
+        "evidence": [],
+        "matrix": {
+          "frames": [
+            {
+              "actor": "anna",
+              "action": "wysyla",
+              "action_lemma": "wysłać",
+              "object": "list",
+              "recipient": "",
+              "time": "",
+              "location": "",
+              "tense": "present",
+              "modal": "mozliwosc",
+              "negated": false,
+              "condition": "",
+              "source": "Anna może wysłać list.",
+              "question_slot": "",
+              "aspect": "perf",
+              "actor_number": "sg",
+              "object_number": "sg",
+              "recipient_number": "",
+              "prepositions": [],
+              "case_assignments": [
+                {
+                  "role": "actor",
+                  "surface": "Anna",
+                  "lemma": "Anna",
+                  "case": "nom",
+                  "number": "sg",
+                  "gender": "f",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": [],
+                  "alternatives": [
+                    {
+                      "role": "actor",
+                      "surface": "Anna",
+                      "lemma": "Anna",
+                      "case": "nom",
+                      "number": "sg",
+                      "gender": "f",
+                      "source": "Morfeusz/SGJP",
+                      "modifiers": []
+                    }
+                  ]
+                },
+                {
+                  "role": "object",
+                  "surface": "list",
+                  "lemma": "list",
+                  "case": "acc",
+                  "number": "sg",
+                  "gender": "m3",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": [],
+                  "alternatives": [
+                    {
+                      "role": "object",
+                      "surface": "list",
+                      "lemma": "list",
+                      "case": "acc",
+                      "number": "sg",
+                      "gender": "m3",
+                      "source": "Morfeusz/SGJP",
+                      "modifiers": []
+                    }
+                  ]
+                }
+              ],
+              "role_modifiers": {
+                "actor": [],
+                "object": []
+              },
+              "rule_trace": {
+                "verb": "wysłać",
+                "case_vector": [
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "negation_transform": false,
+                "case_columns": [
+                  "nom",
+                  "gen",
+                  "dat",
+                  "acc",
+                  "inst",
+                  "loc",
+                  "voc"
+                ]
+              }
+            }
+          ],
+          "unparsed": [],
+          "conflicts": [],
+          "complete": true,
+          "scope": "bounded_relational_frames_v1",
+          "provenance": "user_text"
+        },
+        "query": {
+          "actor": "anna",
+          "action": "wysyla",
+          "action_lemma": "wysyłać",
+          "object": "list",
+          "recipient": "",
+          "time": "",
+          "location": "",
+          "tense": "present",
+          "modal": "actual",
+          "negated": false,
+          "condition": "",
+          "source": "Czy Anna wysyła list?",
+          "question_slot": "",
+          "aspect": "imperf",
+          "actor_number": "sg",
+          "object_number": "sg",
+          "recipient_number": "",
+          "prepositions": [],
+          "case_assignments": [
+            {
+              "role": "actor",
+              "surface": "Anna",
+              "lemma": "Anna",
+              "case": "nom",
+              "number": "sg",
+              "gender": "f",
+              "source": "Morfeusz/SGJP",
+              "modifiers": [],
+              "alternatives": [
+                {
+                  "role": "actor",
+                  "surface": "Anna",
+                  "lemma": "Anna",
+                  "case": "nom",
+                  "number": "sg",
+                  "gender": "f",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": []
+                }
+              ]
+            },
+            {
+              "role": "object",
+              "surface": "list",
+              "lemma": "list",
+              "case": "acc",
+              "number": "sg",
+              "gender": "m3",
+              "source": "Morfeusz/SGJP",
+              "modifiers": [],
+              "alternatives": [
+                {
+                  "role": "object",
+                  "surface": "list",
+                  "lemma": "list",
+                  "case": "acc",
+                  "number": "sg",
+                  "gender": "m3",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": []
+                }
+              ]
+            }
+          ],
+          "role_modifiers": {
+            "actor": [],
+            "object": []
+          },
+          "rule_trace": {
+            "verb": "wysyłać",
+            "case_vector": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "negation_transform": false,
+            "case_columns": [
+              "nom",
+              "gen",
+              "dat",
+              "acc",
+              "inst",
+              "loc",
+              "voc"
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "session": "mozliwosc",
+    "input": "Czy Anna może wysłać list?",
+    "answer": "Tak, według podanego tekstu.\n„Anna może wysłać list.”",
+    "status": "conversation_result",
+    "meaning_state": "supported",
+    "details": {
+      "meaning_validation": {
+        "state": "supported",
+        "answer": "Tak, według podanego tekstu.\n„Anna może wysłać list.”",
+        "evidence": [
+          "Anna może wysłać list."
+        ],
+        "matrix": {
+          "frames": [
+            {
+              "actor": "anna",
+              "action": "wysyla",
+              "action_lemma": "wysłać",
+              "object": "list",
+              "recipient": "",
+              "time": "",
+              "location": "",
+              "tense": "present",
+              "modal": "mozliwosc",
+              "negated": false,
+              "condition": "",
+              "source": "Anna może wysłać list.",
+              "question_slot": "",
+              "aspect": "perf",
+              "actor_number": "sg",
+              "object_number": "sg",
+              "recipient_number": "",
+              "prepositions": [],
+              "case_assignments": [
+                {
+                  "role": "actor",
+                  "surface": "Anna",
+                  "lemma": "Anna",
+                  "case": "nom",
+                  "number": "sg",
+                  "gender": "f",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": [],
+                  "alternatives": [
+                    {
+                      "role": "actor",
+                      "surface": "Anna",
+                      "lemma": "Anna",
+                      "case": "nom",
+                      "number": "sg",
+                      "gender": "f",
+                      "source": "Morfeusz/SGJP",
+                      "modifiers": []
+                    }
+                  ]
+                },
+                {
+                  "role": "object",
+                  "surface": "list",
+                  "lemma": "list",
+                  "case": "acc",
+                  "number": "sg",
+                  "gender": "m3",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": [],
+                  "alternatives": [
+                    {
+                      "role": "object",
+                      "surface": "list",
+                      "lemma": "list",
+                      "case": "acc",
+                      "number": "sg",
+                      "gender": "m3",
+                      "source": "Morfeusz/SGJP",
+                      "modifiers": []
+                    }
+                  ]
+                }
+              ],
+              "role_modifiers": {
+                "actor": [],
+                "object": []
+              },
+              "rule_trace": {
+                "verb": "wysłać",
+                "case_vector": [
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "negation_transform": false,
+                "case_columns": [
+                  "nom",
+                  "gen",
+                  "dat",
+                  "acc",
+                  "inst",
+                  "loc",
+                  "voc"
+                ]
+              }
+            }
+          ],
+          "unparsed": [],
+          "conflicts": [],
+          "complete": true,
+          "scope": "bounded_relational_frames_v1",
+          "provenance": "user_text"
+        },
+        "query": {
+          "actor": "anna",
+          "action": "wysyla",
+          "action_lemma": "wysłać",
+          "object": "list",
+          "recipient": "",
+          "time": "",
+          "location": "",
+          "tense": "present",
+          "modal": "mozliwosc",
+          "negated": false,
+          "condition": "",
+          "source": "Czy Anna może wysłać list?",
+          "question_slot": "",
+          "aspect": "perf",
+          "actor_number": "sg",
+          "object_number": "sg",
+          "recipient_number": "",
+          "prepositions": [],
+          "case_assignments": [
+            {
+              "role": "actor",
+              "surface": "Anna",
+              "lemma": "Anna",
+              "case": "nom",
+              "number": "sg",
+              "gender": "f",
+              "source": "Morfeusz/SGJP",
+              "modifiers": [],
+              "alternatives": [
+                {
+                  "role": "actor",
+                  "surface": "Anna",
+                  "lemma": "Anna",
+                  "case": "nom",
+                  "number": "sg",
+                  "gender": "f",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": []
+                }
+              ]
+            },
+            {
+              "role": "object",
+              "surface": "list",
+              "lemma": "list",
+              "case": "acc",
+              "number": "sg",
+              "gender": "m3",
+              "source": "Morfeusz/SGJP",
+              "modifiers": [],
+              "alternatives": [
+                {
+                  "role": "object",
+                  "surface": "list",
+                  "lemma": "list",
+                  "case": "acc",
+                  "number": "sg",
+                  "gender": "m3",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": []
+                }
+              ]
+            }
+          ],
+          "role_modifiers": {
+            "actor": [],
+            "object": []
+          },
+          "rule_trace": {
+            "verb": "wysłać",
+            "case_vector": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "negation_transform": false,
+            "case_columns": [
+              "nom",
+              "gen",
+              "dat",
+              "acc",
+              "inst",
+              "loc",
+              "voc"
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "session": "sprzecznosc",
+    "input": "Przeczytaj: Magazyn pracuje w niedzielę. Magazyn nie pracuje w niedzielę.",
+    "answer": "Przeczytałem tekst. Możesz o niego zapytać albo poprosić o skrót lub zmianę.",
+    "status": "conversation_result",
+    "meaning_state": null,
+    "details": {
+      "meaning_matrix": {
+        "frames": [
+          {
+            "actor": "magazyn",
+            "action": "pracuje",
+            "action_lemma": "pracować",
+            "object": "",
+            "recipient": "",
+            "time": "niedziela",
+            "location": "",
+            "tense": "present",
+            "modal": "actual",
+            "negated": false,
+            "condition": "",
+            "source": "Magazyn pracuje w niedzielę.",
+            "question_slot": "",
+            "aspect": "imperf",
+            "actor_number": "sg",
+            "object_number": "",
+            "recipient_number": "",
+            "prepositions": [],
+            "case_assignments": [
+              {
+                "role": "time",
+                "lemma": "niedziela",
+                "case": "acc",
+                "number": "sg",
+                "gender": "f",
+                "source": "Morfeusz/SGJP",
+                "surface": "niedzielę",
+                "alternatives": [
+                  {
+                    "role": "time",
+                    "lemma": "niedziela",
+                    "case": "acc",
+                    "number": "sg",
+                    "gender": "f",
+                    "source": "Morfeusz/SGJP",
+                    "surface": "niedzielę"
+                  }
+                ]
+              },
+              {
+                "role": "actor",
+                "surface": "Magazyn",
+                "lemma": "magazyn",
+                "case": "nom",
+                "number": "sg",
+                "gender": "m3",
+                "source": "Morfeusz/SGJP",
+                "modifiers": [],
+                "alternatives": [
+                  {
+                    "role": "actor",
+                    "surface": "Magazyn",
+                    "lemma": "magazyn",
+                    "case": "nom",
+                    "number": "sg",
+                    "gender": "m3",
+                    "source": "Morfeusz/SGJP",
+                    "modifiers": []
+                  }
+                ]
+              }
+            ],
+            "role_modifiers": {
+              "actor": []
+            },
+            "rule_trace": {
+              "verb": "pracować",
+              "case_vector": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "negation_transform": false,
+              "case_columns": [
+                "nom",
+                "gen",
+                "dat",
+                "acc",
+                "inst",
+                "loc",
+                "voc"
+              ]
+            }
+          },
+          {
+            "actor": "magazyn",
+            "action": "pracuje",
+            "action_lemma": "pracować",
+            "object": "",
+            "recipient": "",
+            "time": "niedziela",
+            "location": "",
+            "tense": "present",
+            "modal": "actual",
+            "negated": true,
+            "condition": "",
+            "source": "Magazyn nie pracuje w niedzielę.",
+            "question_slot": "",
+            "aspect": "imperf",
+            "actor_number": "sg",
+            "object_number": "",
+            "recipient_number": "",
+            "prepositions": [],
+            "case_assignments": [
+              {
+                "role": "time",
+                "lemma": "niedziela",
+                "case": "acc",
+                "number": "sg",
+                "gender": "f",
+                "source": "Morfeusz/SGJP",
+                "surface": "niedzielę",
+                "alternatives": [
+                  {
+                    "role": "time",
+                    "lemma": "niedziela",
+                    "case": "acc",
+                    "number": "sg",
+                    "gender": "f",
+                    "source": "Morfeusz/SGJP",
+                    "surface": "niedzielę"
+                  }
+                ]
+              },
+              {
+                "role": "actor",
+                "surface": "Magazyn",
+                "lemma": "magazyn",
+                "case": "nom",
+                "number": "sg",
+                "gender": "m3",
+                "source": "Morfeusz/SGJP",
+                "modifiers": [],
+                "alternatives": [
+                  {
+                    "role": "actor",
+                    "surface": "Magazyn",
+                    "lemma": "magazyn",
+                    "case": "nom",
+                    "number": "sg",
+                    "gender": "m3",
+                    "source": "Morfeusz/SGJP",
+                    "modifiers": []
+                  }
+                ]
+              }
+            ],
+            "role_modifiers": {
+              "actor": []
+            },
+            "rule_trace": {
+              "verb": "pracować",
+              "case_vector": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "negation_transform": true,
+              "case_columns": [
+                "nom",
+                "gen",
+                "dat",
+                "acc",
+                "inst",
+                "loc",
+                "voc"
+              ]
+            }
+          }
+        ],
+        "unparsed": [],
+        "conflicts": [
+          [
+            "Magazyn pracuje w niedzielę.",
+            "Magazyn nie pracuje w niedzielę."
+          ]
+        ],
+        "complete": true,
+        "scope": "bounded_relational_frames_v1",
+        "provenance": "user_text"
+      }
+    }
+  },
+  {
+    "session": "sprzecznosc",
+    "input": "Czy magazyn pracuje w niedzielę?",
+    "answer": "W podanym tekście są sprzeczne informacje. Którą wersję mam przyjąć?\n„Magazyn pracuje w niedzielę.”\n„Magazyn nie pracuje w niedzielę.”",
+    "status": "needs_clarification",
+    "meaning_state": "conflict",
+    "details": {
+      "meaning_validation": {
+        "state": "conflict",
+        "answer": "W podanym tekście są sprzeczne informacje. Którą wersję mam przyjąć?\n„Magazyn pracuje w niedzielę.”\n„Magazyn nie pracuje w niedzielę.”",
+        "evidence": [
+          "Magazyn pracuje w niedzielę.",
+          "Magazyn nie pracuje w niedzielę."
+        ],
+        "matrix": {
+          "frames": [
+            {
+              "actor": "magazyn",
+              "action": "pracuje",
+              "action_lemma": "pracować",
+              "object": "",
+              "recipient": "",
+              "time": "niedziela",
+              "location": "",
+              "tense": "present",
+              "modal": "actual",
+              "negated": false,
+              "condition": "",
+              "source": "Magazyn pracuje w niedzielę.",
+              "question_slot": "",
+              "aspect": "imperf",
+              "actor_number": "sg",
+              "object_number": "",
+              "recipient_number": "",
+              "prepositions": [],
+              "case_assignments": [
+                {
+                  "role": "time",
+                  "lemma": "niedziela",
+                  "case": "acc",
+                  "number": "sg",
+                  "gender": "f",
+                  "source": "Morfeusz/SGJP",
+                  "surface": "niedzielę",
+                  "alternatives": [
+                    {
+                      "role": "time",
+                      "lemma": "niedziela",
+                      "case": "acc",
+                      "number": "sg",
+                      "gender": "f",
+                      "source": "Morfeusz/SGJP",
+                      "surface": "niedzielę"
+                    }
+                  ]
+                },
+                {
+                  "role": "actor",
+                  "surface": "Magazyn",
+                  "lemma": "magazyn",
+                  "case": "nom",
+                  "number": "sg",
+                  "gender": "m3",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": [],
+                  "alternatives": [
+                    {
+                      "role": "actor",
+                      "surface": "Magazyn",
+                      "lemma": "magazyn",
+                      "case": "nom",
+                      "number": "sg",
+                      "gender": "m3",
+                      "source": "Morfeusz/SGJP",
+                      "modifiers": []
+                    }
+                  ]
+                }
+              ],
+              "role_modifiers": {
+                "actor": []
+              },
+              "rule_trace": {
+                "verb": "pracować",
+                "case_vector": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "negation_transform": false,
+                "case_columns": [
+                  "nom",
+                  "gen",
+                  "dat",
+                  "acc",
+                  "inst",
+                  "loc",
+                  "voc"
+                ]
+              }
+            },
+            {
+              "actor": "magazyn",
+              "action": "pracuje",
+              "action_lemma": "pracować",
+              "object": "",
+              "recipient": "",
+              "time": "niedziela",
+              "location": "",
+              "tense": "present",
+              "modal": "actual",
+              "negated": true,
+              "condition": "",
+              "source": "Magazyn nie pracuje w niedzielę.",
+              "question_slot": "",
+              "aspect": "imperf",
+              "actor_number": "sg",
+              "object_number": "",
+              "recipient_number": "",
+              "prepositions": [],
+              "case_assignments": [
+                {
+                  "role": "time",
+                  "lemma": "niedziela",
+                  "case": "acc",
+                  "number": "sg",
+                  "gender": "f",
+                  "source": "Morfeusz/SGJP",
+                  "surface": "niedzielę",
+                  "alternatives": [
+                    {
+                      "role": "time",
+                      "lemma": "niedziela",
+                      "case": "acc",
+                      "number": "sg",
+                      "gender": "f",
+                      "source": "Morfeusz/SGJP",
+                      "surface": "niedzielę"
+                    }
+                  ]
+                },
+                {
+                  "role": "actor",
+                  "surface": "Magazyn",
+                  "lemma": "magazyn",
+                  "case": "nom",
+                  "number": "sg",
+                  "gender": "m3",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": [],
+                  "alternatives": [
+                    {
+                      "role": "actor",
+                      "surface": "Magazyn",
+                      "lemma": "magazyn",
+                      "case": "nom",
+                      "number": "sg",
+                      "gender": "m3",
+                      "source": "Morfeusz/SGJP",
+                      "modifiers": []
+                    }
+                  ]
+                }
+              ],
+              "role_modifiers": {
+                "actor": []
+              },
+              "rule_trace": {
+                "verb": "pracować",
+                "case_vector": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "negation_transform": true,
+                "case_columns": [
+                  "nom",
+                  "gen",
+                  "dat",
+                  "acc",
+                  "inst",
+                  "loc",
+                  "voc"
+                ]
+              }
+            }
+          ],
+          "unparsed": [],
+          "conflicts": [
+            [
+              "Magazyn pracuje w niedzielę.",
+              "Magazyn nie pracuje w niedzielę."
+            ]
+          ],
+          "complete": true,
+          "scope": "bounded_relational_frames_v1",
+          "provenance": "user_text"
+        },
+        "query": {
+          "actor": "magazyn",
+          "action": "pracuje",
+          "action_lemma": "pracować",
+          "object": "",
+          "recipient": "",
+          "time": "niedziela",
+          "location": "",
+          "tense": "present",
+          "modal": "actual",
+          "negated": false,
+          "condition": "",
+          "source": "Czy magazyn pracuje w niedzielę?",
+          "question_slot": "",
+          "aspect": "imperf",
+          "actor_number": "sg",
+          "object_number": "",
+          "recipient_number": "",
+          "prepositions": [],
+          "case_assignments": [
+            {
+              "role": "time",
+              "lemma": "niedziela",
+              "case": "acc",
+              "number": "sg",
+              "gender": "f",
+              "source": "Morfeusz/SGJP",
+              "surface": "niedzielę",
+              "alternatives": [
+                {
+                  "role": "time",
+                  "lemma": "niedziela",
+                  "case": "acc",
+                  "number": "sg",
+                  "gender": "f",
+                  "source": "Morfeusz/SGJP",
+                  "surface": "niedzielę"
+                }
+              ]
+            },
+            {
+              "role": "actor",
+              "surface": "magazyn",
+              "lemma": "magazyn",
+              "case": "nom",
+              "number": "sg",
+              "gender": "m3",
+              "source": "Morfeusz/SGJP",
+              "modifiers": [],
+              "alternatives": [
+                {
+                  "role": "actor",
+                  "surface": "magazyn",
+                  "lemma": "magazyn",
+                  "case": "nom",
+                  "number": "sg",
+                  "gender": "m3",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": []
+                }
+              ]
+            }
+          ],
+          "role_modifiers": {
+            "actor": []
+          },
+          "rule_trace": {
+            "verb": "pracować",
+            "case_vector": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "negation_transform": false,
+            "case_columns": [
+              "nom",
+              "gen",
+              "dat",
+              "acc",
+              "inst",
+              "loc",
+              "voc"
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "session": "szyk",
+    "input": "Przeczytaj: Oskarowi książkę daje Alicja.",
+    "answer": "Przeczytałem tekst. Możesz o niego zapytać albo poprosić o skrót lub zmianę.",
+    "status": "conversation_result",
+    "meaning_state": null,
+    "details": {
+      "meaning_matrix": {
+        "frames": [
+          {
+            "actor": "alicja",
+            "action": "przekazuje",
+            "action_lemma": "dawać",
+            "object": "ksiazka",
+            "recipient": "oskar",
+            "time": "",
+            "location": "",
+            "tense": "present",
+            "modal": "actual",
+            "negated": false,
+            "condition": "",
+            "source": "Oskarowi książkę daje Alicja.",
+            "question_slot": "",
+            "aspect": "imperf",
+            "actor_number": "sg",
+            "object_number": "sg",
+            "recipient_number": "sg",
+            "prepositions": [],
+            "case_assignments": [
+              {
+                "role": "recipient",
+                "surface": "Oskarowi",
+                "lemma": "Oskar",
+                "case": "dat",
+                "number": "sg",
+                "gender": "m1",
+                "source": "Morfeusz/SGJP",
+                "modifiers": [],
+                "alternatives": [
+                  {
+                    "role": "recipient",
+                    "surface": "Oskarowi",
+                    "lemma": "Oskar",
+                    "case": "dat",
+                    "number": "sg",
+                    "gender": "m1",
+                    "source": "Morfeusz/SGJP",
+                    "modifiers": []
+                  }
+                ]
+              },
+              {
+                "role": "object",
+                "surface": "książkę",
+                "lemma": "książka",
+                "case": "acc",
+                "number": "sg",
+                "gender": "f",
+                "source": "Morfeusz/SGJP",
+                "modifiers": [],
+                "alternatives": [
+                  {
+                    "role": "object",
+                    "surface": "książkę",
+                    "lemma": "książka",
+                    "case": "acc",
+                    "number": "sg",
+                    "gender": "f",
+                    "source": "Morfeusz/SGJP",
+                    "modifiers": []
+                  }
+                ]
+              },
+              {
+                "role": "actor",
+                "surface": "Alicja",
+                "lemma": "Alicja",
+                "case": "nom",
+                "number": "sg",
+                "gender": "f",
+                "source": "Morfeusz/SGJP",
+                "modifiers": [],
+                "alternatives": [
+                  {
+                    "role": "actor",
+                    "surface": "Alicja",
+                    "lemma": "Alicja",
+                    "case": "nom",
+                    "number": "sg",
+                    "gender": "f",
+                    "source": "Morfeusz/SGJP",
+                    "modifiers": []
+                  }
+                ]
+              }
+            ],
+            "role_modifiers": {
+              "recipient": [],
+              "object": [],
+              "actor": []
+            },
+            "rule_trace": {
+              "verb": "dawać",
+              "case_vector": [
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              "negation_transform": false,
+              "case_columns": [
+                "nom",
+                "gen",
+                "dat",
+                "acc",
+                "inst",
+                "loc",
+                "voc"
+              ]
+            }
+          }
+        ],
+        "unparsed": [],
+        "conflicts": [],
+        "complete": true,
+        "scope": "bounded_relational_frames_v1",
+        "provenance": "user_text"
+      }
+    }
+  },
+  {
+    "session": "szyk",
+    "input": "Kto daje książkę Oskarowi?",
+    "answer": "Alicja.\n„Oskarowi książkę daje Alicja.”",
+    "status": "conversation_result",
+    "meaning_state": "supported",
+    "details": {
+      "meaning_validation": {
+        "state": "supported",
+        "answer": "Alicja.\n„Oskarowi książkę daje Alicja.”",
+        "evidence": [
+          "Oskarowi książkę daje Alicja."
+        ],
+        "matrix": {
+          "frames": [
+            {
+              "actor": "alicja",
+              "action": "przekazuje",
+              "action_lemma": "dawać",
+              "object": "ksiazka",
+              "recipient": "oskar",
+              "time": "",
+              "location": "",
+              "tense": "present",
+              "modal": "actual",
+              "negated": false,
+              "condition": "",
+              "source": "Oskarowi książkę daje Alicja.",
+              "question_slot": "",
+              "aspect": "imperf",
+              "actor_number": "sg",
+              "object_number": "sg",
+              "recipient_number": "sg",
+              "prepositions": [],
+              "case_assignments": [
+                {
+                  "role": "recipient",
+                  "surface": "Oskarowi",
+                  "lemma": "Oskar",
+                  "case": "dat",
+                  "number": "sg",
+                  "gender": "m1",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": [],
+                  "alternatives": [
+                    {
+                      "role": "recipient",
+                      "surface": "Oskarowi",
+                      "lemma": "Oskar",
+                      "case": "dat",
+                      "number": "sg",
+                      "gender": "m1",
+                      "source": "Morfeusz/SGJP",
+                      "modifiers": []
+                    }
+                  ]
+                },
+                {
+                  "role": "object",
+                  "surface": "książkę",
+                  "lemma": "książka",
+                  "case": "acc",
+                  "number": "sg",
+                  "gender": "f",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": [],
+                  "alternatives": [
+                    {
+                      "role": "object",
+                      "surface": "książkę",
+                      "lemma": "książka",
+                      "case": "acc",
+                      "number": "sg",
+                      "gender": "f",
+                      "source": "Morfeusz/SGJP",
+                      "modifiers": []
+                    }
+                  ]
+                },
+                {
+                  "role": "actor",
+                  "surface": "Alicja",
+                  "lemma": "Alicja",
+                  "case": "nom",
+                  "number": "sg",
+                  "gender": "f",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": [],
+                  "alternatives": [
+                    {
+                      "role": "actor",
+                      "surface": "Alicja",
+                      "lemma": "Alicja",
+                      "case": "nom",
+                      "number": "sg",
+                      "gender": "f",
+                      "source": "Morfeusz/SGJP",
+                      "modifiers": []
+                    }
+                  ]
+                }
+              ],
+              "role_modifiers": {
+                "recipient": [],
+                "object": [],
+                "actor": []
+              },
+              "rule_trace": {
+                "verb": "dawać",
+                "case_vector": [
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "negation_transform": false,
+                "case_columns": [
+                  "nom",
+                  "gen",
+                  "dat",
+                  "acc",
+                  "inst",
+                  "loc",
+                  "voc"
+                ]
+              }
+            }
+          ],
+          "unparsed": [],
+          "conflicts": [],
+          "complete": true,
+          "scope": "bounded_relational_frames_v1",
+          "provenance": "user_text"
+        },
+        "query": {
+          "actor": "*",
+          "action": "przekazuje",
+          "action_lemma": "dawać",
+          "object": "ksiazka",
+          "recipient": "oskar",
+          "time": "",
+          "location": "",
+          "tense": "present",
+          "modal": "actual",
+          "negated": false,
+          "condition": "",
+          "source": "Kto daje książkę Oskarowi?",
+          "question_slot": "actor",
+          "aspect": "imperf",
+          "actor_number": "",
+          "object_number": "sg",
+          "recipient_number": "sg",
+          "prepositions": [],
+          "case_assignments": [
+            {
+              "role": "object",
+              "surface": "książkę",
+              "lemma": "książka",
+              "case": "acc",
+              "number": "sg",
+              "gender": "f",
+              "source": "Morfeusz/SGJP",
+              "modifiers": [],
+              "alternatives": [
+                {
+                  "role": "object",
+                  "surface": "książkę",
+                  "lemma": "książka",
+                  "case": "acc",
+                  "number": "sg",
+                  "gender": "f",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": []
+                }
+              ]
+            },
+            {
+              "role": "recipient",
+              "surface": "Oskarowi",
+              "lemma": "Oskar",
+              "case": "dat",
+              "number": "sg",
+              "gender": "m1",
+              "source": "Morfeusz/SGJP",
+              "modifiers": [],
+              "alternatives": [
+                {
+                  "role": "recipient",
+                  "surface": "Oskarowi",
+                  "lemma": "Oskar",
+                  "case": "dat",
+                  "number": "sg",
+                  "gender": "m1",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": []
+                }
+              ]
+            }
+          ],
+          "role_modifiers": {
+            "object": [],
+            "recipient": []
+          },
+          "rule_trace": {
+            "verb": "dawać",
+            "case_vector": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "negation_transform": false,
+            "case_columns": [
+              "nom",
+              "gen",
+              "dat",
+              "acc",
+              "inst",
+              "loc",
+              "voc"
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "session": "gramatyka",
+    "input": "Pokaż macierze reguł",
+    "answer": "Macierz czasownik–przypadek: 58 × 7.\nMacierz przyimek–przypadek: 16 × 7.\nMacierz zmiany wymagania przy przeczeniu: 7 × 7.\nMacierz część mowy–rola: 10 × 8.\nUzgodnienie: iloczyny wektorów przypadku, liczby i rodzaju. Pełne wartości są w danych i szczegółach.",
+    "status": "conversation_result",
+    "meaning_state": null,
+    "details": {}
+  },
+  {
+    "session": "gramatyka",
+    "input": "Odmień: książka",
+    "answer": "książka — liczba: pojedyncza, przypadek: mianownik, rodzaj: żeński\nksiążki — liczba: pojedyncza, przypadek: dopełniacz, rodzaj: żeński\nksiążce — liczba: pojedyncza, przypadek: celownik, rodzaj: żeński\nksiążce — liczba: pojedyncza, przypadek: miejscownik, rodzaj: żeński\nksiążkę — liczba: pojedyncza, przypadek: biernik, rodzaj: żeński\nksiążką — liczba: pojedyncza, przypadek: narzędnik, rodzaj: żeński\nksiążko — liczba: pojedyncza, przypadek: wołacz, rodzaj: żeński\nksiążki — liczba: mnoga, przypadek: mianownik, rodzaj: żeński\nksiążki — liczba: mnoga, przypadek: biernik, rodzaj: żeński\nksiążki — liczba: mnoga, przypadek: wołacz, rodzaj: żeński\nksiążek — liczba: mnoga, przypadek: dopełniacz, rodzaj: żeński\nksiążkom — liczba: mnoga, przypadek: celownik, rodzaj: żeński\nksiążkami — liczba: mnoga, przypadek: narzędnik, rodzaj: żeński\nksiążkach — liczba: mnoga, przypadek: miejscownik, rodzaj: żeński",
+    "status": "conversation_result",
+    "meaning_state": null,
+    "details": {}
+  },
+  {
+    "session": "gramatyka",
+    "input": "Analizuj odmianę: książki",
+    "answer": "książki: książka — liczba: pojedyncza, przypadek: dopełniacz, rodzaj: żeński; książka — liczba: mnoga, przypadek: mianownik, rodzaj: żeński; książka — liczba: mnoga, przypadek: biernik, rodzaj: żeński; książka — liczba: mnoga, przypadek: wołacz, rodzaj: żeński",
+    "status": "conversation_result",
+    "meaning_state": null,
+    "details": {}
+  },
+  {
+    "session": "gramatyka",
+    "input": "Sprawdź zdanie: Anna daje książka Markowi.",
+    "answer": "Nie potwierdziłem poprawnej konstrukcji zdania: Nie potwierdzono zgodności przypadków, liczby, rodzaju lub rekcji czasownika; nie wybieram ról według kolejności słów.\nNie wykryłem problemów w zakresie sprawdzanych reguł zapisu.",
+    "status": "conversation_result",
+    "meaning_state": null,
+    "details": {
+      "meaning_matrix": {
+        "frames": [],
+        "unparsed": [
+          {
+            "text": "Anna daje książka Markowi.",
+            "reason": "Nie potwierdzono zgodności przypadków, liczby, rodzaju lub rekcji czasownika; nie wybieram ról według kolejności słów."
+          }
+        ],
+        "conflicts": [],
+        "complete": false,
+        "scope": "bounded_relational_frames_v1",
+        "provenance": "user_text"
+      },
+      "writing_validation": {
+        "schema": "tsi.writing/1",
+        "state": "no_detected_issues",
+        "issues": [],
+        "unknown_words": [],
+        "automatic_rewrite": false,
+        "reference": "https://rjp.pan.pl/zasady-pisowni-i-interpunkcji-polskiej-2/",
+        "scope": "Selected checks only; absence of findings is not a certificate of complete spelling or punctuation correctness."
+      }
+    }
+  },
+  {
+    "session": "gramatyka",
+    "input": "Sprawdź zdanie: Anna daje książkę Markowi.",
+    "answer": "Przypadki i uzgodnienia potwierdzają rozpoznaną strukturę.\nNie wykryłem problemów w zakresie sprawdzanych reguł zapisu.",
+    "status": "conversation_result",
+    "meaning_state": null,
+    "details": {
+      "meaning_matrix": {
+        "frames": [
+          {
+            "actor": "anna",
+            "action": "przekazuje",
+            "action_lemma": "dawać",
+            "object": "ksiazka",
+            "recipient": "marek",
+            "time": "",
+            "location": "",
+            "tense": "present",
+            "modal": "actual",
+            "negated": false,
+            "condition": "",
+            "source": "Anna daje książkę Markowi.",
+            "question_slot": "",
+            "aspect": "imperf",
+            "actor_number": "sg",
+            "object_number": "sg",
+            "recipient_number": "sg",
+            "prepositions": [],
+            "case_assignments": [
+              {
+                "role": "actor",
+                "surface": "Anna",
+                "lemma": "Anna",
+                "case": "nom",
+                "number": "sg",
+                "gender": "f",
+                "source": "Morfeusz/SGJP",
+                "modifiers": [],
+                "alternatives": [
+                  {
+                    "role": "actor",
+                    "surface": "Anna",
+                    "lemma": "Anna",
+                    "case": "nom",
+                    "number": "sg",
+                    "gender": "f",
+                    "source": "Morfeusz/SGJP",
+                    "modifiers": []
+                  }
+                ]
+              },
+              {
+                "role": "object",
+                "surface": "książkę",
+                "lemma": "książka",
+                "case": "acc",
+                "number": "sg",
+                "gender": "f",
+                "source": "Morfeusz/SGJP",
+                "modifiers": [],
+                "alternatives": [
+                  {
+                    "role": "object",
+                    "surface": "książkę",
+                    "lemma": "książka",
+                    "case": "acc",
+                    "number": "sg",
+                    "gender": "f",
+                    "source": "Morfeusz/SGJP",
+                    "modifiers": []
+                  }
+                ]
+              },
+              {
+                "role": "recipient",
+                "surface": "Markowi",
+                "lemma": "Marek",
+                "case": "dat",
+                "number": "sg",
+                "gender": "m1",
+                "source": "Morfeusz/SGJP",
+                "modifiers": [],
+                "alternatives": [
+                  {
+                    "role": "recipient",
+                    "surface": "Markowi",
+                    "lemma": "Marek",
+                    "case": "dat",
+                    "number": "sg",
+                    "gender": "m1",
+                    "source": "Morfeusz/SGJP",
+                    "modifiers": []
+                  }
+                ]
+              }
+            ],
+            "role_modifiers": {
+              "actor": [],
+              "object": [],
+              "recipient": []
+            },
+            "rule_trace": {
+              "verb": "dawać",
+              "case_vector": [
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              "negation_transform": false,
+              "case_columns": [
+                "nom",
+                "gen",
+                "dat",
+                "acc",
+                "inst",
+                "loc",
+                "voc"
+              ]
+            }
+          }
+        ],
+        "unparsed": [],
+        "conflicts": [],
+        "complete": true,
+        "scope": "bounded_relational_frames_v1",
+        "provenance": "user_text"
+      },
+      "writing_validation": {
+        "schema": "tsi.writing/1",
+        "state": "no_detected_issues",
+        "issues": [],
+        "unknown_words": [],
+        "automatic_rewrite": false,
+        "reference": "https://rjp.pan.pl/zasady-pisowni-i-interpunkcji-polskiej-2/",
+        "scope": "Selected checks only; absence of findings is not a certificate of complete spelling or punctuation correctness."
+      }
+    }
+  },
+  {
+    "session": "gramatyka",
+    "input": "Sprawdź zapis: Anna czyta (książkę].",
+    "answer": "1:20 — Zamknięcie „]” nie pasuje do „(”.\n1:12 — Brakuje zamknięcia dla „(”.",
+    "status": "conversation_result",
+    "meaning_state": null,
+    "details": {
+      "writing_validation": {
+        "schema": "tsi.writing/1",
+        "state": "issues",
+        "issues": [
+          {
+            "kind": "mismatched_bracket",
+            "start": 19,
+            "end": 20,
+            "line": 1,
+            "column": 20,
+            "message": "Zamknięcie „]” nie pasuje do „(”.",
+            "severity": "error"
+          },
+          {
+            "kind": "unclosed_bracket",
+            "start": 11,
+            "end": 12,
+            "line": 1,
+            "column": 12,
+            "message": "Brakuje zamknięcia dla „(”.",
+            "severity": "error"
+          }
+        ],
+        "unknown_words": [],
+        "automatic_rewrite": false,
+        "reference": "https://rjp.pan.pl/zasady-pisowni-i-interpunkcji-polskiej-2/",
+        "scope": "Selected checks only; absence of findings is not a certificate of complete spelling or punctuation correctness."
+      }
+    }
+  },
+  {
+    "session": "audyt",
+    "input": "Sprawdź znaczenie:\nŹródło: Anna czyta zieloną książkę.\nOdpowiedź: Anna czyta czerwoną książkę.",
+    "answer": "Odpowiedź zmienia znaczenie lub dodaje informację bez potwierdzenia.",
+    "status": "meaning_rejected",
+    "meaning_state": "rejected",
+    "details": {
+      "meaning_validation": {
+        "state": "rejected",
+        "issues": [
+          {
+            "kind": "unsupported_claim",
+            "text": "Anna czyta czerwoną książkę.",
+            "message": "Zmieniono role lub warunki albo dodano informację bez potwierdzenia w źródle."
+          }
+        ],
+        "source_matrix": {
+          "frames": [
+            {
+              "actor": "anna",
+              "action": "czyta",
+              "action_lemma": "czytać",
+              "object": "ksiazka",
+              "recipient": "",
+              "time": "",
+              "location": "",
+              "tense": "present",
+              "modal": "actual",
+              "negated": false,
+              "condition": "",
+              "source": "Anna czyta zieloną książkę.",
+              "question_slot": "",
+              "aspect": "imperf",
+              "actor_number": "sg",
+              "object_number": "sg",
+              "recipient_number": "",
+              "prepositions": [],
+              "case_assignments": [
+                {
+                  "role": "actor",
+                  "surface": "Anna",
+                  "lemma": "Anna",
+                  "case": "nom",
+                  "number": "sg",
+                  "gender": "f",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": [],
+                  "alternatives": [
+                    {
+                      "role": "actor",
+                      "surface": "Anna",
+                      "lemma": "Anna",
+                      "case": "nom",
+                      "number": "sg",
+                      "gender": "f",
+                      "source": "Morfeusz/SGJP",
+                      "modifiers": []
+                    }
+                  ]
+                },
+                {
+                  "role": "object",
+                  "surface": "zieloną książkę",
+                  "lemma": "książka",
+                  "case": "acc",
+                  "number": "sg",
+                  "gender": "f",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": [
+                    [
+                      "zielony",
+                      "pos"
+                    ]
+                  ],
+                  "alternatives": [
+                    {
+                      "role": "object",
+                      "surface": "zieloną książkę",
+                      "lemma": "książka",
+                      "case": "acc",
+                      "number": "sg",
+                      "gender": "f",
+                      "source": "Morfeusz/SGJP",
+                      "modifiers": [
+                        [
+                          "zielony",
+                          "pos"
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "role_modifiers": {
+                "actor": [],
+                "object": [
+                  [
+                    "zielony",
+                    "pos"
+                  ]
+                ]
+              },
+              "rule_trace": {
+                "verb": "czytać",
+                "case_vector": [
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "negation_transform": false,
+                "case_columns": [
+                  "nom",
+                  "gen",
+                  "dat",
+                  "acc",
+                  "inst",
+                  "loc",
+                  "voc"
+                ]
+              }
+            }
+          ],
+          "unparsed": [],
+          "conflicts": [],
+          "complete": true,
+          "scope": "bounded_relational_frames_v1",
+          "provenance": "user_text"
+        },
+        "candidate_matrix": {
+          "frames": [
+            {
+              "actor": "anna",
+              "action": "czyta",
+              "action_lemma": "czytać",
+              "object": "ksiazka",
+              "recipient": "",
+              "time": "",
+              "location": "",
+              "tense": "present",
+              "modal": "actual",
+              "negated": false,
+              "condition": "",
+              "source": "Anna czyta czerwoną książkę.",
+              "question_slot": "",
+              "aspect": "imperf",
+              "actor_number": "sg",
+              "object_number": "sg",
+              "recipient_number": "",
+              "prepositions": [],
+              "case_assignments": [
+                {
+                  "role": "actor",
+                  "surface": "Anna",
+                  "lemma": "Anna",
+                  "case": "nom",
+                  "number": "sg",
+                  "gender": "f",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": [],
+                  "alternatives": [
+                    {
+                      "role": "actor",
+                      "surface": "Anna",
+                      "lemma": "Anna",
+                      "case": "nom",
+                      "number": "sg",
+                      "gender": "f",
+                      "source": "Morfeusz/SGJP",
+                      "modifiers": []
+                    }
+                  ]
+                },
+                {
+                  "role": "object",
+                  "surface": "czerwoną książkę",
+                  "lemma": "książka",
+                  "case": "acc",
+                  "number": "sg",
+                  "gender": "f",
+                  "source": "Morfeusz/SGJP",
+                  "modifiers": [
+                    [
+                      "czerwony",
+                      "pos"
+                    ]
+                  ],
+                  "alternatives": [
+                    {
+                      "role": "object",
+                      "surface": "czerwoną książkę",
+                      "lemma": "książka",
+                      "case": "acc",
+                      "number": "sg",
+                      "gender": "f",
+                      "source": "Morfeusz/SGJP",
+                      "modifiers": [
+                        [
+                          "czerwony",
+                          "pos"
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "role_modifiers": {
+                "actor": [],
+                "object": [
+                  [
+                    "czerwony",
+                    "pos"
+                  ]
+                ]
+              },
+              "rule_trace": {
+                "verb": "czytać",
+                "case_vector": [
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "negation_transform": false,
+                "case_columns": [
+                  "nom",
+                  "gen",
+                  "dat",
+                  "acc",
+                  "inst",
+                  "loc",
+                  "voc"
+                ]
+              }
+            }
+          ],
+          "unparsed": [],
+          "conflicts": [],
+          "complete": true,
+          "scope": "bounded_relational_frames_v1",
+          "provenance": "user_text"
+        },
+        "scope": "agreement_with_user_text_only"
+      }
+    }
+  },
+  {
+    "session": "niejednoznacznosc",
+    "input": "Przeczytaj: Koty lubią psy.",
+    "answer": "Przeczytałem tekst. Możesz o niego zapytać albo poprosić o skrót lub zmianę.",
+    "status": "conversation_result",
+    "meaning_state": null,
+    "details": {
+      "meaning_matrix": {
+        "frames": [],
+        "unparsed": [
+          {
+            "text": "Koty lubią psy.",
+            "reason": "Odmiana dopuszcza kilka różnych przypisań ról. Doprecyzuj, kto wykonuje czynność i czego ona dotyczy."
+          }
+        ],
+        "conflicts": [],
+        "complete": false,
+        "scope": "bounded_relational_frames_v1",
+        "provenance": "user_text"
+      }
+    }
+  },
+  {
+    "session": "niejednoznacznosc",
+    "input": "Czy koty lubią psy?",
+    "answer": "Odmiana dopuszcza kilka różnych przypisań ról. Doprecyzuj, kto wykonuje czynność i czego ona dotyczy.",
+    "status": "needs_clarification",
+    "meaning_state": "unresolved",
+    "details": {
+      "meaning_validation": {
+        "state": "unresolved",
+        "answer": "Odmiana dopuszcza kilka różnych przypisań ról. Doprecyzuj, kto wykonuje czynność i czego ona dotyczy.",
+        "evidence": [],
+        "matrix": {
+          "frames": [],
+          "unparsed": [
+            {
+              "text": "Koty lubią psy.",
+              "reason": "Odmiana dopuszcza kilka różnych przypisań ról. Doprecyzuj, kto wykonuje czynność i czego ona dotyczy."
+            }
+          ],
+          "conflicts": [],
+          "complete": false,
+          "scope": "bounded_relational_frames_v1",
+          "provenance": "user_text"
+        },
+        "query": null
+      }
+    }
+  }
+]

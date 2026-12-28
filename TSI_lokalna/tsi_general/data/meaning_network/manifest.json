@@ -1,0 +1,22 @@
+{
+  "schema": "tsi.meaning-network/1",
+  "lexemes": 125720,
+  "normalized_words": 114215,
+  "senses": 172772,
+  "edges": 733529,
+  "unscoped_edges": 436196,
+  "topic_links": 60730,
+  "proper_name_entries": 9350,
+  "given_name_entries": 1900,
+  "source": "https://kaikki.org/dictionary/rawdata.html",
+  "raw_source_sha256": "c9e18a8b17e1489b8d1837c4c9597dc40cd9b2a6a98c924e63f5cc1f5aeb4d10",
+  "existing_morphology_rows": 1437842,
+  "existing_entry_ids_preserved": true,
+  "unscoped_edges_used_as_sense_evidence": false,
+  "neural_weights_changed": false,
+  "seconds": 113.0,
+  "database_bytes": 153186304,
+  "license_notice": "Wiktionary contributors; preserve attribution and applicable Wikimedia text reuse terms. See source article history and https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+  "extractor": "Wiktextract / Kaikki; Tatu Ylonen (2022), Wiktionary as Machine-Readable Structured Data",
+  "download_url": "https://kaikki.org/dictionary/downloads/pl/pl-extract.jsonl.gz"
+}

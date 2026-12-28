@@ -1,0 +1,157 @@
+{
+  "scope": "Challenge authored after first implementation, before corrections. Development diagnostics; no claim of independent language assessment.",
+  "cases": [
+    {
+      "kind": "sense",
+      "text": "Oblicz pole prostokąta i zbadaj pole magnetyczne.",
+      "expected": [
+        "area",
+        "field_physics"
+      ]
+    },
+    {
+      "kind": "sense",
+      "text": "Pierwiastek chemiczny oraz pierwiastek równania.",
+      "expected": [
+        "element_chemistry",
+        "root_math"
+      ]
+    },
+    {
+      "kind": "sense",
+      "text": "Pole rolne; pole kwadratu.",
+      "expected": [
+        "field_agriculture",
+        "area"
+      ]
+    },
+    {
+      "kind": "sense",
+      "text": "Pole elektryczne prostokąta.",
+      "expected": [
+        "ambiguous"
+      ]
+    },
+    {
+      "kind": "sense",
+      "text": "Zbadaj magnetyczne pole.",
+      "expected": [
+        "field_physics"
+      ]
+    },
+    {
+      "kind": "sense",
+      "text": "Oblicz pierwiastek kwadratowego wyrażenia.",
+      "expected": [
+        "root_math"
+      ]
+    },
+    {
+      "kind": "sense",
+      "text": "Pierwiastek atomowy.",
+      "expected": [
+        "element_chemistry"
+      ]
+    },
+    {
+      "kind": "sense",
+      "text": "Pole, które obsiano pszenicą.",
+      "expected": [
+        "field_agriculture"
+      ]
+    },
+    {
+      "kind": "frame",
+      "text": "Bez dna i z wiekiem.",
+      "expected": {
+        "bottom": false,
+        "top": true
+      }
+    },
+    {
+      "kind": "frame",
+      "text": "Nie dodawaj dna, uwzględnij dekiel.",
+      "expected": {
+        "bottom": false,
+        "top": true
+      }
+    },
+    {
+      "kind": "frame",
+      "text": "Nie pomijaj dna ani pokrywki.",
+      "expected": {
+        "bottom": true,
+        "top": true
+      }
+    },
+    {
+      "kind": "frame",
+      "text": "Bez dna oraz pokrywki.",
+      "expected": {
+        "bottom": false,
+        "top": false
+      }
+    },
+    {
+      "kind": "frame",
+      "text": "Z dnem bez pokrywki.",
+      "expected": {
+        "bottom": true,
+        "top": false
+      }
+    },
+    {
+      "kind": "frame",
+      "text": "Z pokrywką i bez pokrywki.",
+      "expected": {
+        "top": null
+      }
+    },
+    {
+      "kind": "frame",
+      "text": "Z pokrywką, jednak bez pokrywki.",
+      "expected": {
+        "top": false
+      }
+    },
+    {
+      "kind": "frame",
+      "text": "Bez dna lub pokrywki.",
+      "expected": {
+        "bottom": null,
+        "top": null
+      }
+    },
+    {
+      "kind": "frame",
+      "text": "Nie pomijaj pokrywki i dna.",
+      "expected": {
+        "top": true,
+        "bottom": true
+      }
+    },
+    {
+      "kind": "frame",
+      "text": "Nie uwzględniaj dna i pokrywki.",
+      "expected": {
+        "bottom": false,
+        "top": false
+      }
+    },
+    {
+      "kind": "frame",
+      "text": "Pomiń wieko, ale nie pomijaj dna.",
+      "expected": {
+        "top": false,
+        "bottom": true
+      }
+    },
+    {
+      "kind": "frame",
+      "text": "Bez pokrywki. Dodaj pokrywkę.",
+      "expected": {
+        "top": null
+      }
+    }
+  ]
+}

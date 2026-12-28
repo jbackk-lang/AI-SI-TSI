@@ -1,0 +1,330 @@
+{
+  "passed": 3,
+  "total": 3,
+  "scope": "Explicit two-step synthetic plans with pause/restart; no free-language planning or external actions.",
+  "results": [
+    {
+      "role": "tutor",
+      "status": "completed",
+      "executions": 2,
+      "records": {
+        "inverse": {
+          "status": "completed",
+          "input_sha256": "8c6061745d258531a82822dbd3ab0893eeb13f7296fdf8f881ab85049f76b3e3",
+          "response": {
+            "schema": "tsi.task_matrix/1",
+            "goal": "math.academic",
+            "sources": [
+              "snapshot-v1"
+            ],
+            "interpretation": "explicit",
+            "result": {
+              "task": "matrix",
+              "engine": "SymPy / jawne reguły logiki",
+              "learned_inference": false,
+              "status": "ok",
+              "result": [
+                [
+                  "1",
+                  "-1"
+                ],
+                [
+                  "-1",
+                  "2"
+                ]
+              ],
+              "identity_check": true
+            },
+            "status": "ok",
+            "state": "U"
+          },
+          "response_sha256": "c6c80f5f01171c2cb81da0f286892007c3b486ed0329c1ff387f3c915d89136f",
+          "verification": {
+            "passed": true,
+            "reason": "independent_fraction_matrix_product"
+          }
+        },
+        "multiply": {
+          "status": "completed",
+          "input_sha256": "2a1da8cc797330676241656b2b90429ff4d52791b1d2280f057eb08113edb802",
+          "response": {
+            "schema": "tsi.task_matrix/1",
+            "goal": "math.academic",
+            "sources": [
+              "snapshot-v1"
+            ],
+            "interpretation": "explicit",
+            "result": {
+              "task": "matrix",
+              "engine": "SymPy / jawne reguły logiki",
+              "learned_inference": false,
+              "status": "ok",
+              "result": [
+                [
+                  "1",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1"
+                ]
+              ]
+            },
+            "status": "ok",
+            "state": "U"
+          },
+          "response_sha256": "467c5dc446e174b5eadee166a2c6dee021f954768ce154318ac68967c6338d0c",
+          "verification": {
+            "passed": true,
+            "reason": "independent_fraction_matrix_product"
+          }
+        }
+      }
+    },
+    {
+      "role": "budget",
+      "status": "completed",
+      "executions": 2,
+      "records": {
+        "draft": {
+          "status": "completed",
+          "input_sha256": "20b75cb05eb1a172d20940db11cacafd6d4d2ffe790719813ce541359d23797b",
+          "response": {
+            "schema": "tsi.task_matrix/1",
+            "goal": "muz.budget",
+            "sources": [
+              "snapshot-v1"
+            ],
+            "interpretation": "explicit",
+            "result": {
+              "schema": "tsi.muz.budget_task/1",
+              "command": "budget",
+              "dispatch": "structured_task",
+              "as_of": "2026-10-16",
+              "synthetic": true,
+              "status": "draft_ready",
+              "missing_data": [],
+              "plan": {
+                "today": "2026-10-16",
+                "next_payday": "2026-10-31",
+                "days": 15,
+                "balance_gr": 600000,
+                "balance_date": "2026-10-16",
+                "due": [],
+                "reserve_gr": 0,
+                "fund_target_gr": 0,
+                "buffer_target_gr": 0,
+                "savings_gr": 0,
+                "need_day_gr": 178,
+                "mode": "normalny",
+                "allowance_gr": 2670,
+                "to_fund_gr": 0,
+                "to_buffer_gr": 0,
+                "to_debt_gr": 0,
+                "left_gr": 597330,
+                "debt_target": "",
+                "shortfall_gr": 0,
+                "notes": []
+              },
+              "reserve_horizon": "2026-11-03",
+              "reserve_note": "Polityka MUZ obejmuje dodatkowe 3 dni po przewidywanej wyplacie",
+              "policy_note": "Progi 80%/75% to zalozenia symulacji MUZ, wymagaja oceny uzytkownika",
+              "drafts": [],
+              "reasons": [],
+              "evidence": {
+                "inputs": {},
+                "thresholds_sha256": "test",
+                "decision_sha256": "088aaada8570338fd82e09ca6d3f327d2817586d72b9ce939cca4cf9edd5c5e3",
+                "vendor_sha256": "test"
+              },
+              "external_actions": []
+            },
+            "status": "draft_ready",
+            "state": "U"
+          },
+          "response_sha256": "1ab0916ef9a5e3d99c6c16db078814ef61f404897bcc1e5805fc5111ff399a5e",
+          "verification": {
+            "passed": true,
+            "reason": "balanced_budget_draft"
+          }
+        },
+        "scenario": {
+          "status": "completed",
+          "input_sha256": "700c171966020726cf2b5648028e018d617c5a28b8d0906459e34d7d5bb517b4",
+          "response": {
+            "schema": "tsi.task_matrix/1",
+            "goal": "math.linear",
+            "sources": [
+              "snapshot-v1"
+            ],
+            "interpretation": "explicit",
+            "result": {
+              "status": "solved",
+              "state": "T",
+              "matrix": {
+                "columns": [
+                  "left",
+                  "after_cost"
+                ],
+                "A": [
+                  [
+                    "1",
+                    "0"
+                  ],
+                  [
+                    "1",
+                    "-1"
+                  ]
+                ],
+                "b": [
+                  "597330",
+                  "20000"
+                ],
+                "rank": 2,
+                "sources": [
+                  "verified-budget-draft",
+                  "explicit-synthetic-cost"
+                ]
+              },
+              "values": {
+                "left": {
+                  "exact": "597330",
+                  "unit": "gr"
+                },
+                "after_cost": {
+                  "exact": "577330",
+                  "unit": "gr"
+                }
+              },
+              "residuals": [
+                "0",
+                "0"
+              ],
+              "verification": "exact_substitution"
+            },
+            "status": "solved",
+            "state": "T"
+          },
+          "response_sha256": "bac2f1cbb201e9aff0cdfd02e086a025c529b146c0835befc4d4f580ec35305b",
+          "verification": {
+            "passed": true,
+            "reason": "independent_substitution",
+            "residuals": [
+              "0",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "role": "signal",
+      "status": "completed",
+      "executions": 2,
+      "records": {
+        "window1": {
+          "status": "completed",
+          "input_sha256": "35f7acf1b2229689c0ed96e70582cff531f8cf390b9e8b67e6c9694d0119d965",
+          "response": {
+            "schema": "tsi.task_matrix/1",
+            "goal": "signal.analyze",
+            "sources": [
+              "snapshot-v1"
+            ],
+            "interpretation": "explicit",
+            "result": {
+              "status": "signal_analysis",
+              "state": "pattern_candidate",
+              "patterns": [
+                "trend"
+              ],
+              "probabilities": {
+                "trend": 0.9999376535415649,
+                "level_shift": 2.8252538086803725e-09,
+                "impulse": 6.2806799691617066e-12,
+                "periodic": 1.4502671064064998e-08,
+                "turning": 1.2469641660572961e-05
+              },
+              "independent_scores": true,
+              "diagnostics": {
+                "samples": 128,
+                "mean": 0.5,
+                "std": 0.29093928798176877,
+                "normalised_slope": 1.7185716080783553,
+                "linear_r2": 1.0,
+                "largest_normalised_jump": 0.02706411981225798,
+                "largest_normalised_value": 1.718571608078355,
+                "dominant_power_fraction": 0.6079749711800657,
+                "dominant_period_samples": 128.0,
+                "constant": false,
+                "residual_dominant_period_samples": null,
+                "absolute_anomaly_requires_reference": true
+              },
+              "model_id": "TSI-SIGNALS-TURNING-f3792b5d",
+              "validated_length": true,
+              "calibration_scope": "Synthetic numerical windows; component scores are not physical-failure probabilities."
+            },
+            "status": "signal_analysis",
+            "state": "U"
+          },
+          "response_sha256": "9b18d649941c13c923b7d843c53313ddf371dc94f2db4d085e4a6c1cdfd675e6",
+          "verification": {
+            "passed": true,
+            "reason": "synthetic_component_ground_truth"
+          }
+        },
+        "window2": {
+          "status": "completed",
+          "input_sha256": "5ff38a2fbba39e6d9faba0abde73d344a5f79c0d17209e52c6875b145506c2eb",
+          "response": {
+            "schema": "tsi.task_matrix/1",
+            "goal": "signal.analyze",
+            "sources": [
+              "snapshot-v1"
+            ],
+            "interpretation": "explicit",
+            "result": {
+              "status": "signal_analysis",
+              "state": "pattern_candidate",
+              "patterns": [
+                "periodic"
+              ],
+              "probabilities": {
+                "trend": 2.152333763660863e-05,
+                "level_shift": 3.3405212190168454e-12,
+                "impulse": 3.0188553212620327e-22,
+                "periodic": 1.0,
+                "turning": 1.5000601649717282e-07
+              },
+              "independent_scores": true,
+              "diagnostics": {
+                "samples": 128,
+                "mean": 5.839470416699257e-17,
+                "std": 0.7071067811865476,
+                "normalised_slope": -0.16534259749809868,
+                "linear_r2": 0.009256232327078617,
+                "largest_normalised_jump": 0.5411961001462021,
+                "largest_normalised_value": 1.414213562373095,
+                "dominant_power_fraction": 1.0,
+                "dominant_period_samples": 16.0,
+                "constant": false,
+                "residual_dominant_period_samples": 16.0,
+                "absolute_anomaly_requires_reference": true
+              },
+              "model_id": "TSI-SIGNALS-TURNING-f3792b5d",
+              "validated_length": true,
+              "calibration_scope": "Synthetic numerical windows; component scores are not physical-failure probabilities."
+            },
+            "status": "signal_analysis",
+            "state": "U"
+          },
+          "response_sha256": "98f56a22ae37ea1ec60bf52ca96c7939137272baa0eee9be92ccc50d622e37e0",
+          "verification": {
+            "passed": true,
+            "reason": "synthetic_component_ground_truth"
+          }
+        }
+      }
+    }
+  ]
+}

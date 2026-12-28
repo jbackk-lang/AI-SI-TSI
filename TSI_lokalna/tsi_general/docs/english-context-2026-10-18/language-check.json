@@ -1,0 +1,27 @@
+{
+  "total": 1536,
+  "passed": 1536,
+  "by_mode": {
+    "EN": {
+      "n": 384,
+      "correct": 384
+    },
+    "PL": {
+      "n": 384,
+      "correct": 384
+    },
+    "PL_to_EN": {
+      "n": 384,
+      "correct": 384
+    },
+    "EN_to_PL": {
+      "n": 384,
+      "correct": 384
+    }
+  },
+  "failures": [],
+  "english_nouns": 29,
+  "shared_concepts": 27,
+  "weights_changed": false,
+  "scope": "Equivalent generated possession scenarios across languages; not independent novel reasoning tasks or arbitrary English."
+}

@@ -1,0 +1,14 @@
+{
+  "format": "tsi.inflection-lexicon/1",
+  "source": "SGJP via one-time local export",
+  "license": "BSD-2-Clause",
+  "license_url": "https://morfeusz.sgjp.pl/doc/license/en",
+  "seed_count": "115719",
+  "processed_seeds": "49663",
+  "lemma_count": "44459",
+  "row_count": "1873987",
+  "complete_seed_pass": "False",
+  "runtime_native_dependency": "none",
+  "bytes": 370335744,
+  "sha256": "3450d844296b3a43db008c0445fba6e7bf8726b99435a0ed778e208869bef514"
+}

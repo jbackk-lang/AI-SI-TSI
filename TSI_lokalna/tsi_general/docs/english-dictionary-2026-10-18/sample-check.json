@@ -1,0 +1,14 @@
+{
+  "nouns": 200,
+  "cases": 800,
+  "passed": 800,
+  "failures": [],
+  "selection_seed": 181061,
+  "weights_changed": false,
+  "scope": "200 sampled dictionary nouns, same-noun possession, negation, missing actor and contradiction; not 800 independent language reasoning tasks.",
+  "http_passed": true,
+  "http_answers": [
+    "No. John does not have a microscope.\n„Anna has a telescope but John does not have a microscope.”",
+    "Tak — podany tekst to potwierdza.\n„Anna has an automobile.”"
+  ]
+}

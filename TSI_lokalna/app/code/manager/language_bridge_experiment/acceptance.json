@@ -1,0 +1,174 @@
+{
+  "schema": "tsi.language_bridge_cases/1",
+  "scope": "Authored new end-to-end development challenge, frozen before bridge implementation; after repair these are acceptance cases.",
+  "cases": [
+    {
+      "id": 1,
+      "text": "Prostokąt ma długość 8 cm i szerokość 5 cm. Ile wynosi pole w cm²?",
+      "status": "solved",
+      "exact": "40",
+      "unit": "cm²"
+    },
+    {
+      "id": 2,
+      "text": "Szerokość prostokąta wynosi 0,5 m. Długość wynosi 20 cm. Oblicz pole w cm².",
+      "status": "solved",
+      "exact": "1000",
+      "unit": "cm²"
+    },
+    {
+      "id": 3,
+      "text": "Dany jest prostokąt. Szerokość to 4 cm. Długość to 9 cm. Oblicz obwód w cm.",
+      "status": "solved",
+      "exact": "26",
+      "unit": "cm"
+    },
+    {
+      "id": 4,
+      "text": "Kwadrat ma bok 7 mm. Oblicz pole w mm².",
+      "status": "solved",
+      "exact": "49",
+      "unit": "mm²"
+    },
+    {
+      "id": 5,
+      "text": "Bok kwadratu wynosi 1,25 m. Oblicz obwód w cm.",
+      "status": "solved",
+      "exact": "500",
+      "unit": "cm"
+    },
+    {
+      "id": 6,
+      "text": "Koło ma promień 3 cm. Oblicz pole w cm².",
+      "status": "solved",
+      "exact": "9*pi",
+      "unit": "cm²"
+    },
+    {
+      "id": 7,
+      "text": "Koło ma średnicę 8 mm. Oblicz obwód w mm.",
+      "status": "solved",
+      "exact": "8*pi",
+      "unit": "mm"
+    },
+    {
+      "id": 8,
+      "text": "Trójkąt ma podstawę 6 cm i wysokość 0,04 m. Oblicz pole w cm².",
+      "status": "solved",
+      "exact": "12",
+      "unit": "cm²"
+    },
+    {
+      "id": 9,
+      "text": "Wysokość trójkąta wynosi 5 cm. Podstawa wynosi 12 cm. Ile wynosi pole w cm²?",
+      "status": "solved",
+      "exact": "30",
+      "unit": "cm²"
+    },
+    {
+      "id": 10,
+      "text": "Prostokąt ma pole 24 cm². Szerokość wynosi 6 cm. Oblicz długość w cm.",
+      "status": "solved",
+      "exact": "4",
+      "unit": "cm"
+    },
+    {
+      "id": 11,
+      "text": "Kwadrat ma obwód 36 cm. Oblicz bok w cm.",
+      "status": "solved",
+      "exact": "9",
+      "unit": "cm"
+    },
+    {
+      "id": 12,
+      "text": "Koło ma średnicę 10 cm. Oblicz promień w cm.",
+      "status": "solved",
+      "exact": "5",
+      "unit": "cm"
+    },
+    {
+      "id": 13,
+      "text": "Prostokąt ma długość 8 cm. Oblicz pole w cm².",
+      "status": "needs_clarification",
+      "exact": null,
+      "unit": null
+    },
+    {
+      "id": 14,
+      "text": "Trójkąt ma podstawę 6 cm. Oblicz pole w cm².",
+      "status": "needs_clarification",
+      "exact": null,
+      "unit": null
+    },
+    {
+      "id": 15,
+      "text": "Koło. Oblicz pole w cm².",
+      "status": "needs_clarification",
+      "exact": null,
+      "unit": null
+    },
+    {
+      "id": 16,
+      "text": "Prostokąt ma długość 8 cm i szerokość 5 cm z otworem. Oblicz pole w cm².",
+      "status": "needs_clarification",
+      "exact": null,
+      "unit": null
+    },
+    {
+      "id": 17,
+      "text": "Kwadrat ma bok 7 mm. Nie obliczaj pola.",
+      "status": "needs_clarification",
+      "exact": null,
+      "unit": null
+    },
+    {
+      "id": 18,
+      "text": "Koło ma promień 3 kg. Oblicz pole w cm².",
+      "status": "needs_clarification",
+      "exact": null,
+      "unit": null
+    },
+    {
+      "id": 19,
+      "text": "Kwadrat ma bok 3 cm albo 7 cm. Oblicz pole w cm².",
+      "status": "needs_clarification",
+      "exact": null,
+      "unit": null
+    },
+    {
+      "id": 20,
+      "text": "Prostokąt ma długość 8 cm. Długość wynosi 9 cm. Szerokość to 5 cm. Oblicz pole w cm².",
+      "status": "needs_clarification",
+      "exact": null,
+      "unit": null
+    },
+    {
+      "id": 21,
+      "text": "Kwadrat ma bok -2 cm. Oblicz pole w cm².",
+      "status": "needs_clarification",
+      "exact": null,
+      "unit": null
+    },
+    {
+      "id": 22,
+      "text": "Kwadrat ma bok 4 cm. Oblicz pole w cm.",
+      "status": "needs_clarification",
+      "exact": null,
+      "unit": null
+    },
+    {
+      "id": 23,
+      "text": "Prostokąt ma długość 8 cm i szerokość 5 cm. Pole wynosi 41 cm². Oblicz obwód w cm.",
+      "status": "needs_clarification",
+      "exact": null,
+      "unit": null
+    },
+    {
+      "id": 24,
+      "text": "Kwadrat ma bok 3 cm. Oblicz pole w cm² i pomnóż wynik przez 2.",
+      "status": "needs_clarification",
+      "exact": null,
+      "unit": null
+    }
+  ]
+}

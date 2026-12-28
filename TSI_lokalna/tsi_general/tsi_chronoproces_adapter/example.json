@@ -1,0 +1,17 @@
+{
+  "schema": "tsi-chronoproces/0.1",
+  "states": ["a", "b", "c", "d"],
+  "actions": ["go"],
+  "observations": ["unknown", "seen_a", "seen_b"],
+  "initial": ["a", "b"],
+  "bad": [],
+  "labels": {"a": "A", "b": "B", "c": "A", "d": "B"},
+  "observation_map": {"a": "unknown", "b": "unknown", "c": "seen_a", "d": "seen_b"},
+  "transitions": {"a": {"go": ["c"]}, "b": {"go": ["d"]}, "c": {"go": ["c"]}, "d": {"go": ["d"]}},
+  "controller": {
+    "memory": ["m"],
+    "initial_memory": "m",
+    "action": {"m": {"unknown": "go", "seen_a": "go", "seen_b": "go"}},
+    "update": {"m": {"unknown": "m", "seen_a": "m", "seen_b": "m"}}
+  }
+}

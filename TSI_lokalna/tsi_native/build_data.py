@@ -1,0 +1,28 @@
+from pathlib import Path
+import json,random,re,hashlib
+W=Path(__file__).resolve().parent;ROOT=Path((str(__import__('pathlib').Path(__file__).resolve().parents[1] / 'tsi_general/training/native-language-2026-10-18')));rng=random.Random(20261020)
+rows=json.loads((W.parent/'tsi-math-reference/glossary-enriched.json').read_text(encoding='utf-8'));terms=[r for r in rows if r.get('pl') and 40<=len(r.get('definition_pl',''))<=160 and '"' not in r.get('definition_pl','')];rng.shuffle(terms);parts={'train':terms[:150],'dev':terms[150:175],'test':terms[175:200]};data={k:[] for k in parts}
+forms={'train':['Wyjaśnij pojęcie: {name}. Oprzyj odpowiedź na źródle.','Co oznacza {name}? Podaj źródło.','Przeczytaj opis i odpowiedz: czym jest {name}?','Interesuje mnie {name}. Co mówi o tym źródło?'],'dev':['Na podstawie materiału opisz krótko: {name}.'],'test':['Jak rozumieć termin {name} według podanego materiału?','Możesz wyjaśnić mi {name}, korzystając z opisu?']}
+for split,source in parts.items():
+ for term in source:
+  for i,form in enumerate(forms[split]):
+   definition=term['definition_pl'].strip();sid='S'+str(1+i%2);distractor=rng.choice([r for r in source if r['id']!=term['id']]);other='S2' if sid=='S1' else 'S1';blocks=[f'[{sid}] {term["pl"]}: {definition}',f'[{other}] {distractor["pl"]}: {distractor["definition_pl"]}'];rng.shuffle(blocks)
+   prompt='Źródła:\n'+'\n'.join(blocks)+'\nPytanie: '+form.format(name=term['pl']);answer=definition+' ['+sid+']'
+   data[split].append({'prompt':prompt,'answer':answer,'kind':'source_definition','family':term['id'],'source_ids':[sid,other],'expected_source':sid,'provenance':term.get('source','authored TSI glossary'),'source_license':term.get('license','authored')})
+  data[split].append({'prompt':f'Źródło [S1]: {term["definition_pl"]}\nPytanie: Kto będzie jutro prowadzić moje spotkanie?','answer':'Podane źródło nie zawiera tej informacji.','kind':'missing_source','family':term['id']})
+names={'train':['Ola','Anna','Adam','Marta','Ewa','Jan'],'dev':['Zofia','Tomasz'],'test':['Irena','Piotr','Karol']};objects={'train':['mapę','książkę','list','paczkę','zeszyt','klucz'],'dev':['gazetę','bilet'],'test':['latarkę','pudełko','torbę']}
+for split in parts:
+ for name in names[split]:
+  for obj in objects[split]:
+   for variant in range(6 if split=='train' else 2):
+    fact=f'{name} ma {obj}.';sid='S1' if variant%2==0 else 'S2';q=[f'Co ma {name}?',f'Co należy do osoby o imieniu {name}?',f'Powiedz własnymi słowami, co ma {name}.',f'A co ma {name}?',f'Co wynika z tego tekstu o tym, co ma {name}?',f'Możesz mi przypomnieć, co ma {name}?'][variant]
+    prompt=(f'Rozmowa:\nUżytkownik: Przeczytaj źródło [{sid}]: {fact}\nTSI: Przeczytałem.\nUżytkownik: {q}' if variant>=3 else f'Źródło [{sid}]: {fact}\nPytanie: {q}')
+    data[split].append({'prompt':prompt,'answer':fact+' ['+sid+']','kind':'dialogue_grounded','family':name+'-'+obj,'expected_source':sid})
+chats={'train':[('Hej!','Cześć! O czym chcesz porozmawiać?'),('Dzień dobry.','Dzień dobry! W czym mogę pomóc?'),('Nie rozumiem tego wyjaśnienia.','Który fragment mam wyjaśnić prostszymi słowami?'),('Możesz powiedzieć to prościej?','Tak. Wskaż fragment albo temat, który mam wyjaśnić.'),('Chcę napisać opowieść, jakaś rada?','Zacznij od bohatera, jego celu i przeszkody. Jaki pomysł masz na bohatera?'),('Pomóż mi wymyślić temat historii.','Możemy zacząć od miejsca albo zagadki. Wolisz opowieść codzienną czy fantastyczną?'),('Co wiesz o moim spotkaniu?','Nie mam jeszcze danych o tym spotkaniu. Podaj wiadomość lub notatkę, a pomogę ustalić szczegóły.'),('Czy możesz sprawdzić źródło?','Podaj treść albo odnośnik i wskaż, co mam sprawdzić.'),('Dziękuję.','Proszę bardzo. Możemy kontynuować albo zmienić temat.'),('A skąd to wiadomo?','Sprawdźmy źródło tej informacji. O które stwierdzenie pytasz?'),('Porozmawiajmy.','Chętnie. Jaki temat Cię interesuje?'),('To nie o to mi chodziło.','Doprecyzuj, co miałeś na myśli. Poprawię odpowiedź na podstawie Twojego wyjaśnienia.')], 'dev':[('Cześć, pomożesz?','Cześć! Napisz, w czym mam pomóc.'),('Nie pojmuję tej odpowiedzi.','Który fragment mam wyjaśnić prostszymi słowami?')], 'test':[('Hej, możemy pogadać?','Chętnie. Jaki temat Cię interesuje?'),('Nie rozumiem, możesz objaśnić?','Który fragment mam wyjaśnić prostszymi słowami?'),('Szukam pomysłu na opowiadanie.','Zacznij od bohatera, jego celu i przeszkody. Jaki pomysł masz na bohatera?'),('Kiedy jest moje spotkanie?','Nie mam jeszcze danych o tym spotkaniu. Podaj wiadomość lub notatkę, a pomogę ustalić szczegóły.'),('Skąd wziąłeś tę informację?','Sprawdźmy źródło tej informacji. O które stwierdzenie pytasz?')]}
+for split,pairs in chats.items():
+ for p,a in pairs:data[split].append({'prompt':p,'answer':a,'kind':'free_dialogue','family':'authored-dialogue'})
+old=json.loads((ROOT/'instruction_data.json').read_text(encoding='utf-8'));data['retention']=old['dev'][:8];data['train']+= [{**r,'kind':'previous_instruction','family':'retention-train'} for r in old['train']]
+for split in ['train','dev','test']:rng.shuffle(data[split])
+assert not {r['prompt'] for r in data['train']}&{r['prompt'] for r in data['dev']+data['test']}
+assert not {r['id'] for r in parts['train']}&{r['id'] for r in parts['test']+parts['dev']}
+(W/'curriculum.json').write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding='utf-8');(W/'curriculum-report.json').write_text(json.dumps({'rows':{k:len(v) for k,v in data.items()},'split_by_dictionary_concept':True,'private_user_conversations_used':False,'test_sha256':hashlib.sha256(json.dumps(data['test'],ensure_ascii=False).encode()).hexdigest()},indent=2));print({k:len(v) for k,v in data.items()})

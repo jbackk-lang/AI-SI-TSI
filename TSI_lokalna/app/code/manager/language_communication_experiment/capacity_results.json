@@ -1,0 +1,264 @@
+{
+  "schema": "tsi.capacity_comparison/1",
+  "results": [
+    {
+      "hidden": 80,
+      "parameters": 52628,
+      "seed": 17,
+      "before": {
+        "legacy": {
+          "total": 12,
+          "meaning_preserved": 11,
+          "exact": 11
+        },
+        "quantity": {
+          "total": 13,
+          "meaning_preserved": 0,
+          "exact": 0
+        }
+      },
+      "branches": {
+        "new_only": {
+          "legacy": {
+            "total": 12,
+            "meaning_preserved": 0,
+            "exact": 0
+          },
+          "quantity": {
+            "total": 13,
+            "meaning_preserved": 13,
+            "exact": 13
+          }
+        },
+        "replay": {
+          "legacy": {
+            "total": 12,
+            "meaning_preserved": 11,
+            "exact": 11
+          },
+          "quantity": {
+            "total": 13,
+            "meaning_preserved": 13,
+            "exact": 13
+          }
+        }
+      }
+    },
+    {
+      "hidden": 80,
+      "parameters": 52628,
+      "seed": 29,
+      "before": {
+        "legacy": {
+          "total": 12,
+          "meaning_preserved": 11,
+          "exact": 10
+        },
+        "quantity": {
+          "total": 13,
+          "meaning_preserved": 0,
+          "exact": 0
+        }
+      },
+      "branches": {
+        "new_only": {
+          "legacy": {
+            "total": 12,
+            "meaning_preserved": 0,
+            "exact": 0
+          },
+          "quantity": {
+            "total": 13,
+            "meaning_preserved": 13,
+            "exact": 13
+          }
+        },
+        "replay": {
+          "legacy": {
+            "total": 12,
+            "meaning_preserved": 11,
+            "exact": 11
+          },
+          "quantity": {
+            "total": 13,
+            "meaning_preserved": 13,
+            "exact": 13
+          }
+        }
+      }
+    },
+    {
+      "hidden": 80,
+      "parameters": 52628,
+      "seed": 43,
+      "before": {
+        "legacy": {
+          "total": 12,
+          "meaning_preserved": 12,
+          "exact": 12
+        },
+        "quantity": {
+          "total": 13,
+          "meaning_preserved": 0,
+          "exact": 0
+        }
+      },
+      "branches": {
+        "new_only": {
+          "legacy": {
+            "total": 12,
+            "meaning_preserved": 0,
+            "exact": 0
+          },
+          "quantity": {
+            "total": 13,
+            "meaning_preserved": 12,
+            "exact": 12
+          }
+        },
+        "replay": {
+          "legacy": {
+            "total": 12,
+            "meaning_preserved": 11,
+            "exact": 11
+          },
+          "quantity": {
+            "total": 13,
+            "meaning_preserved": 13,
+            "exact": 13
+          }
+        }
+      }
+    },
+    {
+      "hidden": 192,
+      "parameters": 253668,
+      "seed": 17,
+      "before": {
+        "legacy": {
+          "total": 12,
+          "meaning_preserved": 12,
+          "exact": 9
+        },
+        "quantity": {
+          "total": 13,
+          "meaning_preserved": 0,
+          "exact": 0
+        }
+      },
+      "branches": {
+        "new_only": {
+          "legacy": {
+            "total": 12,
+            "meaning_preserved": 0,
+            "exact": 0
+          },
+          "quantity": {
+            "total": 13,
+            "meaning_preserved": 13,
+            "exact": 13
+          }
+        },
+        "replay": {
+          "legacy": {
+            "total": 12,
+            "meaning_preserved": 12,
+            "exact": 11
+          },
+          "quantity": {
+            "total": 13,
+            "meaning_preserved": 13,
+            "exact": 13
+          }
+        }
+      }
+    },
+    {
+      "hidden": 192,
+      "parameters": 253668,
+      "seed": 29,
+      "before": {
+        "legacy": {
+          "total": 12,
+          "meaning_preserved": 12,
+          "exact": 12
+        },
+        "quantity": {
+          "total": 13,
+          "meaning_preserved": 0,
+          "exact": 0
+        }
+      },
+      "branches": {
+        "new_only": {
+          "legacy": {
+            "total": 12,
+            "meaning_preserved": 0,
+            "exact": 0
+          },
+          "quantity": {
+            "total": 13,
+            "meaning_preserved": 13,
+            "exact": 13
+          }
+        },
+        "replay": {
+          "legacy": {
+            "total": 12,
+            "meaning_preserved": 12,
+            "exact": 12
+          },
+          "quantity": {
+            "total": 13,
+            "meaning_preserved": 13,
+            "exact": 13
+          }
+        }
+      }
+    },
+    {
+      "hidden": 192,
+      "parameters": 253668,
+      "seed": 43,
+      "before": {
+        "legacy": {
+          "total": 12,
+          "meaning_preserved": 12,
+          "exact": 12
+        },
+        "quantity": {
+          "total": 13,
+          "meaning_preserved": 0,
+          "exact": 0
+        }
+      },
+      "branches": {
+        "new_only": {
+          "legacy": {
+            "total": 12,
+            "meaning_preserved": 0,
+            "exact": 0
+          },
+          "quantity": {
+            "total": 13,
+            "meaning_preserved": 13,
+            "exact": 13
+          }
+        },
+        "replay": {
+          "legacy": {
+            "total": 12,
+            "meaning_preserved": 12,
+            "exact": 12
+          },
+          "quantity": {
+            "total": 13,
+            "meaning_preserved": 13,
+            "exact": 13
+          }
+        }
+      }
+    }
+  ],
+  "limits": "Same small synthetic tests repeated across three seeds. Not a general language assessment. Extra replay samples mean compute is not matched. Original TSI core was untouched."
+}

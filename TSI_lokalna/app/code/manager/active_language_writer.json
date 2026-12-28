@@ -1,0 +1,15 @@
+{
+  "schema": "tsi.active_language_writer/1",
+  "backend": "rehearsal",
+  "checkpoint": "rehearsal_capacity192/seed17/replay.pt",
+  "sha256": "6e95de2413c86843758d811389f1d202e1ae60e172b1ff5fe642f579aa92066a",
+  "hidden": 192,
+  "parameters": 253668,
+  "previous": {
+    "backend": "slot_copy",
+    "checkpoint": "slot_copy_experiment_v2/seed17/plan_writer.pt",
+    "sha256": "6b91fcf59242ab7beefbf2e970309272172dcc11906b0a6cad3b1c174c828c7f",
+    "parameters": 32308
+  },
+  "scope": "Active language writer; arithmetic solvers and other original TSI components retained. Closed grammar reader; no claim of replacing all neural cores."
+}

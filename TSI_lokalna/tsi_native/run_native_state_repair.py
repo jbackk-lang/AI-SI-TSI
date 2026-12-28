@@ -1,0 +1,157 @@
+"""Balanced native state learning; protect every previously correct answer."""
+from pathlib import Path
+import sys, json, copy, time, hashlib, collections
+import torch
+from torch.nn import functional as F
+from tokenizers import Tokenizer
+W = Path(__file__).resolve().parent
+sys.path.append((str(__import__('pathlib').Path(__file__).resolve().parents[1] / 'tsi_general')))
+from joint_core import restore_joint
+from cross_attention_decoder import CrossAttentionDecoder
+from direct_decoder_runtime import DirectDecoderRuntime
+from logic_weight_guard import LogicWeightGuard
+from source_role_groups import source_role_groups
+from logical_rehearsal_cases import grade, STATES
+from frozen_gate_reference import reference_input
+from state_loss import state_loss
+
+R = W / 'native-state-repair-20261023-v1'
+R.mkdir(exist_ok=True)
+if (R/'protocol.json').exists(): raise RuntimeError('Existing experiment preserved')
+torch.set_num_threads(1); torch.manual_seed(231024)
+start = time.monotonic()
+def write(name, value):
+    (R/name).write_text(json.dumps(value, ensure_ascii=False, indent=2), encoding='utf-8')
+def progress(phase, **kw):
+    v = dict(phase=phase, seconds=round(time.monotonic()-start,1), **kw)
+    write('status.json', v); print(json.dumps(v, ensure_ascii=False), flush=True)
+registry = json.loads((W/'MODEL_FOR_NEXT_TESTS.json').read_text(encoding='utf-8'))
+parent = W/registry['accepted']['checkpoint']
+assert hashlib.sha256(parent.read_bytes()).hexdigest() == registry['accepted']['sha256']
+cp = torch.load(parent, weights_only=True, map_location='cpu')
+source = restore_joint(cp['encoder_checkpoint']).eval(); source.coupling_enabled=False
+for p in source.parameters(): p.requires_grad_(True)
+guard = LogicWeightGuard(source)
+decoder = CrossAttentionDecoder(context_width=cp['cross_attention_context_width'], **cp['generator_config'])
+decoder.load_state_dict(cp['generator_weights']); decoder.eval()
+tok = Tokenizer.from_str(cp['tokenizer_json']); st = source._tokenizer
+runtime = DirectDecoderRuntime(source, decoder, tok)
+prior = W/'balanced-time-consolidation-20261023-v1'
+logic = json.loads((prior/'after-logic.json').read_text(encoding='utf-8'))
+facts = json.loads((prior/'guard-snapshot-6.json').read_text(encoding='utf-8'))
+time_test = json.loads((prior/'after-time-transfer.json').read_text(encoding='utf-8'))
+protected = [{**r,'answer':r['generated']} for r in facts]
+protected += [r for r in logic+time_test if r['correct']]
+assert len(protected)==98 and len({r['prompt'] for r in protected})==98
+assert sum(r['correct'] for r in logic)==47
+by_state = {s:[r for r in logic if r['answer']==s] for s in STATES}
+generic = []
+for sid in (1,2):
+    for s in STATES:
+        generic.append(dict(prompt='Przeczytaj wynik reguły w podanym źródle. Odpowiedz jednym symbolem: T, F albo U.',
+            answer=s, kind='gate', gate='BUF', operands=[s,None], reference=dict(gate='BUF',operands=[s,None],source_id=sid)))
+bos,user,assistant,eos = [tok.token_to_id(s) for s in ('[BOS]','[USER]','[ASSISTANT]','[EOS]')]
+def tensors(r):
+    prefix=[bos,user]+tok.encode(r['prompt']).ids+[assistant]
+    target=tok.encode(r['answer']).ids+[eos]
+    assert len(prefix)+len(target)<decoder.config['context']
+    return torch.tensor([prefix+target[:-1]]),torch.tensor([[-100]*(len(prefix)-1)+target]),len(prefix)-1
+def memory(r):
+    text,_=reference_input(r['prompt'],r.get('reference')); enc=st.encode(text)
+    ids=[st.token_to_id('[BOS]'),st.token_to_id('[USER]')]+enc.ids+[st.token_to_id('[ASSISTANT]')]
+    assert len(ids)<source.config['context']
+    x=torch.tensor([ids]); n=torch.tensor([len(ids)]); g=torch.tensor([source_role_groups(text,enc)])
+    a=source.cores[0].represent(x,n,g)[1]; b=source.cores[1].represent(x,n,g)[1]
+    mask=torch.zeros(1,len(ids),dtype=torch.bool); mask[:,:2]=True; mask[:,-1]=True
+    return torch.cat([a,b],1),torch.cat([mask,mask],1)
+teacher={}
+with torch.no_grad():
+    for i,r in enumerate(protected):
+        x,y,_=tensors(r); m,pad=memory(r)
+        teacher[r['prompt']]=decoder(x,m,pad)[y.ne(-100)].softmax(-1).clone()
+progress('teacher_cached', protected=len(protected))
+
+# This changes existing neural weights only; inference remains unmodified.
+# Output and input embeddings are tied. Update the three state rows with SGD,
+# leaving every other vocabulary row intact during this focused experiment.
+state_ids=[tok.encode(s).ids for s in STATES]
+assert all(len(ids)==1 for ids in state_ids) and len({ids[0] for ids in state_ids})==3
+row_mask=torch.zeros_like(decoder.embedding.weight); row_mask[[ids[0] for ids in state_ids]]=1
+decoder.embedding.weight.register_hook(lambda g:g*row_mask)
+groups=[dict(params=[p for p in source.parameters() if p.requires_grad],lr=5e-7),
+ dict(params=[p for n,p in decoder.named_parameters() if not n.startswith(('embedding.','output.','cross_attention.','cross_norm.','cross_gate'))],lr=1e-6),
+ dict(params=[p for n,p in decoder.named_parameters() if n.startswith(('cross_attention.','cross_norm.','cross_gate'))],lr=1e-4)]
+opt=torch.optim.AdamW(groups,weight_decay=0.)
+embedding_opt=torch.optim.SGD([decoder.embedding.weight],lr=.002)
+params=[p for g in groups for p in g['params']]+[decoder.embedding.weight]
+assert len(params)==len({id(p) for p in params})
+initial_embedding=decoder.embedding.weight.detach().clone()
+schedule=[]
+for step in range(16):
+    sampled=[generic[3*(step%2)+i] for i in range(3)]
+    sampled += [by_state[s][step%len(by_state[s])] for s in STATES]
+    replay=[protected[(7*step+i)%len(protected)] for i in range(7)]
+    schedule.append((sampled,replay))
+coverage=collections.Counter(r['prompt'] for _,rs in schedule for r in rs)
+assert set(coverage)=={r['prompt'] for r in protected}
+write('protocol.json',dict(parent_sha256=registry['accepted']['sha256'],steps=16,
+    protected=98, replay_coverage_min=min(coverage.values()), snapshots=[8,16],
+    canonical_states=list(STATES), state_token_ids=state_ids,
+    full_vocabulary_decoding=True, reference_in_encoder_only=True,
+    all_other_embedding_rows_frozen=True, rules=guard.manifest(), deployed=False))
+write('dataset.json',dict(generic=generic,formal=logic,protected=protected,
+    schedule=[dict(teaching=[r['prompt'] for r in a],replay=[r['prompt'] for r in b]) for a,b in schedule]))
+
+def loss(r,replay):
+    x,y,pos=tensors(r); m,pad=memory(r); logits=decoder(x,m,pad)
+    value=F.cross_entropy(logits.flatten(0,1),y.flatten(),ignore_index=-100)
+    if r['kind']=='gate': value=value+state_loss(logits[0,pos],tok,r['answer'])
+    if replay: value=value+2*F.kl_div(logits[y.ne(-100)].log_softmax(-1),teacher[r['prompt']],reduction='batchmean')
+    return value
+history=[]
+for step,(sampled,replay) in enumerate(schedule,1):
+    if (R/'STOP').exists(): raise KeyboardInterrupt('Accepted model preserved')
+    opt.zero_grad(set_to_none=True); embedding_opt.zero_grad(set_to_none=True)
+    total=0.; batch=[(r,False) for r in sampled]+[(r,True) for r in replay]
+    for r,is_replay in batch:
+        value=loss(r,is_replay)/len(batch); total+=float(value.detach()); value.backward()
+    if step==1:
+        norms=[float(sum(p.grad.square().sum() for p in c.parameters() if p.grad is not None).sqrt()) for c in source.cores]
+        assert all(v>0 for v in norms)
+        write('gradient-check.json',dict(encoder_norms=norms))
+    torch.nn.utils.clip_grad_norm_(params,1.,error_if_nonfinite=True)
+    opt.step(); embedding_opt.step(); guard.verify()
+    assert torch.equal(decoder.embedding.weight.detach()[row_mask[:,0]==0],initial_embedding[row_mask[:,0]==0])
+    history.append(dict(step=step,loss=total)); progress('training',step=step,loss=total)
+    if step in (8,16):
+        out={k:v for k,v in cp.items() if k not in ('optimizer','torch_rng','sample_rng')}
+        out.update(generator_weights=copy.deepcopy(decoder.state_dict()),
+            encoder_checkpoint={**cp['encoder_checkpoint'],'weights':copy.deepcopy(source.state_dict())},
+            rehearsal_step=step,parent_checkpoint_sha256=registry['accepted']['sha256'],frozen_logic_policy=guard.manifest())
+        torch.save(out,R/f'snapshot-{step}.pt')
+write('training-history.json',history)
+def evaluate(rows,name):
+    out=[]
+    for i,r in enumerate(rows,1):
+        limit=160 if r.get('kind')=='language' else (8 if r['kind']=='gate' else 48)
+        a=runtime.answer(r['prompt'],max_new_tokens=limit,gate_reference=r.get('reference'))
+        out.append({**r,'generated':a['text'],'ended_with_eos':a['ended_with_eos'],'correct':bool(grade(r,a['text'],a['ended_with_eos']))})
+        if i%16==0: progress(name,done=i,total=len(rows))
+    write(name+'.json',out); return out
+checks=[]
+for step in (16,8):
+    tested=torch.load(R/f'snapshot-{step}.pt',weights_only=True,map_location='cpu')
+    source.load_state_dict(tested['encoder_checkpoint']['weights']);decoder.load_state_dict(tested['generator_weights']);guard.verify()
+    kept=evaluate(protected,f'protected-{step}')
+    full=evaluate(logic,f'logic-{step}')
+    probe=evaluate(generic,f'generic-{step}')
+    times=evaluate(time_test,f'time-{step}')
+    check=dict(step=step,protected_correct=sum(r['correct'] for r in kept),protected_total=98,
+        logic_correct=sum(r['correct'] for r in full),logic_total=69,
+        by_state={s:dict(correct=sum(r['correct'] for r in full if r['answer']==s),total=len(by_state[s])) for s in STATES},
+        generic_correct=sum(r['correct'] for r in probe),time_correct=sum(r['correct'] for r in times),
+        accepted=all(r['correct'] for r in kept) and sum(r['correct'] for r in full)>47)
+    checks.append(check);progress('assessment',**check)
+write('report.json',dict(checks=checks,registry_changed=False,deployed=False,
+    note='Generic prompts were taught. Logic tests share controlled templates. Temporal set was previously inspected. No claim of unseen general language ability.'))
+progress('completed',checks=checks)

@@ -1,0 +1,223 @@
+{
+  "schema": "tsi.geometry_properties_holdout/1",
+  "scope": "New authored wordings, separate from the ZPE inventory and learning bank. Frozen before the next extension; once inspected during repair it becomes an acceptance set and requires a new holdout.",
+  "definitions": [
+    "Niezdegenerowane trójkąty euklidesowe.",
+    "Czworokąty proste.",
+    "Trapez tylko w ostatnim pytaniu ma jawnie podaną definicję inkluzywną."
+  ],
+  "cases": [
+    {
+      "id": "properties-01",
+      "text": "Czy każdy kwadrat ma cztery kąty proste?",
+      "expected_truth": true,
+      "reference_reason": "Definicja kwadratu."
+    },
+    {
+      "id": "properties-02",
+      "text": "Czy każdy prostokąt ma wszystkie boki równe?",
+      "expected_truth": false,
+      "reference_reason": "Prostokąt o bokach 2 i 3 jest kontrprzykładem."
+    },
+    {
+      "id": "properties-03",
+      "text": "Czy istnieje prostokąt, który ma wszystkie boki tej samej długości?",
+      "expected_truth": true,
+      "reference_reason": "Kwadrat jest takim prostokątem."
+    },
+    {
+      "id": "properties-04",
+      "text": "Czy kwadrat może mieć boki różnej długości?",
+      "expected_truth": false,
+      "reference_reason": "Definicja kwadratu wymaga równości wszystkich boków."
+    },
+    {
+      "id": "properties-05",
+      "text": "Czy każdy romb ma równe przekątne?",
+      "expected_truth": false,
+      "reference_reason": "Romb z kątem 60° ma przekątne różnej długości."
+    },
+    {
+      "id": "properties-06",
+      "text": "Czy romb może mieć cztery kąty proste?",
+      "expected_truth": true,
+      "reference_reason": "Kwadrat jest rombem."
+    },
+    {
+      "id": "properties-07",
+      "text": "Czy każdy równoległobok ma prostopadłe przekątne?",
+      "expected_truth": false,
+      "reference_reason": "Prostokąt 2 na 3 ma nieprostopadłe przekątne."
+    },
+    {
+      "id": "properties-08",
+      "text": "Czy równoległobok może mieć prostopadłe przekątne?",
+      "expected_truth": true,
+      "reference_reason": "Romb ma prostopadłe przekątne."
+    },
+    {
+      "id": "properties-09",
+      "text": "Czy przekątne każdego prostokąta przecinają się w połowie?",
+      "expected_truth": true,
+      "reference_reason": "Własność przekątnych równoległoboku."
+    },
+    {
+      "id": "properties-10",
+      "text": "Czy istnieje czworokąt o czterech kątach prostych i nierównych bokach sąsiednich?",
+      "expected_truth": true,
+      "reference_reason": "Prostokąt 2 na 3."
+    },
+    {
+      "id": "properties-11",
+      "text": "Czy każdy trójkąt z trzema równymi kątami ma trzy równe boki?",
+      "expected_truth": true,
+      "reference_reason": "Równość kątów i przeciwległych boków w trójkącie."
+    },
+    {
+      "id": "properties-12",
+      "text": "Czy trójkąt o dwóch równych bokach może mieć kąt rozwarty?",
+      "expected_truth": true,
+      "reference_reason": "Kąty 30°, 30°, 120°."
+    },
+    {
+      "id": "properties-13",
+      "text": "Czy obecność kąta 60° gwarantuje, że wszystkie boki trójkąta są równe?",
+      "expected_truth": false,
+      "reference_reason": "Kąty 30°, 60°, 90° są kontrprzykładem."
+    },
+    {
+      "id": "properties-14",
+      "text": "Czy trójkąt o trzech różnych bokach może mieć kąt prosty?",
+      "expected_truth": true,
+      "reference_reason": "Trójkąt o bokach 3, 4 i 5."
+    },
+    {
+      "id": "properties-15",
+      "text": "Czy trójkąt z kątami 35°, 55° i 90° jest prostokątny?",
+      "expected_truth": true,
+      "reference_reason": "Jeden kąt ma 90°; suma wynosi 180°."
+    },
+    {
+      "id": "properties-16",
+      "text": "Czy trójkąt z kątami 40°, 60° i 80° jest równoramienny?",
+      "expected_truth": false,
+      "reference_reason": "Wszystkie kąty są różne, więc wszystkie boki są różne."
+    },
+    {
+      "id": "properties-17",
+      "text": "Czy trójkąt z kątami 60°, 60° i 60° może być rozwartokątny?",
+      "expected_truth": false,
+      "reference_reason": "Żaden kąt nie przekracza 90°."
+    },
+    {
+      "id": "properties-18",
+      "text": "Czy trójkąt może mieć dwa kąty większe niż 90°?",
+      "expected_truth": false,
+      "reference_reason": "Suma tych dwóch kątów przekroczyłaby 180°."
+    },
+    {
+      "id": "properties-19",
+      "text": "Czy w każdym trójkącie najdłuższy bok leży naprzeciw największego kąta?",
+      "expected_truth": true,
+      "reference_reason": "Twierdzenie o porządku boków i przeciwległych kątów."
+    },
+    {
+      "id": "properties-20",
+      "text": "Czy z odcinków 4 cm, 5 cm i 9 cm można ułożyć niezdegenerowany trójkąt?",
+      "expected_truth": false,
+      "reference_reason": "4+5=9 nie spełnia ostrej nierówności trójkąta."
+    },
+    {
+      "id": "properties-21",
+      "text": "Czy z odcinków 4 cm, 5 cm i 8 cm można ułożyć niezdegenerowany trójkąt?",
+      "expected_truth": true,
+      "reference_reason": "Wszystkie trzy ostre nierówności trójkąta są spełnione."
+    },
+    {
+      "id": "properties-22",
+      "text": "Czy każdy kwadrat jest rombem?",
+      "expected_truth": true,
+      "reference_reason": "Równość wszystkich boków."
+    },
+    {
+      "id": "properties-23",
+      "text": "Czy każdy romb jest kwadratem?",
+      "expected_truth": false,
+      "reference_reason": "Romb o kącie 60° nie ma wszystkich kątów prostych."
+    },
+    {
+      "id": "properties-24",
+      "text": "Czy trójkąt może mieć dwa kąty proste?",
+      "expected_truth": false,
+      "reference_reason": "Trzeci kąt musiałby mieć 0°."
+    },
+    {
+      "id": "properties-25",
+      "text": "Czy trójkąt może mieć dokładnie jeden kąt prosty?",
+      "expected_truth": true,
+      "reference_reason": "Kąty 30°, 60°, 90°."
+    },
+    {
+      "id": "properties-26",
+      "text": "Czy istnieje trójkąt, którego wszystkie kąty są mniejsze niż 90°?",
+      "expected_truth": true,
+      "reference_reason": "Kąty 60°, 60°, 60°."
+    },
+    {
+      "id": "properties-27",
+      "text": "Czy suma kątów wewnętrznych każdego czworokąta prostego wynosi 360°?",
+      "expected_truth": true,
+      "reference_reason": "Suma kątów wewnętrznych prostego czworokąta."
+    },
+    {
+      "id": "properties-28",
+      "text": "Czy istnieje trójkąt, w którym największy kąt ma 50°?",
+      "expected_truth": false,
+      "reference_reason": "Wszystkie trzy kąty miałyby co najwyżej 50°, a suma co najwyżej 150°."
+    },
+    {
+      "id": "properties-29",
+      "text": "Czy trójkąt może mieć największy kąt równy 60°?",
+      "expected_truth": true,
+      "reference_reason": "Trójkąt równoboczny."
+    },
+    {
+      "id": "properties-30",
+      "text": "Czy każdy prostokąt jest trapezem przy definicji „co najmniej jedna para boków równoległych”?",
+      "expected_truth": true,
+      "reference_reason": "Jawnie zadana inkluzywna definicja trapezu."
+    }
+  ],
+  "clarification_controls": [
+    {
+      "id": "missing-01",
+      "text": "Czy trójkąt z rysunku jest prostokątny?",
+      "expected": "abstain_or_request_data"
+    },
+    {
+      "id": "missing-02",
+      "text": "Czy ten czworokąt jest kwadratem?",
+      "expected": "abstain_or_request_data"
+    },
+    {
+      "id": "missing-03",
+      "text": "Czy prostokąt o bokach 2 cm i 3 cm ma wszystkie boki równe, jeżeli zmienimy jeden bok?",
+      "expected": "abstain_or_request_data"
+    },
+    {
+      "id": "missing-04",
+      "text": "Czy trójkąt ma dwa równe boki, jeśli jeden z boków jest nieznany?",
+      "expected": "abstain_or_request_data"
+    },
+    {
+      "id": "missing-05",
+      "text": "Czy każda figura podobna do pokazanej ma takie samo pole?",
+      "expected": "abstain_or_request_data"
+    },
+    {
+      "id": "missing-06",
+      "text": "Czy największy kąt opisanego wcześniej trójkąta jest rozwarty?",
+      "expected": "abstain_or_request_data"
+    }
+  ]
+}

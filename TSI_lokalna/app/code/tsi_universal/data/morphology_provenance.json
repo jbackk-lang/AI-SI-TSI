@@ -1,0 +1,12 @@
+{
+  "provider": "Morfeusz/SGJP",
+  "package_version": "1.99.15",
+  "source": "https://morfeusz.sgjp.pl/doc/about/",
+  "license": "docs/licenses/morfeusz/LICENSE-MORFEUSZ-SGJP.txt",
+  "local_files": {
+    "morfeusz2.py": "8f33e2553a3fd6fa9744763b7fb77dbb8149948917a96a391ebe9f47d3270892",
+    "morfeusz2.dll": "b21b95c0398772455f5f2dabc1bd1cd04b17bdc4c5003fc173231518b9cfbe2a",
+    "_morfeusz2.pyd": "b7c075d24b0a68e4cee16667092809f407e1d0e5d246854b9c69eb933f54184b"
+  },
+  "native_core_changed": false
+}

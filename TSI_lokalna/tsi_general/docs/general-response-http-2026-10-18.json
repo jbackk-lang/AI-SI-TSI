@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "records": [
+    {
+      "text": "hej",
+      "language": "en",
+      "answer": "Hello! How can I help?"
+    },
+    {
+      "text": "co masz? hej wat?",
+      "language": "en",
+      "answer": "I can work with supplied text and documents, summarise and organise content, save notes and perform supported calculations. What would you like to do?\nHello! How can I help?\nAre you asking about what TSI can do, or about the meaning of “wat”?"
+    },
+    {
+      "text": "co masz?",
+      "language": "pl",
+      "answer": "Mogę pracować z podanym tekstem i dokumentami, skracać i porządkować treść, zapisywać notatki oraz wykonywać obsługiwane obliczenia. Co chcesz zrobić?"
+    },
+    {
+      "text": "Dodaj dwa do 8",
+      "language": "pl",
+      "answer": "10"
+    },
+    {
+      "text": "Odejmij dwa od osiem",
+      "language": "pl",
+      "answer": "6"
+    },
+    {
+      "text": "Od dwóch odejmij osiem",
+      "language": "pl",
+      "answer": "-6"
+    },
+    {
+      "text": "Divide eight by two",
+      "language": "en",
+      "answer": "4"
+    },
+    {
+      "retained_context": true,
+      "answer": "Yes. Anna has a telescope.\n„Anna has a telescope.”"
+    }
+  ]
+}

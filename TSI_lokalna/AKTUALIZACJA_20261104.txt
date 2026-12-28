@@ -1,0 +1,2 @@
+Asystent TSI liczy datę i godzinę przyjazdu, przyjmuje korektę godziny odjazdu oraz rozróżnia dni pon.–pt. i polskie święta. W Zadaniach tekstowych → Lekcje nauczyciela są także ćwiczenia ruchu na dwóch odcinkach, gęstości i przepływu.
+Uruchom START.bat.

@@ -1,0 +1,3 @@
+Aktualizacja portable 2026-11-03: 2026-11-03-consumers-11
+Zawiera kod, Python, używane modele i nową obsługę TSI. Uruchom START.bat.
+Dane użytkownika pozostają w folderze roboczym; nie są dodawane do ZIP.

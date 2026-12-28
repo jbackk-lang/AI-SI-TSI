@@ -1,0 +1,21 @@
+{
+  "code/tsi_core/active_system.json": "507fe103d01475174fe13532c36328da0ce4cc66fd72d04c3202b8c8e0b93043",
+  "code/tsi_core/artifacts/best/word_vector_geometry_256_10150.pt": "eca7fc73051524cc82ec1a59e96aa2ba300143acb51e669e1ec884ce8cb00a5e",
+  "code/tsi_core/artifacts/best/logic_100.pt": "118fa47d275974bbe54534aeee6d7f564bec7c99dd7843fa92ba5f020aa44e09",
+  "code/tsi_core/artifacts/best/null_gate_75.pt": "a1541e9d69858769b62f4dea3365cbde7579bb61f56936abde38f9fbb286a57f",
+  "code/tsi_core/artifacts/direct_vector_core/operation_signals.pt": "d6027ef92b4ea1ac106ddfebbb1b766cfb08162abd35923fadcc1217939870fc",
+  "code/tsi_core/artifacts/best/vector_scale_relation_120.pt": "d73fa44d36b2440944d4dab95a1043debd10c38b68ec5d2c746e5b00bdc0ca82",
+  "code/tsi_core/artifacts/best/vector_relation_composition_100.pt": "6ce51067049f22dc3918b7009f2755fa9628753e3246c85bc3fb033f06afbb27",
+  "code/tsi_core/artifacts/best/vector_role_frame_100.pt": "fe4fe0f76682c4897c0faf588290e7a5e4518da26095c7e08686aef88370966a",
+  "code/tsi_core/artifacts/best/english_vector_command_200.pt": "49b15efc0f42f05e967438e58d4fdbb214266c7642e40939afe2bc4d0b619f18",
+  "code/tsi_core/artifacts/best/english_vector_order_100.pt": "ad0a0a3d701b2b13d047c25e80983b641e5b418f021119fc14017e78934152c6",
+  "code/tsi_core/artifacts/best/vector_direction_relation_100.pt": "ab4cc0245b00a6817e3f1ce21259b6aa483aeb593f804bcc5be84263348af645",
+  "code/tsi_core/artifacts/native_growth_512/active_system_before.json": "776e7c5f176fa3d98e3ce8f1b5e14ca7386fa7495a105f12c4a1e9d1906daf71",
+  "code/tsi_core/artifacts/native_growth_512/core_512_transferred.pt": "c53305f77296d7f72e723498cb528c023079b3ec7f26b2de63adc84f59854492",
+  "code/tsi_core/artifacts/native_growth_512/relation_bound_to_512.pt": "1745ca41ed47e0ba01b990443baf2faff059636f7a09a4230d94f74de1b60bcd",
+  "code/tsi_core/artifacts/native_growth_512/composition_bound_to_512.pt": "29de9d982c60fd2e572c9d6fe66efdaa4e827377bf19a70a8a58412a12e4658e",
+  "code/tsi_core/artifacts/native_growth_512/relation_readout_512.pt": "0ac8bd1b0608ad51a529bc941cd06c60359f98d8eb676ab6ec3aa009c1f10715",
+  "code/tsi_core/artifacts/native_language_training_20261018/composition_bound.pt": "212dd44fdee9c69ff0883f2d91d17afe537d2db2a78fd40533152bcc2a0d516a",
+  "code/tsi_core/artifacts/native_language_training_20261018/core_h512_language.pt": "9deec43dfe1645da790ef1cfa8f80e08aa5be13b18838910b70f4894cca68b48",
+  "code/tsi_core/artifacts/native_language_training_20261018/relation_bound.pt": "79151b3124ec3150d8246a0c1c722ae4bfb9d24c5b70ccff2a49c969671508e9"
+}

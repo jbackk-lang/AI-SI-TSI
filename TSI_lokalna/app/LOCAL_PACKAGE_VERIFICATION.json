@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "relocated_root": "C:\\Users\\jback\\Documents\\Codex\\2026-11-20\\new-chat-5\\TSI_lokalna\\app",
+  "model_kind": "composite_residual",
+  "tests": {
+    "final": {
+      "correct": 72,
+      "n": 80,
+      "prediction_changes": 0
+    },
+    "retention": {
+      "correct": 240,
+      "n": 240,
+      "prediction_changes": 0
+    }
+  },
+  "protected_original_files_unchanged": 11,
+  "scope": "Actual relocated runtime; no training performed. All80 final and240 retention predictions match source exactly."
+}

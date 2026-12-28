@@ -1,0 +1,168 @@
+{
+  "passed": 24,
+  "total": 24,
+  "neural_agreements": 24,
+  "records": [
+    {
+      "facts": 1,
+      "expected": "supported",
+      "neural_reason": "supported",
+      "audit": "confirmed",
+      "passed": true
+    },
+    {
+      "facts": 1,
+      "expected": "refuted",
+      "neural_reason": "refuted",
+      "audit": "confirmed",
+      "passed": true
+    },
+    {
+      "facts": 0,
+      "expected": "missing",
+      "neural_reason": "missing",
+      "audit": "confirmed",
+      "passed": true
+    },
+    {
+      "facts": 2,
+      "expected": "conflict",
+      "neural_reason": "conflict",
+      "audit": "confirmed",
+      "passed": true
+    },
+    {
+      "facts": 2,
+      "expected": "supported",
+      "neural_reason": "supported",
+      "audit": "confirmed",
+      "passed": true
+    },
+    {
+      "facts": 2,
+      "expected": "refuted",
+      "neural_reason": "refuted",
+      "audit": "confirmed",
+      "passed": true
+    },
+    {
+      "facts": 1,
+      "expected": "missing",
+      "neural_reason": "missing",
+      "audit": "confirmed",
+      "passed": true
+    },
+    {
+      "facts": 3,
+      "expected": "conflict",
+      "neural_reason": "conflict",
+      "audit": "confirmed",
+      "passed": true
+    },
+    {
+      "facts": 9,
+      "expected": "supported",
+      "neural_reason": "supported",
+      "audit": "confirmed",
+      "passed": true
+    },
+    {
+      "facts": 9,
+      "expected": "refuted",
+      "neural_reason": "refuted",
+      "audit": "confirmed",
+      "passed": true
+    },
+    {
+      "facts": 8,
+      "expected": "missing",
+      "neural_reason": "missing",
+      "audit": "confirmed",
+      "passed": true
+    },
+    {
+      "facts": 10,
+      "expected": "conflict",
+      "neural_reason": "conflict",
+      "audit": "confirmed",
+      "passed": true
+    },
+    {
+      "facts": 41,
+      "expected": "supported",
+      "neural_reason": "supported",
+      "audit": "confirmed",
+      "passed": true
+    },
+    {
+      "facts": 41,
+      "expected": "refuted",
+      "neural_reason": "refuted",
+      "audit": "confirmed",
+      "passed": true
+    },
+    {
+      "facts": 40,
+      "expected": "missing",
+      "neural_reason": "missing",
+      "audit": "confirmed",
+      "passed": true
+    },
+    {
+      "facts": 42,
+      "expected": "conflict",
+      "neural_reason": "conflict",
+      "audit": "confirmed",
+      "passed": true
+    },
+    {
+      "facts": 63,
+      "expected": "supported",
+      "neural_reason": "supported",
+      "audit": "confirmed",
+      "passed": true
+    },
+    {
+      "facts": 63,
+      "expected": "refuted",
+      "neural_reason": "refuted",
+      "audit": "confirmed",
+      "passed": true
+    },
+    {
+      "facts": 62,
+      "expected": "missing",
+      "neural_reason": "missing",
+      "audit": "confirmed",
+      "passed": true
+    },
+    {
+      "facts": 64,
+      "expected": "conflict",
+      "neural_reason": "conflict",
+      "audit": "confirmed",
+      "passed": true
+    },
+    {
+      "case": "mismatched_entity",
+      "passed": true,
+      "audit": "confirmed"
+    },
+    {
+      "case": "mismatched_relation",
+      "passed": true,
+      "audit": "confirmed"
+    },
+    {
+      "case": "mismatched_value",
+      "passed": true,
+      "audit": "confirmed"
+    },
+    {
+      "case": "mismatched_scope",
+      "passed": true,
+      "audit": "confirmed"
+    }
+  ],
+  "model_id": "TSI-SHARED-EVIDENCE-e33cfcce"
+}

@@ -1,0 +1,31 @@
+{
+  "http_passed": true,
+  "answers": [
+    {
+      "source": "Anna has a map but Piotr does not have a book.",
+      "question": "Does Piotr have a book?",
+      "answer": "No. Piotr does not have a book.\n„Anna has a map but Piotr does not have a book.”",
+      "language": "en"
+    },
+    {
+      "source": "Anna has a map or Piotr has a map. Anna does not have a map.",
+      "question": "Does Piotr have a map?",
+      "answer": "Yes. Piotr has a map.\n„Anna has a map or Piotr has a map.”\n„Anna does not have a map.”",
+      "language": "en"
+    },
+    {
+      "source": "Anna nie ma samochodu.",
+      "question": "Does Anna have a car?",
+      "answer": "No. Anna does not have a car.\n„Anna nie ma samochodu.”",
+      "language": "en"
+    },
+    {
+      "source": "Anna has an umbrella.",
+      "question": "Czy Anna ma parasol?",
+      "answer": "Tak — podany tekst to potwierdza.\n„Anna has an umbrella.”",
+      "language": "pl"
+    }
+  ],
+  "lexicon_checks": 116,
+  "lexicon_correct": 116
+}

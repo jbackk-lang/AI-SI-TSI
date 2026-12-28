@@ -1,0 +1,770 @@
+{
+  "schema": "tsi.language_curriculum/1",
+  "seed": 43,
+  "parameters": 253668,
+  "stages": [
+    {
+      "stage": 0,
+      "topic": "polecenia",
+      "status": "accepted",
+      "old_validation_before": 0,
+      "old_validation_after": 0,
+      "training_examples": 45,
+      "history": [
+        {
+          "epoch": 25,
+          "loss": 0.026910217478871346,
+          "validation": 6,
+          "total": 7
+        },
+        {
+          "epoch": 50,
+          "loss": 0.0014042131369933486,
+          "validation": 7,
+          "total": 7
+        }
+      ],
+      "tests": {
+        "polecenia": {
+          "total": 12,
+          "meaning_preserved": 12,
+          "exact": 12,
+          "cases": [
+            {
+              "task": "legacy",
+              "id": 0,
+              "expected": "pomiń pokrywkę",
+              "generated": "pomiń pokrywkę",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 11,
+              "expected": "pokrywkę uwzględnij",
+              "generated": "pokrywkę uwzględnij",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 13,
+              "expected": "nie usuwaj pokrywki",
+              "generated": "nie usuwaj pokrywki",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 14,
+              "expected": "pokrywki nie pomijaj",
+              "generated": "pokrywki nie pomijaj",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 25,
+              "expected": "uwzględnij dekiel",
+              "generated": "uwzględnij dekiel",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 26,
+              "expected": "dekiel dodaj",
+              "generated": "dekiel dodaj",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 28,
+              "expected": "nie pomijaj dekla",
+              "generated": "nie pomijaj dekla",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 39,
+              "expected": "wieka nie uwzględniaj",
+              "generated": "wieka nie uwzględniaj",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 40,
+              "expected": "dodaj wieko",
+              "generated": "dodaj wieko",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 51,
+              "expected": "dno usuń",
+              "generated": "dno usuń",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 53,
+              "expected": "nie uwzględniaj dna",
+              "generated": "nie uwzględniaj dna",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 54,
+              "expected": "dna nie dodawaj",
+              "generated": "dna nie dodawaj",
+              "meaning_preserved": true,
+              "exact": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "stage": 1,
+      "topic": "geometria",
+      "status": "accepted",
+      "old_validation_before": 7,
+      "old_validation_after": 7,
+      "training_examples": 64,
+      "history": [
+        {
+          "epoch": 25,
+          "loss": 0.12409854680299759,
+          "validation": 12,
+          "total": 14
+        },
+        {
+          "epoch": 50,
+          "loss": 0.005195002071559429,
+          "validation": 14,
+          "total": 14
+        }
+      ],
+      "tests": {
+        "polecenia": {
+          "total": 12,
+          "meaning_preserved": 12,
+          "exact": 12,
+          "cases": [
+            {
+              "task": "legacy",
+              "id": 0,
+              "expected": "pomiń pokrywkę",
+              "generated": "pomiń pokrywkę",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 11,
+              "expected": "pokrywkę uwzględnij",
+              "generated": "pokrywkę uwzględnij",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 13,
+              "expected": "nie usuwaj pokrywki",
+              "generated": "nie usuwaj pokrywki",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 14,
+              "expected": "pokrywki nie pomijaj",
+              "generated": "pokrywki nie pomijaj",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 25,
+              "expected": "uwzględnij dekiel",
+              "generated": "uwzględnij dekiel",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 26,
+              "expected": "dekiel dodaj",
+              "generated": "dekiel dodaj",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 28,
+              "expected": "nie pomijaj dekla",
+              "generated": "nie pomijaj dekla",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 39,
+              "expected": "wieka nie uwzględniaj",
+              "generated": "wieka nie uwzględniaj",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 40,
+              "expected": "dodaj wieko",
+              "generated": "dodaj wieko",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 51,
+              "expected": "dno usuń",
+              "generated": "dno usuń",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 53,
+              "expected": "nie uwzględniaj dna",
+              "generated": "nie uwzględniaj dna",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 54,
+              "expected": "dna nie dodawaj",
+              "generated": "dna nie dodawaj",
+              "meaning_preserved": true,
+              "exact": true
+            }
+          ]
+        },
+        "geometria": {
+          "total": 6,
+          "meaning_preserved": 6,
+          "exact": 6,
+          "cases": [
+            {
+              "task": "quantity",
+              "id": 0,
+              "expected": "<noun> wynosi <value> <unit> .",
+              "generated": "<noun> wynosi <value> <unit> .",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "quantity",
+              "id": 5,
+              "expected": "podaj wartość <genitive> w <unit> .",
+              "generated": "podaj wartość <genitive> w <unit> .",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "quantity",
+              "id": 10,
+              "expected": "ile wynosi <noun> w <unit> ?",
+              "generated": "ile wynosi <noun> w <unit> ?",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "quantity",
+              "id": 15,
+              "expected": "wartość <genitive> nie jest równa <value> <unit> .",
+              "generated": "wartość <genitive> nie jest równa <value> <unit> .",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "quantity",
+              "id": 20,
+              "expected": "brakuje <genitive> . podaj <noun> w <unit> .",
+              "generated": "brakuje <genitive> . podaj <noun> w <unit> .",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "quantity",
+              "id": 61,
+              "expected": "podaj wartość <genitive> w <unit> .",
+              "generated": "podaj wartość <genitive> w <unit> .",
+              "meaning_preserved": true,
+              "exact": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "stage": 2,
+      "topic": "masa_predkosc",
+      "status": "accepted",
+      "old_validation_before": 14,
+      "old_validation_after": 14,
+      "training_examples": 74,
+      "history": [
+        {
+          "epoch": 25,
+          "loss": 1.5551402611890808e-05,
+          "validation": 17,
+          "total": 17
+        }
+      ],
+      "tests": {
+        "polecenia": {
+          "total": 12,
+          "meaning_preserved": 12,
+          "exact": 12,
+          "cases": [
+            {
+              "task": "legacy",
+              "id": 0,
+              "expected": "pomiń pokrywkę",
+              "generated": "pomiń pokrywkę",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 11,
+              "expected": "pokrywkę uwzględnij",
+              "generated": "pokrywkę uwzględnij",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 13,
+              "expected": "nie usuwaj pokrywki",
+              "generated": "nie usuwaj pokrywki",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 14,
+              "expected": "pokrywki nie pomijaj",
+              "generated": "pokrywki nie pomijaj",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 25,
+              "expected": "uwzględnij dekiel",
+              "generated": "uwzględnij dekiel",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 26,
+              "expected": "dekiel dodaj",
+              "generated": "dekiel dodaj",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 28,
+              "expected": "nie pomijaj dekla",
+              "generated": "nie pomijaj dekla",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 39,
+              "expected": "wieka nie uwzględniaj",
+              "generated": "wieka nie uwzględniaj",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 40,
+              "expected": "dodaj wieko",
+              "generated": "dodaj wieko",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 51,
+              "expected": "dno usuń",
+              "generated": "dno usuń",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 53,
+              "expected": "nie uwzględniaj dna",
+              "generated": "nie uwzględniaj dna",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 54,
+              "expected": "dna nie dodawaj",
+              "generated": "dna nie dodawaj",
+              "meaning_preserved": true,
+              "exact": true
+            }
+          ]
+        },
+        "geometria": {
+          "total": 6,
+          "meaning_preserved": 6,
+          "exact": 6,
+          "cases": [
+            {
+              "task": "quantity",
+              "id": 0,
+              "expected": "<noun> wynosi <value> <unit> .",
+              "generated": "<noun> wynosi <value> <unit> .",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "quantity",
+              "id": 5,
+              "expected": "podaj wartość <genitive> w <unit> .",
+              "generated": "podaj wartość <genitive> w <unit> .",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "quantity",
+              "id": 10,
+              "expected": "ile wynosi <noun> w <unit> ?",
+              "generated": "ile wynosi <noun> w <unit> ?",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "quantity",
+              "id": 15,
+              "expected": "wartość <genitive> nie jest równa <value> <unit> .",
+              "generated": "wartość <genitive> nie jest równa <value> <unit> .",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "quantity",
+              "id": 20,
+              "expected": "brakuje <genitive> . podaj <noun> w <unit> .",
+              "generated": "brakuje <genitive> . podaj <noun> w <unit> .",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "quantity",
+              "id": 61,
+              "expected": "podaj wartość <genitive> w <unit> .",
+              "generated": "podaj wartość <genitive> w <unit> .",
+              "meaning_preserved": true,
+              "exact": true
+            }
+          ]
+        },
+        "masa_predkosc": {
+          "total": 3,
+          "meaning_preserved": 3,
+          "exact": 3,
+          "cases": [
+            {
+              "task": "quantity",
+              "id": 24,
+              "expected": "<noun> wynosi <value> <unit> .",
+              "generated": "<noun> wynosi <value> <unit> .",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "quantity",
+              "id": 30,
+              "expected": "<noun> nie wynosi <value> <unit> .",
+              "generated": "<noun> nie wynosi <value> <unit> .",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "quantity",
+              "id": 34,
+              "expected": "ile wynosi <noun> w <unit> ?",
+              "generated": "ile wynosi <noun> w <unit> ?",
+              "meaning_preserved": true,
+              "exact": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "stage": 3,
+      "topic": "objetosc_czas",
+      "status": "accepted",
+      "old_validation_before": 17,
+      "old_validation_after": 17,
+      "training_examples": 83,
+      "history": [
+        {
+          "epoch": 25,
+          "loss": 7.329759199592445e-08,
+          "validation": 20,
+          "total": 20
+        }
+      ],
+      "tests": {
+        "polecenia": {
+          "total": 12,
+          "meaning_preserved": 12,
+          "exact": 12,
+          "cases": [
+            {
+              "task": "legacy",
+              "id": 0,
+              "expected": "pomiń pokrywkę",
+              "generated": "pomiń pokrywkę",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 11,
+              "expected": "pokrywkę uwzględnij",
+              "generated": "pokrywkę uwzględnij",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 13,
+              "expected": "nie usuwaj pokrywki",
+              "generated": "nie usuwaj pokrywki",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 14,
+              "expected": "pokrywki nie pomijaj",
+              "generated": "pokrywki nie pomijaj",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 25,
+              "expected": "uwzględnij dekiel",
+              "generated": "uwzględnij dekiel",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 26,
+              "expected": "dekiel dodaj",
+              "generated": "dekiel dodaj",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 28,
+              "expected": "nie pomijaj dekla",
+              "generated": "nie pomijaj dekla",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 39,
+              "expected": "wieka nie uwzględniaj",
+              "generated": "wieka nie uwzględniaj",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 40,
+              "expected": "dodaj wieko",
+              "generated": "dodaj wieko",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 51,
+              "expected": "dno usuń",
+              "generated": "dno usuń",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 53,
+              "expected": "nie uwzględniaj dna",
+              "generated": "nie uwzględniaj dna",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "legacy",
+              "id": 54,
+              "expected": "dna nie dodawaj",
+              "generated": "dna nie dodawaj",
+              "meaning_preserved": true,
+              "exact": true
+            }
+          ]
+        },
+        "geometria": {
+          "total": 6,
+          "meaning_preserved": 6,
+          "exact": 6,
+          "cases": [
+            {
+              "task": "quantity",
+              "id": 0,
+              "expected": "<noun> wynosi <value> <unit> .",
+              "generated": "<noun> wynosi <value> <unit> .",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "quantity",
+              "id": 5,
+              "expected": "podaj wartość <genitive> w <unit> .",
+              "generated": "podaj wartość <genitive> w <unit> .",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "quantity",
+              "id": 10,
+              "expected": "ile wynosi <noun> w <unit> ?",
+              "generated": "ile wynosi <noun> w <unit> ?",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "quantity",
+              "id": 15,
+              "expected": "wartość <genitive> nie jest równa <value> <unit> .",
+              "generated": "wartość <genitive> nie jest równa <value> <unit> .",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "quantity",
+              "id": 20,
+              "expected": "brakuje <genitive> . podaj <noun> w <unit> .",
+              "generated": "brakuje <genitive> . podaj <noun> w <unit> .",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "quantity",
+              "id": 61,
+              "expected": "podaj wartość <genitive> w <unit> .",
+              "generated": "podaj wartość <genitive> w <unit> .",
+              "meaning_preserved": true,
+              "exact": true
+            }
+          ]
+        },
+        "masa_predkosc": {
+          "total": 3,
+          "meaning_preserved": 3,
+          "exact": 3,
+          "cases": [
+            {
+              "task": "quantity",
+              "id": 24,
+              "expected": "<noun> wynosi <value> <unit> .",
+              "generated": "<noun> wynosi <value> <unit> .",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "quantity",
+              "id": 30,
+              "expected": "<noun> nie wynosi <value> <unit> .",
+              "generated": "<noun> nie wynosi <value> <unit> .",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "quantity",
+              "id": 34,
+              "expected": "ile wynosi <noun> w <unit> ?",
+              "generated": "ile wynosi <noun> w <unit> ?",
+              "meaning_preserved": true,
+              "exact": true
+            }
+          ]
+        },
+        "objetosc_czas": {
+          "total": 4,
+          "meaning_preserved": 4,
+          "exact": 4,
+          "cases": [
+            {
+              "task": "quantity",
+              "id": 41,
+              "expected": "wartość <genitive> to <value> <unit> .",
+              "generated": "wartość <genitive> to <value> <unit> .",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "quantity",
+              "id": 44,
+              "expected": "brakuje <genitive> . podaj <noun> w <unit> .",
+              "generated": "brakuje <genitive> . podaj <noun> w <unit> .",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "quantity",
+              "id": 51,
+              "expected": "jaka jest wartość <genitive> w <unit> ?",
+              "generated": "jaka jest wartość <genitive> w <unit> ?",
+              "meaning_preserved": true,
+              "exact": true
+            },
+            {
+              "task": "quantity",
+              "id": 54,
+              "expected": "<noun> nie wynosi <value> <unit> .",
+              "generated": "<noun> nie wynosi <value> <unit> .",
+              "meaning_preserved": true,
+              "exact": true
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "scope": "Four cumulative synthetic topics; all earlier training rows replayed. Validation guards rollback. Frozen tests are diagnostic, never used to select stage/checkpoint; repeated known tests, not new-language generalization."
+}

@@ -1,0 +1,52 @@
+{
+  "passed": 9,
+  "checks": [
+    {
+      "expression": "x^2",
+      "bounds": [
+        "0",
+        "3"
+      ],
+      "seconds": 0.5369191999780014
+    },
+    {
+      "expression": "sin(x)",
+      "bounds": [
+        "0",
+        "2*pi"
+      ],
+      "seconds": 0.5021210999693722
+    },
+    {
+      "expression": "x^2",
+      "bounds": [
+        "3",
+        "0"
+      ],
+      "seconds": 0.06483369995839894
+    },
+    {
+      "expression": "sqrt(x)",
+      "bounds": [
+        "0",
+        "4"
+      ],
+      "seconds": 2.966073799994774
+    },
+    {
+      "blocked": "x/x"
+    },
+    {
+      "blocked": "1/x"
+    },
+    {
+      "blocked": "(x^2-1)/(x-1)"
+    },
+    {
+      "blocked": "sqrt(x)-sqrt(x)+1"
+    },
+    {
+      "primitive_branch_checked": true
+    }
+  ]
+}

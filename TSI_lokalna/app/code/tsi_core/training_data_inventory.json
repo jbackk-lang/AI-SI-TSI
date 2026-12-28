@@ -1,0 +1,855 @@
+{
+  "summary": {
+    "models": 467,
+    "model_bytes": 396598661,
+    "data_files": 168,
+    "data_bytes": 398462876,
+    "unclassified_files": 0,
+    "unclassified_bytes": 0,
+    "files_scanned": 635,
+    "all_pt_bytes": 795061537
+  },
+  "data": [
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\argument_equivariance\\schedule.pt",
+      "bytes": 371056,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\argument_retention_training\\rows.pt",
+      "bytes": 237133,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\argument_transactions\\schedule.pt",
+      "bytes": 246640,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\attention_scale\\branch_CE\\training_logits.pt",
+      "bytes": 230569,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\attention_scale\\native_CE\\training_logits.pt",
+      "bytes": 230569,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\attention_scale\\training_rows.pt",
+      "bytes": 476945,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\binary_argument_name_training\\rows.pt",
+      "bytes": 300486,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\binary_argument_repair\\schedule.pt",
+      "bytes": 494003,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\body_linear_probe\\training_cache.pt",
+      "bytes": 10313117,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\component_exposure_comparison\\joint_context\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\component_exposure_comparison\\joint_context\\schedule.pt",
+      "bytes": 347251,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\component_exposure_comparison\\joint_context\\split.pt",
+      "bytes": 348193,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\component_exposure_comparison\\separate\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\component_exposure_comparison\\separate\\schedule.pt",
+      "bytes": 323123,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\component_exposure_comparison\\separate\\split.pt",
+      "bytes": 348193,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\composition_contract\\training_rows.pt",
+      "bytes": 165905,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\composition_contract_training\\schedule.pt",
+      "bytes": 422640,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\composition_contract_v2_corrected\\training_rows.pt",
+      "bytes": 214161,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\composition_contract_v2_corrected\\training_rows_before_name_audit.pt",
+      "bytes": 197265,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\composition_contract_v2_training\\schedule.pt",
+      "bytes": 443952,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\composition_replay_comparison\\control\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\composition_replay_comparison\\control\\schedule.pt",
+      "bytes": 312243,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\composition_replay_comparison\\control\\split.pt",
+      "bytes": 218849,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\composition_replay_comparison\\expanded_replay\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\composition_replay_comparison\\expanded_replay\\schedule.pt",
+      "bytes": 225395,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\composition_replay_comparison\\expanded_replay\\split.pt",
+      "bytes": 218849,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\composition_retention_mining\\rows.pt",
+      "bytes": 221197,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\constrained_relational_head_cache\\cache.pt",
+      "bytes": 53989817,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\constrained_relational_head_cache\\joint_proposal.pt",
+      "bytes": 4122,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\constrained_relational_heads\\schedule.pt",
+      "bytes": 697776,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\context_capacity_comparison\\schedule.pt",
+      "bytes": 443120,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\context_components_clean_training\\rows.pt",
+      "bytes": 349780,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\context_components_training\\rows.pt",
+      "bytes": 348500,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\context_gradient_projection\\schedule.pt",
+      "bytes": 447155,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\context_position_training\\rows.pt",
+      "bytes": 46363,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\context_state_consistency\\schedule.pt",
+      "bytes": 295283,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\context_vocabulary_comparison\\control\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\context_vocabulary_comparison\\control\\schedule.pt",
+      "bytes": 239027,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\context_vocabulary_comparison\\control\\split.pt",
+      "bytes": 260001,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\context_vocabulary_comparison\\diverse\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\context_vocabulary_comparison\\diverse\\schedule.pt",
+      "bytes": 360051,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\context_vocabulary_comparison\\diverse\\split.pt",
+      "bytes": 260001,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\context_vocabulary_curriculum\\rows.pt",
+      "bytes": 259099,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\direct_vector_core\\independent_vector_test.pt",
+      "bytes": 1855689,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\direct_vector_core\\operation_signals.pt",
+      "bytes": 4079,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\direct_vector_core_balanced_fifth\\independent_vector_test.pt",
+      "bytes": 1855689,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\direct_vector_core_balanced_fourth\\fresh_matched_8000.pt",
+      "bytes": 1409760,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\direct_vector_core_balanced_fourth\\independent_vector_test.pt",
+      "bytes": 1855689,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\direct_vector_core_balanced_fourth\\matched_retention.pt",
+      "bytes": 1409747,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\direct_vector_core_balanced_replay\\independent_vector_test.pt",
+      "bytes": 1855689,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\direct_vector_core_balanced_second\\fresh_matched_comparison.pt",
+      "bytes": 1409902,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\direct_vector_core_balanced_second\\independent_vector_test.pt",
+      "bytes": 1855689,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\direct_vector_core_balanced_third\\independent_vector_test.pt",
+      "bytes": 1855689,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\direct_vector_core_balanced_third\\matched_retention.pt",
+      "bytes": 1409747,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\direct_vector_core_continuation\\independent_vector_test.pt",
+      "bytes": 1855689,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\direct_vector_core_difference_focus\\independent_vector_test.pt",
+      "bytes": 1855689,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\direct_vector_core_large256_continuation\\fresh_paired.pt",
+      "bytes": 1409618,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\direct_vector_core_large256_continuation\\independent_vector_test.pt",
+      "bytes": 1855689,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\direct_vector_core_large256_continuation\\matched_retention.pt",
+      "bytes": 1409683,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\direct_vector_core_large256_followup\\independent_vector_test.pt",
+      "bytes": 1855689,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\direct_vector_core_large256_learning\\independent_vector_test.pt",
+      "bytes": 1855689,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\endpoint_argument_anchor_labels\\rows.pt",
+      "bytes": 256539,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\endpoint_readout_comparison\\schedule.pt",
+      "bytes": 1889648,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\expanded_protection_cache\\cache.pt",
+      "bytes": 63396329,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\expanded_protection_cache\\joint_proposal.pt",
+      "bytes": 4122,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\expanded_protection_heads\\schedule.pt",
+      "bytes": 516912,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\footer_contrast_training\\rows.pt",
+      "bytes": 96987,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\fragile_training_protection\\rows.pt",
+      "bytes": 31387,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\global_linear_feasibility\\argument_all_errors_alone.pt",
+      "bytes": 4327,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\global_linear_feasibility\\argument_single_occurrence_errors_alone.pt",
+      "bytes": 4489,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\global_linear_feasibility\\joint_all_errors_alone.pt",
+      "bytes": 4306,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\global_linear_feasibility\\operator_errors_alone.pt",
+      "bytes": 4235,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\global_linear_feasibility\\operator_errors_protected.pt",
+      "bytes": 4327,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\joint_pointer_comparison\\schedule.pt",
+      "bytes": 302387,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\language_capacity_comparison\\frozen_batches.pt",
+      "bytes": 658775,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\language_core_word_features_training\\schedule.pt",
+      "bytes": 571184,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\language_selector\\training_features.pt",
+      "bytes": 7739323,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\language_selector\\training_rows.pt",
+      "bytes": 923153,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\large_argument_historical_replay\\data_manifest.pt",
+      "bytes": 1063505,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\large_argument_historical_replay\\schedule.pt",
+      "bytes": 433395,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\large_context_argument_continuation\\schedule.pt",
+      "bytes": 373683,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\lexical_feature_scale\\training_rows.pt",
+      "bytes": 405777,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\lexical_frozen_context_comparison\\adapt_context\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\lexical_frozen_context_comparison\\control\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\lexical_selector\\training_features.pt",
+      "bytes": 2638779,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\lexical_selector\\training_rows.pt",
+      "bytes": 324369,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\lexical_selector_mining\\features.pt",
+      "bytes": 2010986,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\lexical_selector_mining\\rows.pt",
+      "bytes": 171163,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\local_argument_comparison\\schedule.pt",
+      "bytes": 478832,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\logic_workspace_comparison\\frozen_schedule.pt",
+      "bytes": 1465307,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\name_family_composition_training\\rows.pt",
+      "bytes": 161165,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\natural_context_exposure\\schedule.pt",
+      "bytes": 117875,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\natural_context_position_training\\rows.pt",
+      "bytes": 59739,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\natural_long_fit_probe\\fixed_data.pt",
+      "bytes": 16639,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\new_context_vocabulary_training\\rows.pt",
+      "bytes": 113549,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\operator_capacity_transactions\\schedule.pt",
+      "bytes": 389232,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\operator_guarded_updates\\schedule.pt",
+      "bytes": 1756651,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\operator_name_counterbalance\\schedule.pt",
+      "bytes": 519667,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\operator_pair_training\\rows.pt",
+      "bytes": 288589,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\operator_readout_repair\\schedule.pt",
+      "bytes": 483763,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\parser_quality\\rows.pt",
+      "bytes": 560788,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\parser_quality\\schedule.pt",
+      "bytes": 2624733,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\parser_quality_data_comparison\\schedule.pt",
+      "bytes": 3258682,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\parser_quality_diverse_training\\rows.pt",
+      "bytes": 778381,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\pointer_feature_basis_diagnostic\\concatenated160.pt",
+      "bytes": 4385,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\pointer_feature_basis_diagnostic\\context_features.pt",
+      "bytes": 23878389,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\pointer_feature_basis_diagnostic\\source_context128.pt",
+      "bytes": 3887,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\pointer_name_transfer_diagnostic\\rows.pt",
+      "bytes": 68827,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\projected_selector\\schedule.pt",
+      "bytes": 65221,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\projected_selector_cache\\cache.pt",
+      "bytes": 3438531,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\projected_selector_retention_repair\\schedule_cache.pt",
+      "bytes": 4814256,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\projected_selector_short_mining\\features.pt",
+      "bytes": 1203949,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\projected_selector_short_mining\\rows.pt",
+      "bytes": 133531,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\relational_comparison\\schedule.pt",
+      "bytes": 765616,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\relational_feasibility_diagnostic\\proposals.pt",
+      "bytes": 12529,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\selector_consistency_comparison\\schedule.pt",
+      "bytes": 5375838,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\selector_quality_comparison\\quality_training_labels.pt",
+      "bytes": 57113,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\variable_position_probe\\cache.pt",
+      "bytes": 13235954,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\vector_capacity_128_256\\control128_fresh_predictions.pt",
+      "bytes": 467725,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\vector_capacity_128_256\\fresh_test.pt",
+      "bytes": 1394427,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\vector_capacity_128_256\\large256_fresh_predictions.pt",
+      "bytes": 467709,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\vector_capacity_128_256\\schedule.pt",
+      "bytes": 22386228,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\vector_capacity_128_256\\source9000_fresh_predictions.pt",
+      "bytes": 467725,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\word_attention_comparison\\attention\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\word_attention_comparison\\control\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\word_attention_supervision\\branch_CE\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\word_attention_supervision\\native_CE\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\word_body_attention\\body_attention\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\word_body_attention\\control\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\word_context_invariance\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\word_context_protection\\control\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\word_context_protection\\protected\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\word_footer_contrast\\contrast\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\word_footer_contrast\\contrast\\schedule.pt",
+      "bytes": 228915,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\word_footer_contrast\\control\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\word_footer_contrast\\control\\schedule.pt",
+      "bytes": 159475,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\word_footer_disambiguation\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\word_frame_curriculum\\balanced_frames\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\word_frame_curriculum\\random_control\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\word_language_operator_balance\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\word_language_stabilization\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\word_lexical_comparison\\control\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\word_lexical_comparison\\lexical\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\word_lexical_name_guard\\control\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\word_lexical_name_guard\\name_invariance\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\word_operator_consistency_comparison\\control\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\word_operator_consistency_comparison\\operator_consistency\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\word_pointer_margin\\control\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\word_pointer_margin\\pointer_margin\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\word_readout_comparison\\frozen_context\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\word_readout_comparison\\full_control\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\word_role_comparison\\control\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\word_role_comparison\\word_roles\\frozen_pool.pt",
+      "bytes": 2418181,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\vector_relations_growth\\fresh_validation.pt",
+      "bytes": 1241409,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\vector_relations_growth\\old_train_anchor.pt",
+      "bytes": 225207,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\vector_relations_growth\\operation_signals.pt",
+      "bytes": 5039,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\vector_relations_growth\\training_rows.pt",
+      "bytes": 22382819,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\vector_relation_third_readout\\fresh_validation.pt",
+      "bytes": 703548,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\vector_relation_third_readout\\relation_targets.pt",
+      "bytes": 2984,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\vector_geometric_relation\\fresh_validation.pt",
+      "bytes": 703548,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\vector_geometric_relation\\training_normalization.pt",
+      "bytes": 598846,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\vector_scale_relation\\fresh_validation.pt",
+      "bytes": 703548,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\vector_scale_relation\\training_normalization.pt",
+      "bytes": 598846,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\vector_scale_relation_zero_repair\\fresh_validation.pt",
+      "bytes": 703548,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\vector_relation_composition\\fresh_validation.pt",
+      "bytes": 1564609,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\vector_role_frame\\fresh_validation.pt",
+      "bytes": 1429702,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\vector_direction_relation\\fresh_validation.pt",
+      "bytes": 629687,
+      "classification": "data"
+    },
+    {
+      "path": "C:\\Users\\jback\\Documents\\Codex\\2026-10-10\\regurg-plugin-blocked-the-output-stream-2\\work\\TSI\\artifacts\\actual_relation_repair\\training_rows.pt",
+      "bytes": 598167,
+      "classification": "data"
+    }
+  ],
+  "unclassified": []
+}

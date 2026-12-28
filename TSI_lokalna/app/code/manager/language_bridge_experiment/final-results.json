@@ -1,0 +1,2242 @@
+{
+  "passed": 24,
+  "total": 24,
+  "cases": [
+    {
+      "id": 1,
+      "passed": true,
+      "result": {
+        "schema": "tsi.language_solver_bridge/1",
+        "master_matrix": 1,
+        "input": "Prostokąt ma długość 8 cm i szerokość 5 cm. Ile wynosi pole w cm²?",
+        "reading": {
+          "status": "analyzed",
+          "frame": {
+            "shape": "rectangle",
+            "givens": {
+              "a": {
+                "value": "8",
+                "unit": "cm"
+              },
+              "b": {
+                "value": "5",
+                "unit": "cm"
+              }
+            },
+            "targets": [
+              "area"
+            ],
+            "output_units": {
+              "area": "cm²"
+            },
+            "evidence": [
+              {
+                "clause": "prostokat ma dlugosc 8 cm",
+                "kind": "given",
+                "field": "a",
+                "item": {
+                  "value": "8",
+                  "unit": "cm"
+                }
+              },
+              {
+                "clause": "szerokosc 5 cm",
+                "kind": "given",
+                "field": "b",
+                "item": {
+                  "value": "5",
+                  "unit": "cm"
+                }
+              },
+              {
+                "clause": "ile wynosi pole w cm2",
+                "kind": "goal",
+                "field": "area"
+              }
+            ],
+            "issues": [],
+            "reader": "closed_clause_slot_grammar"
+          },
+          "issues": []
+        },
+        "experimental": true,
+        "solver": {
+          "status": "solved",
+          "shape": "rectangle",
+          "equations": [
+            "-a*b + area = 0",
+            "-2*a - 2*b + perimeter = 0"
+          ],
+          "conversions": [
+            {
+              "field": "a",
+              "input": "8",
+              "unit": "cm",
+              "canonical": "2/25",
+              "canonical_unit": "m"
+            },
+            {
+              "field": "b",
+              "input": "5",
+              "unit": "cm",
+              "canonical": "1/20",
+              "canonical_unit": "m"
+            }
+          ],
+          "results": [
+            {
+              "target": "area",
+              "label": "pole",
+              "solutions": [
+                {
+                  "exact": "40",
+                  "approx": "40.00000000",
+                  "unit": "cm²",
+                  "verified": true
+                }
+              ]
+            }
+          ],
+          "issues": [],
+          "verified": true,
+          "method": "explicit_named_quantities_and_exact_solver",
+          "learned_arithmetic": false
+        },
+        "status": "solved",
+        "answers": [
+          {
+            "status": "verified",
+            "text": "Pole wynosi 40 cm².",
+            "meaning": {
+              "target": "area",
+              "exact": "40",
+              "unit": "cm²"
+            },
+            "method": "trained_grammar_exact_symbolic_slot_copy",
+            "meaning_preserved": true
+          }
+        ],
+        "verified": true,
+        "verification": {
+          "full_clause_coverage": true,
+          "solver_substitution": true,
+          "answer_meaning_preserved": true
+        },
+        "scope": "Controlled grammar, four shapes, exact existing solver and learned answer wording. Not general language understanding or learned arithmetic."
+      }
+    },
+    {
+      "id": 2,
+      "passed": true,
+      "result": {
+        "schema": "tsi.language_solver_bridge/1",
+        "master_matrix": 1,
+        "input": "Szerokość prostokąta wynosi 0,5 m. Długość wynosi 20 cm. Oblicz pole w cm².",
+        "reading": {
+          "status": "analyzed",
+          "frame": {
+            "shape": "rectangle",
+            "givens": {
+              "b": {
+                "value": "0.5",
+                "unit": "m"
+              },
+              "a": {
+                "value": "20",
+                "unit": "cm"
+              }
+            },
+            "targets": [
+              "area"
+            ],
+            "output_units": {
+              "area": "cm²"
+            },
+            "evidence": [
+              {
+                "clause": "szerokosc prostokata wynosi 0,5 m",
+                "kind": "given",
+                "field": "b",
+                "item": {
+                  "value": "0.5",
+                  "unit": "m"
+                }
+              },
+              {
+                "clause": "dlugosc wynosi 20 cm",
+                "kind": "given",
+                "field": "a",
+                "item": {
+                  "value": "20",
+                  "unit": "cm"
+                }
+              },
+              {
+                "clause": "oblicz pole w cm2",
+                "kind": "goal",
+                "field": "area"
+              }
+            ],
+            "issues": [],
+            "reader": "closed_clause_slot_grammar"
+          },
+          "issues": []
+        },
+        "experimental": true,
+        "solver": {
+          "status": "solved",
+          "shape": "rectangle",
+          "equations": [
+            "-a*b + area = 0",
+            "-2*a - 2*b + perimeter = 0"
+          ],
+          "conversions": [
+            {
+              "field": "b",
+              "input": "0.5",
+              "unit": "m",
+              "canonical": "1/2",
+              "canonical_unit": "m"
+            },
+            {
+              "field": "a",
+              "input": "20",
+              "unit": "cm",
+              "canonical": "1/5",
+              "canonical_unit": "m"
+            }
+          ],
+          "results": [
+            {
+              "target": "area",
+              "label": "pole",
+              "solutions": [
+                {
+                  "exact": "1000",
+                  "approx": "1000.000000",
+                  "unit": "cm²",
+                  "verified": true
+                }
+              ]
+            }
+          ],
+          "issues": [],
+          "verified": true,
+          "method": "explicit_named_quantities_and_exact_solver",
+          "learned_arithmetic": false
+        },
+        "status": "solved",
+        "answers": [
+          {
+            "status": "verified",
+            "text": "Pole wynosi 1000 cm².",
+            "meaning": {
+              "target": "area",
+              "exact": "1000",
+              "unit": "cm²"
+            },
+            "method": "trained_grammar_exact_symbolic_slot_copy",
+            "meaning_preserved": true
+          }
+        ],
+        "verified": true,
+        "verification": {
+          "full_clause_coverage": true,
+          "solver_substitution": true,
+          "answer_meaning_preserved": true
+        },
+        "scope": "Controlled grammar, four shapes, exact existing solver and learned answer wording. Not general language understanding or learned arithmetic."
+      }
+    },
+    {
+      "id": 3,
+      "passed": true,
+      "result": {
+        "schema": "tsi.language_solver_bridge/1",
+        "master_matrix": 1,
+        "input": "Dany jest prostokąt. Szerokość to 4 cm. Długość to 9 cm. Oblicz obwód w cm.",
+        "reading": {
+          "status": "analyzed",
+          "frame": {
+            "shape": "rectangle",
+            "givens": {
+              "b": {
+                "value": "4",
+                "unit": "cm"
+              },
+              "a": {
+                "value": "9",
+                "unit": "cm"
+              }
+            },
+            "targets": [
+              "perimeter"
+            ],
+            "output_units": {
+              "perimeter": "cm"
+            },
+            "evidence": [
+              {
+                "clause": "dany jest prostokat",
+                "kind": "shape"
+              },
+              {
+                "clause": "szerokosc to 4 cm",
+                "kind": "given",
+                "field": "b",
+                "item": {
+                  "value": "4",
+                  "unit": "cm"
+                }
+              },
+              {
+                "clause": "dlugosc to 9 cm",
+                "kind": "given",
+                "field": "a",
+                "item": {
+                  "value": "9",
+                  "unit": "cm"
+                }
+              },
+              {
+                "clause": "oblicz obwod w cm",
+                "kind": "goal",
+                "field": "perimeter"
+              }
+            ],
+            "issues": [],
+            "reader": "closed_clause_slot_grammar"
+          },
+          "issues": []
+        },
+        "experimental": true,
+        "solver": {
+          "status": "solved",
+          "shape": "rectangle",
+          "equations": [
+            "-a*b + area = 0",
+            "-2*a - 2*b + perimeter = 0"
+          ],
+          "conversions": [
+            {
+              "field": "b",
+              "input": "4",
+              "unit": "cm",
+              "canonical": "1/25",
+              "canonical_unit": "m"
+            },
+            {
+              "field": "a",
+              "input": "9",
+              "unit": "cm",
+              "canonical": "9/100",
+              "canonical_unit": "m"
+            }
+          ],
+          "results": [
+            {
+              "target": "perimeter",
+              "label": "obwód",
+              "solutions": [
+                {
+                  "exact": "26",
+                  "approx": "26.00000000",
+                  "unit": "cm",
+                  "verified": true
+                }
+              ]
+            }
+          ],
+          "issues": [],
+          "verified": true,
+          "method": "explicit_named_quantities_and_exact_solver",
+          "learned_arithmetic": false
+        },
+        "status": "solved",
+        "answers": [
+          {
+            "status": "verified",
+            "text": "Obwód wynosi 26 cm.",
+            "meaning": {
+              "target": "perimeter",
+              "exact": "26",
+              "unit": "cm"
+            },
+            "method": "trained_grammar_exact_symbolic_slot_copy",
+            "meaning_preserved": true
+          }
+        ],
+        "verified": true,
+        "verification": {
+          "full_clause_coverage": true,
+          "solver_substitution": true,
+          "answer_meaning_preserved": true
+        },
+        "scope": "Controlled grammar, four shapes, exact existing solver and learned answer wording. Not general language understanding or learned arithmetic."
+      }
+    },
+    {
+      "id": 4,
+      "passed": true,
+      "result": {
+        "schema": "tsi.language_solver_bridge/1",
+        "master_matrix": 1,
+        "input": "Kwadrat ma bok 7 mm. Oblicz pole w mm².",
+        "reading": {
+          "status": "analyzed",
+          "frame": {
+            "shape": "square",
+            "givens": {
+              "a": {
+                "value": "7",
+                "unit": "mm"
+              }
+            },
+            "targets": [
+              "area"
+            ],
+            "output_units": {
+              "area": "mm²"
+            },
+            "evidence": [
+              {
+                "clause": "kwadrat ma bok 7 mm",
+                "kind": "given",
+                "field": "a",
+                "item": {
+                  "value": "7",
+                  "unit": "mm"
+                }
+              },
+              {
+                "clause": "oblicz pole w mm2",
+                "kind": "goal",
+                "field": "area"
+              }
+            ],
+            "issues": [],
+            "reader": "closed_clause_slot_grammar"
+          },
+          "issues": []
+        },
+        "experimental": true,
+        "solver": {
+          "status": "solved",
+          "shape": "square",
+          "equations": [
+            "-a**2 + area = 0",
+            "-4*a + perimeter = 0"
+          ],
+          "conversions": [
+            {
+              "field": "a",
+              "input": "7",
+              "unit": "mm",
+              "canonical": "7/1000",
+              "canonical_unit": "m"
+            }
+          ],
+          "results": [
+            {
+              "target": "area",
+              "label": "pole",
+              "solutions": [
+                {
+                  "exact": "49",
+                  "approx": "49.00000000",
+                  "unit": "mm²",
+                  "verified": true
+                }
+              ]
+            }
+          ],
+          "issues": [],
+          "verified": true,
+          "method": "explicit_named_quantities_and_exact_solver",
+          "learned_arithmetic": false
+        },
+        "status": "solved",
+        "answers": [
+          {
+            "status": "verified",
+            "text": "Pole wynosi 49 mm².",
+            "meaning": {
+              "target": "area",
+              "exact": "49",
+              "unit": "mm²"
+            },
+            "method": "trained_grammar_exact_symbolic_slot_copy",
+            "meaning_preserved": true
+          }
+        ],
+        "verified": true,
+        "verification": {
+          "full_clause_coverage": true,
+          "solver_substitution": true,
+          "answer_meaning_preserved": true
+        },
+        "scope": "Controlled grammar, four shapes, exact existing solver and learned answer wording. Not general language understanding or learned arithmetic."
+      }
+    },
+    {
+      "id": 5,
+      "passed": true,
+      "result": {
+        "schema": "tsi.language_solver_bridge/1",
+        "master_matrix": 1,
+        "input": "Bok kwadratu wynosi 1,25 m. Oblicz obwód w cm.",
+        "reading": {
+          "status": "analyzed",
+          "frame": {
+            "shape": "square",
+            "givens": {
+              "a": {
+                "value": "1.25",
+                "unit": "m"
+              }
+            },
+            "targets": [
+              "perimeter"
+            ],
+            "output_units": {
+              "perimeter": "cm"
+            },
+            "evidence": [
+              {
+                "clause": "bok kwadratu wynosi 1,25 m",
+                "kind": "given",
+                "field": "a",
+                "item": {
+                  "value": "1.25",
+                  "unit": "m"
+                }
+              },
+              {
+                "clause": "oblicz obwod w cm",
+                "kind": "goal",
+                "field": "perimeter"
+              }
+            ],
+            "issues": [],
+            "reader": "closed_clause_slot_grammar"
+          },
+          "issues": []
+        },
+        "experimental": true,
+        "solver": {
+          "status": "solved",
+          "shape": "square",
+          "equations": [
+            "-a**2 + area = 0",
+            "-4*a + perimeter = 0"
+          ],
+          "conversions": [
+            {
+              "field": "a",
+              "input": "1.25",
+              "unit": "m",
+              "canonical": "5/4",
+              "canonical_unit": "m"
+            }
+          ],
+          "results": [
+            {
+              "target": "perimeter",
+              "label": "obwód",
+              "solutions": [
+                {
+                  "exact": "500",
+                  "approx": "500.0000000",
+                  "unit": "cm",
+                  "verified": true
+                }
+              ]
+            }
+          ],
+          "issues": [],
+          "verified": true,
+          "method": "explicit_named_quantities_and_exact_solver",
+          "learned_arithmetic": false
+        },
+        "status": "solved",
+        "answers": [
+          {
+            "status": "verified",
+            "text": "Obwód wynosi 500 cm.",
+            "meaning": {
+              "target": "perimeter",
+              "exact": "500",
+              "unit": "cm"
+            },
+            "method": "trained_grammar_exact_symbolic_slot_copy",
+            "meaning_preserved": true
+          }
+        ],
+        "verified": true,
+        "verification": {
+          "full_clause_coverage": true,
+          "solver_substitution": true,
+          "answer_meaning_preserved": true
+        },
+        "scope": "Controlled grammar, four shapes, exact existing solver and learned answer wording. Not general language understanding or learned arithmetic."
+      }
+    },
+    {
+      "id": 6,
+      "passed": true,
+      "result": {
+        "schema": "tsi.language_solver_bridge/1",
+        "master_matrix": 1,
+        "input": "Koło ma promień 3 cm. Oblicz pole w cm².",
+        "reading": {
+          "status": "analyzed",
+          "frame": {
+            "shape": "circle",
+            "givens": {
+              "r": {
+                "value": "3",
+                "unit": "cm"
+              }
+            },
+            "targets": [
+              "area"
+            ],
+            "output_units": {
+              "area": "cm²"
+            },
+            "evidence": [
+              {
+                "clause": "kolo ma promien 3 cm",
+                "kind": "given",
+                "field": "r",
+                "item": {
+                  "value": "3",
+                  "unit": "cm"
+                }
+              },
+              {
+                "clause": "oblicz pole w cm2",
+                "kind": "goal",
+                "field": "area"
+              }
+            ],
+            "issues": [],
+            "reader": "closed_clause_slot_grammar"
+          },
+          "issues": []
+        },
+        "experimental": true,
+        "solver": {
+          "status": "solved",
+          "shape": "circle",
+          "equations": [
+            "area - pi*r**2 = 0",
+            "perimeter - 2*pi*r = 0",
+            "d - 2*r = 0"
+          ],
+          "conversions": [
+            {
+              "field": "r",
+              "input": "3",
+              "unit": "cm",
+              "canonical": "3/100",
+              "canonical_unit": "m"
+            }
+          ],
+          "results": [
+            {
+              "target": "area",
+              "label": "pole",
+              "solutions": [
+                {
+                  "exact": "9*pi",
+                  "approx": "28.27433388",
+                  "unit": "cm²",
+                  "verified": true
+                }
+              ]
+            }
+          ],
+          "issues": [],
+          "verified": true,
+          "method": "explicit_named_quantities_and_exact_solver",
+          "learned_arithmetic": false
+        },
+        "status": "solved",
+        "answers": [
+          {
+            "status": "verified",
+            "text": "Pole wynosi 9*pi cm².",
+            "meaning": {
+              "target": "area",
+              "exact": "9*pi",
+              "unit": "cm²"
+            },
+            "method": "trained_grammar_exact_symbolic_slot_copy",
+            "meaning_preserved": true
+          }
+        ],
+        "verified": true,
+        "verification": {
+          "full_clause_coverage": true,
+          "solver_substitution": true,
+          "answer_meaning_preserved": true
+        },
+        "scope": "Controlled grammar, four shapes, exact existing solver and learned answer wording. Not general language understanding or learned arithmetic."
+      }
+    },
+    {
+      "id": 7,
+      "passed": true,
+      "result": {
+        "schema": "tsi.language_solver_bridge/1",
+        "master_matrix": 1,
+        "input": "Koło ma średnicę 8 mm. Oblicz obwód w mm.",
+        "reading": {
+          "status": "analyzed",
+          "frame": {
+            "shape": "circle",
+            "givens": {
+              "d": {
+                "value": "8",
+                "unit": "mm"
+              }
+            },
+            "targets": [
+              "perimeter"
+            ],
+            "output_units": {
+              "perimeter": "mm"
+            },
+            "evidence": [
+              {
+                "clause": "kolo ma srednice 8 mm",
+                "kind": "given",
+                "field": "d",
+                "item": {
+                  "value": "8",
+                  "unit": "mm"
+                }
+              },
+              {
+                "clause": "oblicz obwod w mm",
+                "kind": "goal",
+                "field": "perimeter"
+              }
+            ],
+            "issues": [],
+            "reader": "closed_clause_slot_grammar"
+          },
+          "issues": []
+        },
+        "experimental": true,
+        "solver": {
+          "status": "solved",
+          "shape": "circle",
+          "equations": [
+            "area - pi*r**2 = 0",
+            "perimeter - 2*pi*r = 0",
+            "d - 2*r = 0"
+          ],
+          "conversions": [
+            {
+              "field": "d",
+              "input": "8",
+              "unit": "mm",
+              "canonical": "1/125",
+              "canonical_unit": "m"
+            }
+          ],
+          "results": [
+            {
+              "target": "perimeter",
+              "label": "obwód",
+              "solutions": [
+                {
+                  "exact": "8*pi",
+                  "approx": "25.13274123",
+                  "unit": "mm",
+                  "verified": true
+                }
+              ]
+            }
+          ],
+          "issues": [],
+          "verified": true,
+          "method": "explicit_named_quantities_and_exact_solver",
+          "learned_arithmetic": false
+        },
+        "status": "solved",
+        "answers": [
+          {
+            "status": "verified",
+            "text": "Obwód wynosi 8*pi mm.",
+            "meaning": {
+              "target": "perimeter",
+              "exact": "8*pi",
+              "unit": "mm"
+            },
+            "method": "trained_grammar_exact_symbolic_slot_copy",
+            "meaning_preserved": true
+          }
+        ],
+        "verified": true,
+        "verification": {
+          "full_clause_coverage": true,
+          "solver_substitution": true,
+          "answer_meaning_preserved": true
+        },
+        "scope": "Controlled grammar, four shapes, exact existing solver and learned answer wording. Not general language understanding or learned arithmetic."
+      }
+    },
+    {
+      "id": 8,
+      "passed": true,
+      "result": {
+        "schema": "tsi.language_solver_bridge/1",
+        "master_matrix": 1,
+        "input": "Trójkąt ma podstawę 6 cm i wysokość 0,04 m. Oblicz pole w cm².",
+        "reading": {
+          "status": "analyzed",
+          "frame": {
+            "shape": "triangle",
+            "givens": {
+              "a": {
+                "value": "6",
+                "unit": "cm"
+              },
+              "h": {
+                "value": "0.04",
+                "unit": "m"
+              }
+            },
+            "targets": [
+              "area"
+            ],
+            "output_units": {
+              "area": "cm²"
+            },
+            "evidence": [
+              {
+                "clause": "trojkat ma podstawe 6 cm",
+                "kind": "given",
+                "field": "a",
+                "item": {
+                  "value": "6",
+                  "unit": "cm"
+                }
+              },
+              {
+                "clause": "wysokosc 0,04 m",
+                "kind": "given",
+                "field": "h",
+                "item": {
+                  "value": "0.04",
+                  "unit": "m"
+                }
+              },
+              {
+                "clause": "oblicz pole w cm2",
+                "kind": "goal",
+                "field": "area"
+              }
+            ],
+            "issues": [],
+            "reader": "closed_clause_slot_grammar"
+          },
+          "issues": []
+        },
+        "experimental": true,
+        "solver": {
+          "status": "solved",
+          "shape": "triangle",
+          "equations": [
+            "-a*h + 2*area = 0",
+            "-a - b - c + perimeter = 0"
+          ],
+          "conversions": [
+            {
+              "field": "a",
+              "input": "6",
+              "unit": "cm",
+              "canonical": "3/50",
+              "canonical_unit": "m"
+            },
+            {
+              "field": "h",
+              "input": "0.04",
+              "unit": "m",
+              "canonical": "1/25",
+              "canonical_unit": "m"
+            }
+          ],
+          "results": [
+            {
+              "target": "area",
+              "label": "pole",
+              "solutions": [
+                {
+                  "exact": "12",
+                  "approx": "12.00000000",
+                  "unit": "cm²",
+                  "verified": true
+                }
+              ]
+            }
+          ],
+          "issues": [],
+          "verified": true,
+          "method": "explicit_named_quantities_and_exact_solver",
+          "learned_arithmetic": false
+        },
+        "status": "solved",
+        "answers": [
+          {
+            "status": "verified",
+            "text": "Pole wynosi 12 cm².",
+            "meaning": {
+              "target": "area",
+              "exact": "12",
+              "unit": "cm²"
+            },
+            "method": "trained_grammar_exact_symbolic_slot_copy",
+            "meaning_preserved": true
+          }
+        ],
+        "verified": true,
+        "verification": {
+          "full_clause_coverage": true,
+          "solver_substitution": true,
+          "answer_meaning_preserved": true
+        },
+        "scope": "Controlled grammar, four shapes, exact existing solver and learned answer wording. Not general language understanding or learned arithmetic."
+      }
+    },
+    {
+      "id": 9,
+      "passed": true,
+      "result": {
+        "schema": "tsi.language_solver_bridge/1",
+        "master_matrix": 1,
+        "input": "Wysokość trójkąta wynosi 5 cm. Podstawa wynosi 12 cm. Ile wynosi pole w cm²?",
+        "reading": {
+          "status": "analyzed",
+          "frame": {
+            "shape": "triangle",
+            "givens": {
+              "h": {
+                "value": "5",
+                "unit": "cm"
+              },
+              "a": {
+                "value": "12",
+                "unit": "cm"
+              }
+            },
+            "targets": [
+              "area"
+            ],
+            "output_units": {
+              "area": "cm²"
+            },
+            "evidence": [
+              {
+                "clause": "wysokosc trojkata wynosi 5 cm",
+                "kind": "given",
+                "field": "h",
+                "item": {
+                  "value": "5",
+                  "unit": "cm"
+                }
+              },
+              {
+                "clause": "podstawa wynosi 12 cm",
+                "kind": "given",
+                "field": "a",
+                "item": {
+                  "value": "12",
+                  "unit": "cm"
+                }
+              },
+              {
+                "clause": "ile wynosi pole w cm2",
+                "kind": "goal",
+                "field": "area"
+              }
+            ],
+            "issues": [],
+            "reader": "closed_clause_slot_grammar"
+          },
+          "issues": []
+        },
+        "experimental": true,
+        "solver": {
+          "status": "solved",
+          "shape": "triangle",
+          "equations": [
+            "-a*h + 2*area = 0",
+            "-a - b - c + perimeter = 0"
+          ],
+          "conversions": [
+            {
+              "field": "h",
+              "input": "5",
+              "unit": "cm",
+              "canonical": "1/20",
+              "canonical_unit": "m"
+            },
+            {
+              "field": "a",
+              "input": "12",
+              "unit": "cm",
+              "canonical": "3/25",
+              "canonical_unit": "m"
+            }
+          ],
+          "results": [
+            {
+              "target": "area",
+              "label": "pole",
+              "solutions": [
+                {
+                  "exact": "30",
+                  "approx": "30.00000000",
+                  "unit": "cm²",
+                  "verified": true
+                }
+              ]
+            }
+          ],
+          "issues": [],
+          "verified": true,
+          "method": "explicit_named_quantities_and_exact_solver",
+          "learned_arithmetic": false
+        },
+        "status": "solved",
+        "answers": [
+          {
+            "status": "verified",
+            "text": "Pole wynosi 30 cm².",
+            "meaning": {
+              "target": "area",
+              "exact": "30",
+              "unit": "cm²"
+            },
+            "method": "trained_grammar_exact_symbolic_slot_copy",
+            "meaning_preserved": true
+          }
+        ],
+        "verified": true,
+        "verification": {
+          "full_clause_coverage": true,
+          "solver_substitution": true,
+          "answer_meaning_preserved": true
+        },
+        "scope": "Controlled grammar, four shapes, exact existing solver and learned answer wording. Not general language understanding or learned arithmetic."
+      }
+    },
+    {
+      "id": 10,
+      "passed": true,
+      "result": {
+        "schema": "tsi.language_solver_bridge/1",
+        "master_matrix": 1,
+        "input": "Prostokąt ma pole 24 cm². Szerokość wynosi 6 cm. Oblicz długość w cm.",
+        "reading": {
+          "status": "analyzed",
+          "frame": {
+            "shape": "rectangle",
+            "givens": {
+              "area": {
+                "value": "24",
+                "unit": "cm²"
+              },
+              "b": {
+                "value": "6",
+                "unit": "cm"
+              }
+            },
+            "targets": [
+              "a"
+            ],
+            "output_units": {
+              "a": "cm"
+            },
+            "evidence": [
+              {
+                "clause": "prostokat ma pole 24 cm2",
+                "kind": "given",
+                "field": "area",
+                "item": {
+                  "value": "24",
+                  "unit": "cm²"
+                }
+              },
+              {
+                "clause": "szerokosc wynosi 6 cm",
+                "kind": "given",
+                "field": "b",
+                "item": {
+                  "value": "6",
+                  "unit": "cm"
+                }
+              },
+              {
+                "clause": "oblicz dlugosc w cm",
+                "kind": "goal",
+                "field": "a"
+              }
+            ],
+            "issues": [],
+            "reader": "closed_clause_slot_grammar"
+          },
+          "issues": []
+        },
+        "experimental": true,
+        "solver": {
+          "status": "solved",
+          "shape": "rectangle",
+          "equations": [
+            "-a*b + area = 0",
+            "-2*a - 2*b + perimeter = 0"
+          ],
+          "conversions": [
+            {
+              "field": "area",
+              "input": "24",
+              "unit": "cm²",
+              "canonical": "3/1250",
+              "canonical_unit": "m²"
+            },
+            {
+              "field": "b",
+              "input": "6",
+              "unit": "cm",
+              "canonical": "3/50",
+              "canonical_unit": "m"
+            }
+          ],
+          "results": [
+            {
+              "target": "a",
+              "label": "bok a / podstawa a",
+              "solutions": [
+                {
+                  "exact": "4",
+                  "approx": "4.000000000",
+                  "unit": "cm",
+                  "verified": true
+                }
+              ]
+            }
+          ],
+          "issues": [],
+          "verified": true,
+          "method": "explicit_named_quantities_and_exact_solver",
+          "learned_arithmetic": false
+        },
+        "status": "solved",
+        "answers": [
+          {
+            "status": "verified",
+            "text": "Długość wynosi 4 cm.",
+            "meaning": {
+              "target": "a",
+              "exact": "4",
+              "unit": "cm"
+            },
+            "method": "trained_grammar_exact_symbolic_slot_copy",
+            "meaning_preserved": true
+          }
+        ],
+        "verified": true,
+        "verification": {
+          "full_clause_coverage": true,
+          "solver_substitution": true,
+          "answer_meaning_preserved": true
+        },
+        "scope": "Controlled grammar, four shapes, exact existing solver and learned answer wording. Not general language understanding or learned arithmetic."
+      }
+    },
+    {
+      "id": 11,
+      "passed": true,
+      "result": {
+        "schema": "tsi.language_solver_bridge/1",
+        "master_matrix": 1,
+        "input": "Kwadrat ma obwód 36 cm. Oblicz bok w cm.",
+        "reading": {
+          "status": "analyzed",
+          "frame": {
+            "shape": "square",
+            "givens": {
+              "perimeter": {
+                "value": "36",
+                "unit": "cm"
+              }
+            },
+            "targets": [
+              "a"
+            ],
+            "output_units": {
+              "a": "cm"
+            },
+            "evidence": [
+              {
+                "clause": "kwadrat ma obwod 36 cm",
+                "kind": "given",
+                "field": "perimeter",
+                "item": {
+                  "value": "36",
+                  "unit": "cm"
+                }
+              },
+              {
+                "clause": "oblicz bok w cm",
+                "kind": "goal",
+                "field": "a"
+              }
+            ],
+            "issues": [],
+            "reader": "closed_clause_slot_grammar"
+          },
+          "issues": []
+        },
+        "experimental": true,
+        "solver": {
+          "status": "solved",
+          "shape": "square",
+          "equations": [
+            "-a**2 + area = 0",
+            "-4*a + perimeter = 0"
+          ],
+          "conversions": [
+            {
+              "field": "perimeter",
+              "input": "36",
+              "unit": "cm",
+              "canonical": "9/25",
+              "canonical_unit": "m"
+            }
+          ],
+          "results": [
+            {
+              "target": "a",
+              "label": "bok a / podstawa a",
+              "solutions": [
+                {
+                  "exact": "9",
+                  "approx": "9.000000000",
+                  "unit": "cm",
+                  "verified": true
+                }
+              ]
+            }
+          ],
+          "issues": [],
+          "verified": true,
+          "method": "explicit_named_quantities_and_exact_solver",
+          "learned_arithmetic": false
+        },
+        "status": "solved",
+        "answers": [
+          {
+            "status": "verified",
+            "text": "Długość wynosi 9 cm.",
+            "meaning": {
+              "target": "a",
+              "exact": "9",
+              "unit": "cm"
+            },
+            "method": "trained_grammar_exact_symbolic_slot_copy",
+            "meaning_preserved": true
+          }
+        ],
+        "verified": true,
+        "verification": {
+          "full_clause_coverage": true,
+          "solver_substitution": true,
+          "answer_meaning_preserved": true
+        },
+        "scope": "Controlled grammar, four shapes, exact existing solver and learned answer wording. Not general language understanding or learned arithmetic."
+      }
+    },
+    {
+      "id": 12,
+      "passed": true,
+      "result": {
+        "schema": "tsi.language_solver_bridge/1",
+        "master_matrix": 1,
+        "input": "Koło ma średnicę 10 cm. Oblicz promień w cm.",
+        "reading": {
+          "status": "analyzed",
+          "frame": {
+            "shape": "circle",
+            "givens": {
+              "d": {
+                "value": "10",
+                "unit": "cm"
+              }
+            },
+            "targets": [
+              "r"
+            ],
+            "output_units": {
+              "r": "cm"
+            },
+            "evidence": [
+              {
+                "clause": "kolo ma srednice 10 cm",
+                "kind": "given",
+                "field": "d",
+                "item": {
+                  "value": "10",
+                  "unit": "cm"
+                }
+              },
+              {
+                "clause": "oblicz promien w cm",
+                "kind": "goal",
+                "field": "r"
+              }
+            ],
+            "issues": [],
+            "reader": "closed_clause_slot_grammar"
+          },
+          "issues": []
+        },
+        "experimental": true,
+        "solver": {
+          "status": "solved",
+          "shape": "circle",
+          "equations": [
+            "area - pi*r**2 = 0",
+            "perimeter - 2*pi*r = 0",
+            "d - 2*r = 0"
+          ],
+          "conversions": [
+            {
+              "field": "d",
+              "input": "10",
+              "unit": "cm",
+              "canonical": "1/10",
+              "canonical_unit": "m"
+            }
+          ],
+          "results": [
+            {
+              "target": "r",
+              "label": "promień",
+              "solutions": [
+                {
+                  "exact": "5",
+                  "approx": "5.000000000",
+                  "unit": "cm",
+                  "verified": true
+                }
+              ]
+            }
+          ],
+          "issues": [],
+          "verified": true,
+          "method": "explicit_named_quantities_and_exact_solver",
+          "learned_arithmetic": false
+        },
+        "status": "solved",
+        "answers": [
+          {
+            "status": "verified",
+            "text": "Promień wynosi 5 cm.",
+            "meaning": {
+              "target": "r",
+              "exact": "5",
+              "unit": "cm"
+            },
+            "method": "trained_grammar_exact_symbolic_slot_copy",
+            "meaning_preserved": true
+          }
+        ],
+        "verified": true,
+        "verification": {
+          "full_clause_coverage": true,
+          "solver_substitution": true,
+          "answer_meaning_preserved": true
+        },
+        "scope": "Controlled grammar, four shapes, exact existing solver and learned answer wording. Not general language understanding or learned arithmetic."
+      }
+    },
+    {
+      "id": 13,
+      "passed": true,
+      "result": {
+        "schema": "tsi.language_solver_bridge/1",
+        "master_matrix": 1,
+        "input": "Prostokąt ma długość 8 cm. Oblicz pole w cm².",
+        "reading": {
+          "status": "analyzed",
+          "frame": {
+            "shape": "rectangle",
+            "givens": {
+              "a": {
+                "value": "8",
+                "unit": "cm"
+              }
+            },
+            "targets": [
+              "area"
+            ],
+            "output_units": {
+              "area": "cm²"
+            },
+            "evidence": [
+              {
+                "clause": "prostokat ma dlugosc 8 cm",
+                "kind": "given",
+                "field": "a",
+                "item": {
+                  "value": "8",
+                  "unit": "cm"
+                }
+              },
+              {
+                "clause": "oblicz pole w cm2",
+                "kind": "goal",
+                "field": "area"
+              }
+            ],
+            "issues": [],
+            "reader": "closed_clause_slot_grammar"
+          },
+          "issues": []
+        },
+        "experimental": true,
+        "solver": {
+          "status": "needs_clarification",
+          "shape": "rectangle",
+          "equations": [
+            "-a*b + area = 0",
+            "-2*a - 2*b + perimeter = 0"
+          ],
+          "conversions": [
+            {
+              "field": "a",
+              "input": "8",
+              "unit": "cm",
+              "canonical": "2/25",
+              "canonical_unit": "m"
+            }
+          ],
+          "results": [],
+          "issues": [
+            {
+              "field": "area",
+              "message": "Nie można jednoznacznie wyznaczyć: pole. Uzupełnij odpowiednie dane figury.",
+              "missing": [
+                {
+                  "field": "b",
+                  "label": "bok b / podstawa b"
+                }
+              ]
+            }
+          ],
+          "verified": false,
+          "method": "explicit_named_quantities_and_exact_solver",
+          "learned_arithmetic": false
+        },
+        "status": "needs_clarification",
+        "issues": [
+          {
+            "field": "area",
+            "message": "Nie można jednoznacznie wyznaczyć: pole. Uzupełnij odpowiednie dane figury.",
+            "missing": [
+              {
+                "field": "b",
+                "label": "bok b / podstawa b"
+              }
+            ]
+          }
+        ],
+        "missing": [
+          {
+            "field": "b",
+            "label": "bok b / podstawa b"
+          }
+        ],
+        "message": "Brakuje: bok b / podstawa b."
+      }
+    },
+    {
+      "id": 14,
+      "passed": true,
+      "result": {
+        "schema": "tsi.language_solver_bridge/1",
+        "master_matrix": 1,
+        "input": "Trójkąt ma podstawę 6 cm. Oblicz pole w cm².",
+        "reading": {
+          "status": "analyzed",
+          "frame": {
+            "shape": "triangle",
+            "givens": {
+              "a": {
+                "value": "6",
+                "unit": "cm"
+              }
+            },
+            "targets": [
+              "area"
+            ],
+            "output_units": {
+              "area": "cm²"
+            },
+            "evidence": [
+              {
+                "clause": "trojkat ma podstawe 6 cm",
+                "kind": "given",
+                "field": "a",
+                "item": {
+                  "value": "6",
+                  "unit": "cm"
+                }
+              },
+              {
+                "clause": "oblicz pole w cm2",
+                "kind": "goal",
+                "field": "area"
+              }
+            ],
+            "issues": [],
+            "reader": "closed_clause_slot_grammar"
+          },
+          "issues": []
+        },
+        "experimental": true,
+        "solver": {
+          "status": "needs_clarification",
+          "shape": "triangle",
+          "equations": [
+            "-a*h + 2*area = 0",
+            "-a - b - c + perimeter = 0"
+          ],
+          "conversions": [
+            {
+              "field": "a",
+              "input": "6",
+              "unit": "cm",
+              "canonical": "3/50",
+              "canonical_unit": "m"
+            }
+          ],
+          "results": [],
+          "issues": [
+            {
+              "field": "area",
+              "message": "Nie można jednoznacznie wyznaczyć: pole. Uzupełnij odpowiednie dane figury.",
+              "missing": [
+                {
+                  "field": "h",
+                  "label": "wysokość do podanej podstawy"
+                }
+              ]
+            }
+          ],
+          "verified": false,
+          "method": "explicit_named_quantities_and_exact_solver",
+          "learned_arithmetic": false
+        },
+        "status": "needs_clarification",
+        "issues": [
+          {
+            "field": "area",
+            "message": "Nie można jednoznacznie wyznaczyć: pole. Uzupełnij odpowiednie dane figury.",
+            "missing": [
+              {
+                "field": "h",
+                "label": "wysokość do podanej podstawy"
+              }
+            ]
+          }
+        ],
+        "missing": [
+          {
+            "field": "h",
+            "label": "wysokość do podanej podstawy"
+          }
+        ],
+        "message": "Brakuje: wysokość do podanej podstawy."
+      }
+    },
+    {
+      "id": 15,
+      "passed": true,
+      "result": {
+        "schema": "tsi.language_solver_bridge/1",
+        "master_matrix": 1,
+        "input": "Koło. Oblicz pole w cm².",
+        "reading": {
+          "status": "analyzed",
+          "frame": {
+            "shape": "circle",
+            "givens": {},
+            "targets": [
+              "area"
+            ],
+            "output_units": {
+              "area": "cm²"
+            },
+            "evidence": [
+              {
+                "clause": "kolo",
+                "kind": "shape"
+              },
+              {
+                "clause": "oblicz pole w cm2",
+                "kind": "goal",
+                "field": "area"
+              }
+            ],
+            "issues": [],
+            "reader": "closed_clause_slot_grammar"
+          },
+          "issues": []
+        },
+        "experimental": true,
+        "solver": {
+          "status": "needs_clarification",
+          "shape": "circle",
+          "equations": [
+            "area - pi*r**2 = 0",
+            "perimeter - 2*pi*r = 0",
+            "d - 2*r = 0"
+          ],
+          "conversions": [],
+          "results": [],
+          "issues": [
+            {
+              "field": "area",
+              "message": "Nie można jednoznacznie wyznaczyć: pole. Uzupełnij odpowiednie dane figury.",
+              "missing": [
+                {
+                  "field": "r",
+                  "label": "promień"
+                }
+              ]
+            }
+          ],
+          "verified": false,
+          "method": "explicit_named_quantities_and_exact_solver",
+          "learned_arithmetic": false
+        },
+        "status": "needs_clarification",
+        "issues": [
+          {
+            "field": "area",
+            "message": "Nie można jednoznacznie wyznaczyć: pole. Uzupełnij odpowiednie dane figury.",
+            "missing": [
+              {
+                "field": "r",
+                "label": "promień"
+              }
+            ]
+          }
+        ],
+        "missing": [
+          {
+            "field": "r",
+            "label": "promień"
+          }
+        ],
+        "message": "Brakuje: promień."
+      }
+    },
+    {
+      "id": 16,
+      "passed": true,
+      "result": {
+        "schema": "tsi.language_solver_bridge/1",
+        "master_matrix": 1,
+        "input": "Prostokąt ma długość 8 cm i szerokość 5 cm z otworem. Oblicz pole w cm².",
+        "reading": {
+          "status": "needs_clarification",
+          "frame": {
+            "shape": "rectangle",
+            "givens": {
+              "a": {
+                "value": "8",
+                "unit": "cm"
+              }
+            },
+            "targets": [
+              "area"
+            ],
+            "output_units": {
+              "area": "cm²"
+            },
+            "evidence": [
+              {
+                "clause": "prostokat ma dlugosc 8 cm",
+                "kind": "given",
+                "field": "a",
+                "item": {
+                  "value": "8",
+                  "unit": "cm"
+                }
+              },
+              {
+                "clause": "oblicz pole w cm2",
+                "kind": "goal",
+                "field": "area"
+              }
+            ],
+            "issues": [
+              {
+                "message": "Nie potwierdzono znaczenia całego fragmentu; nie pomijam go.",
+                "clause": "szerokosc 5 cm z otworem"
+              }
+            ],
+            "reader": "closed_clause_slot_grammar"
+          },
+          "issues": [
+            {
+              "message": "Nie potwierdzono znaczenia całego fragmentu; nie pomijam go.",
+              "clause": "szerokosc 5 cm z otworem"
+            }
+          ]
+        },
+        "experimental": true,
+        "status": "needs_clarification",
+        "issues": [
+          {
+            "message": "Nie potwierdzono znaczenia całego fragmentu; nie pomijam go.",
+            "clause": "szerokosc 5 cm z otworem"
+          }
+        ]
+      }
+    },
+    {
+      "id": 17,
+      "passed": true,
+      "result": {
+        "schema": "tsi.language_solver_bridge/1",
+        "master_matrix": 1,
+        "input": "Kwadrat ma bok 7 mm. Nie obliczaj pola.",
+        "reading": {
+          "status": "needs_clarification",
+          "frame": {
+            "shape": "square",
+            "givens": {
+              "a": {
+                "value": "7",
+                "unit": "mm"
+              }
+            },
+            "targets": [],
+            "output_units": {},
+            "evidence": [
+              {
+                "clause": "kwadrat ma bok 7 mm",
+                "kind": "given",
+                "field": "a",
+                "item": {
+                  "value": "7",
+                  "unit": "mm"
+                }
+              }
+            ],
+            "issues": [
+              {
+                "message": "Nie potwierdzono znaczenia całego fragmentu; nie pomijam go.",
+                "clause": "nie obliczaj pola"
+              },
+              {
+                "message": "Wskaż szukaną wielkość, np. „Oblicz pole w cm²”.",
+                "clause": null
+              }
+            ],
+            "reader": "closed_clause_slot_grammar"
+          },
+          "issues": [
+            {
+              "message": "Nie potwierdzono znaczenia całego fragmentu; nie pomijam go.",
+              "clause": "nie obliczaj pola"
+            },
+            {
+              "message": "Wskaż szukaną wielkość, np. „Oblicz pole w cm²”.",
+              "clause": null
+            }
+          ]
+        },
+        "experimental": true,
+        "status": "needs_clarification",
+        "issues": [
+          {
+            "message": "Nie potwierdzono znaczenia całego fragmentu; nie pomijam go.",
+            "clause": "nie obliczaj pola"
+          },
+          {
+            "message": "Wskaż szukaną wielkość, np. „Oblicz pole w cm²”.",
+            "clause": null
+          }
+        ]
+      }
+    },
+    {
+      "id": 18,
+      "passed": true,
+      "result": {
+        "schema": "tsi.language_solver_bridge/1",
+        "master_matrix": 1,
+        "input": "Koło ma promień 3 kg. Oblicz pole w cm².",
+        "reading": {
+          "status": "analyzed",
+          "frame": {
+            "shape": "circle",
+            "givens": {
+              "r": {
+                "value": "3",
+                "unit": "kg"
+              }
+            },
+            "targets": [
+              "area"
+            ],
+            "output_units": {
+              "area": "cm²"
+            },
+            "evidence": [
+              {
+                "clause": "kolo ma promien 3 kg",
+                "kind": "given",
+                "field": "r",
+                "item": {
+                  "value": "3",
+                  "unit": "kg"
+                }
+              },
+              {
+                "clause": "oblicz pole w cm2",
+                "kind": "goal",
+                "field": "area"
+              }
+            ],
+            "issues": [],
+            "reader": "closed_clause_slot_grammar"
+          },
+          "issues": []
+        },
+        "experimental": true,
+        "status": "needs_clarification",
+        "issues": [
+          {
+            "message": "Wymagana jednostka długości (np. cm), a nie pola."
+          }
+        ]
+      }
+    },
+    {
+      "id": 19,
+      "passed": true,
+      "result": {
+        "schema": "tsi.language_solver_bridge/1",
+        "master_matrix": 1,
+        "input": "Kwadrat ma bok 3 cm albo 7 cm. Oblicz pole w cm².",
+        "reading": {
+          "status": "needs_clarification",
+          "frame": {
+            "shape": "square",
+            "givens": {},
+            "targets": [
+              "area"
+            ],
+            "output_units": {
+              "area": "cm²"
+            },
+            "evidence": [
+              {
+                "clause": "oblicz pole w cm2",
+                "kind": "goal",
+                "field": "area"
+              }
+            ],
+            "issues": [
+              {
+                "message": "Nie potwierdzono znaczenia całego fragmentu; nie pomijam go.",
+                "clause": "kwadrat ma bok 3 cm albo 7 cm"
+              }
+            ],
+            "reader": "closed_clause_slot_grammar"
+          },
+          "issues": [
+            {
+              "message": "Nie potwierdzono znaczenia całego fragmentu; nie pomijam go.",
+              "clause": "kwadrat ma bok 3 cm albo 7 cm"
+            }
+          ]
+        },
+        "experimental": true,
+        "status": "needs_clarification",
+        "issues": [
+          {
+            "message": "Nie potwierdzono znaczenia całego fragmentu; nie pomijam go.",
+            "clause": "kwadrat ma bok 3 cm albo 7 cm"
+          }
+        ]
+      }
+    },
+    {
+      "id": 20,
+      "passed": true,
+      "result": {
+        "schema": "tsi.language_solver_bridge/1",
+        "master_matrix": 1,
+        "input": "Prostokąt ma długość 8 cm. Długość wynosi 9 cm. Szerokość to 5 cm. Oblicz pole w cm².",
+        "reading": {
+          "status": "needs_clarification",
+          "frame": {
+            "shape": "rectangle",
+            "givens": {
+              "a": {
+                "value": "8",
+                "unit": "cm"
+              },
+              "b": {
+                "value": "5",
+                "unit": "cm"
+              }
+            },
+            "targets": [
+              "area"
+            ],
+            "output_units": {
+              "area": "cm²"
+            },
+            "evidence": [
+              {
+                "clause": "prostokat ma dlugosc 8 cm",
+                "kind": "given",
+                "field": "a",
+                "item": {
+                  "value": "8",
+                  "unit": "cm"
+                }
+              },
+              {
+                "clause": "szerokosc to 5 cm",
+                "kind": "given",
+                "field": "b",
+                "item": {
+                  "value": "5",
+                  "unit": "cm"
+                }
+              },
+              {
+                "clause": "oblicz pole w cm2",
+                "kind": "goal",
+                "field": "area"
+              }
+            ],
+            "issues": [
+              {
+                "message": "Sprzeczne wartości wielkości: długość.",
+                "clause": "dlugosc wynosi 9 cm"
+              }
+            ],
+            "reader": "closed_clause_slot_grammar"
+          },
+          "issues": [
+            {
+              "message": "Sprzeczne wartości wielkości: długość.",
+              "clause": "dlugosc wynosi 9 cm"
+            }
+          ]
+        },
+        "experimental": true,
+        "status": "needs_clarification",
+        "issues": [
+          {
+            "message": "Sprzeczne wartości wielkości: długość.",
+            "clause": "dlugosc wynosi 9 cm"
+          }
+        ]
+      }
+    },
+    {
+      "id": 21,
+      "passed": true,
+      "result": {
+        "schema": "tsi.language_solver_bridge/1",
+        "master_matrix": 1,
+        "input": "Kwadrat ma bok -2 cm. Oblicz pole w cm².",
+        "reading": {
+          "status": "analyzed",
+          "frame": {
+            "shape": "square",
+            "givens": {
+              "a": {
+                "value": "-2",
+                "unit": "cm"
+              }
+            },
+            "targets": [
+              "area"
+            ],
+            "output_units": {
+              "area": "cm²"
+            },
+            "evidence": [
+              {
+                "clause": "kwadrat ma bok -2 cm",
+                "kind": "given",
+                "field": "a",
+                "item": {
+                  "value": "-2",
+                  "unit": "cm"
+                }
+              },
+              {
+                "clause": "oblicz pole w cm2",
+                "kind": "goal",
+                "field": "area"
+              }
+            ],
+            "issues": [],
+            "reader": "closed_clause_slot_grammar"
+          },
+          "issues": []
+        },
+        "experimental": true,
+        "status": "needs_clarification",
+        "issues": [
+          {
+            "message": "bok a / podstawa a: wartość musi być dodatnia."
+          }
+        ]
+      }
+    },
+    {
+      "id": 22,
+      "passed": true,
+      "result": {
+        "schema": "tsi.language_solver_bridge/1",
+        "master_matrix": 1,
+        "input": "Kwadrat ma bok 4 cm. Oblicz pole w cm.",
+        "reading": {
+          "status": "analyzed",
+          "frame": {
+            "shape": "square",
+            "givens": {
+              "a": {
+                "value": "4",
+                "unit": "cm"
+              }
+            },
+            "targets": [
+              "area"
+            ],
+            "output_units": {
+              "area": "cm"
+            },
+            "evidence": [
+              {
+                "clause": "kwadrat ma bok 4 cm",
+                "kind": "given",
+                "field": "a",
+                "item": {
+                  "value": "4",
+                  "unit": "cm"
+                }
+              },
+              {
+                "clause": "oblicz pole w cm",
+                "kind": "goal",
+                "field": "area"
+              }
+            ],
+            "issues": [],
+            "reader": "closed_clause_slot_grammar"
+          },
+          "issues": []
+        },
+        "experimental": true,
+        "status": "needs_clarification",
+        "issues": [
+          {
+            "message": "Wymagana jednostka pola (np. cm²), a nie długości."
+          }
+        ]
+      }
+    },
+    {
+      "id": 23,
+      "passed": true,
+      "result": {
+        "schema": "tsi.language_solver_bridge/1",
+        "master_matrix": 1,
+        "input": "Prostokąt ma długość 8 cm i szerokość 5 cm. Pole wynosi 41 cm². Oblicz obwód w cm.",
+        "reading": {
+          "status": "analyzed",
+          "frame": {
+            "shape": "rectangle",
+            "givens": {
+              "a": {
+                "value": "8",
+                "unit": "cm"
+              },
+              "b": {
+                "value": "5",
+                "unit": "cm"
+              },
+              "area": {
+                "value": "41",
+                "unit": "cm²"
+              }
+            },
+            "targets": [
+              "perimeter"
+            ],
+            "output_units": {
+              "perimeter": "cm"
+            },
+            "evidence": [
+              {
+                "clause": "prostokat ma dlugosc 8 cm",
+                "kind": "given",
+                "field": "a",
+                "item": {
+                  "value": "8",
+                  "unit": "cm"
+                }
+              },
+              {
+                "clause": "szerokosc 5 cm",
+                "kind": "given",
+                "field": "b",
+                "item": {
+                  "value": "5",
+                  "unit": "cm"
+                }
+              },
+              {
+                "clause": "pole wynosi 41 cm2",
+                "kind": "given",
+                "field": "area",
+                "item": {
+                  "value": "41",
+                  "unit": "cm²"
+                }
+              },
+              {
+                "clause": "oblicz obwod w cm",
+                "kind": "goal",
+                "field": "perimeter"
+              }
+            ],
+            "issues": [],
+            "reader": "closed_clause_slot_grammar"
+          },
+          "issues": []
+        },
+        "experimental": true,
+        "solver": {
+          "status": "inconsistent",
+          "reason": "Podane wielkości są sprzeczne z zależnościami figury.",
+          "results": [],
+          "conversions": [
+            {
+              "field": "a",
+              "input": "8",
+              "unit": "cm",
+              "canonical": "2/25",
+              "canonical_unit": "m"
+            },
+            {
+              "field": "b",
+              "input": "5",
+              "unit": "cm",
+              "canonical": "1/20",
+              "canonical_unit": "m"
+            },
+            {
+              "field": "area",
+              "input": "41",
+              "unit": "cm²",
+              "canonical": "41/10000",
+              "canonical_unit": "m²"
+            }
+          ]
+        },
+        "status": "needs_clarification",
+        "issues": [
+          {
+            "message": "Podane wielkości są sprzeczne z zależnościami figury."
+          }
+        ],
+        "missing": [],
+        "message": "Podane wielkości są sprzeczne z zależnościami figury."
+      }
+    },
+    {
+      "id": 24,
+      "passed": true,
+      "result": {
+        "schema": "tsi.language_solver_bridge/1",
+        "master_matrix": 1,
+        "input": "Kwadrat ma bok 3 cm. Oblicz pole w cm² i pomnóż wynik przez 2.",
+        "reading": {
+          "status": "needs_clarification",
+          "frame": {
+            "shape": "square",
+            "givens": {
+              "a": {
+                "value": "3",
+                "unit": "cm"
+              }
+            },
+            "targets": [
+              "area"
+            ],
+            "output_units": {
+              "area": "cm²"
+            },
+            "evidence": [
+              {
+                "clause": "kwadrat ma bok 3 cm",
+                "kind": "given",
+                "field": "a",
+                "item": {
+                  "value": "3",
+                  "unit": "cm"
+                }
+              },
+              {
+                "clause": "oblicz pole w cm2",
+                "kind": "goal",
+                "field": "area"
+              }
+            ],
+            "issues": [
+              {
+                "message": "Nie potwierdzono znaczenia całego fragmentu; nie pomijam go.",
+                "clause": "pomnoz wynik przez 2"
+              }
+            ],
+            "reader": "closed_clause_slot_grammar"
+          },
+          "issues": [
+            {
+              "message": "Nie potwierdzono znaczenia całego fragmentu; nie pomijam go.",
+              "clause": "pomnoz wynik przez 2"
+            }
+          ]
+        },
+        "experimental": true,
+        "status": "needs_clarification",
+        "issues": [
+          {
+            "message": "Nie potwierdzono znaczenia całego fragmentu; nie pomijam go.",
+            "clause": "pomnoz wynik przez 2"
+          }
+        ]
+      }
+    }
+  ]
+}

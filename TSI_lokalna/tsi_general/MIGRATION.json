@@ -1,0 +1,70 @@
+{
+  "date": "2026-10-18",
+  "approach": "TSI core with selected adopted utilities; no old neural dispatcher",
+  "model_id": "TSI-NATIVE-H512-P2054186-c53305f7",
+  "core_sha256": "c53305f77296d7f72e723498cb528c023079b3ec7f26b2de63adc84f59854492",
+  "adopted": [
+    {
+      "module": "si_docs.py",
+      "original_sha256": "94d58b94bfce5590a1e18c7ad95ec067237c00929385325756a2a619a28ac952",
+      "adapted_sha256": "883b82673c229b85b3d884f1c73b164578a258c17533f6eccaaabb1a38b2b7ba"
+    },
+    {
+      "module": "si_lexicon.py",
+      "original_sha256": "1c2e0ff52227ca60f5d9e4712ff0056a0c6842d2edb401d58cf098c6a7a064cd",
+      "adapted_sha256": "7854a5a170ba29c95700ad1ad1c68a6607232f2623b30bff585aa5aa81b6b453"
+    },
+    {
+      "module": "si_local_files.py",
+      "original_sha256": "3bf5fe0c63913cc36d581e8725cca32a6db90202210ad56e1eff13a3c06e9cb4",
+      "adapted_sha256": "3bf5fe0c63913cc36d581e8725cca32a6db90202210ad56e1eff13a3c06e9cb4"
+    },
+    {
+      "module": "si_internet.py",
+      "original_sha256": "dd1aefdc254070f407417dee03e3e355b071a1082c222d7ec1b48df3611d6f0b",
+      "adapted_sha256": "48789d8c81e47162244b03cfbef3abefd83719bb9e47bc9f06a1cfe2d30e145d"
+    },
+    {
+      "module": "si_dates.py",
+      "original_sha256": "5b7e35baf9b98916818333ce618a5c6f8c60e292302d284f979541931be93e6e",
+      "adapted_sha256": "6cf4da8751c1d6d72fac52a8e87bd56342a3c5a22d2639b3eb60b5f24e643fb8"
+    }
+  ],
+  "imported_facts": 2315,
+  "imported_memory": {
+    "imported_fact": 2315,
+    "imported_source": 2
+  },
+  "old_application": "glowny/SI",
+  "archive_pending": false,
+  "excluded_from_active_runtime": [
+    "nanoGPT",
+    "Qwen",
+    "Bielik",
+    "NLI translator chain",
+    "old mathematical models 256/512/1024",
+    "automatic training and internet learning loops"
+  ],
+  "shared_engine": "../TSI-math-validator-5",
+  "archive": "archiwum/AI-SI_2026-10-18",
+  "archive_verified": true,
+  "tests_passed": 28,
+  "shared_dictionary": true,
+  "restored_capabilities": [
+    "scientific_calculator",
+    "learned_bounded_arithmetic_plans",
+    "reviewed_code_catalog",
+    "confirmed_relation_graph"
+  ],
+  "auxiliary_skill_model": {
+    "checkpoint": "artifacts/skills/selector_2026-10-18.pt",
+    "sha256": "9a44ea00c09bc72ddf2c6625dd7a9c9b2cb307ff97b244b0259944a110cfbc15",
+    "model_id": "TSI-SKILLS-P263508-9a44ea00",
+    "scope": "New auxiliary skill head. Numbers are masked. This measures selection of a bounded operation/catalog item; not numerical reasoning or general language understanding."
+  },
+  "restoration_tests": 62,
+  "legacy_sample_passed": 42,
+  "legacy_sample_total": 43,
+  "language_constraint_solver": "complete bounded action frames",
+  "native_core_unchanged": true
+}

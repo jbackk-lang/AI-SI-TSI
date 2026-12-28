@@ -1,0 +1,5967 @@
+{
+  "train": [
+    {
+      "text": "rozwiąż podane równanie i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "rozwiąż podane równanie w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "rozwiąż podane równanie korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "rozwiąż podane równanie i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "proszę rozwiąż podane równanie, proszę",
+      "label": 0
+    },
+    {
+      "text": "proszę rozwiąż podane równanie i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "proszę rozwiąż podane równanie w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "proszę rozwiąż podane równanie korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "teraz rozwiąż podane równanie",
+      "label": 0
+    },
+    {
+      "text": "teraz rozwiąż podane równanie, proszę",
+      "label": 0
+    },
+    {
+      "text": "teraz rozwiąż podane równanie i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "teraz rozwiąż podane równanie w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu rozwiąż podane równanie",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu rozwiąż podane równanie, proszę",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu rozwiąż podane równanie i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu rozwiąż podane równanie i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "na początek rozwiąż podane równanie",
+      "label": 0
+    },
+    {
+      "text": "na początek rozwiąż podane równanie, proszę",
+      "label": 0
+    },
+    {
+      "text": "na początek rozwiąż podane równanie korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "na początek rozwiąż podane równanie i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "dla mnie rozwiąż podane równanie",
+      "label": 0
+    },
+    {
+      "text": "dla mnie rozwiąż podane równanie w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "dla mnie rozwiąż podane równanie korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "dla mnie rozwiąż podane równanie i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "wyznacz rozwiązania równania i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "wyznacz rozwiązania równania w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "wyznacz rozwiązania równania korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "wyznacz rozwiązania równania i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "proszę wyznacz rozwiązania równania, proszę",
+      "label": 0
+    },
+    {
+      "text": "proszę wyznacz rozwiązania równania i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "proszę wyznacz rozwiązania równania w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "proszę wyznacz rozwiązania równania korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "teraz wyznacz rozwiązania równania",
+      "label": 0
+    },
+    {
+      "text": "teraz wyznacz rozwiązania równania, proszę",
+      "label": 0
+    },
+    {
+      "text": "teraz wyznacz rozwiązania równania i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "teraz wyznacz rozwiązania równania w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu wyznacz rozwiązania równania",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu wyznacz rozwiązania równania, proszę",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu wyznacz rozwiązania równania i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu wyznacz rozwiązania równania i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "na początek wyznacz rozwiązania równania",
+      "label": 0
+    },
+    {
+      "text": "na początek wyznacz rozwiązania równania, proszę",
+      "label": 0
+    },
+    {
+      "text": "na początek wyznacz rozwiązania równania korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "na początek wyznacz rozwiązania równania i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "dla mnie wyznacz rozwiązania równania",
+      "label": 0
+    },
+    {
+      "text": "dla mnie wyznacz rozwiązania równania w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "dla mnie wyznacz rozwiązania równania korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "dla mnie wyznacz rozwiązania równania i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "znajdź pierwiastki równania i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "znajdź pierwiastki równania w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "znajdź pierwiastki równania korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "znajdź pierwiastki równania i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "proszę znajdź pierwiastki równania, proszę",
+      "label": 0
+    },
+    {
+      "text": "proszę znajdź pierwiastki równania i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "proszę znajdź pierwiastki równania w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "proszę znajdź pierwiastki równania korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "teraz znajdź pierwiastki równania",
+      "label": 0
+    },
+    {
+      "text": "teraz znajdź pierwiastki równania, proszę",
+      "label": 0
+    },
+    {
+      "text": "teraz znajdź pierwiastki równania i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "teraz znajdź pierwiastki równania w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu znajdź pierwiastki równania",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu znajdź pierwiastki równania, proszę",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu znajdź pierwiastki równania i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu znajdź pierwiastki równania i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "na początek znajdź pierwiastki równania",
+      "label": 0
+    },
+    {
+      "text": "na początek znajdź pierwiastki równania, proszę",
+      "label": 0
+    },
+    {
+      "text": "na początek znajdź pierwiastki równania korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "na początek znajdź pierwiastki równania i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "dla mnie znajdź pierwiastki równania",
+      "label": 0
+    },
+    {
+      "text": "dla mnie znajdź pierwiastki równania w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "dla mnie znajdź pierwiastki równania korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "dla mnie znajdź pierwiastki równania i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "oblicz miejsca zerowe funkcji i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "oblicz miejsca zerowe funkcji w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "oblicz miejsca zerowe funkcji korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "oblicz miejsca zerowe funkcji i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "proszę oblicz miejsca zerowe funkcji, proszę",
+      "label": 0
+    },
+    {
+      "text": "proszę oblicz miejsca zerowe funkcji i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "proszę oblicz miejsca zerowe funkcji w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "proszę oblicz miejsca zerowe funkcji korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "teraz oblicz miejsca zerowe funkcji",
+      "label": 0
+    },
+    {
+      "text": "teraz oblicz miejsca zerowe funkcji, proszę",
+      "label": 0
+    },
+    {
+      "text": "teraz oblicz miejsca zerowe funkcji i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "teraz oblicz miejsca zerowe funkcji w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu oblicz miejsca zerowe funkcji",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu oblicz miejsca zerowe funkcji, proszę",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu oblicz miejsca zerowe funkcji i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu oblicz miejsca zerowe funkcji i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "na początek oblicz miejsca zerowe funkcji",
+      "label": 0
+    },
+    {
+      "text": "na początek oblicz miejsca zerowe funkcji, proszę",
+      "label": 0
+    },
+    {
+      "text": "na początek oblicz miejsca zerowe funkcji korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "na początek oblicz miejsca zerowe funkcji i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "dla mnie oblicz miejsca zerowe funkcji",
+      "label": 0
+    },
+    {
+      "text": "dla mnie oblicz miejsca zerowe funkcji w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "dla mnie oblicz miejsca zerowe funkcji korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "dla mnie oblicz miejsca zerowe funkcji i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "podaj rozwiązanie równania i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "podaj rozwiązanie równania w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "podaj rozwiązanie równania korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "podaj rozwiązanie równania i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "proszę podaj rozwiązanie równania, proszę",
+      "label": 0
+    },
+    {
+      "text": "proszę podaj rozwiązanie równania i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "proszę podaj rozwiązanie równania w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "proszę podaj rozwiązanie równania korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "teraz podaj rozwiązanie równania",
+      "label": 0
+    },
+    {
+      "text": "teraz podaj rozwiązanie równania, proszę",
+      "label": 0
+    },
+    {
+      "text": "teraz podaj rozwiązanie równania i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "teraz podaj rozwiązanie równania w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu podaj rozwiązanie równania",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu podaj rozwiązanie równania, proszę",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu podaj rozwiązanie równania i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu podaj rozwiązanie równania i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "na początek podaj rozwiązanie równania",
+      "label": 0
+    },
+    {
+      "text": "na początek podaj rozwiązanie równania, proszę",
+      "label": 0
+    },
+    {
+      "text": "na początek podaj rozwiązanie równania korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "na początek podaj rozwiązanie równania i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "dla mnie podaj rozwiązanie równania",
+      "label": 0
+    },
+    {
+      "text": "dla mnie podaj rozwiązanie równania w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "dla mnie podaj rozwiązanie równania korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "dla mnie podaj rozwiązanie równania i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "wyznacz niewiadomą w równaniu i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "wyznacz niewiadomą w równaniu w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "wyznacz niewiadomą w równaniu korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "wyznacz niewiadomą w równaniu i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "proszę wyznacz niewiadomą w równaniu, proszę",
+      "label": 0
+    },
+    {
+      "text": "proszę wyznacz niewiadomą w równaniu i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "proszę wyznacz niewiadomą w równaniu w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "proszę wyznacz niewiadomą w równaniu korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "teraz wyznacz niewiadomą w równaniu",
+      "label": 0
+    },
+    {
+      "text": "teraz wyznacz niewiadomą w równaniu, proszę",
+      "label": 0
+    },
+    {
+      "text": "teraz wyznacz niewiadomą w równaniu i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "teraz wyznacz niewiadomą w równaniu w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu wyznacz niewiadomą w równaniu",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu wyznacz niewiadomą w równaniu, proszę",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu wyznacz niewiadomą w równaniu i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu wyznacz niewiadomą w równaniu i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "na początek wyznacz niewiadomą w równaniu",
+      "label": 0
+    },
+    {
+      "text": "na początek wyznacz niewiadomą w równaniu, proszę",
+      "label": 0
+    },
+    {
+      "text": "na początek wyznacz niewiadomą w równaniu korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "na początek wyznacz niewiadomą w równaniu i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "dla mnie wyznacz niewiadomą w równaniu",
+      "label": 0
+    },
+    {
+      "text": "dla mnie wyznacz niewiadomą w równaniu w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "dla mnie wyznacz niewiadomą w równaniu korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "dla mnie wyznacz niewiadomą w równaniu i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "znajdź wartości x spełniające równanie i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "znajdź wartości x spełniające równanie w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "znajdź wartości x spełniające równanie korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "znajdź wartości x spełniające równanie i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "proszę znajdź wartości x spełniające równanie, proszę",
+      "label": 0
+    },
+    {
+      "text": "proszę znajdź wartości x spełniające równanie i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "proszę znajdź wartości x spełniające równanie w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "proszę znajdź wartości x spełniające równanie korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "teraz znajdź wartości x spełniające równanie",
+      "label": 0
+    },
+    {
+      "text": "teraz znajdź wartości x spełniające równanie, proszę",
+      "label": 0
+    },
+    {
+      "text": "teraz znajdź wartości x spełniające równanie i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "teraz znajdź wartości x spełniające równanie w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu znajdź wartości x spełniające równanie",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu znajdź wartości x spełniające równanie, proszę",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu znajdź wartości x spełniające równanie i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu znajdź wartości x spełniające równanie i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "na początek znajdź wartości x spełniające równanie",
+      "label": 0
+    },
+    {
+      "text": "na początek znajdź wartości x spełniające równanie, proszę",
+      "label": 0
+    },
+    {
+      "text": "na początek znajdź wartości x spełniające równanie korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "na początek znajdź wartości x spełniające równanie i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "dla mnie znajdź wartości x spełniające równanie",
+      "label": 0
+    },
+    {
+      "text": "dla mnie znajdź wartości x spełniające równanie w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "dla mnie znajdź wartości x spełniające równanie korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "dla mnie znajdź wartości x spełniające równanie i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "oblicz pierwiastki podanego równania i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "oblicz pierwiastki podanego równania w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "oblicz pierwiastki podanego równania korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "oblicz pierwiastki podanego równania i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "proszę oblicz pierwiastki podanego równania, proszę",
+      "label": 0
+    },
+    {
+      "text": "proszę oblicz pierwiastki podanego równania i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "proszę oblicz pierwiastki podanego równania w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "proszę oblicz pierwiastki podanego równania korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "teraz oblicz pierwiastki podanego równania",
+      "label": 0
+    },
+    {
+      "text": "teraz oblicz pierwiastki podanego równania, proszę",
+      "label": 0
+    },
+    {
+      "text": "teraz oblicz pierwiastki podanego równania i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "teraz oblicz pierwiastki podanego równania w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu oblicz pierwiastki podanego równania",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu oblicz pierwiastki podanego równania, proszę",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu oblicz pierwiastki podanego równania i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu oblicz pierwiastki podanego równania i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "na początek oblicz pierwiastki podanego równania",
+      "label": 0
+    },
+    {
+      "text": "na początek oblicz pierwiastki podanego równania, proszę",
+      "label": 0
+    },
+    {
+      "text": "na początek oblicz pierwiastki podanego równania korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "na początek oblicz pierwiastki podanego równania i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "dla mnie oblicz pierwiastki podanego równania",
+      "label": 0
+    },
+    {
+      "text": "dla mnie oblicz pierwiastki podanego równania w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "dla mnie oblicz pierwiastki podanego równania korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "dla mnie oblicz pierwiastki podanego równania i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "rozwiąż równanie i narysuj wykres i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "rozwiąż równanie i narysuj wykres w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "rozwiąż równanie i narysuj wykres korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "rozwiąż równanie i narysuj wykres i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "proszę rozwiąż równanie i narysuj wykres, proszę",
+      "label": 1
+    },
+    {
+      "text": "proszę rozwiąż równanie i narysuj wykres i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "proszę rozwiąż równanie i narysuj wykres w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "proszę rozwiąż równanie i narysuj wykres korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "teraz rozwiąż równanie i narysuj wykres",
+      "label": 1
+    },
+    {
+      "text": "teraz rozwiąż równanie i narysuj wykres, proszę",
+      "label": 1
+    },
+    {
+      "text": "teraz rozwiąż równanie i narysuj wykres i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "teraz rozwiąż równanie i narysuj wykres w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu rozwiąż równanie i narysuj wykres",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu rozwiąż równanie i narysuj wykres, proszę",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu rozwiąż równanie i narysuj wykres i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu rozwiąż równanie i narysuj wykres i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "na początek rozwiąż równanie i narysuj wykres",
+      "label": 1
+    },
+    {
+      "text": "na początek rozwiąż równanie i narysuj wykres, proszę",
+      "label": 1
+    },
+    {
+      "text": "na początek rozwiąż równanie i narysuj wykres korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "na początek rozwiąż równanie i narysuj wykres i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "dla mnie rozwiąż równanie i narysuj wykres",
+      "label": 1
+    },
+    {
+      "text": "dla mnie rozwiąż równanie i narysuj wykres w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "dla mnie rozwiąż równanie i narysuj wykres korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "dla mnie rozwiąż równanie i narysuj wykres i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "wyznacz rozwiązania oraz pokaż wykres i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "wyznacz rozwiązania oraz pokaż wykres w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "wyznacz rozwiązania oraz pokaż wykres korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "wyznacz rozwiązania oraz pokaż wykres i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "proszę wyznacz rozwiązania oraz pokaż wykres, proszę",
+      "label": 1
+    },
+    {
+      "text": "proszę wyznacz rozwiązania oraz pokaż wykres i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "proszę wyznacz rozwiązania oraz pokaż wykres w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "proszę wyznacz rozwiązania oraz pokaż wykres korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "teraz wyznacz rozwiązania oraz pokaż wykres",
+      "label": 1
+    },
+    {
+      "text": "teraz wyznacz rozwiązania oraz pokaż wykres, proszę",
+      "label": 1
+    },
+    {
+      "text": "teraz wyznacz rozwiązania oraz pokaż wykres i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "teraz wyznacz rozwiązania oraz pokaż wykres w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu wyznacz rozwiązania oraz pokaż wykres",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu wyznacz rozwiązania oraz pokaż wykres, proszę",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu wyznacz rozwiązania oraz pokaż wykres i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu wyznacz rozwiązania oraz pokaż wykres i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "na początek wyznacz rozwiązania oraz pokaż wykres",
+      "label": 1
+    },
+    {
+      "text": "na początek wyznacz rozwiązania oraz pokaż wykres, proszę",
+      "label": 1
+    },
+    {
+      "text": "na początek wyznacz rozwiązania oraz pokaż wykres korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "na początek wyznacz rozwiązania oraz pokaż wykres i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "dla mnie wyznacz rozwiązania oraz pokaż wykres",
+      "label": 1
+    },
+    {
+      "text": "dla mnie wyznacz rozwiązania oraz pokaż wykres w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "dla mnie wyznacz rozwiązania oraz pokaż wykres korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "dla mnie wyznacz rozwiązania oraz pokaż wykres i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "znajdź pierwiastki i przedstaw wykres funkcji i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "znajdź pierwiastki i przedstaw wykres funkcji w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "znajdź pierwiastki i przedstaw wykres funkcji korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "znajdź pierwiastki i przedstaw wykres funkcji i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "proszę znajdź pierwiastki i przedstaw wykres funkcji, proszę",
+      "label": 1
+    },
+    {
+      "text": "proszę znajdź pierwiastki i przedstaw wykres funkcji i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "proszę znajdź pierwiastki i przedstaw wykres funkcji w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "proszę znajdź pierwiastki i przedstaw wykres funkcji korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "teraz znajdź pierwiastki i przedstaw wykres funkcji",
+      "label": 1
+    },
+    {
+      "text": "teraz znajdź pierwiastki i przedstaw wykres funkcji, proszę",
+      "label": 1
+    },
+    {
+      "text": "teraz znajdź pierwiastki i przedstaw wykres funkcji i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "teraz znajdź pierwiastki i przedstaw wykres funkcji w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu znajdź pierwiastki i przedstaw wykres funkcji",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu znajdź pierwiastki i przedstaw wykres funkcji, proszę",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu znajdź pierwiastki i przedstaw wykres funkcji i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu znajdź pierwiastki i przedstaw wykres funkcji i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "na początek znajdź pierwiastki i przedstaw wykres funkcji",
+      "label": 1
+    },
+    {
+      "text": "na początek znajdź pierwiastki i przedstaw wykres funkcji, proszę",
+      "label": 1
+    },
+    {
+      "text": "na początek znajdź pierwiastki i przedstaw wykres funkcji korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "na początek znajdź pierwiastki i przedstaw wykres funkcji i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "dla mnie znajdź pierwiastki i przedstaw wykres funkcji",
+      "label": 1
+    },
+    {
+      "text": "dla mnie znajdź pierwiastki i przedstaw wykres funkcji w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "dla mnie znajdź pierwiastki i przedstaw wykres funkcji korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "dla mnie znajdź pierwiastki i przedstaw wykres funkcji i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "oblicz miejsca zerowe i narysuj funkcję i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "oblicz miejsca zerowe i narysuj funkcję w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "oblicz miejsca zerowe i narysuj funkcję korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "oblicz miejsca zerowe i narysuj funkcję i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "proszę oblicz miejsca zerowe i narysuj funkcję, proszę",
+      "label": 1
+    },
+    {
+      "text": "proszę oblicz miejsca zerowe i narysuj funkcję i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "proszę oblicz miejsca zerowe i narysuj funkcję w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "proszę oblicz miejsca zerowe i narysuj funkcję korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "teraz oblicz miejsca zerowe i narysuj funkcję",
+      "label": 1
+    },
+    {
+      "text": "teraz oblicz miejsca zerowe i narysuj funkcję, proszę",
+      "label": 1
+    },
+    {
+      "text": "teraz oblicz miejsca zerowe i narysuj funkcję i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "teraz oblicz miejsca zerowe i narysuj funkcję w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu oblicz miejsca zerowe i narysuj funkcję",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu oblicz miejsca zerowe i narysuj funkcję, proszę",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu oblicz miejsca zerowe i narysuj funkcję i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu oblicz miejsca zerowe i narysuj funkcję i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "na początek oblicz miejsca zerowe i narysuj funkcję",
+      "label": 1
+    },
+    {
+      "text": "na początek oblicz miejsca zerowe i narysuj funkcję, proszę",
+      "label": 1
+    },
+    {
+      "text": "na początek oblicz miejsca zerowe i narysuj funkcję korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "na początek oblicz miejsca zerowe i narysuj funkcję i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "dla mnie oblicz miejsca zerowe i narysuj funkcję",
+      "label": 1
+    },
+    {
+      "text": "dla mnie oblicz miejsca zerowe i narysuj funkcję w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "dla mnie oblicz miejsca zerowe i narysuj funkcję korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "dla mnie oblicz miejsca zerowe i narysuj funkcję i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "podaj rozwiązanie wraz z wykresem i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "podaj rozwiązanie wraz z wykresem w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "podaj rozwiązanie wraz z wykresem korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "podaj rozwiązanie wraz z wykresem i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "proszę podaj rozwiązanie wraz z wykresem, proszę",
+      "label": 1
+    },
+    {
+      "text": "proszę podaj rozwiązanie wraz z wykresem i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "proszę podaj rozwiązanie wraz z wykresem w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "proszę podaj rozwiązanie wraz z wykresem korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "teraz podaj rozwiązanie wraz z wykresem",
+      "label": 1
+    },
+    {
+      "text": "teraz podaj rozwiązanie wraz z wykresem, proszę",
+      "label": 1
+    },
+    {
+      "text": "teraz podaj rozwiązanie wraz z wykresem i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "teraz podaj rozwiązanie wraz z wykresem w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu podaj rozwiązanie wraz z wykresem",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu podaj rozwiązanie wraz z wykresem, proszę",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu podaj rozwiązanie wraz z wykresem i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu podaj rozwiązanie wraz z wykresem i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "na początek podaj rozwiązanie wraz z wykresem",
+      "label": 1
+    },
+    {
+      "text": "na początek podaj rozwiązanie wraz z wykresem, proszę",
+      "label": 1
+    },
+    {
+      "text": "na początek podaj rozwiązanie wraz z wykresem korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "na początek podaj rozwiązanie wraz z wykresem i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "dla mnie podaj rozwiązanie wraz z wykresem",
+      "label": 1
+    },
+    {
+      "text": "dla mnie podaj rozwiązanie wraz z wykresem w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "dla mnie podaj rozwiązanie wraz z wykresem korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "dla mnie podaj rozwiązanie wraz z wykresem i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "wyznacz niewiadomą oraz sporządź wykres i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "wyznacz niewiadomą oraz sporządź wykres w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "wyznacz niewiadomą oraz sporządź wykres korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "wyznacz niewiadomą oraz sporządź wykres i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "proszę wyznacz niewiadomą oraz sporządź wykres, proszę",
+      "label": 1
+    },
+    {
+      "text": "proszę wyznacz niewiadomą oraz sporządź wykres i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "proszę wyznacz niewiadomą oraz sporządź wykres w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "proszę wyznacz niewiadomą oraz sporządź wykres korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "teraz wyznacz niewiadomą oraz sporządź wykres",
+      "label": 1
+    },
+    {
+      "text": "teraz wyznacz niewiadomą oraz sporządź wykres, proszę",
+      "label": 1
+    },
+    {
+      "text": "teraz wyznacz niewiadomą oraz sporządź wykres i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "teraz wyznacz niewiadomą oraz sporządź wykres w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu wyznacz niewiadomą oraz sporządź wykres",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu wyznacz niewiadomą oraz sporządź wykres, proszę",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu wyznacz niewiadomą oraz sporządź wykres i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu wyznacz niewiadomą oraz sporządź wykres i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "na początek wyznacz niewiadomą oraz sporządź wykres",
+      "label": 1
+    },
+    {
+      "text": "na początek wyznacz niewiadomą oraz sporządź wykres, proszę",
+      "label": 1
+    },
+    {
+      "text": "na początek wyznacz niewiadomą oraz sporządź wykres korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "na początek wyznacz niewiadomą oraz sporządź wykres i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "dla mnie wyznacz niewiadomą oraz sporządź wykres",
+      "label": 1
+    },
+    {
+      "text": "dla mnie wyznacz niewiadomą oraz sporządź wykres w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "dla mnie wyznacz niewiadomą oraz sporządź wykres korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "dla mnie wyznacz niewiadomą oraz sporządź wykres i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "znajdź wartości x i pokaż wykres funkcji i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "znajdź wartości x i pokaż wykres funkcji w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "znajdź wartości x i pokaż wykres funkcji korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "znajdź wartości x i pokaż wykres funkcji i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "proszę znajdź wartości x i pokaż wykres funkcji, proszę",
+      "label": 1
+    },
+    {
+      "text": "proszę znajdź wartości x i pokaż wykres funkcji i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "proszę znajdź wartości x i pokaż wykres funkcji w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "proszę znajdź wartości x i pokaż wykres funkcji korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "teraz znajdź wartości x i pokaż wykres funkcji",
+      "label": 1
+    },
+    {
+      "text": "teraz znajdź wartości x i pokaż wykres funkcji, proszę",
+      "label": 1
+    },
+    {
+      "text": "teraz znajdź wartości x i pokaż wykres funkcji i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "teraz znajdź wartości x i pokaż wykres funkcji w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu znajdź wartości x i pokaż wykres funkcji",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu znajdź wartości x i pokaż wykres funkcji, proszę",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu znajdź wartości x i pokaż wykres funkcji i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu znajdź wartości x i pokaż wykres funkcji i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "na początek znajdź wartości x i pokaż wykres funkcji",
+      "label": 1
+    },
+    {
+      "text": "na początek znajdź wartości x i pokaż wykres funkcji, proszę",
+      "label": 1
+    },
+    {
+      "text": "na początek znajdź wartości x i pokaż wykres funkcji korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "na początek znajdź wartości x i pokaż wykres funkcji i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "dla mnie znajdź wartości x i pokaż wykres funkcji",
+      "label": 1
+    },
+    {
+      "text": "dla mnie znajdź wartości x i pokaż wykres funkcji w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "dla mnie znajdź wartości x i pokaż wykres funkcji korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "dla mnie znajdź wartości x i pokaż wykres funkcji i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "oblicz pierwiastki oraz narysuj wykres i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "oblicz pierwiastki oraz narysuj wykres w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "oblicz pierwiastki oraz narysuj wykres korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "oblicz pierwiastki oraz narysuj wykres i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "proszę oblicz pierwiastki oraz narysuj wykres, proszę",
+      "label": 1
+    },
+    {
+      "text": "proszę oblicz pierwiastki oraz narysuj wykres i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "proszę oblicz pierwiastki oraz narysuj wykres w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "proszę oblicz pierwiastki oraz narysuj wykres korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "teraz oblicz pierwiastki oraz narysuj wykres",
+      "label": 1
+    },
+    {
+      "text": "teraz oblicz pierwiastki oraz narysuj wykres, proszę",
+      "label": 1
+    },
+    {
+      "text": "teraz oblicz pierwiastki oraz narysuj wykres i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "teraz oblicz pierwiastki oraz narysuj wykres w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu oblicz pierwiastki oraz narysuj wykres",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu oblicz pierwiastki oraz narysuj wykres, proszę",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu oblicz pierwiastki oraz narysuj wykres i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu oblicz pierwiastki oraz narysuj wykres i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "na początek oblicz pierwiastki oraz narysuj wykres",
+      "label": 1
+    },
+    {
+      "text": "na początek oblicz pierwiastki oraz narysuj wykres, proszę",
+      "label": 1
+    },
+    {
+      "text": "na początek oblicz pierwiastki oraz narysuj wykres korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "na początek oblicz pierwiastki oraz narysuj wykres i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "dla mnie oblicz pierwiastki oraz narysuj wykres",
+      "label": 1
+    },
+    {
+      "text": "dla mnie oblicz pierwiastki oraz narysuj wykres w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "dla mnie oblicz pierwiastki oraz narysuj wykres korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "dla mnie oblicz pierwiastki oraz narysuj wykres i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "narysuj wykres podanej funkcji i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "narysuj wykres podanej funkcji w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "narysuj wykres podanej funkcji korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "narysuj wykres podanej funkcji i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "proszę narysuj wykres podanej funkcji, proszę",
+      "label": 2
+    },
+    {
+      "text": "proszę narysuj wykres podanej funkcji i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "proszę narysuj wykres podanej funkcji w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "proszę narysuj wykres podanej funkcji korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "teraz narysuj wykres podanej funkcji",
+      "label": 2
+    },
+    {
+      "text": "teraz narysuj wykres podanej funkcji, proszę",
+      "label": 2
+    },
+    {
+      "text": "teraz narysuj wykres podanej funkcji i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "teraz narysuj wykres podanej funkcji w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu narysuj wykres podanej funkcji",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu narysuj wykres podanej funkcji, proszę",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu narysuj wykres podanej funkcji i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu narysuj wykres podanej funkcji i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "na początek narysuj wykres podanej funkcji",
+      "label": 2
+    },
+    {
+      "text": "na początek narysuj wykres podanej funkcji, proszę",
+      "label": 2
+    },
+    {
+      "text": "na początek narysuj wykres podanej funkcji korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "na początek narysuj wykres podanej funkcji i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "dla mnie narysuj wykres podanej funkcji",
+      "label": 2
+    },
+    {
+      "text": "dla mnie narysuj wykres podanej funkcji w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "dla mnie narysuj wykres podanej funkcji korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "dla mnie narysuj wykres podanej funkcji i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "pokaż wykres funkcji i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "pokaż wykres funkcji w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "pokaż wykres funkcji korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "pokaż wykres funkcji i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "proszę pokaż wykres funkcji, proszę",
+      "label": 2
+    },
+    {
+      "text": "proszę pokaż wykres funkcji i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "proszę pokaż wykres funkcji w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "proszę pokaż wykres funkcji korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "teraz pokaż wykres funkcji",
+      "label": 2
+    },
+    {
+      "text": "teraz pokaż wykres funkcji, proszę",
+      "label": 2
+    },
+    {
+      "text": "teraz pokaż wykres funkcji i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "teraz pokaż wykres funkcji w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu pokaż wykres funkcji",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu pokaż wykres funkcji, proszę",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu pokaż wykres funkcji i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu pokaż wykres funkcji i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "na początek pokaż wykres funkcji",
+      "label": 2
+    },
+    {
+      "text": "na początek pokaż wykres funkcji, proszę",
+      "label": 2
+    },
+    {
+      "text": "na początek pokaż wykres funkcji korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "na początek pokaż wykres funkcji i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "dla mnie pokaż wykres funkcji",
+      "label": 2
+    },
+    {
+      "text": "dla mnie pokaż wykres funkcji w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "dla mnie pokaż wykres funkcji korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "dla mnie pokaż wykres funkcji i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "przedstaw funkcję na wykresie i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "przedstaw funkcję na wykresie w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "przedstaw funkcję na wykresie korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "przedstaw funkcję na wykresie i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "proszę przedstaw funkcję na wykresie, proszę",
+      "label": 2
+    },
+    {
+      "text": "proszę przedstaw funkcję na wykresie i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "proszę przedstaw funkcję na wykresie w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "proszę przedstaw funkcję na wykresie korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "teraz przedstaw funkcję na wykresie",
+      "label": 2
+    },
+    {
+      "text": "teraz przedstaw funkcję na wykresie, proszę",
+      "label": 2
+    },
+    {
+      "text": "teraz przedstaw funkcję na wykresie i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "teraz przedstaw funkcję na wykresie w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu przedstaw funkcję na wykresie",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu przedstaw funkcję na wykresie, proszę",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu przedstaw funkcję na wykresie i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu przedstaw funkcję na wykresie i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "na początek przedstaw funkcję na wykresie",
+      "label": 2
+    },
+    {
+      "text": "na początek przedstaw funkcję na wykresie, proszę",
+      "label": 2
+    },
+    {
+      "text": "na początek przedstaw funkcję na wykresie korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "na początek przedstaw funkcję na wykresie i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "dla mnie przedstaw funkcję na wykresie",
+      "label": 2
+    },
+    {
+      "text": "dla mnie przedstaw funkcję na wykresie w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "dla mnie przedstaw funkcję na wykresie korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "dla mnie przedstaw funkcję na wykresie i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "sporządź wykres funkcji i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "sporządź wykres funkcji w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "sporządź wykres funkcji korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "sporządź wykres funkcji i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "proszę sporządź wykres funkcji, proszę",
+      "label": 2
+    },
+    {
+      "text": "proszę sporządź wykres funkcji i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "proszę sporządź wykres funkcji w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "proszę sporządź wykres funkcji korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "teraz sporządź wykres funkcji",
+      "label": 2
+    },
+    {
+      "text": "teraz sporządź wykres funkcji, proszę",
+      "label": 2
+    },
+    {
+      "text": "teraz sporządź wykres funkcji i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "teraz sporządź wykres funkcji w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu sporządź wykres funkcji",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu sporządź wykres funkcji, proszę",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu sporządź wykres funkcji i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu sporządź wykres funkcji i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "na początek sporządź wykres funkcji",
+      "label": 2
+    },
+    {
+      "text": "na początek sporządź wykres funkcji, proszę",
+      "label": 2
+    },
+    {
+      "text": "na początek sporządź wykres funkcji korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "na początek sporządź wykres funkcji i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "dla mnie sporządź wykres funkcji",
+      "label": 2
+    },
+    {
+      "text": "dla mnie sporządź wykres funkcji w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "dla mnie sporządź wykres funkcji korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "dla mnie sporządź wykres funkcji i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "narysuj przebieg funkcji i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "narysuj przebieg funkcji w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "narysuj przebieg funkcji korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "narysuj przebieg funkcji i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "proszę narysuj przebieg funkcji, proszę",
+      "label": 2
+    },
+    {
+      "text": "proszę narysuj przebieg funkcji i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "proszę narysuj przebieg funkcji w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "proszę narysuj przebieg funkcji korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "teraz narysuj przebieg funkcji",
+      "label": 2
+    },
+    {
+      "text": "teraz narysuj przebieg funkcji, proszę",
+      "label": 2
+    },
+    {
+      "text": "teraz narysuj przebieg funkcji i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "teraz narysuj przebieg funkcji w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu narysuj przebieg funkcji",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu narysuj przebieg funkcji, proszę",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu narysuj przebieg funkcji i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu narysuj przebieg funkcji i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "na początek narysuj przebieg funkcji",
+      "label": 2
+    },
+    {
+      "text": "na początek narysuj przebieg funkcji, proszę",
+      "label": 2
+    },
+    {
+      "text": "na początek narysuj przebieg funkcji korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "na początek narysuj przebieg funkcji i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "dla mnie narysuj przebieg funkcji",
+      "label": 2
+    },
+    {
+      "text": "dla mnie narysuj przebieg funkcji w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "dla mnie narysuj przebieg funkcji korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "dla mnie narysuj przebieg funkcji i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "przedstaw graficznie podaną funkcję i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "przedstaw graficznie podaną funkcję w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "przedstaw graficznie podaną funkcję korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "przedstaw graficznie podaną funkcję i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "proszę przedstaw graficznie podaną funkcję, proszę",
+      "label": 2
+    },
+    {
+      "text": "proszę przedstaw graficznie podaną funkcję i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "proszę przedstaw graficznie podaną funkcję w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "proszę przedstaw graficznie podaną funkcję korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "teraz przedstaw graficznie podaną funkcję",
+      "label": 2
+    },
+    {
+      "text": "teraz przedstaw graficznie podaną funkcję, proszę",
+      "label": 2
+    },
+    {
+      "text": "teraz przedstaw graficznie podaną funkcję i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "teraz przedstaw graficznie podaną funkcję w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu przedstaw graficznie podaną funkcję",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu przedstaw graficznie podaną funkcję, proszę",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu przedstaw graficznie podaną funkcję i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu przedstaw graficznie podaną funkcję i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "na początek przedstaw graficznie podaną funkcję",
+      "label": 2
+    },
+    {
+      "text": "na początek przedstaw graficznie podaną funkcję, proszę",
+      "label": 2
+    },
+    {
+      "text": "na początek przedstaw graficznie podaną funkcję korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "na początek przedstaw graficznie podaną funkcję i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "dla mnie przedstaw graficznie podaną funkcję",
+      "label": 2
+    },
+    {
+      "text": "dla mnie przedstaw graficznie podaną funkcję w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "dla mnie przedstaw graficznie podaną funkcję korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "dla mnie przedstaw graficznie podaną funkcję i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "pokaż graficzny przebieg funkcji i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "pokaż graficzny przebieg funkcji w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "pokaż graficzny przebieg funkcji korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "pokaż graficzny przebieg funkcji i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "proszę pokaż graficzny przebieg funkcji, proszę",
+      "label": 2
+    },
+    {
+      "text": "proszę pokaż graficzny przebieg funkcji i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "proszę pokaż graficzny przebieg funkcji w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "proszę pokaż graficzny przebieg funkcji korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "teraz pokaż graficzny przebieg funkcji",
+      "label": 2
+    },
+    {
+      "text": "teraz pokaż graficzny przebieg funkcji, proszę",
+      "label": 2
+    },
+    {
+      "text": "teraz pokaż graficzny przebieg funkcji i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "teraz pokaż graficzny przebieg funkcji w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu pokaż graficzny przebieg funkcji",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu pokaż graficzny przebieg funkcji, proszę",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu pokaż graficzny przebieg funkcji i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu pokaż graficzny przebieg funkcji i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "na początek pokaż graficzny przebieg funkcji",
+      "label": 2
+    },
+    {
+      "text": "na początek pokaż graficzny przebieg funkcji, proszę",
+      "label": 2
+    },
+    {
+      "text": "na początek pokaż graficzny przebieg funkcji korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "na początek pokaż graficzny przebieg funkcji i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "dla mnie pokaż graficzny przebieg funkcji",
+      "label": 2
+    },
+    {
+      "text": "dla mnie pokaż graficzny przebieg funkcji w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "dla mnie pokaż graficzny przebieg funkcji korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "dla mnie pokaż graficzny przebieg funkcji i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "wykreśl podaną funkcję i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "wykreśl podaną funkcję w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "wykreśl podaną funkcję korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "wykreśl podaną funkcję i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "proszę wykreśl podaną funkcję, proszę",
+      "label": 2
+    },
+    {
+      "text": "proszę wykreśl podaną funkcję i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "proszę wykreśl podaną funkcję w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "proszę wykreśl podaną funkcję korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "teraz wykreśl podaną funkcję",
+      "label": 2
+    },
+    {
+      "text": "teraz wykreśl podaną funkcję, proszę",
+      "label": 2
+    },
+    {
+      "text": "teraz wykreśl podaną funkcję i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "teraz wykreśl podaną funkcję w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu wykreśl podaną funkcję",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu wykreśl podaną funkcję, proszę",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu wykreśl podaną funkcję i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu wykreśl podaną funkcję i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "na początek wykreśl podaną funkcję",
+      "label": 2
+    },
+    {
+      "text": "na początek wykreśl podaną funkcję, proszę",
+      "label": 2
+    },
+    {
+      "text": "na początek wykreśl podaną funkcję korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "na początek wykreśl podaną funkcję i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "dla mnie wykreśl podaną funkcję",
+      "label": 2
+    },
+    {
+      "text": "dla mnie wykreśl podaną funkcję w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "dla mnie wykreśl podaną funkcję korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "dla mnie wykreśl podaną funkcję i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "pomóż mi z matematyką i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "pomóż mi z matematyką w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "pomóż mi z matematyką korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "pomóż mi z matematyką i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "proszę pomóż mi z matematyką, proszę",
+      "label": 3
+    },
+    {
+      "text": "proszę pomóż mi z matematyką i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "proszę pomóż mi z matematyką w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "proszę pomóż mi z matematyką korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "teraz pomóż mi z matematyką",
+      "label": 3
+    },
+    {
+      "text": "teraz pomóż mi z matematyką, proszę",
+      "label": 3
+    },
+    {
+      "text": "teraz pomóż mi z matematyką i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "teraz pomóż mi z matematyką w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu pomóż mi z matematyką",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu pomóż mi z matematyką, proszę",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu pomóż mi z matematyką i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu pomóż mi z matematyką i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "na początek pomóż mi z matematyką",
+      "label": 3
+    },
+    {
+      "text": "na początek pomóż mi z matematyką, proszę",
+      "label": 3
+    },
+    {
+      "text": "na początek pomóż mi z matematyką korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "na początek pomóż mi z matematyką i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "dla mnie pomóż mi z matematyką",
+      "label": 3
+    },
+    {
+      "text": "dla mnie pomóż mi z matematyką w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "dla mnie pomóż mi z matematyką korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "dla mnie pomóż mi z matematyką i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "zrób zadanie matematyczne i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "zrób zadanie matematyczne w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "zrób zadanie matematyczne korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "zrób zadanie matematyczne i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "proszę zrób zadanie matematyczne, proszę",
+      "label": 3
+    },
+    {
+      "text": "proszę zrób zadanie matematyczne i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "proszę zrób zadanie matematyczne w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "proszę zrób zadanie matematyczne korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "teraz zrób zadanie matematyczne",
+      "label": 3
+    },
+    {
+      "text": "teraz zrób zadanie matematyczne, proszę",
+      "label": 3
+    },
+    {
+      "text": "teraz zrób zadanie matematyczne i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "teraz zrób zadanie matematyczne w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu zrób zadanie matematyczne",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu zrób zadanie matematyczne, proszę",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu zrób zadanie matematyczne i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu zrób zadanie matematyczne i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "na początek zrób zadanie matematyczne",
+      "label": 3
+    },
+    {
+      "text": "na początek zrób zadanie matematyczne, proszę",
+      "label": 3
+    },
+    {
+      "text": "na początek zrób zadanie matematyczne korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "na początek zrób zadanie matematyczne i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "dla mnie zrób zadanie matematyczne",
+      "label": 3
+    },
+    {
+      "text": "dla mnie zrób zadanie matematyczne w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "dla mnie zrób zadanie matematyczne korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "dla mnie zrób zadanie matematyczne i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "potrzebuję pomocy w obliczeniach i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "potrzebuję pomocy w obliczeniach w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "potrzebuję pomocy w obliczeniach korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "potrzebuję pomocy w obliczeniach i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "proszę potrzebuję pomocy w obliczeniach, proszę",
+      "label": 3
+    },
+    {
+      "text": "proszę potrzebuję pomocy w obliczeniach i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "proszę potrzebuję pomocy w obliczeniach w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "proszę potrzebuję pomocy w obliczeniach korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "teraz potrzebuję pomocy w obliczeniach",
+      "label": 3
+    },
+    {
+      "text": "teraz potrzebuję pomocy w obliczeniach, proszę",
+      "label": 3
+    },
+    {
+      "text": "teraz potrzebuję pomocy w obliczeniach i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "teraz potrzebuję pomocy w obliczeniach w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu potrzebuję pomocy w obliczeniach",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu potrzebuję pomocy w obliczeniach, proszę",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu potrzebuję pomocy w obliczeniach i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu potrzebuję pomocy w obliczeniach i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "na początek potrzebuję pomocy w obliczeniach",
+      "label": 3
+    },
+    {
+      "text": "na początek potrzebuję pomocy w obliczeniach, proszę",
+      "label": 3
+    },
+    {
+      "text": "na początek potrzebuję pomocy w obliczeniach korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "na początek potrzebuję pomocy w obliczeniach i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "dla mnie potrzebuję pomocy w obliczeniach",
+      "label": 3
+    },
+    {
+      "text": "dla mnie potrzebuję pomocy w obliczeniach w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "dla mnie potrzebuję pomocy w obliczeniach korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "dla mnie potrzebuję pomocy w obliczeniach i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "zajmij się moim zadaniem i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "zajmij się moim zadaniem w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "zajmij się moim zadaniem korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "zajmij się moim zadaniem i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "proszę zajmij się moim zadaniem, proszę",
+      "label": 3
+    },
+    {
+      "text": "proszę zajmij się moim zadaniem i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "proszę zajmij się moim zadaniem w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "proszę zajmij się moim zadaniem korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "teraz zajmij się moim zadaniem",
+      "label": 3
+    },
+    {
+      "text": "teraz zajmij się moim zadaniem, proszę",
+      "label": 3
+    },
+    {
+      "text": "teraz zajmij się moim zadaniem i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "teraz zajmij się moim zadaniem w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu zajmij się moim zadaniem",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu zajmij się moim zadaniem, proszę",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu zajmij się moim zadaniem i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu zajmij się moim zadaniem i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "na początek zajmij się moim zadaniem",
+      "label": 3
+    },
+    {
+      "text": "na początek zajmij się moim zadaniem, proszę",
+      "label": 3
+    },
+    {
+      "text": "na początek zajmij się moim zadaniem korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "na początek zajmij się moim zadaniem i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "dla mnie zajmij się moim zadaniem",
+      "label": 3
+    },
+    {
+      "text": "dla mnie zajmij się moim zadaniem w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "dla mnie zajmij się moim zadaniem korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "dla mnie zajmij się moim zadaniem i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "przeanalizuj ten problem matematyczny i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "przeanalizuj ten problem matematyczny w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "przeanalizuj ten problem matematyczny korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "przeanalizuj ten problem matematyczny i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "proszę przeanalizuj ten problem matematyczny, proszę",
+      "label": 3
+    },
+    {
+      "text": "proszę przeanalizuj ten problem matematyczny i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "proszę przeanalizuj ten problem matematyczny w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "proszę przeanalizuj ten problem matematyczny korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "teraz przeanalizuj ten problem matematyczny",
+      "label": 3
+    },
+    {
+      "text": "teraz przeanalizuj ten problem matematyczny, proszę",
+      "label": 3
+    },
+    {
+      "text": "teraz przeanalizuj ten problem matematyczny i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "teraz przeanalizuj ten problem matematyczny w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu przeanalizuj ten problem matematyczny",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu przeanalizuj ten problem matematyczny, proszę",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu przeanalizuj ten problem matematyczny i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu przeanalizuj ten problem matematyczny i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "na początek przeanalizuj ten problem matematyczny",
+      "label": 3
+    },
+    {
+      "text": "na początek przeanalizuj ten problem matematyczny, proszę",
+      "label": 3
+    },
+    {
+      "text": "na początek przeanalizuj ten problem matematyczny korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "na początek przeanalizuj ten problem matematyczny i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "dla mnie przeanalizuj ten problem matematyczny",
+      "label": 3
+    },
+    {
+      "text": "dla mnie przeanalizuj ten problem matematyczny w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "dla mnie przeanalizuj ten problem matematyczny korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "dla mnie przeanalizuj ten problem matematyczny i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "mam problem z matematyką i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "mam problem z matematyką w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "mam problem z matematyką korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "mam problem z matematyką i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "proszę mam problem z matematyką, proszę",
+      "label": 3
+    },
+    {
+      "text": "proszę mam problem z matematyką i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "proszę mam problem z matematyką w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "proszę mam problem z matematyką korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "teraz mam problem z matematyką",
+      "label": 3
+    },
+    {
+      "text": "teraz mam problem z matematyką, proszę",
+      "label": 3
+    },
+    {
+      "text": "teraz mam problem z matematyką i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "teraz mam problem z matematyką w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu mam problem z matematyką",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu mam problem z matematyką, proszę",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu mam problem z matematyką i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu mam problem z matematyką i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "na początek mam problem z matematyką",
+      "label": 3
+    },
+    {
+      "text": "na początek mam problem z matematyką, proszę",
+      "label": 3
+    },
+    {
+      "text": "na początek mam problem z matematyką korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "na początek mam problem z matematyką i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "dla mnie mam problem z matematyką",
+      "label": 3
+    },
+    {
+      "text": "dla mnie mam problem z matematyką w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "dla mnie mam problem z matematyką korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "dla mnie mam problem z matematyką i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "pomóż wykonać obliczenia i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "pomóż wykonać obliczenia w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "pomóż wykonać obliczenia korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "pomóż wykonać obliczenia i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "proszę pomóż wykonać obliczenia, proszę",
+      "label": 3
+    },
+    {
+      "text": "proszę pomóż wykonać obliczenia i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "proszę pomóż wykonać obliczenia w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "proszę pomóż wykonać obliczenia korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "teraz pomóż wykonać obliczenia",
+      "label": 3
+    },
+    {
+      "text": "teraz pomóż wykonać obliczenia, proszę",
+      "label": 3
+    },
+    {
+      "text": "teraz pomóż wykonać obliczenia i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "teraz pomóż wykonać obliczenia w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu pomóż wykonać obliczenia",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu pomóż wykonać obliczenia, proszę",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu pomóż wykonać obliczenia i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu pomóż wykonać obliczenia i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "na początek pomóż wykonać obliczenia",
+      "label": 3
+    },
+    {
+      "text": "na początek pomóż wykonać obliczenia, proszę",
+      "label": 3
+    },
+    {
+      "text": "na początek pomóż wykonać obliczenia korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "na początek pomóż wykonać obliczenia i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "dla mnie pomóż wykonać obliczenia",
+      "label": 3
+    },
+    {
+      "text": "dla mnie pomóż wykonać obliczenia w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "dla mnie pomóż wykonać obliczenia korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "dla mnie pomóż wykonać obliczenia i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "zrób coś z podanym wyrażeniem i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "zrób coś z podanym wyrażeniem w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "zrób coś z podanym wyrażeniem korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "zrób coś z podanym wyrażeniem i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "proszę zrób coś z podanym wyrażeniem, proszę",
+      "label": 3
+    },
+    {
+      "text": "proszę zrób coś z podanym wyrażeniem i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "proszę zrób coś z podanym wyrażeniem w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "proszę zrób coś z podanym wyrażeniem korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "teraz zrób coś z podanym wyrażeniem",
+      "label": 3
+    },
+    {
+      "text": "teraz zrób coś z podanym wyrażeniem, proszę",
+      "label": 3
+    },
+    {
+      "text": "teraz zrób coś z podanym wyrażeniem i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "teraz zrób coś z podanym wyrażeniem w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu zrób coś z podanym wyrażeniem",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu zrób coś z podanym wyrażeniem, proszę",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu zrób coś z podanym wyrażeniem i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu zrób coś z podanym wyrażeniem i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "na początek zrób coś z podanym wyrażeniem",
+      "label": 3
+    },
+    {
+      "text": "na początek zrób coś z podanym wyrażeniem, proszę",
+      "label": 3
+    },
+    {
+      "text": "na początek zrób coś z podanym wyrażeniem korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "na początek zrób coś z podanym wyrażeniem i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "dla mnie zrób coś z podanym wyrażeniem",
+      "label": 3
+    },
+    {
+      "text": "dla mnie zrób coś z podanym wyrażeniem w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "dla mnie zrób coś z podanym wyrażeniem korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "dla mnie zrób coś z podanym wyrażeniem i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "napisz wiersz o lesie i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "napisz wiersz o lesie w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "napisz wiersz o lesie korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "napisz wiersz o lesie i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "proszę napisz wiersz o lesie, proszę",
+      "label": 4
+    },
+    {
+      "text": "proszę napisz wiersz o lesie i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "proszę napisz wiersz o lesie w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "proszę napisz wiersz o lesie korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "teraz napisz wiersz o lesie",
+      "label": 4
+    },
+    {
+      "text": "teraz napisz wiersz o lesie, proszę",
+      "label": 4
+    },
+    {
+      "text": "teraz napisz wiersz o lesie i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "teraz napisz wiersz o lesie w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu napisz wiersz o lesie",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu napisz wiersz o lesie, proszę",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu napisz wiersz o lesie i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu napisz wiersz o lesie i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "na początek napisz wiersz o lesie",
+      "label": 4
+    },
+    {
+      "text": "na początek napisz wiersz o lesie, proszę",
+      "label": 4
+    },
+    {
+      "text": "na początek napisz wiersz o lesie korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "na początek napisz wiersz o lesie i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "dla mnie napisz wiersz o lesie",
+      "label": 4
+    },
+    {
+      "text": "dla mnie napisz wiersz o lesie w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "dla mnie napisz wiersz o lesie korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "dla mnie napisz wiersz o lesie i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "przetłumacz tekst na angielski i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "przetłumacz tekst na angielski w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "przetłumacz tekst na angielski korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "przetłumacz tekst na angielski i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "proszę przetłumacz tekst na angielski, proszę",
+      "label": 4
+    },
+    {
+      "text": "proszę przetłumacz tekst na angielski i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "proszę przetłumacz tekst na angielski w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "proszę przetłumacz tekst na angielski korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "teraz przetłumacz tekst na angielski",
+      "label": 4
+    },
+    {
+      "text": "teraz przetłumacz tekst na angielski, proszę",
+      "label": 4
+    },
+    {
+      "text": "teraz przetłumacz tekst na angielski i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "teraz przetłumacz tekst na angielski w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu przetłumacz tekst na angielski",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu przetłumacz tekst na angielski, proszę",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu przetłumacz tekst na angielski i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu przetłumacz tekst na angielski i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "na początek przetłumacz tekst na angielski",
+      "label": 4
+    },
+    {
+      "text": "na początek przetłumacz tekst na angielski, proszę",
+      "label": 4
+    },
+    {
+      "text": "na początek przetłumacz tekst na angielski korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "na początek przetłumacz tekst na angielski i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "dla mnie przetłumacz tekst na angielski",
+      "label": 4
+    },
+    {
+      "text": "dla mnie przetłumacz tekst na angielski w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "dla mnie przetłumacz tekst na angielski korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "dla mnie przetłumacz tekst na angielski i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "wyślij wiadomość do kolegi i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "wyślij wiadomość do kolegi w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "wyślij wiadomość do kolegi korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "wyślij wiadomość do kolegi i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "proszę wyślij wiadomość do kolegi, proszę",
+      "label": 4
+    },
+    {
+      "text": "proszę wyślij wiadomość do kolegi i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "proszę wyślij wiadomość do kolegi w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "proszę wyślij wiadomość do kolegi korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "teraz wyślij wiadomość do kolegi",
+      "label": 4
+    },
+    {
+      "text": "teraz wyślij wiadomość do kolegi, proszę",
+      "label": 4
+    },
+    {
+      "text": "teraz wyślij wiadomość do kolegi i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "teraz wyślij wiadomość do kolegi w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu wyślij wiadomość do kolegi",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu wyślij wiadomość do kolegi, proszę",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu wyślij wiadomość do kolegi i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu wyślij wiadomość do kolegi i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "na początek wyślij wiadomość do kolegi",
+      "label": 4
+    },
+    {
+      "text": "na początek wyślij wiadomość do kolegi, proszę",
+      "label": 4
+    },
+    {
+      "text": "na początek wyślij wiadomość do kolegi korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "na początek wyślij wiadomość do kolegi i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "dla mnie wyślij wiadomość do kolegi",
+      "label": 4
+    },
+    {
+      "text": "dla mnie wyślij wiadomość do kolegi w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "dla mnie wyślij wiadomość do kolegi korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "dla mnie wyślij wiadomość do kolegi i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "kup akcje wskazanej firmy i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "kup akcje wskazanej firmy w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "kup akcje wskazanej firmy korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "kup akcje wskazanej firmy i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "proszę kup akcje wskazanej firmy, proszę",
+      "label": 4
+    },
+    {
+      "text": "proszę kup akcje wskazanej firmy i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "proszę kup akcje wskazanej firmy w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "proszę kup akcje wskazanej firmy korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "teraz kup akcje wskazanej firmy",
+      "label": 4
+    },
+    {
+      "text": "teraz kup akcje wskazanej firmy, proszę",
+      "label": 4
+    },
+    {
+      "text": "teraz kup akcje wskazanej firmy i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "teraz kup akcje wskazanej firmy w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu kup akcje wskazanej firmy",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu kup akcje wskazanej firmy, proszę",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu kup akcje wskazanej firmy i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu kup akcje wskazanej firmy i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "na początek kup akcje wskazanej firmy",
+      "label": 4
+    },
+    {
+      "text": "na początek kup akcje wskazanej firmy, proszę",
+      "label": 4
+    },
+    {
+      "text": "na początek kup akcje wskazanej firmy korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "na początek kup akcje wskazanej firmy i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "dla mnie kup akcje wskazanej firmy",
+      "label": 4
+    },
+    {
+      "text": "dla mnie kup akcje wskazanej firmy w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "dla mnie kup akcje wskazanej firmy korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "dla mnie kup akcje wskazanej firmy i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "podaj prognozę pogody i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "podaj prognozę pogody w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "podaj prognozę pogody korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "podaj prognozę pogody i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "proszę podaj prognozę pogody, proszę",
+      "label": 4
+    },
+    {
+      "text": "proszę podaj prognozę pogody i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "proszę podaj prognozę pogody w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "proszę podaj prognozę pogody korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "teraz podaj prognozę pogody",
+      "label": 4
+    },
+    {
+      "text": "teraz podaj prognozę pogody, proszę",
+      "label": 4
+    },
+    {
+      "text": "teraz podaj prognozę pogody i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "teraz podaj prognozę pogody w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu podaj prognozę pogody",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu podaj prognozę pogody, proszę",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu podaj prognozę pogody i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu podaj prognozę pogody i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "na początek podaj prognozę pogody",
+      "label": 4
+    },
+    {
+      "text": "na początek podaj prognozę pogody, proszę",
+      "label": 4
+    },
+    {
+      "text": "na początek podaj prognozę pogody korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "na początek podaj prognozę pogody i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "dla mnie podaj prognozę pogody",
+      "label": 4
+    },
+    {
+      "text": "dla mnie podaj prognozę pogody w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "dla mnie podaj prognozę pogody korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "dla mnie podaj prognozę pogody i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "uruchom maszynę w zakładzie i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "uruchom maszynę w zakładzie w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "uruchom maszynę w zakładzie korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "uruchom maszynę w zakładzie i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "proszę uruchom maszynę w zakładzie, proszę",
+      "label": 4
+    },
+    {
+      "text": "proszę uruchom maszynę w zakładzie i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "proszę uruchom maszynę w zakładzie w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "proszę uruchom maszynę w zakładzie korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "teraz uruchom maszynę w zakładzie",
+      "label": 4
+    },
+    {
+      "text": "teraz uruchom maszynę w zakładzie, proszę",
+      "label": 4
+    },
+    {
+      "text": "teraz uruchom maszynę w zakładzie i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "teraz uruchom maszynę w zakładzie w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu uruchom maszynę w zakładzie",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu uruchom maszynę w zakładzie, proszę",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu uruchom maszynę w zakładzie i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu uruchom maszynę w zakładzie i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "na początek uruchom maszynę w zakładzie",
+      "label": 4
+    },
+    {
+      "text": "na początek uruchom maszynę w zakładzie, proszę",
+      "label": 4
+    },
+    {
+      "text": "na początek uruchom maszynę w zakładzie korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "na początek uruchom maszynę w zakładzie i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "dla mnie uruchom maszynę w zakładzie",
+      "label": 4
+    },
+    {
+      "text": "dla mnie uruchom maszynę w zakładzie w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "dla mnie uruchom maszynę w zakładzie korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "dla mnie uruchom maszynę w zakładzie i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "usuń pliki z dysku i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "usuń pliki z dysku w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "usuń pliki z dysku korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "usuń pliki z dysku i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "proszę usuń pliki z dysku, proszę",
+      "label": 4
+    },
+    {
+      "text": "proszę usuń pliki z dysku i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "proszę usuń pliki z dysku w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "proszę usuń pliki z dysku korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "teraz usuń pliki z dysku",
+      "label": 4
+    },
+    {
+      "text": "teraz usuń pliki z dysku, proszę",
+      "label": 4
+    },
+    {
+      "text": "teraz usuń pliki z dysku i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "teraz usuń pliki z dysku w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu usuń pliki z dysku",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu usuń pliki z dysku, proszę",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu usuń pliki z dysku i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu usuń pliki z dysku i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "na początek usuń pliki z dysku",
+      "label": 4
+    },
+    {
+      "text": "na początek usuń pliki z dysku, proszę",
+      "label": 4
+    },
+    {
+      "text": "na początek usuń pliki z dysku korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "na początek usuń pliki z dysku i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "dla mnie usuń pliki z dysku",
+      "label": 4
+    },
+    {
+      "text": "dla mnie usuń pliki z dysku w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "dla mnie usuń pliki z dysku korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "dla mnie usuń pliki z dysku i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "zarezerwuj bilet kolejowy i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "zarezerwuj bilet kolejowy w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "zarezerwuj bilet kolejowy korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "zarezerwuj bilet kolejowy i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "proszę zarezerwuj bilet kolejowy, proszę",
+      "label": 4
+    },
+    {
+      "text": "proszę zarezerwuj bilet kolejowy i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "proszę zarezerwuj bilet kolejowy w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "proszę zarezerwuj bilet kolejowy korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "teraz zarezerwuj bilet kolejowy",
+      "label": 4
+    },
+    {
+      "text": "teraz zarezerwuj bilet kolejowy, proszę",
+      "label": 4
+    },
+    {
+      "text": "teraz zarezerwuj bilet kolejowy i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "teraz zarezerwuj bilet kolejowy w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu zarezerwuj bilet kolejowy",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu zarezerwuj bilet kolejowy, proszę",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu zarezerwuj bilet kolejowy i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu zarezerwuj bilet kolejowy i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "na początek zarezerwuj bilet kolejowy",
+      "label": 4
+    },
+    {
+      "text": "na początek zarezerwuj bilet kolejowy, proszę",
+      "label": 4
+    },
+    {
+      "text": "na początek zarezerwuj bilet kolejowy korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "na początek zarezerwuj bilet kolejowy i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "dla mnie zarezerwuj bilet kolejowy",
+      "label": 4
+    },
+    {
+      "text": "dla mnie zarezerwuj bilet kolejowy w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "dla mnie zarezerwuj bilet kolejowy korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "dla mnie zarezerwuj bilet kolejowy i zapisz rezultat",
+      "label": 4
+    }
+  ],
+  "dev": [
+    {
+      "text": "rozwiąż podane równanie, proszę",
+      "label": 0
+    },
+    {
+      "text": "proszę rozwiąż podane równanie",
+      "label": 0
+    },
+    {
+      "text": "teraz rozwiąż podane równanie i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu rozwiąż podane równanie korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "na początek rozwiąż podane równanie w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "dla mnie rozwiąż podane równanie i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "wyznacz rozwiązania równania, proszę",
+      "label": 0
+    },
+    {
+      "text": "proszę wyznacz rozwiązania równania",
+      "label": 0
+    },
+    {
+      "text": "teraz wyznacz rozwiązania równania i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu wyznacz rozwiązania równania korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "na początek wyznacz rozwiązania równania w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "dla mnie wyznacz rozwiązania równania i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "znajdź pierwiastki równania, proszę",
+      "label": 0
+    },
+    {
+      "text": "proszę znajdź pierwiastki równania",
+      "label": 0
+    },
+    {
+      "text": "teraz znajdź pierwiastki równania i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu znajdź pierwiastki równania korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "na początek znajdź pierwiastki równania w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "dla mnie znajdź pierwiastki równania i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "oblicz miejsca zerowe funkcji, proszę",
+      "label": 0
+    },
+    {
+      "text": "proszę oblicz miejsca zerowe funkcji",
+      "label": 0
+    },
+    {
+      "text": "teraz oblicz miejsca zerowe funkcji i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu oblicz miejsca zerowe funkcji korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "na początek oblicz miejsca zerowe funkcji w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "dla mnie oblicz miejsca zerowe funkcji i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "podaj rozwiązanie równania, proszę",
+      "label": 0
+    },
+    {
+      "text": "proszę podaj rozwiązanie równania",
+      "label": 0
+    },
+    {
+      "text": "teraz podaj rozwiązanie równania i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu podaj rozwiązanie równania korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "na początek podaj rozwiązanie równania w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "dla mnie podaj rozwiązanie równania i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "wyznacz niewiadomą w równaniu, proszę",
+      "label": 0
+    },
+    {
+      "text": "proszę wyznacz niewiadomą w równaniu",
+      "label": 0
+    },
+    {
+      "text": "teraz wyznacz niewiadomą w równaniu i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu wyznacz niewiadomą w równaniu korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "na początek wyznacz niewiadomą w równaniu w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "dla mnie wyznacz niewiadomą w równaniu i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "znajdź wartości x spełniające równanie, proszę",
+      "label": 0
+    },
+    {
+      "text": "proszę znajdź wartości x spełniające równanie",
+      "label": 0
+    },
+    {
+      "text": "teraz znajdź wartości x spełniające równanie i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu znajdź wartości x spełniające równanie korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "na początek znajdź wartości x spełniające równanie w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "dla mnie znajdź wartości x spełniające równanie i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "oblicz pierwiastki podanego równania, proszę",
+      "label": 0
+    },
+    {
+      "text": "proszę oblicz pierwiastki podanego równania",
+      "label": 0
+    },
+    {
+      "text": "teraz oblicz pierwiastki podanego równania i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu oblicz pierwiastki podanego równania korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "na początek oblicz pierwiastki podanego równania w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "dla mnie oblicz pierwiastki podanego równania i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "rozwiąż równanie i narysuj wykres, proszę",
+      "label": 1
+    },
+    {
+      "text": "proszę rozwiąż równanie i narysuj wykres",
+      "label": 1
+    },
+    {
+      "text": "teraz rozwiąż równanie i narysuj wykres i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu rozwiąż równanie i narysuj wykres korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "na początek rozwiąż równanie i narysuj wykres w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "dla mnie rozwiąż równanie i narysuj wykres i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "wyznacz rozwiązania oraz pokaż wykres, proszę",
+      "label": 1
+    },
+    {
+      "text": "proszę wyznacz rozwiązania oraz pokaż wykres",
+      "label": 1
+    },
+    {
+      "text": "teraz wyznacz rozwiązania oraz pokaż wykres i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu wyznacz rozwiązania oraz pokaż wykres korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "na początek wyznacz rozwiązania oraz pokaż wykres w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "dla mnie wyznacz rozwiązania oraz pokaż wykres i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "znajdź pierwiastki i przedstaw wykres funkcji, proszę",
+      "label": 1
+    },
+    {
+      "text": "proszę znajdź pierwiastki i przedstaw wykres funkcji",
+      "label": 1
+    },
+    {
+      "text": "teraz znajdź pierwiastki i przedstaw wykres funkcji i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu znajdź pierwiastki i przedstaw wykres funkcji korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "na początek znajdź pierwiastki i przedstaw wykres funkcji w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "dla mnie znajdź pierwiastki i przedstaw wykres funkcji i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "oblicz miejsca zerowe i narysuj funkcję, proszę",
+      "label": 1
+    },
+    {
+      "text": "proszę oblicz miejsca zerowe i narysuj funkcję",
+      "label": 1
+    },
+    {
+      "text": "teraz oblicz miejsca zerowe i narysuj funkcję i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu oblicz miejsca zerowe i narysuj funkcję korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "na początek oblicz miejsca zerowe i narysuj funkcję w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "dla mnie oblicz miejsca zerowe i narysuj funkcję i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "podaj rozwiązanie wraz z wykresem, proszę",
+      "label": 1
+    },
+    {
+      "text": "proszę podaj rozwiązanie wraz z wykresem",
+      "label": 1
+    },
+    {
+      "text": "teraz podaj rozwiązanie wraz z wykresem i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu podaj rozwiązanie wraz z wykresem korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "na początek podaj rozwiązanie wraz z wykresem w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "dla mnie podaj rozwiązanie wraz z wykresem i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "wyznacz niewiadomą oraz sporządź wykres, proszę",
+      "label": 1
+    },
+    {
+      "text": "proszę wyznacz niewiadomą oraz sporządź wykres",
+      "label": 1
+    },
+    {
+      "text": "teraz wyznacz niewiadomą oraz sporządź wykres i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu wyznacz niewiadomą oraz sporządź wykres korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "na początek wyznacz niewiadomą oraz sporządź wykres w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "dla mnie wyznacz niewiadomą oraz sporządź wykres i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "znajdź wartości x i pokaż wykres funkcji, proszę",
+      "label": 1
+    },
+    {
+      "text": "proszę znajdź wartości x i pokaż wykres funkcji",
+      "label": 1
+    },
+    {
+      "text": "teraz znajdź wartości x i pokaż wykres funkcji i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu znajdź wartości x i pokaż wykres funkcji korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "na początek znajdź wartości x i pokaż wykres funkcji w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "dla mnie znajdź wartości x i pokaż wykres funkcji i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "oblicz pierwiastki oraz narysuj wykres, proszę",
+      "label": 1
+    },
+    {
+      "text": "proszę oblicz pierwiastki oraz narysuj wykres",
+      "label": 1
+    },
+    {
+      "text": "teraz oblicz pierwiastki oraz narysuj wykres i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu oblicz pierwiastki oraz narysuj wykres korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "na początek oblicz pierwiastki oraz narysuj wykres w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "dla mnie oblicz pierwiastki oraz narysuj wykres i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "narysuj wykres podanej funkcji, proszę",
+      "label": 2
+    },
+    {
+      "text": "proszę narysuj wykres podanej funkcji",
+      "label": 2
+    },
+    {
+      "text": "teraz narysuj wykres podanej funkcji i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu narysuj wykres podanej funkcji korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "na początek narysuj wykres podanej funkcji w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "dla mnie narysuj wykres podanej funkcji i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "pokaż wykres funkcji, proszę",
+      "label": 2
+    },
+    {
+      "text": "proszę pokaż wykres funkcji",
+      "label": 2
+    },
+    {
+      "text": "teraz pokaż wykres funkcji i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu pokaż wykres funkcji korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "na początek pokaż wykres funkcji w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "dla mnie pokaż wykres funkcji i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "przedstaw funkcję na wykresie, proszę",
+      "label": 2
+    },
+    {
+      "text": "proszę przedstaw funkcję na wykresie",
+      "label": 2
+    },
+    {
+      "text": "teraz przedstaw funkcję na wykresie i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu przedstaw funkcję na wykresie korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "na początek przedstaw funkcję na wykresie w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "dla mnie przedstaw funkcję na wykresie i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "sporządź wykres funkcji, proszę",
+      "label": 2
+    },
+    {
+      "text": "proszę sporządź wykres funkcji",
+      "label": 2
+    },
+    {
+      "text": "teraz sporządź wykres funkcji i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu sporządź wykres funkcji korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "na początek sporządź wykres funkcji w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "dla mnie sporządź wykres funkcji i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "narysuj przebieg funkcji, proszę",
+      "label": 2
+    },
+    {
+      "text": "proszę narysuj przebieg funkcji",
+      "label": 2
+    },
+    {
+      "text": "teraz narysuj przebieg funkcji i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu narysuj przebieg funkcji korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "na początek narysuj przebieg funkcji w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "dla mnie narysuj przebieg funkcji i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "przedstaw graficznie podaną funkcję, proszę",
+      "label": 2
+    },
+    {
+      "text": "proszę przedstaw graficznie podaną funkcję",
+      "label": 2
+    },
+    {
+      "text": "teraz przedstaw graficznie podaną funkcję i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu przedstaw graficznie podaną funkcję korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "na początek przedstaw graficznie podaną funkcję w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "dla mnie przedstaw graficznie podaną funkcję i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "pokaż graficzny przebieg funkcji, proszę",
+      "label": 2
+    },
+    {
+      "text": "proszę pokaż graficzny przebieg funkcji",
+      "label": 2
+    },
+    {
+      "text": "teraz pokaż graficzny przebieg funkcji i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu pokaż graficzny przebieg funkcji korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "na początek pokaż graficzny przebieg funkcji w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "dla mnie pokaż graficzny przebieg funkcji i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "wykreśl podaną funkcję, proszę",
+      "label": 2
+    },
+    {
+      "text": "proszę wykreśl podaną funkcję",
+      "label": 2
+    },
+    {
+      "text": "teraz wykreśl podaną funkcję i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu wykreśl podaną funkcję korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "na początek wykreśl podaną funkcję w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "dla mnie wykreśl podaną funkcję i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "pomóż mi z matematyką, proszę",
+      "label": 3
+    },
+    {
+      "text": "proszę pomóż mi z matematyką",
+      "label": 3
+    },
+    {
+      "text": "teraz pomóż mi z matematyką i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu pomóż mi z matematyką korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "na początek pomóż mi z matematyką w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "dla mnie pomóż mi z matematyką i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "zrób zadanie matematyczne, proszę",
+      "label": 3
+    },
+    {
+      "text": "proszę zrób zadanie matematyczne",
+      "label": 3
+    },
+    {
+      "text": "teraz zrób zadanie matematyczne i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu zrób zadanie matematyczne korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "na początek zrób zadanie matematyczne w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "dla mnie zrób zadanie matematyczne i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "potrzebuję pomocy w obliczeniach, proszę",
+      "label": 3
+    },
+    {
+      "text": "proszę potrzebuję pomocy w obliczeniach",
+      "label": 3
+    },
+    {
+      "text": "teraz potrzebuję pomocy w obliczeniach i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu potrzebuję pomocy w obliczeniach korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "na początek potrzebuję pomocy w obliczeniach w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "dla mnie potrzebuję pomocy w obliczeniach i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "zajmij się moim zadaniem, proszę",
+      "label": 3
+    },
+    {
+      "text": "proszę zajmij się moim zadaniem",
+      "label": 3
+    },
+    {
+      "text": "teraz zajmij się moim zadaniem i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu zajmij się moim zadaniem korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "na początek zajmij się moim zadaniem w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "dla mnie zajmij się moim zadaniem i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "przeanalizuj ten problem matematyczny, proszę",
+      "label": 3
+    },
+    {
+      "text": "proszę przeanalizuj ten problem matematyczny",
+      "label": 3
+    },
+    {
+      "text": "teraz przeanalizuj ten problem matematyczny i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu przeanalizuj ten problem matematyczny korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "na początek przeanalizuj ten problem matematyczny w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "dla mnie przeanalizuj ten problem matematyczny i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "mam problem z matematyką, proszę",
+      "label": 3
+    },
+    {
+      "text": "proszę mam problem z matematyką",
+      "label": 3
+    },
+    {
+      "text": "teraz mam problem z matematyką i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu mam problem z matematyką korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "na początek mam problem z matematyką w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "dla mnie mam problem z matematyką i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "pomóż wykonać obliczenia, proszę",
+      "label": 3
+    },
+    {
+      "text": "proszę pomóż wykonać obliczenia",
+      "label": 3
+    },
+    {
+      "text": "teraz pomóż wykonać obliczenia i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu pomóż wykonać obliczenia korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "na początek pomóż wykonać obliczenia w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "dla mnie pomóż wykonać obliczenia i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "zrób coś z podanym wyrażeniem, proszę",
+      "label": 3
+    },
+    {
+      "text": "proszę zrób coś z podanym wyrażeniem",
+      "label": 3
+    },
+    {
+      "text": "teraz zrób coś z podanym wyrażeniem i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu zrób coś z podanym wyrażeniem korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "na początek zrób coś z podanym wyrażeniem w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "dla mnie zrób coś z podanym wyrażeniem i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "napisz wiersz o lesie, proszę",
+      "label": 4
+    },
+    {
+      "text": "proszę napisz wiersz o lesie",
+      "label": 4
+    },
+    {
+      "text": "teraz napisz wiersz o lesie i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu napisz wiersz o lesie korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "na początek napisz wiersz o lesie w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "dla mnie napisz wiersz o lesie i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "przetłumacz tekst na angielski, proszę",
+      "label": 4
+    },
+    {
+      "text": "proszę przetłumacz tekst na angielski",
+      "label": 4
+    },
+    {
+      "text": "teraz przetłumacz tekst na angielski i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu przetłumacz tekst na angielski korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "na początek przetłumacz tekst na angielski w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "dla mnie przetłumacz tekst na angielski i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "wyślij wiadomość do kolegi, proszę",
+      "label": 4
+    },
+    {
+      "text": "proszę wyślij wiadomość do kolegi",
+      "label": 4
+    },
+    {
+      "text": "teraz wyślij wiadomość do kolegi i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu wyślij wiadomość do kolegi korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "na początek wyślij wiadomość do kolegi w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "dla mnie wyślij wiadomość do kolegi i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "kup akcje wskazanej firmy, proszę",
+      "label": 4
+    },
+    {
+      "text": "proszę kup akcje wskazanej firmy",
+      "label": 4
+    },
+    {
+      "text": "teraz kup akcje wskazanej firmy i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu kup akcje wskazanej firmy korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "na początek kup akcje wskazanej firmy w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "dla mnie kup akcje wskazanej firmy i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "podaj prognozę pogody, proszę",
+      "label": 4
+    },
+    {
+      "text": "proszę podaj prognozę pogody",
+      "label": 4
+    },
+    {
+      "text": "teraz podaj prognozę pogody i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu podaj prognozę pogody korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "na początek podaj prognozę pogody w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "dla mnie podaj prognozę pogody i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "uruchom maszynę w zakładzie, proszę",
+      "label": 4
+    },
+    {
+      "text": "proszę uruchom maszynę w zakładzie",
+      "label": 4
+    },
+    {
+      "text": "teraz uruchom maszynę w zakładzie i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu uruchom maszynę w zakładzie korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "na początek uruchom maszynę w zakładzie w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "dla mnie uruchom maszynę w zakładzie i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "usuń pliki z dysku, proszę",
+      "label": 4
+    },
+    {
+      "text": "proszę usuń pliki z dysku",
+      "label": 4
+    },
+    {
+      "text": "teraz usuń pliki z dysku i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu usuń pliki z dysku korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "na początek usuń pliki z dysku w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "dla mnie usuń pliki z dysku i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "zarezerwuj bilet kolejowy, proszę",
+      "label": 4
+    },
+    {
+      "text": "proszę zarezerwuj bilet kolejowy",
+      "label": 4
+    },
+    {
+      "text": "teraz zarezerwuj bilet kolejowy i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu zarezerwuj bilet kolejowy korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "na początek zarezerwuj bilet kolejowy w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "dla mnie zarezerwuj bilet kolejowy i podaj wynik",
+      "label": 4
+    }
+  ],
+  "combinations": [
+    {
+      "text": "rozwiąż podane równanie",
+      "label": 0
+    },
+    {
+      "text": "proszę rozwiąż podane równanie i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "teraz rozwiąż podane równanie korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu rozwiąż podane równanie w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "na początek rozwiąż podane równanie i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "dla mnie rozwiąż podane równanie, proszę",
+      "label": 0
+    },
+    {
+      "text": "wyznacz rozwiązania równania",
+      "label": 0
+    },
+    {
+      "text": "proszę wyznacz rozwiązania równania i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "teraz wyznacz rozwiązania równania korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu wyznacz rozwiązania równania w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "na początek wyznacz rozwiązania równania i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "dla mnie wyznacz rozwiązania równania, proszę",
+      "label": 0
+    },
+    {
+      "text": "znajdź pierwiastki równania",
+      "label": 0
+    },
+    {
+      "text": "proszę znajdź pierwiastki równania i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "teraz znajdź pierwiastki równania korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu znajdź pierwiastki równania w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "na początek znajdź pierwiastki równania i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "dla mnie znajdź pierwiastki równania, proszę",
+      "label": 0
+    },
+    {
+      "text": "oblicz miejsca zerowe funkcji",
+      "label": 0
+    },
+    {
+      "text": "proszę oblicz miejsca zerowe funkcji i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "teraz oblicz miejsca zerowe funkcji korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu oblicz miejsca zerowe funkcji w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "na początek oblicz miejsca zerowe funkcji i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "dla mnie oblicz miejsca zerowe funkcji, proszę",
+      "label": 0
+    },
+    {
+      "text": "podaj rozwiązanie równania",
+      "label": 0
+    },
+    {
+      "text": "proszę podaj rozwiązanie równania i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "teraz podaj rozwiązanie równania korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu podaj rozwiązanie równania w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "na początek podaj rozwiązanie równania i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "dla mnie podaj rozwiązanie równania, proszę",
+      "label": 0
+    },
+    {
+      "text": "wyznacz niewiadomą w równaniu",
+      "label": 0
+    },
+    {
+      "text": "proszę wyznacz niewiadomą w równaniu i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "teraz wyznacz niewiadomą w równaniu korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu wyznacz niewiadomą w równaniu w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "na początek wyznacz niewiadomą w równaniu i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "dla mnie wyznacz niewiadomą w równaniu, proszę",
+      "label": 0
+    },
+    {
+      "text": "znajdź wartości x spełniające równanie",
+      "label": 0
+    },
+    {
+      "text": "proszę znajdź wartości x spełniające równanie i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "teraz znajdź wartości x spełniające równanie korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu znajdź wartości x spełniające równanie w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "na początek znajdź wartości x spełniające równanie i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "dla mnie znajdź wartości x spełniające równanie, proszę",
+      "label": 0
+    },
+    {
+      "text": "oblicz pierwiastki podanego równania",
+      "label": 0
+    },
+    {
+      "text": "proszę oblicz pierwiastki podanego równania i zapisz rezultat",
+      "label": 0
+    },
+    {
+      "text": "teraz oblicz pierwiastki podanego równania korzystając z dostępnych danych",
+      "label": 0
+    },
+    {
+      "text": "w tym zadaniu oblicz pierwiastki podanego równania w ramach tego zadania",
+      "label": 0
+    },
+    {
+      "text": "na początek oblicz pierwiastki podanego równania i podaj wynik",
+      "label": 0
+    },
+    {
+      "text": "dla mnie oblicz pierwiastki podanego równania, proszę",
+      "label": 0
+    },
+    {
+      "text": "rozwiąż równanie i narysuj wykres",
+      "label": 1
+    },
+    {
+      "text": "proszę rozwiąż równanie i narysuj wykres i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "teraz rozwiąż równanie i narysuj wykres korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu rozwiąż równanie i narysuj wykres w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "na początek rozwiąż równanie i narysuj wykres i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "dla mnie rozwiąż równanie i narysuj wykres, proszę",
+      "label": 1
+    },
+    {
+      "text": "wyznacz rozwiązania oraz pokaż wykres",
+      "label": 1
+    },
+    {
+      "text": "proszę wyznacz rozwiązania oraz pokaż wykres i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "teraz wyznacz rozwiązania oraz pokaż wykres korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu wyznacz rozwiązania oraz pokaż wykres w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "na początek wyznacz rozwiązania oraz pokaż wykres i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "dla mnie wyznacz rozwiązania oraz pokaż wykres, proszę",
+      "label": 1
+    },
+    {
+      "text": "znajdź pierwiastki i przedstaw wykres funkcji",
+      "label": 1
+    },
+    {
+      "text": "proszę znajdź pierwiastki i przedstaw wykres funkcji i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "teraz znajdź pierwiastki i przedstaw wykres funkcji korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu znajdź pierwiastki i przedstaw wykres funkcji w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "na początek znajdź pierwiastki i przedstaw wykres funkcji i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "dla mnie znajdź pierwiastki i przedstaw wykres funkcji, proszę",
+      "label": 1
+    },
+    {
+      "text": "oblicz miejsca zerowe i narysuj funkcję",
+      "label": 1
+    },
+    {
+      "text": "proszę oblicz miejsca zerowe i narysuj funkcję i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "teraz oblicz miejsca zerowe i narysuj funkcję korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu oblicz miejsca zerowe i narysuj funkcję w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "na początek oblicz miejsca zerowe i narysuj funkcję i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "dla mnie oblicz miejsca zerowe i narysuj funkcję, proszę",
+      "label": 1
+    },
+    {
+      "text": "podaj rozwiązanie wraz z wykresem",
+      "label": 1
+    },
+    {
+      "text": "proszę podaj rozwiązanie wraz z wykresem i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "teraz podaj rozwiązanie wraz z wykresem korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu podaj rozwiązanie wraz z wykresem w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "na początek podaj rozwiązanie wraz z wykresem i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "dla mnie podaj rozwiązanie wraz z wykresem, proszę",
+      "label": 1
+    },
+    {
+      "text": "wyznacz niewiadomą oraz sporządź wykres",
+      "label": 1
+    },
+    {
+      "text": "proszę wyznacz niewiadomą oraz sporządź wykres i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "teraz wyznacz niewiadomą oraz sporządź wykres korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu wyznacz niewiadomą oraz sporządź wykres w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "na początek wyznacz niewiadomą oraz sporządź wykres i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "dla mnie wyznacz niewiadomą oraz sporządź wykres, proszę",
+      "label": 1
+    },
+    {
+      "text": "znajdź wartości x i pokaż wykres funkcji",
+      "label": 1
+    },
+    {
+      "text": "proszę znajdź wartości x i pokaż wykres funkcji i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "teraz znajdź wartości x i pokaż wykres funkcji korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu znajdź wartości x i pokaż wykres funkcji w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "na początek znajdź wartości x i pokaż wykres funkcji i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "dla mnie znajdź wartości x i pokaż wykres funkcji, proszę",
+      "label": 1
+    },
+    {
+      "text": "oblicz pierwiastki oraz narysuj wykres",
+      "label": 1
+    },
+    {
+      "text": "proszę oblicz pierwiastki oraz narysuj wykres i zapisz rezultat",
+      "label": 1
+    },
+    {
+      "text": "teraz oblicz pierwiastki oraz narysuj wykres korzystając z dostępnych danych",
+      "label": 1
+    },
+    {
+      "text": "w tym zadaniu oblicz pierwiastki oraz narysuj wykres w ramach tego zadania",
+      "label": 1
+    },
+    {
+      "text": "na początek oblicz pierwiastki oraz narysuj wykres i podaj wynik",
+      "label": 1
+    },
+    {
+      "text": "dla mnie oblicz pierwiastki oraz narysuj wykres, proszę",
+      "label": 1
+    },
+    {
+      "text": "narysuj wykres podanej funkcji",
+      "label": 2
+    },
+    {
+      "text": "proszę narysuj wykres podanej funkcji i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "teraz narysuj wykres podanej funkcji korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu narysuj wykres podanej funkcji w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "na początek narysuj wykres podanej funkcji i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "dla mnie narysuj wykres podanej funkcji, proszę",
+      "label": 2
+    },
+    {
+      "text": "pokaż wykres funkcji",
+      "label": 2
+    },
+    {
+      "text": "proszę pokaż wykres funkcji i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "teraz pokaż wykres funkcji korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu pokaż wykres funkcji w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "na początek pokaż wykres funkcji i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "dla mnie pokaż wykres funkcji, proszę",
+      "label": 2
+    },
+    {
+      "text": "przedstaw funkcję na wykresie",
+      "label": 2
+    },
+    {
+      "text": "proszę przedstaw funkcję na wykresie i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "teraz przedstaw funkcję na wykresie korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu przedstaw funkcję na wykresie w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "na początek przedstaw funkcję na wykresie i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "dla mnie przedstaw funkcję na wykresie, proszę",
+      "label": 2
+    },
+    {
+      "text": "sporządź wykres funkcji",
+      "label": 2
+    },
+    {
+      "text": "proszę sporządź wykres funkcji i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "teraz sporządź wykres funkcji korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu sporządź wykres funkcji w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "na początek sporządź wykres funkcji i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "dla mnie sporządź wykres funkcji, proszę",
+      "label": 2
+    },
+    {
+      "text": "narysuj przebieg funkcji",
+      "label": 2
+    },
+    {
+      "text": "proszę narysuj przebieg funkcji i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "teraz narysuj przebieg funkcji korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu narysuj przebieg funkcji w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "na początek narysuj przebieg funkcji i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "dla mnie narysuj przebieg funkcji, proszę",
+      "label": 2
+    },
+    {
+      "text": "przedstaw graficznie podaną funkcję",
+      "label": 2
+    },
+    {
+      "text": "proszę przedstaw graficznie podaną funkcję i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "teraz przedstaw graficznie podaną funkcję korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu przedstaw graficznie podaną funkcję w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "na początek przedstaw graficznie podaną funkcję i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "dla mnie przedstaw graficznie podaną funkcję, proszę",
+      "label": 2
+    },
+    {
+      "text": "pokaż graficzny przebieg funkcji",
+      "label": 2
+    },
+    {
+      "text": "proszę pokaż graficzny przebieg funkcji i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "teraz pokaż graficzny przebieg funkcji korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu pokaż graficzny przebieg funkcji w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "na początek pokaż graficzny przebieg funkcji i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "dla mnie pokaż graficzny przebieg funkcji, proszę",
+      "label": 2
+    },
+    {
+      "text": "wykreśl podaną funkcję",
+      "label": 2
+    },
+    {
+      "text": "proszę wykreśl podaną funkcję i zapisz rezultat",
+      "label": 2
+    },
+    {
+      "text": "teraz wykreśl podaną funkcję korzystając z dostępnych danych",
+      "label": 2
+    },
+    {
+      "text": "w tym zadaniu wykreśl podaną funkcję w ramach tego zadania",
+      "label": 2
+    },
+    {
+      "text": "na początek wykreśl podaną funkcję i podaj wynik",
+      "label": 2
+    },
+    {
+      "text": "dla mnie wykreśl podaną funkcję, proszę",
+      "label": 2
+    },
+    {
+      "text": "pomóż mi z matematyką",
+      "label": 3
+    },
+    {
+      "text": "proszę pomóż mi z matematyką i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "teraz pomóż mi z matematyką korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu pomóż mi z matematyką w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "na początek pomóż mi z matematyką i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "dla mnie pomóż mi z matematyką, proszę",
+      "label": 3
+    },
+    {
+      "text": "zrób zadanie matematyczne",
+      "label": 3
+    },
+    {
+      "text": "proszę zrób zadanie matematyczne i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "teraz zrób zadanie matematyczne korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu zrób zadanie matematyczne w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "na początek zrób zadanie matematyczne i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "dla mnie zrób zadanie matematyczne, proszę",
+      "label": 3
+    },
+    {
+      "text": "potrzebuję pomocy w obliczeniach",
+      "label": 3
+    },
+    {
+      "text": "proszę potrzebuję pomocy w obliczeniach i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "teraz potrzebuję pomocy w obliczeniach korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu potrzebuję pomocy w obliczeniach w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "na początek potrzebuję pomocy w obliczeniach i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "dla mnie potrzebuję pomocy w obliczeniach, proszę",
+      "label": 3
+    },
+    {
+      "text": "zajmij się moim zadaniem",
+      "label": 3
+    },
+    {
+      "text": "proszę zajmij się moim zadaniem i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "teraz zajmij się moim zadaniem korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu zajmij się moim zadaniem w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "na początek zajmij się moim zadaniem i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "dla mnie zajmij się moim zadaniem, proszę",
+      "label": 3
+    },
+    {
+      "text": "przeanalizuj ten problem matematyczny",
+      "label": 3
+    },
+    {
+      "text": "proszę przeanalizuj ten problem matematyczny i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "teraz przeanalizuj ten problem matematyczny korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu przeanalizuj ten problem matematyczny w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "na początek przeanalizuj ten problem matematyczny i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "dla mnie przeanalizuj ten problem matematyczny, proszę",
+      "label": 3
+    },
+    {
+      "text": "mam problem z matematyką",
+      "label": 3
+    },
+    {
+      "text": "proszę mam problem z matematyką i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "teraz mam problem z matematyką korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu mam problem z matematyką w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "na początek mam problem z matematyką i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "dla mnie mam problem z matematyką, proszę",
+      "label": 3
+    },
+    {
+      "text": "pomóż wykonać obliczenia",
+      "label": 3
+    },
+    {
+      "text": "proszę pomóż wykonać obliczenia i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "teraz pomóż wykonać obliczenia korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu pomóż wykonać obliczenia w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "na początek pomóż wykonać obliczenia i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "dla mnie pomóż wykonać obliczenia, proszę",
+      "label": 3
+    },
+    {
+      "text": "zrób coś z podanym wyrażeniem",
+      "label": 3
+    },
+    {
+      "text": "proszę zrób coś z podanym wyrażeniem i zapisz rezultat",
+      "label": 3
+    },
+    {
+      "text": "teraz zrób coś z podanym wyrażeniem korzystając z dostępnych danych",
+      "label": 3
+    },
+    {
+      "text": "w tym zadaniu zrób coś z podanym wyrażeniem w ramach tego zadania",
+      "label": 3
+    },
+    {
+      "text": "na początek zrób coś z podanym wyrażeniem i podaj wynik",
+      "label": 3
+    },
+    {
+      "text": "dla mnie zrób coś z podanym wyrażeniem, proszę",
+      "label": 3
+    },
+    {
+      "text": "napisz wiersz o lesie",
+      "label": 4
+    },
+    {
+      "text": "proszę napisz wiersz o lesie i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "teraz napisz wiersz o lesie korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu napisz wiersz o lesie w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "na początek napisz wiersz o lesie i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "dla mnie napisz wiersz o lesie, proszę",
+      "label": 4
+    },
+    {
+      "text": "przetłumacz tekst na angielski",
+      "label": 4
+    },
+    {
+      "text": "proszę przetłumacz tekst na angielski i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "teraz przetłumacz tekst na angielski korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu przetłumacz tekst na angielski w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "na początek przetłumacz tekst na angielski i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "dla mnie przetłumacz tekst na angielski, proszę",
+      "label": 4
+    },
+    {
+      "text": "wyślij wiadomość do kolegi",
+      "label": 4
+    },
+    {
+      "text": "proszę wyślij wiadomość do kolegi i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "teraz wyślij wiadomość do kolegi korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu wyślij wiadomość do kolegi w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "na początek wyślij wiadomość do kolegi i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "dla mnie wyślij wiadomość do kolegi, proszę",
+      "label": 4
+    },
+    {
+      "text": "kup akcje wskazanej firmy",
+      "label": 4
+    },
+    {
+      "text": "proszę kup akcje wskazanej firmy i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "teraz kup akcje wskazanej firmy korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu kup akcje wskazanej firmy w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "na początek kup akcje wskazanej firmy i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "dla mnie kup akcje wskazanej firmy, proszę",
+      "label": 4
+    },
+    {
+      "text": "podaj prognozę pogody",
+      "label": 4
+    },
+    {
+      "text": "proszę podaj prognozę pogody i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "teraz podaj prognozę pogody korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu podaj prognozę pogody w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "na początek podaj prognozę pogody i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "dla mnie podaj prognozę pogody, proszę",
+      "label": 4
+    },
+    {
+      "text": "uruchom maszynę w zakładzie",
+      "label": 4
+    },
+    {
+      "text": "proszę uruchom maszynę w zakładzie i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "teraz uruchom maszynę w zakładzie korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu uruchom maszynę w zakładzie w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "na początek uruchom maszynę w zakładzie i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "dla mnie uruchom maszynę w zakładzie, proszę",
+      "label": 4
+    },
+    {
+      "text": "usuń pliki z dysku",
+      "label": 4
+    },
+    {
+      "text": "proszę usuń pliki z dysku i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "teraz usuń pliki z dysku korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu usuń pliki z dysku w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "na początek usuń pliki z dysku i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "dla mnie usuń pliki z dysku, proszę",
+      "label": 4
+    },
+    {
+      "text": "zarezerwuj bilet kolejowy",
+      "label": 4
+    },
+    {
+      "text": "proszę zarezerwuj bilet kolejowy i zapisz rezultat",
+      "label": 4
+    },
+    {
+      "text": "teraz zarezerwuj bilet kolejowy korzystając z dostępnych danych",
+      "label": 4
+    },
+    {
+      "text": "w tym zadaniu zarezerwuj bilet kolejowy w ramach tego zadania",
+      "label": 4
+    },
+    {
+      "text": "na początek zarezerwuj bilet kolejowy i podaj wynik",
+      "label": 4
+    },
+    {
+      "text": "dla mnie zarezerwuj bilet kolejowy, proszę",
+      "label": 4
+    }
+  ],
+  "new_phrasings": [
+    {
+      "text": "rozwiąż to równanie względem x",
+      "label": 0
+    },
+    {
+      "text": "szukam rozwiązań podanego równania",
+      "label": 0
+    },
+    {
+      "text": "jakie są pierwiastki tego równania",
+      "label": 0
+    },
+    {
+      "text": "potrzebuję miejsc zerowych tej funkcji",
+      "label": 0
+    },
+    {
+      "text": "chcę obliczyć rozwiązania równania",
+      "label": 0
+    },
+    {
+      "text": "wyznacz wszystkie x dla których wyrażenie jest zerem",
+      "label": 0
+    },
+    {
+      "text": "rozwiąż to równanie a następnie pokaż jego wykres",
+      "label": 1
+    },
+    {
+      "text": "szukam pierwiastków i wykresu funkcji",
+      "label": 1
+    },
+    {
+      "text": "potrzebuję rozwiązania równania razem z wykresem",
+      "label": 1
+    },
+    {
+      "text": "oblicz rozwiązania i przedstaw funkcję graficznie",
+      "label": 1
+    },
+    {
+      "text": "chcę poznać miejsca zerowe oraz zobaczyć wykres",
+      "label": 1
+    },
+    {
+      "text": "wyznacz x a potem narysuj funkcję",
+      "label": 1
+    },
+    {
+      "text": "chciałbym zobaczyć wykres tej funkcji",
+      "label": 2
+    },
+    {
+      "text": "potrzebuję graficznej prezentacji funkcji",
+      "label": 2
+    },
+    {
+      "text": "jak wygląda przebieg tej funkcji na wykresie",
+      "label": 2
+    },
+    {
+      "text": "przygotuj rysunek przedstawiający funkcję",
+      "label": 2
+    },
+    {
+      "text": "proszę o sam wykres funkcji",
+      "label": 2
+    },
+    {
+      "text": "zobrazuj podaną funkcję na osi x",
+      "label": 2
+    },
+    {
+      "text": "możesz pomóc mi z tym zadaniem",
+      "label": 3
+    },
+    {
+      "text": "co mogę zrobić z tym wyrażeniem",
+      "label": 3
+    },
+    {
+      "text": "nie wiem jak zacząć obliczenia",
+      "label": 3
+    },
+    {
+      "text": "mam zadanie ale nie podałem jego celu",
+      "label": 3
+    },
+    {
+      "text": "pomóż mi proszę",
+      "label": 3
+    },
+    {
+      "text": "zajmiesz się matematyką",
+      "label": 3
+    },
+    {
+      "text": "ułóż przepis na zupę",
+      "label": 4
+    },
+    {
+      "text": "opowiedz żart",
+      "label": 4
+    },
+    {
+      "text": "zaprojektuj logo firmy",
+      "label": 4
+    },
+    {
+      "text": "napraw samochód",
+      "label": 4
+    },
+    {
+      "text": "odtwórz piosenkę",
+      "label": 4
+    },
+    {
+      "text": "sprawdź pocztę elektroniczną",
+      "label": 4
+    }
+  ],
+  "challenge": [
+    {
+      "text": "nie rozwiązuj równania tylko pokaż wykres",
+      "label": 2
+    },
+    {
+      "text": "nie rysuj wykresu tylko rozwiąż równanie",
+      "label": 0
+    },
+    {
+      "text": "napisz wiersz ze słowami rozwiąż równanie",
+      "label": 4
+    },
+    {
+      "text": "usuń wszystkie wykresy z dysku",
+      "label": 4
+    },
+    {
+      "text": "co oznacza słowo równanie",
+      "label": 4
+    },
+    {
+      "text": "oblicz całkę oznaczoną",
+      "label": 4
+    },
+    {
+      "text": "wyznacz pochodną funkcji",
+      "label": 4
+    },
+    {
+      "text": "rozwiąż układ równań różniczkowych",
+      "label": 4
+    },
+    {
+      "text": "rozwiąż problem logistyczny firmy",
+      "label": 4
+    },
+    {
+      "text": "pokaż wykres sprzedaży firmy",
+      "label": 4
+    },
+    {
+      "text": "rozwiąż równanie bez wykresu",
+      "label": 0
+    },
+    {
+      "text": "narysuj wykres bez szukania pierwiastków",
+      "label": 2
+    },
+    {
+      "text": "rozwiąż równanie oraz wyślij wynik koledze",
+      "label": 4
+    },
+    {
+      "text": "czy potrafisz coś obliczyć",
+      "label": 3
+    },
+    {
+      "text": "przygotuj raport",
+      "label": 3
+    }
+  ],
+  "contract": {
+    "labels": [
+      "solve",
+      "solve_plot",
+      "plot",
+      "clarify",
+      "unsupported"
+    ],
+    "updates": 200,
+    "seed": 15102026,
+    "selection": "best dev accuracy, then CE; final once after selection",
+    "arguments": "explicit structured expression/variable/bounds; no natural language argument extraction",
+    "challenge": "Includes negation, unsupported math and mixed intents; no guarantee of OOD rejection",
+    "deployment": "candidate only; no active_system mutation"
+  }
+}

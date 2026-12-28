@@ -1,0 +1,1033 @@
+{
+  "exact": 18,
+  "total": 18,
+  "controls_exact": 13,
+  "controls_total": 13,
+  "logic_verified": true,
+  "question_rules_verified": true,
+  "native_morphology_imported": false,
+  "scope": "case questions over the current parsed context; dictionary constraints and neural answer emission",
+  "outputs": [
+    {
+      "context": "Ola interesuje się książką.",
+      "question": "Czym interesuje się Ola?",
+      "expected": "książką.",
+      "response": {
+        "text": "książką.",
+        "termination": "model_eos",
+        "token_ids": [
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          111,
+          200,
+          137,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 11,
+        "planned_tokens": 11,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "context_answers": [
+          "książką"
+        ],
+        "context_evidence": [
+          {
+            "value": "książką",
+            "clause": 0,
+            "entity": "e1",
+            "role": "object"
+          }
+        ],
+        "question_role": "object",
+        "question_all_tokens_assigned": true,
+        "reference_scope": "current_request"
+      },
+      "exact": true
+    },
+    {
+      "context": "Ewa interesuje się uczniem.",
+      "question": "Kim interesuje się Ewa?",
+      "expected": "uczniem.",
+      "response": {
+        "text": "uczniem.",
+        "termination": "model_eos",
+        "token_ids": [
+          121,
+          103,
+          126,
+          114,
+          109,
+          105,
+          113,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 8,
+        "planned_tokens": 8,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "context_answers": [
+          "uczniem"
+        ],
+        "context_evidence": [
+          {
+            "value": "uczniem",
+            "clause": 0,
+            "entity": "e1",
+            "role": "object"
+          }
+        ],
+        "question_role": "object",
+        "question_all_tokens_assigned": true,
+        "reference_scope": "current_request"
+      },
+      "exact": true
+    },
+    {
+      "context": "Ola czyta książkę.",
+      "question": "Kto czyta książkę?",
+      "expected": "Ola.",
+      "response": {
+        "text": "Ola.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 4,
+        "planned_tokens": 4,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "context_answers": [
+          "Ola"
+        ],
+        "context_evidence": [
+          {
+            "value": "Ola",
+            "clause": 0,
+            "entity": "e0",
+            "role": "subject"
+          }
+        ],
+        "question_role": "subject",
+        "question_all_tokens_assigned": true,
+        "reference_scope": "current_request"
+      },
+      "exact": true
+    },
+    {
+      "context": "Książkę czyta Ola.",
+      "question": "Kto czyta książkę?",
+      "expected": "Ola.",
+      "response": {
+        "text": "Ola.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 4,
+        "planned_tokens": 4,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "context_answers": [
+          "Ola"
+        ],
+        "context_evidence": [
+          {
+            "value": "Ola",
+            "clause": 0,
+            "entity": "e0",
+            "role": "subject"
+          }
+        ],
+        "question_role": "subject",
+        "question_all_tokens_assigned": true,
+        "reference_scope": "current_request"
+      },
+      "exact": true
+    },
+    {
+      "context": "Ola czyta książkę.",
+      "question": "Co czyta Ola?",
+      "expected": "książkę.",
+      "response": {
+        "text": "książkę.",
+        "termination": "model_eos",
+        "token_ids": [
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          111,
+          200,
+          157,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 11,
+        "planned_tokens": 11,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "context_answers": [
+          "książkę"
+        ],
+        "context_evidence": [
+          {
+            "value": "książkę",
+            "clause": 0,
+            "entity": "e1",
+            "role": "object"
+          }
+        ],
+        "question_role": "object",
+        "question_all_tokens_assigned": true,
+        "reference_scope": "current_request"
+      },
+      "exact": true
+    },
+    {
+      "context": "Ewa pomaga dziecku.",
+      "question": "Komu pomaga Ewa?",
+      "expected": "dziecku.",
+      "response": {
+        "text": "dziecku.",
+        "termination": "model_eos",
+        "token_ids": [
+          104,
+          126,
+          109,
+          105,
+          103,
+          111,
+          121,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 8,
+        "planned_tokens": 8,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "context_answers": [
+          "dziecku"
+        ],
+        "context_evidence": [
+          {
+            "value": "dziecku",
+            "clause": 0,
+            "entity": "e1",
+            "role": "object"
+          }
+        ],
+        "question_role": "object",
+        "question_all_tokens_assigned": true,
+        "reference_scope": "current_request"
+      },
+      "exact": true
+    },
+    {
+      "context": "Dziecku pomaga Ewa.",
+      "question": "Kto pomaga dziecku?",
+      "expected": "Ewa.",
+      "response": {
+        "text": "Ewa.",
+        "termination": "model_eos",
+        "token_ids": [
+          73,
+          123,
+          101,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 4,
+        "planned_tokens": 4,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "context_answers": [
+          "Ewa"
+        ],
+        "context_evidence": [
+          {
+            "value": "Ewa",
+            "clause": 0,
+            "entity": "e0",
+            "role": "subject"
+          }
+        ],
+        "question_role": "subject",
+        "question_all_tokens_assigned": true,
+        "reference_scope": "current_request"
+      },
+      "exact": true
+    },
+    {
+      "context": "Ola szuka książki.",
+      "question": "Czego szuka Ola?",
+      "expected": "książki.",
+      "response": {
+        "text": "książki.",
+        "termination": "model_eos",
+        "token_ids": [
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          111,
+          109,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 10,
+        "planned_tokens": 10,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "context_answers": [
+          "książki"
+        ],
+        "context_evidence": [
+          {
+            "value": "książki",
+            "clause": 0,
+            "entity": "e1",
+            "role": "object"
+          }
+        ],
+        "question_role": "object",
+        "question_all_tokens_assigned": true,
+        "reference_scope": "current_request"
+      },
+      "exact": true
+    },
+    {
+      "context": "Ewa widzi Olę.",
+      "question": "Kogo widzi Ewa?",
+      "expected": "Olę.",
+      "response": {
+        "text": "Olę.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          200,
+          157,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 5,
+        "planned_tokens": 5,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "context_answers": [
+          "Olę"
+        ],
+        "context_evidence": [
+          {
+            "value": "Olę",
+            "clause": 0,
+            "entity": "e1",
+            "role": "object"
+          }
+        ],
+        "question_role": "object",
+        "question_all_tokens_assigned": true,
+        "reference_scope": "current_request"
+      },
+      "exact": true
+    },
+    {
+      "context": "Ola nie czyta książki.",
+      "question": "Czego nie czyta Ola?",
+      "expected": "książki.",
+      "response": {
+        "text": "książki.",
+        "termination": "model_eos",
+        "token_ids": [
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          111,
+          109,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 10,
+        "planned_tokens": 10,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "context_answers": [
+          "książki"
+        ],
+        "context_evidence": [
+          {
+            "value": "książki",
+            "clause": 0,
+            "entity": "e1",
+            "role": "object"
+          }
+        ],
+        "question_role": "object",
+        "question_all_tokens_assigned": true,
+        "reference_scope": "current_request"
+      },
+      "exact": true
+    },
+    {
+      "context": "Ola nie czyta książki.",
+      "question": "Kto nie czyta książki?",
+      "expected": "Ola.",
+      "response": {
+        "text": "Ola.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 4,
+        "planned_tokens": 4,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "context_answers": [
+          "Ola"
+        ],
+        "context_evidence": [
+          {
+            "value": "Ola",
+            "clause": 0,
+            "entity": "e0",
+            "role": "subject"
+          }
+        ],
+        "question_role": "subject",
+        "question_all_tokens_assigned": true,
+        "reference_scope": "current_request"
+      },
+      "exact": true
+    },
+    {
+      "context": "Ola śpi. Ona czyta książkę.",
+      "question": "Kto czyta książkę?",
+      "expected": "Ola.",
+      "response": {
+        "text": "Ola.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 4,
+        "planned_tokens": 4,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "context_answers": [
+          "Ola"
+        ],
+        "context_evidence": [
+          {
+            "value": "Ola",
+            "clause": 1,
+            "entity": "e0",
+            "role": "subject"
+          }
+        ],
+        "question_role": "subject",
+        "question_all_tokens_assigned": true,
+        "reference_scope": "current_request"
+      },
+      "exact": true
+    },
+    {
+      "context": "Uczeń czyta książkę. On śpi.",
+      "question": "Kto śpi?",
+      "expected": "uczeń.",
+      "response": {
+        "text": "uczeń.",
+        "termination": "model_eos",
+        "token_ids": [
+          121,
+          103,
+          126,
+          105,
+          201,
+          136,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 7,
+        "planned_tokens": 7,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "context_answers": [
+          "uczeń"
+        ],
+        "context_evidence": [
+          {
+            "value": "uczeń",
+            "clause": 1,
+            "entity": "e0",
+            "role": "subject"
+          }
+        ],
+        "question_role": "subject",
+        "question_all_tokens_assigned": true,
+        "reference_scope": "current_request"
+      },
+      "exact": true
+    },
+    {
+      "context": "Ola czytała książkę.",
+      "question": "Kto czytał książkę?",
+      "expected": "Ola.",
+      "response": {
+        "text": "Ola.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 4,
+        "planned_tokens": 4,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "context_answers": [
+          "Ola"
+        ],
+        "context_evidence": [
+          {
+            "value": "Ola",
+            "clause": 0,
+            "entity": "e0",
+            "role": "subject"
+          },
+          {
+            "value": "Ola",
+            "clause": 0,
+            "entity": "e0",
+            "role": "subject"
+          },
+          {
+            "value": "Ola",
+            "clause": 0,
+            "entity": "e0",
+            "role": "subject"
+          }
+        ],
+        "question_role": "subject",
+        "question_all_tokens_assigned": true,
+        "reference_scope": "current_request"
+      },
+      "exact": true
+    },
+    {
+      "context": "Ola kupi książkę.",
+      "question": "Co kupi Ola?",
+      "expected": "książkę.",
+      "response": {
+        "text": "książkę.",
+        "termination": "model_eos",
+        "token_ids": [
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          111,
+          200,
+          157,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 11,
+        "planned_tokens": 11,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "context_answers": [
+          "książkę"
+        ],
+        "context_evidence": [
+          {
+            "value": "książkę",
+            "clause": 0,
+            "entity": "e1",
+            "role": "object"
+          }
+        ],
+        "question_role": "object",
+        "question_all_tokens_assigned": true,
+        "reference_scope": "current_request"
+      },
+      "exact": true
+    },
+    {
+      "context": "Ola czyta książkę. Ewa czyta książkę.",
+      "question": "Kto czyta książkę?",
+      "expected": "Ola, Ewa.",
+      "response": {
+        "text": "Ola, Ewa.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          48,
+          36,
+          73,
+          123,
+          101,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 9,
+        "planned_tokens": 9,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "context_answers": [
+          "Ola",
+          "Ewa"
+        ],
+        "context_evidence": [
+          {
+            "value": "Ola",
+            "clause": 0,
+            "entity": "e0",
+            "role": "subject"
+          },
+          {
+            "value": "Ewa",
+            "clause": 1,
+            "entity": "e2",
+            "role": "subject"
+          }
+        ],
+        "question_role": "subject",
+        "question_all_tokens_assigned": true,
+        "reference_scope": "current_request"
+      },
+      "exact": true
+    },
+    {
+      "context": "Ola czyta książkę. Ola czyta książkę.",
+      "question": "Kto czyta książkę?",
+      "expected": "Ola.",
+      "response": {
+        "text": "Ola.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 4,
+        "planned_tokens": 4,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "context_answers": [
+          "Ola"
+        ],
+        "context_evidence": [
+          {
+            "value": "Ola",
+            "clause": 0,
+            "entity": "e0",
+            "role": "subject"
+          },
+          {
+            "value": "Ola",
+            "clause": 1,
+            "entity": "e0",
+            "role": "subject"
+          }
+        ],
+        "question_role": "subject",
+        "question_all_tokens_assigned": true,
+        "reference_scope": "current_request"
+      },
+      "exact": true
+    },
+    {
+      "context": "Ola nie czyta książki. Ewa czyta książkę.",
+      "question": "Kto czyta książkę?",
+      "expected": "Ewa.",
+      "response": {
+        "text": "Ewa.",
+        "termination": "model_eos",
+        "token_ids": [
+          73,
+          123,
+          101,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 4,
+        "planned_tokens": 4,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "context_answers": [
+          "Ewa"
+        ],
+        "context_evidence": [
+          {
+            "value": "Ewa",
+            "clause": 1,
+            "entity": "e2",
+            "role": "subject"
+          }
+        ],
+        "question_role": "subject",
+        "question_all_tokens_assigned": true,
+        "reference_scope": "current_request"
+      },
+      "exact": true
+    }
+  ],
+  "controls": [
+    {
+      "context": "Ola interesuje się książką.",
+      "question": "Czym interesuje Ola?",
+      "response": {
+        "status": "needs_clarification",
+        "text": "",
+        "reason": "question_reflexive_marker_required"
+      },
+      "exact": true
+    },
+    {
+      "context": "Ola czyta książkę.",
+      "question": "Co czyta się Ola?",
+      "response": {
+        "status": "needs_clarification",
+        "text": "",
+        "reason": "question_unexpected_reflexive_marker"
+      },
+      "exact": true
+    },
+    {
+      "context": "Ola czyta książkę.",
+      "question": "Komu pomaga Ola?",
+      "response": {
+        "status": "needs_data",
+        "text": "",
+        "reason": "no_matching_context_fact",
+        "question_role": "object",
+        "case_conflicts": []
+      },
+      "exact": true
+    },
+    {
+      "context": "Ola czyta książkę.",
+      "question": "Kto nie czyta książki?",
+      "response": {
+        "status": "needs_data",
+        "text": "",
+        "reason": "no_matching_context_fact",
+        "question_role": "subject",
+        "case_conflicts": []
+      },
+      "exact": true
+    },
+    {
+      "context": "Ola czytała książkę.",
+      "question": "Kto czyta książkę?",
+      "response": {
+        "status": "needs_data",
+        "text": "",
+        "reason": "no_matching_context_fact",
+        "question_role": "subject",
+        "case_conflicts": []
+      },
+      "exact": true
+    },
+    {
+      "context": "Ola czyta książkę. Ola nie czyta książki.",
+      "question": "Kto czyta książkę?",
+      "response": {
+        "status": "needs_clarification",
+        "text": "",
+        "reason": "contradictory_context_facts"
+      },
+      "exact": true
+    },
+    {
+      "context": "Ola czyta książkę. Ola nie czyta książki.",
+      "question": "Co czyta Ola?",
+      "response": {
+        "status": "needs_clarification",
+        "text": "",
+        "reason": "contradictory_context_facts"
+      },
+      "exact": true
+    },
+    {
+      "context": "Ola czyta książkę.",
+      "question": "Co czyta Ola jutro?",
+      "response": {
+        "status": "needs_grammar_rule",
+        "text": "",
+        "reason": "question_modifier_scope_not_enabled"
+      },
+      "exact": true
+    },
+    {
+      "context": "Ola czyta książkę.",
+      "question": "Co qzxnowe Ola?",
+      "response": {
+        "status": "needs_inflection_data",
+        "text": "",
+        "reason": "question_unknown_words",
+        "words": [
+          "qzxnowe"
+        ]
+      },
+      "exact": true
+    },
+    {
+      "context": "Ola czyta książkę.",
+      "question": "Kto nie Ola czyta?",
+      "response": {
+        "status": "needs_clarification",
+        "text": "",
+        "reason": "question_negation_scope_required"
+      },
+      "exact": true
+    },
+    {
+      "context": "Książka leży.",
+      "question": "Kto leży?",
+      "response": {
+        "status": "needs_clarification",
+        "text": "",
+        "reason": "person_meaning_not_confirmed",
+        "candidates": [
+          {
+            "clause": 0,
+            "entity": "e0"
+          }
+        ]
+      },
+      "exact": true
+    },
+    {
+      "context": "Ola czyta książkę.",
+      "question": "Dlaczego czyta Ola?",
+      "response": {
+        "status": "needs_grammar_rule",
+        "text": "",
+        "reason": "question_word_not_enabled",
+        "word": "dlaczego"
+      },
+      "exact": true
+    },
+    {
+      "context": "Ewa widzi Olę. Ona czyta.",
+      "question": "Kto czyta?",
+      "response": {
+        "status": "needs_clarification",
+        "text": "",
+        "reason": "reference_ambiguous",
+        "candidates": [
+          "e0",
+          "e1"
+        ],
+        "pronoun": "ona",
+        "clause": 1
+      },
+      "exact": true
+    }
+  ]
+}

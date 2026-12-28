@@ -1,0 +1,61 @@
+{
+  "passed": true,
+  "records": [
+    {
+      "input": "Odejmij 3 od 10",
+      "answer": "7",
+      "native": true
+    },
+    {
+      "report_replay": "reproduced"
+    },
+    {
+      "input": "Od 3 odejmij 10",
+      "answer": "-7",
+      "native": true
+    },
+    {
+      "input": "Multiply 3 by 4, then subtract 2",
+      "answer": "10",
+      "native": true
+    },
+    {
+      "input": "Dodaj 0,1 do 0,2",
+      "answer": "3/10 ≈ 0.300000000000000",
+      "native": true
+    },
+    {
+      "input": "Nie dodaj 3 do 4",
+      "status": "needs_clarification"
+    },
+    {
+      "input": "Dodaj 3 do 4 lub 7",
+      "status": "needs_clarification"
+    },
+    {
+      "input": "Podziel 2 przez 0",
+      "status": "needs_clarification"
+    },
+    {
+      "input": "Read: Anna has a telescope but John does not have a microscope.\nQuestion: Does John have a microscope?",
+      "answer": "No. John does not have a microscope."
+    },
+    {
+      "geometry_retained": true,
+      "answer": "Pole wynosi 9 cm²."
+    },
+    {
+      "two_numbers_retained": true,
+      "solutions": [
+        {
+          "x": "5",
+          "y": "8"
+        },
+        {
+          "x": "8",
+          "y": "5"
+        }
+      ]
+    }
+  ]
+}

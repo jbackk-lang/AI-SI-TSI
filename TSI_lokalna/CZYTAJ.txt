@@ -1,0 +1,13 @@
+﻿TSI Math Validator Portable — Windows x64 — 2026-11-03
+
+1. Rozpakuj cały ZIP.
+2. Uruchom START.bat lub URUCHOM.bat.
+3. Zamknięcie: ZATRZYMAJ.bat lub ZAMKNIJ.bat.
+Przenoś cały folder. Python, biblioteki, kod i używane modele są w paczce.
+Dane uczniów, hasła i historia nie są dołączone. Przy pierwszym wejściu ustaw własny klucz nauczyciela.
+Dane użytkownika powstają w app/runtime i tsi_general/runtime.
+Tryb sali: SIEC_SZKOLNA.md i URUCHOM_KLASE.bat.
+OCR obrazów korzysta z Windows OCR i zainstalowanych języków systemu.
+Konsultant internetowy wymaga własnego klucza i internetu.
+Model rozmowy źródłowej: TSI-grounded-step-5217.
+Większy wariant 21,73 mln pozostaje w treningu i nie jest wydaniem tej paczki.
