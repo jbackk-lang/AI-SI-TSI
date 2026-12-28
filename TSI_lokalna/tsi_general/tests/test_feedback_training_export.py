@@ -54,3 +54,5 @@ class FeedbackTrainingExportTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+# Regression coverage for explicit opt-in, provenance, and non-overwrite guarantees.
