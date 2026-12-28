@@ -60,6 +60,8 @@ class AnswerFeedbackTests(unittest.TestCase):
         self.feedback.save(self.session, self.profile, ref, "Wersja B.")
         self.assertEqual(self.feedback.lookup(self.profile, "Kiedy urodziła się Ada Lovelace?")["state"], "conflict")
         self.feedback.resolve(self.profile, first["id"])
+        with self.store.connect() as db:
+            print("DEBUG FEEDBACK ROWS", db.execute("SELECT id,profile,question_key,state FROM answer_feedback").fetchall())
         result = self.feedback.lookup(self.profile, "Kiedy urodziła się Ada Lovace?")
         self.assertEqual(result["answer"], "Wersja A.")
 
