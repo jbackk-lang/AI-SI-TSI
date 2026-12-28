@@ -1,7 +1,7 @@
 # TSI 1.4 recovered source vs AI-SI-TSI comparison
 
 - This is a read-only comparison. No recovered module has been substituted into the active application.
-- Comparison uses SHA-256 of source bytes and basename-based candidate matching.
+- Comparison uses SHA-256 after normalizing CRLF/LF line endings and basename-based candidate matching.
 - Recovered Python files: **593**
 - Exact byte-identical matches in existing repository: **157**
 - Same basename but different content: **381**
