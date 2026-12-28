@@ -1,11 +1,16 @@
 import tempfile
 import unittest
+import json
+import threading
+import http.client
 from pathlib import Path
+from unittest.mock import patch
 
 from store import Store
 from context_memory import memory
 from answer_feedback import AnswerFeedbackMemory
 from assistant import Assistant
+import server as tsi_server
 
 
 class AnswerFeedbackTests(unittest.TestCase):
@@ -63,6 +68,50 @@ class AnswerFeedbackTests(unittest.TestCase):
         self.assertEqual(result["status"], "user_corrected_answer")
         self.assertEqual(result["answer"], "Urodziła się 10 grudnia 1815 roku.")
         self.assertFalse(result["correction_memory"]["verified_as_fact"])
+
+    def test_feedback_http_endpoint_saves_to_the_same_memory_profile(self):
+        class FakeApp:
+            RUNTIME_REVISION = "feedback-http-test"
+            def __init__(self, root):
+                self.store = Store(Path(root) / "runtime" / "memory.sqlite")
+
+        with tempfile.TemporaryDirectory() as root:
+            app = FakeApp(root)
+            session = "s" * 43
+            profile = "p" * 43
+            response_ref = memory(type("App", (), {"store": app.store})(), session).response(
+                "Jaki jest wynik testowego pytania?",
+                {"answer": "Pierwotna odpowiedź.", "status": "ready"}
+            )
+            with patch.object(tsi_server, "Assistant", return_value=app):
+                httpd = tsi_server.make_server(0, root=root)
+            worker = threading.Thread(target=httpd.serve_forever, daemon=True)
+            worker.start()
+            try:
+                payload = json.dumps({
+                    "response_ref": response_ref,
+                    "correction": "Poprawiona odpowiedź."
+                })
+                connection = http.client.HTTPConnection("127.0.0.1", httpd.server_port, timeout=5)
+                connection.request(
+                    "POST", "/api/feedback", body=payload,
+                    headers={
+                        "Content-Type": "application/json",
+                        "Origin": f"http://127.0.0.1:{httpd.server_port}",
+                        "Cookie": f"tsi_universal_session={session}; tsi_memory_profile={profile}"
+                    }
+                )
+                response = connection.getresponse()
+                result = json.loads(response.read())
+                connection.close()
+                self.assertEqual(response.status, 200)
+                self.assertEqual(result["state"], "approved_by_user")
+                recalled = AnswerFeedbackMemory(app.store).lookup(profile, "Jaki jest wynik testowego pytania?")
+                self.assertEqual(recalled["answer"], "Poprawiona odpowiedź.")
+            finally:
+                httpd.shutdown()
+                httpd.server_close()
+                worker.join(timeout=5)
 
     def test_latest_explicit_correction_supersedes_older_one(self):
         ref = {"id": self.ref["id"], "revision": self.ref["revision"]}
