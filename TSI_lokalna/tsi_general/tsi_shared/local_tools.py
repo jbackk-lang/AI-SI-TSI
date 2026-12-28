@@ -7,7 +7,7 @@ from .goal_tools import integration,math_goal
 def local_handlers():
  app=Path(__file__).resolve().parents[1];config=integration();handlers={'math.goal':math_goal}
  signal_root=(app/config['signal_root']).resolve() if config.get('signal_root') else None
- if signal_root and (signal_root/'signal_analysis.py').is_file():
+ if signal_root and (signal_root/'signal_analysis.py').is_file() and (signal_root/'artifacts/signal_analysis/active.json').is_file():
   cache={}
   def signal(slots):
    version=hashlib.sha256((signal_root/'artifacts/signal_analysis/active.json').read_bytes()).hexdigest()
