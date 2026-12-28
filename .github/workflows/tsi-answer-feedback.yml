@@ -11,7 +11,9 @@ on:
       - "TSI_lokalna/tsi_general/assistant.py"
       - "TSI_lokalna/tsi_general/context_memory.py"
       - "TSI_lokalna/tsi_general/store.py"
-      - "TSI_lokalna/tsi_general/tests/test_answer_feedback.py"\n      - "TSI_lokalna/tsi_general/feedback_training_export.py"\n      - "TSI_lokalna/tsi_general/tests/test_feedback_training_export.py"
+      - "TSI_lokalna/tsi_general/tests/test_answer_feedback.py"
+      - "TSI_lokalna/tsi_general/feedback_training_export.py"
+      - "TSI_lokalna/tsi_general/tests/test_feedback_training_export.py"
       - ".github/workflows/tsi-answer-feedback.yml"
   pull_request:
     paths:
@@ -22,6 +24,8 @@ on:
       - "TSI_lokalna/tsi_general/context_memory.py"
       - "TSI_lokalna/tsi_general/store.py"
       - "TSI_lokalna/tsi_general/tests/test_answer_feedback.py"
+      - "TSI_lokalna/tsi_general/feedback_training_export.py"
+      - "TSI_lokalna/tsi_general/tests/test_feedback_training_export.py"
       - ".github/workflows/tsi-answer-feedback.yml"
 
 jobs:
