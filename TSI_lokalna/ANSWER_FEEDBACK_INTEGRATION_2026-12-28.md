@@ -40,7 +40,7 @@ Dodano brakujący, jawny cykl korekty odpowiedzi, wykorzystujący istniejący ma
 ## Weryfikacja
 
 - Składnia nowego modułu `answer_feedback.py`: sprawdzona przez parser AST.
-- GitHub Actions: **6/6 testów przechodzi** (push run `52378488815`, PR run `52378511041`).
+- GitHub Actions: **6/6 testów przechodzi** dla bieżącej integracji (push run `52378743290`, commit `42c21349f0bf3d99a346b001f65b9ae26f3bb958`).
 - Test obejmuje również faktyczne wywołanie `Assistant.handle`, które zwraca zapisaną korektę przed zwykłym routingiem.
 - Testy obejmują izolację profili, dokładność dopasowania, wybór najnowszej jawnej korekty, walidację referencji i brak dopasowania dla podobnego, ale innego pytania.
 - Pełny zestaw testów repozytorium i test uruchomionej aplikacji Windows nie były jeszcze wykonywane.
