@@ -29,7 +29,7 @@ def export_feedback_dataset(store, output_path, *, confirm_user_approved_data=Fa
 
     temporary = destination.with_name(destination.name + ".tmp")
     try:
-        with temporary.open("x", encoding="utf-8", newline="\\n") as stream:
+        with temporary.open("x", encoding="utf-8", newline="\n") as stream:
             for feedback_id, question, answer, created in rows:
                 record = {
                     "schema": "tsi.feedback-example/1",
@@ -44,7 +44,7 @@ def export_feedback_dataset(store, output_path, *, confirm_user_approved_data=Fa
                     },
                     "training_eligible": False
                 }
-                stream.write(json.dumps(record, ensure_ascii=False, sort_keys=True) + "\\n")
+                stream.write(json.dumps(record, ensure_ascii=False, sort_keys=True) + "\n")
             stream.flush()
             os.fsync(stream.fileno())
         # Atomic creation; never replace an existing dataset.
