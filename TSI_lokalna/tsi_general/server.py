@@ -104,12 +104,16 @@ def make_server(port=8791,root=ROOT,cookie_prefix='tsi',shutdown_grace=10):
       result=app.incubator().manage(self.memory_profile_id,data,session=session)
      elif self.path=='/api/feedback':
       from answer_feedback import AnswerFeedbackMemory
-      result=AnswerFeedbackMemory(app.store).save(session,self.memory_profile_id,data.get('response_ref'),data.get('correction',''),data.get('note',''))
+      feedback=AnswerFeedbackMemory(app.store)
+      if data.get('action')=='resolve':
+       result=feedback.resolve(self.memory_profile_id,data.get('id'))
+      else:
+       result=feedback.save(session,self.memory_profile_id,data.get('response_ref'),data.get('correction',''),data.get('note',''))
      elif self.path=='/api/material':
       from document_material import manage
       result=manage(app,data,session)
      else:result=app.upload(data.get('files')) if self.path=='/api/upload' else app.handle(data,session,memory_profile=self.memory_profile_id)
-    if self.path=='/api/message' and isinstance(result,dict) and not result.get('feedback_ref'):
+    if self.path=='/api/message' and isinstance(result,dict) and not result.get('feedback_ref') and not result.get('self_validation_request'):
      from context_memory import memory
      result['feedback_ref']=memory(app,session).response(data.get('text',''),result)
     if self.path in ('/api/message','/api/teacher'):
