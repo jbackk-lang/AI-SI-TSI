@@ -450,6 +450,11 @@
       "sha256": "32e24411e33036e487287fdbce3cc5b8c64871df8b393ee74fa9604b3d654f07"
     },
     {
+      "path": "TSI/docs/licenses/morfeusz/LICENSE-MORFEUSZ-SGJP.txt",
+      "bytes": 1828,
+      "sha256": "4439e58864462a9979cc701879aada61be78d221c37463892d55fe3578623bb4"
+    },
+    {
       "path": "TSI/document_extract.py",
       "bytes": 3099,
       "sha256": "c7e64ba4a7c7ee43e7335c7058f6054ec007862906b2796da4a899b4a361415e"
@@ -503,6 +508,21 @@
       "path": "TSI/grounded_sentence_service.py",
       "bytes": 11365,
       "sha256": "a320e1f170b9a04881ad793292888d94d4e256c28a766c0779939b3ccc32d9c6"
+    },
+    {
+      "path": "TSI/integrated_math/code/manager/vendor/sacremoses-0.1.1.dist-info/LICENSE",
+      "bytes": 1066,
+      "sha256": "efe03a5e303b216ad2008b100da2ac2fbe6aa3ca442f2cfb931227f996fd2ebe"
+    },
+    {
+      "path": "TSI/integrated_math/code/math_validator/LICENSE",
+      "bytes": 1070,
+      "sha256": "78819e6ccc4b357ea856d795d25aec25d7712b35c12901b83ff6aceaec41d590"
+    },
+    {
+      "path": "TSI/integrated_math/code/math_validator/LICENSE.txt",
+      "bytes": 148,
+      "sha256": "04df07fa4b324172ac6cd44f8a740ba1456e3c70d6d9c78609f3f6ae1c920dd6"
     },
     {
       "path": "TSI/knowledge_service.py",
@@ -773,6 +793,11 @@
       "path": "TSI/training/controlled-dialogue-2026-10-22/README.md",
       "bytes": 1245,
       "sha256": "65ce8540c021061bcf2346734b0df81b0676e959bb1020b74e95b362c7b5b9fc"
+    },
+    {
+      "path": "TSI/training/controlled-dialogue-2026-10-22/SOURCE_LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
     },
     {
       "path": "TSI/training/controlled-dialogue-2026-10-22/SOURCE_README.md",
@@ -1478,6 +1503,11 @@
       "path": "TSI/training/open-dialogue-2026-10-21/RESULT.md",
       "bytes": 1221,
       "sha256": "f41c9d4bf5cea7d78d9618f6058cdbd1dcdc7272df084c07af0b9b515174f00b"
+    },
+    {
+      "path": "TSI/training/open-dialogue-2026-10-21/SOURCE_LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
     },
     {
       "path": "TSI/training/open-dialogue-2026-10-21/SOURCE_README.md",
@@ -2963,6 +2993,11 @@
       "path": "TSI/truth_readout_toggle.py",
       "bytes": 691,
       "sha256": "a51c91b7e0d320feacc0d9462266893d0bba0c79b628409aeb0ced3fa7edeb7f"
+    },
+    {
+      "path": "TSI/tsi_modules.json",
+      "bytes": 400,
+      "sha256": "0674f1d8f4a53e87a9d2399093ccbf4681ba2f31a44549978857e4d57440cb91"
     },
     {
       "path": "TSI/tsi_shared/__init__.py",
