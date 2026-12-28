@@ -85,3 +85,24 @@ Przejrzano również `train_dialogue_readout.py`. Jest lepszym wzorcem protokoł
 Nie można jeszcze uruchomić ani tego skryptu, ani `train_memory_rehearsal_v2.py` z samego obecnego branchu: wymagane wejścia `tsi_native/joint-rehearsal-protected-v1/candidate.pt` i `tsi_native/open-dialogue-2026-10-21/curated.json` nie znajdują się pod wskazanymi ścieżkami w repozytorium. Aktywny H512 checkpoint wskazany przez `active_system.json` jest innym artefaktem; nie zakładam zgodności formatu i nie podmieniam go automatycznie.
 
 Wniosek: źródło brakującego modułu zostało odzyskane i zweryfikowane, ale nie ma jeszcze kompletu właściwego checkpointu oraz danych rehearsal, więc dynamiczny test importu/treningu musi poczekać na te dokładne wejścia. Nie wolno zastępować ich checkpointem aktywnym tylko po to, aby skrypt ruszył.
+
+
+## Aktualizacja: odzyskanie pakietu danych z Library — 2026-12-28
+
+Przeszukano również Library i odnaleziono plik `TSI.part006` (153 922 279 B). Central directory zawiera 5611 wpisów, w tym dokładnie potrzebne materiały:
+
+- `TSI/training/open-dialogue-2026-10-21/curated.json` — 38 452 B;
+- `TSI/training/open-dialogue-2026-10-21/run-v2/candidate.pt` — 40 944 075 B;
+- `TSI/training/open-dialogue-2026-10-21/run-v2/best.pt` — 40 921 572 B;
+- `TSI/training/joint-rehearsal-2026-10-21/artifacts/model.pt` — 40 944 075 B;
+- `TSI/training/joint-rehearsal-2026-10-21/artifacts/rollback.pt` — 40 606 463 B;
+- `TSI/training/joint-rehearsal-2026-10-21/artifacts/last-optimizer.pt` — 637 079 B;
+- `TSI/training/joint-rehearsal-2026-10-21/results/dataset.json` — 176 822 B.
+
+To ważne: dane nie są nieobecne w materiałach użytkownika. Znajdują się w dużym, wieloczęściowym archiwum. Jednak w Library dostępny jest obecnie tylko plik `TSI.part006`; pozostałych części nie ma na liście plików. Sam fragment nie jest samodzielnym ZIP-em: central directory wskazuje pozycje w poprzednich woluminach, a próby odczytu tych wpisów kończą się błędem brakującego zakresu. Nie da się więc jeszcze bezpiecznie wyodrębnić bajtów checkpointów ani danych.
+
+Istotna korekta ścieżek: archiwum używa nazw `training/open-dialogue-2026-10-21` oraz `training/joint-rehearsal-2026-10-21/artifacts/model.pt`; nie używa ścieżek `tsi_native/open-dialogue-2026-10-21` i `joint-rehearsal-protected-v1/candidate.pt`, które zakłada skrypt rehearsal v2. Nie wolno po prostu przemianować `model.pt` na `candidate.pt` — trzeba odczytać checkpoint i sprawdzić jego format, klucze, wymiary oraz zgodność z `restore_joint` i skryptem treningowym.
+
+Archiwum `TSI_1_4_oryginalne_zrodla_samonaprawy.zip` jest kompletne (19 wpisów), ale zawiera źródła .py i manifest SHA-256, nie checkpointy ani korpus open-dialogue. Pozostałe dostępne archiwa aplikacji zawierają inne eksperymenty (m.in. rehearsal capacity i pilot READ), nie zastępują powyższych wejść.
+
+**Status:** odnaleziono właściwe dane i kandydackie checkpointy na poziomie indeksu archiwum; nie odczytano jeszcze ich zawartości. Trening nadal nie został uruchomiony, a aktywne wagi i `active_system.json` pozostają bez zmian. Następny wymagany element to pozostałe woluminy `TSI.part001`–`TSI.part005` (lub pełne, scalone archiwum TSI), aby można było zweryfikować i odtworzyć checkpointy.
