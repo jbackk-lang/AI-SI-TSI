@@ -87,26 +87,6 @@ class AnswerFeedbackMemory:
             "weights_changed": False
         }
 
-    def resolve(self, profile, feedback_id):
-        if not isinstance(feedback_id, str) or not re.fullmatch(r"[a-f0-9]{32}", feedback_id):
-            raise ValueError("Nieprawidłowy identyfikator poprawki.")
-        with closing(self.store.connect()) as db, db:
-            row = db.execute(
-                "SELECT question_key FROM answer_feedback WHERE id=? AND profile=? AND state='approved_by_user'",
-                (feedback_id, profile)
-            ).fetchone()
-            if not row:
-                raise ValueError("Nie znaleziono zatwierdzonej poprawki dla tego profilu.")
-            db.execute(
-                "UPDATE answer_feedback SET state='superseded' WHERE profile=? AND question_key=? AND state='approved_by_user'",
-                (profile, row[0])
-            )
-            db.execute(
-                "UPDATE answer_feedback SET state='approved_by_user' WHERE id=? AND profile=?",
-                (feedback_id, profile)
-            )
-        return {"status": "resolved", "selected_id": feedback_id, "weights_changed": False}
-
     def lookup(self, profile, question):
         key = normalize_question(question)
         if not key:
@@ -114,21 +94,12 @@ class AnswerFeedbackMemory:
         with closing(self.store.connect()) as db:
             candidates = db.execute(
                 "SELECT id,question,corrected_answer,created,note,state,question_key FROM answer_feedback "
-                "WHERE profile=? ORDER BY created",
+                "WHERE profile=? ORDER BY created,rowid",
                 (profile,)
             ).fetchall()
-        print("DEBUG CANDIDATES", repr(profile), repr(key), candidates)
         rows = [row[:5] for row in candidates if row[5] == "approved_by_user" and row[6] == key]
-        print("DEBUG FILTERED", rows)
         if not rows:
             return None
-        answers = {row[2] for row in rows}
-        if len(answers) != 1:
-            return {
-                "state": "conflict",
-                "count": len(rows),
-                "corrections": [{"id": row[0], "answer": row[2], "created": row[3]} for row in rows]
-            }
         row = rows[-1]
         return {
             "state": "approved_by_user",
@@ -138,5 +109,6 @@ class AnswerFeedbackMemory:
             "note": row[4],
             "match": "exact_normalized_question",
             "authority": "user_provided_correction",
-            "verified_as_fact": False
+            "verified_as_fact": False,
+            "supersedes_previous": len(rows) > 1
         }
