@@ -109,6 +109,7 @@ class AnswerFeedbackTests(unittest.TestCase):
                 recalled = AnswerFeedbackMemory(app.store).lookup(profile, "Jaki jest wynik testowego pytania?")
                 self.assertEqual(recalled["answer"], "Poprawiona odpowiedź.")
             finally:
+                httpd.lifecycle_finished = True
                 httpd.shutdown()
                 httpd.server_close()
                 worker.join(timeout=5)
