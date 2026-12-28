@@ -38,9 +38,15 @@ jobs:
           root = Path("TSI_lokalna")
           native = root / "tsi_native"
           runtime = root / "app/tsi_shared/dual_task_runtime"
-          expected = "90f6913be1ac2fbe98796831cefb5912e5f4f2ac569757c801a159c90de8f18d"
+          expected = {
+              "joint_core.py": "90f6913be1ac2fbe98796831cefb5912e5f4f2ac569757c801a159c90de8f18d",
+              "dialogue_readout.py": "f7bb5e50aa28b747ef13d6fdaf49b8dd854fc16cf25baf0f361618cc06dbec9c",
+              "learning_controller.py": "5e720fb3b4882f9582f037e431d4382067782795a54be5f7170b27cd92c5cbfa",
+          }
           source = native / "joint_core.py"
-          assert hashlib.sha256(source.read_bytes()).hexdigest() == expected
+          for filename, digest in expected.items():
+              actual = hashlib.sha256((native / filename).read_bytes()).hexdigest()
+              assert actual == digest, f"Original handoff checksum mismatch: {filename} {actual}"
           assert (runtime / "joint_core.py").read_bytes() == source.read_bytes()
 
           for folder in (native, runtime):
@@ -60,5 +66,5 @@ jobs:
           ]
           assert "restore_joint" in imports
           assert (native / "joint_core.py").is_file()
-          print("Original joint_core SHA-256 verified; both runtime copies match; imports and dependencies present.")
+          print("Original joint_core, dialogue_readout and learning_controller checksums verified; both joint_core copies match; imports and dependencies present.")
           PY
