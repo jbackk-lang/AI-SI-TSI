@@ -1,0 +1,5817 @@
+{
+  "schema": "tsi.quantity_communication/2",
+  "seed": 29,
+  "epochs": 75,
+  "parameters": 86059,
+  "seconds": 16.77,
+  "initial_test": {
+    "total": 95,
+    "exact": 0,
+    "meaning_preserved": 0,
+    "reader_meaning_correct": 0,
+    "reader_slots_correct": 0,
+    "cases": [
+      {
+        "id": 5,
+        "expected": "wartość promienia to 7 cm .",
+        "generated": "promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 8,
+        "expected": "ile wynosi promień w cm ?",
+        "generated": ". mm² m³ h nie promień promień promień promień promień promień promień promień promień promień promień promień promień",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 13,
+        "expected": "wartość promienia nie jest równa 2 cm .",
+        "generated": "mg to . m³ min h nie promień promień promień . . . 12 m³ m³ h min",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 18,
+        "expected": "promień nie wynosi 12 cm .",
+        "generated": ". m³ min h nie promień promień promień promień promień promień promień promień promień . . . 12",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 21,
+        "expected": "wartość promienia to 2 m .",
+        "generated": "mg ile ile to . m³ h min h h min m czasu cm² czasu cm² czasu promień",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 26,
+        "expected": "promień wynosi 12 m .",
+        "generated": "ile ile ile to ile ile to ile ile to mm g ile ile ile to ile ile",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 31,
+        "expected": "podaj wartość promienia w m .",
+        "generated": "mg . 12 promienia 12 promienia 12 promienia 12 promienia 12 promienia 12 promienia 12 promienia 12 promienia",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 34,
+        "expected": "promień nie wynosi 3 m .",
+        "generated": "mg . 12 m³ m³ h min cm² czasu objętości mm² m³ min objętości mm² nie mm² g",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 42,
+        "expected": "promień wynosi 3 mm .",
+        "generated": "mg równa promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 52,
+        "expected": "promień nie wynosi 2 mm .",
+        "generated": "mg masa masa mm² nie promień promień promień promień promień . . 12 m³ m³ h m³ h",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 57,
+        "expected": "wartość promienia nie jest równa 7 mm .",
+        "generated": "promień . min m jaka czasu objętości nie promień promień . . min jaka czasu objętości nie promień",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 62,
+        "expected": "wysokość wynosi 3 cm .",
+        "generated": "ile ile to . m³ s czasu objętości mm² nie promień promień promień promień promień promień promień promień",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 67,
+        "expected": "wartość wysokości to 12 cm .",
+        "generated": "ile ile to . ile ile to to mm g ile ile to to g ile to ile",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 77,
+        "expected": "wartość wysokości nie jest równa 7 cm .",
+        "generated": "promień promień . . 12 m s g min m objętości objętości nie promień . . 12 m",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 85,
+        "expected": "wartość wysokości to 7 m .",
+        "generated": "ile ile to . m³ h min h m h min m h min m h min m",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 88,
+        "expected": "ile wynosi wysokość w m ?",
+        "generated": "ile ile to . . 12 promienia 12 promienia 12 promienia 12 promienia 12 promienia 12 promienia 12",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 93,
+        "expected": "wartość wysokości nie jest równa 2 m .",
+        "generated": "mg masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 98,
+        "expected": "wysokość nie wynosi 12 m .",
+        "generated": "pole ile ile to . s s s s s s s s s s s s s",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 101,
+        "expected": "wartość wysokości to 2 mm .",
+        "generated": "mg masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 106,
+        "expected": "wysokość wynosi 12 mm .",
+        "generated": "ile ile ile to ile to mm g ile ile ile to mm g ile ile to ile",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 111,
+        "expected": "podaj wartość wysokości w mm .",
+        "generated": "promień promień promień promień promień promień promień promień promień promień promień . m jaka czasu objętości 12 m",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 114,
+        "expected": "wysokość nie wynosi 3 mm .",
+        "generated": "pole . 12 12 masy m jaka czasu 12 12 masy m jaka czasu 12 12 masy m",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 121,
+        "expected": "wartość boku to 2 cm .",
+        "generated": "mg masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 124,
+        "expected": "bok wynosi 7 cm .",
+        "generated": "m³ min m h nie promień promień promień promień promień promień promień promień promień promień promień promień promień",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 129,
+        "expected": "jaka jest wartość boku w cm ?",
+        "generated": "mg . 12 m m objętości objętości m objętości objętości m objętości objętości m objętości objętości m objętości",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 131,
+        "expected": "podaj wartość boku w cm .",
+        "generated": "promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 134,
+        "expected": "bok nie wynosi 3 cm .",
+        "generated": "mg 12 masy m jaka czasu 12 12 masy m jaka czasu 12 12 masy m jaka czasu",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 139,
+        "expected": "wartość boku nie jest równa 12 cm .",
+        "generated": "mg masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 142,
+        "expected": "bok wynosi 3 m .",
+        "generated": "mg ile ile to mm g ile ile to mm g ile ile to mm g ile ile",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 147,
+        "expected": "wartość boku to 12 m .",
+        "generated": "mg ile ile ile to mm mm g ile ile ile to mm mm g ile ile ile",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 157,
+        "expected": "wartość boku nie jest równa 7 m .",
+        "generated": "mg min m h min jaka czasu 12 promienia 12 promienia 12 promienia 12 promienia 12 promienia 12",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 165,
+        "expected": "wartość boku to 7 mm .",
+        "generated": "masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 168,
+        "expected": "ile wynosi bok w mm ?",
+        "generated": "mg . 12 masy m jaka czasu 12 masy m jaka czasu 12 masy m jaka czasu 12",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 173,
+        "expected": "wartość boku nie jest równa 2 mm .",
+        "generated": "mg masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 178,
+        "expected": "bok nie wynosi 12 mm .",
+        "generated": "mg masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 183,
+        "expected": "wartość masy to 3 g .",
+        "generated": "promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 193,
+        "expected": "wartość masy nie jest równa 2 g .",
+        "generated": "promień promień promień promień promień promień promień . . podaj . 12 m³ podaj m³ h nie promień",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 196,
+        "expected": "masa nie wynosi 7 g .",
+        "generated": ". m³ m³ h nie promień promień promień promień promień promień promień promień promień promień promień promień promień",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 201,
+        "expected": "wartość masy to 2 kg .",
+        "generated": "ile ile to to m/s . m³ min h min m czasu objętości m wysokość wysokość wysokość wysokość",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 204,
+        "expected": "masa wynosi 7 kg .",
+        "generated": "ile ile to to g ile ile to m/s g ile ile to ile to g ile ile",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 209,
+        "expected": "jaka jest wartość masy w kg ?",
+        "generated": "promień . . 12 m m wysokość wysokość 12 m wysokość 12 promienia 12 promienia 12 m promienia",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 211,
+        "expected": "podaj wartość masy w kg .",
+        "generated": "promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 214,
+        "expected": "masa nie wynosi 3 kg .",
+        "generated": "mg masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 219,
+        "expected": "wartość masy nie jest równa 12 kg .",
+        "generated": "mg masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 222,
+        "expected": "masa wynosi 3 mg .",
+        "generated": "ile ile to m/s . mm² ile ile to m/s . mm² ile ile to m/s . mm²",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 227,
+        "expected": "wartość masy to 12 mg .",
+        "generated": "ile ile to ile to ile to m/s ile ile to to mm g ile ile to ile",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 237,
+        "expected": "wartość masy nie jest równa 7 mg .",
+        "generated": ". masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 240,
+        "expected": "prędkość wynosi 2 m/s .",
+        "generated": "ile to . m³ h nie promień promień promień promień promień promień promień promień promień promień promień promień",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 247,
+        "expected": "wartość prędkości to 12 m/s .",
+        "generated": "czasu ile ile to ile to m/s . ile ile ile to to mm g ile ile to",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 250,
+        "expected": "brakuje prędkości . podaj prędkość w m/s .",
+        "generated": ". 12 m s czasu objętości 12 masy m jaka czasu 12 masy m jaka czasu 12 masy",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 255,
+        "expected": "wartość prędkości nie jest równa 3 m/s .",
+        "generated": "czasu wynosi wynosi <bos> promień promień promień promień . . 12 m² 12 masy m jaka czasu objętości",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 263,
+        "expected": "wartość prędkości to 3 km/h .",
+        "generated": "czasu ile to g ile to m/s . m³ h min jaka czasu ile to m/s . m³",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 273,
+        "expected": "wartość prędkości nie jest równa 2 km/h .",
+        "generated": "czasu to g wysokość kg kg kg kg kg kg kg kg kg kg kg kg kg kg",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 276,
+        "expected": "prędkość nie wynosi 7 km/h .",
+        "generated": "m³ . m³ h m³ h nie g promień promień promień promień promień promień . . 12 m³",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 281,
+        "expected": "wartość prędkości to 2 cm/s .",
+        "generated": "promień promień . . . 12 m h m h m g m wysokość wysokość kg kg kg",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 284,
+        "expected": "prędkość wynosi 7 cm/s .",
+        "generated": ". m³ h m³ h h nie promień promień promień . . . podaj m g m h",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 289,
+        "expected": "jaka jest wartość prędkości w cm/s ?",
+        "generated": ". . 12 promienia m jaka czasu objętości m objętości objętości m objętości objętości m objętości m objętości",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 291,
+        "expected": "podaj wartość prędkości w cm/s .",
+        "generated": "promień promień promień promień promień . . 12 m jaka czasu jaka czasu jaka czasu 12 ? jaka",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 294,
+        "expected": "prędkość nie wynosi 3 cm/s .",
+        "generated": ". 12 m³ m³ h m³ h nie . . 12 promienia 12 promienia 12 promienia 12 promienia",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 299,
+        "expected": "wartość prędkości nie jest równa 12 cm/s .",
+        "generated": ". . 12 m jaka czasu objętości 12 promienia 12 m jaka czasu objętości 12 promienia 12 m",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 304,
+        "expected": "objętość wynosi 7 l .",
+        "generated": "promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 309,
+        "expected": "jaka jest wartość objętości w l ?",
+        "generated": "czasu ? jaka czasu objętości objętości nie promień promień promień promień promień promień promień promień promień promień promień",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 312,
+        "expected": "objętość nie wynosi 2 l .",
+        "generated": "pole promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 319,
+        "expected": "wartość objętości nie jest równa 12 l .",
+        "generated": "czasu promień promień promień promień promień promień promień promień promień promień promień . . 12 m² 12 masy",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 320,
+        "expected": "objętość wynosi 2 ml .",
+        "generated": "ile ile to to m/s . mm² m³ h nie promień promień promień promień promień promień promień promień",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 327,
+        "expected": "wartość objętości to 12 ml .",
+        "generated": "ile ile ile to ile to m/s . ile ile ile to ile to m/s . ile ile",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 330,
+        "expected": "brakuje objętości . podaj objętość w ml .",
+        "generated": "promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 335,
+        "expected": "wartość objętości nie jest równa 3 ml .",
+        "generated": "masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 343,
+        "expected": "wartość objętości to 3 m³ .",
+        "generated": "mg równa promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 353,
+        "expected": "wartość objętości nie jest równa 2 m³ .",
+        "generated": "mg to . wynosi wynosi <bos> to wynosi wynosi wynosi <bos> to wynosi wynosi wynosi <bos> to wynosi",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 356,
+        "expected": "objętość nie wynosi 7 m³ .",
+        "generated": "m s g promień promień promień promień promień promień promień promień . . 12 m³ h m³ h",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 363,
+        "expected": "wartość czasu to 3 s .",
+        "generated": "mg masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 366,
+        "expected": "czas wynosi 12 s .",
+        "generated": "ile ile to ile to ile to mm g ile ile ile to ile to mm g ile",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 376,
+        "expected": "czas nie wynosi 7 s .",
+        "generated": "m³ . s s s s s s s s s s s s s s s s",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 384,
+        "expected": "czas wynosi 7 min .",
+        "generated": "promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 389,
+        "expected": "jaka jest wartość czasu w min ?",
+        "generated": "mg . 12 m objętości m objętości objętości m objętości objętości m objętości objętości m objętości objętości m",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 392,
+        "expected": "czas nie wynosi 2 min .",
+        "generated": "to g to g s wynosi <bos> promień promień promień promień promień promień promień promień promień promień promień",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 399,
+        "expected": "wartość czasu nie jest równa 12 min .",
+        "generated": "mg masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 400,
+        "expected": "czas wynosi 2 h .",
+        "generated": "mg ile to ile to mm g promień promień promień promień promień promień promień promień promień promień promień",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 407,
+        "expected": "wartość czasu to 12 h .",
+        "generated": "mg masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 410,
+        "expected": "brakuje czasu . podaj czas w h .",
+        "generated": "mg 12 masy m jaka masy masy m jaka to mm g cm² promień promień promień promień promień",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 415,
+        "expected": "wartość czasu nie jest równa 3 h .",
+        "generated": "mg 12 12 masy m kg kg kg kg kg kg kg kg kg kg kg kg kg",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 420,
+        "expected": "pole wynosi 2 cm² .",
+        "generated": "ile to . m³ h m³ h m³ h m³ h cm² czasu cm² czasu promień promień promień",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 425,
+        "expected": "wartość pola to 7 cm² .",
+        "generated": "masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 428,
+        "expected": "ile wynosi pole w cm² ?",
+        "generated": ". mm² jaka czasu 12 m objętości m objętości objętości m objętości objętości m objętości objętości m objętości",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 430,
+        "expected": "brakuje pola . podaj pole w cm² .",
+        "generated": "promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 435,
+        "expected": "wartość pola nie jest równa 3 cm² .",
+        "generated": "masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa masa",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 438,
+        "expected": "pole nie wynosi 12 cm² .",
+        "generated": "pole . 12 12 promienia 12 m s <bos> pole . 12 m s <bos> pole . 12",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 443,
+        "expected": "wartość pola to 3 m² .",
+        "generated": "promień promień promień promień promień promień promień promień promień . . . 12 m m <bos> czasu objętości",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 446,
+        "expected": "pole wynosi 12 m² .",
+        "generated": "pole ile ile to ile to g ile ile to m/s ile ile to g ile ile to",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 456,
+        "expected": "pole nie wynosi 7 m² .",
+        "generated": "pole . 12 promienia 12 promienia 12 promienia 12 promienia 12 promienia 12 promienia 12 promienia 12 promienia",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 464,
+        "expected": "pole wynosi 7 mm² .",
+        "generated": "promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień promień",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 469,
+        "expected": "jaka jest wartość pola w mm² ?",
+        "generated": "promień . m h m objętości m objętości objętości m objętości m objętości objętości m objętości m objętości",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 472,
+        "expected": "pole nie wynosi 2 mm² .",
+        "generated": "pole . 12 promienia 12 promienia 12 promienia 12 promienia 12 promienia 12 promienia 12 promienia 12 promienia",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      },
+      {
+        "id": 479,
+        "expected": "wartość pola nie jest równa 12 mm² .",
+        "generated": "czasu ile to . wynosi masa masa masa masa masa masa masa masa masa masa masa masa masa",
+        "exact": false,
+        "meaning_preserved": false,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "generation_rejected"
+      }
+    ]
+  },
+  "history": [
+    {
+      "epoch": 25,
+      "loss": 1.647297739982605,
+      "validation_writer": 38,
+      "validation_reader": 73,
+      "total": 95
+    },
+    {
+      "epoch": 50,
+      "loss": 0.1258106529712677,
+      "validation_writer": 90,
+      "validation_reader": 95,
+      "total": 95
+    },
+    {
+      "epoch": 75,
+      "loss": 0.030429065227508545,
+      "validation_writer": 95,
+      "validation_reader": 95,
+      "total": 95
+    }
+  ],
+  "train": {
+    "total": 290,
+    "exact": 290,
+    "meaning_preserved": 290,
+    "reader_meaning_correct": 290,
+    "reader_slots_correct": 290,
+    "cases": [
+      {
+        "id": 1,
+        "expected": "wartość promienia to 2 cm .",
+        "generated": "wartość promienia to 2 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 2,
+        "expected": "promień wynosi 3 cm .",
+        "generated": "promień wynosi 3 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 3,
+        "expected": "wartość promienia to 3 cm .",
+        "generated": "wartość promienia to 3 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 4,
+        "expected": "promień wynosi 7 cm .",
+        "generated": "promień wynosi 7 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 6,
+        "expected": "promień wynosi 12 cm .",
+        "generated": "promień wynosi 12 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 9,
+        "expected": "jaka jest wartość promienia w cm ?",
+        "generated": "jaka jest wartość promienia w cm ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 11,
+        "expected": "podaj wartość promienia w cm .",
+        "generated": "podaj wartość promienia w cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 12,
+        "expected": "promień nie wynosi 2 cm .",
+        "generated": "promień nie wynosi 2 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 14,
+        "expected": "promień nie wynosi 3 cm .",
+        "generated": "promień nie wynosi 3 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 16,
+        "expected": "promień nie wynosi 7 cm .",
+        "generated": "promień nie wynosi 7 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 17,
+        "expected": "wartość promienia nie jest równa 7 cm .",
+        "generated": "wartość promienia nie jest równa 7 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 19,
+        "expected": "wartość promienia nie jest równa 12 cm .",
+        "generated": "wartość promienia nie jest równa 12 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 20,
+        "expected": "promień wynosi 2 m .",
+        "generated": "promień wynosi 2 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 22,
+        "expected": "promień wynosi 3 m .",
+        "generated": "promień wynosi 3 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 24,
+        "expected": "promień wynosi 7 m .",
+        "generated": "promień wynosi 7 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 25,
+        "expected": "wartość promienia to 7 m .",
+        "generated": "wartość promienia to 7 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 27,
+        "expected": "wartość promienia to 12 m .",
+        "generated": "wartość promienia to 12 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 28,
+        "expected": "ile wynosi promień w m ?",
+        "generated": "ile wynosi promień w m ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 29,
+        "expected": "jaka jest wartość promienia w m ?",
+        "generated": "jaka jest wartość promienia w m ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 30,
+        "expected": "brakuje promienia . podaj promień w m .",
+        "generated": "brakuje promienia . podaj promień w m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 32,
+        "expected": "promień nie wynosi 2 m .",
+        "generated": "promień nie wynosi 2 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 35,
+        "expected": "wartość promienia nie jest równa 3 m .",
+        "generated": "wartość promienia nie jest równa 3 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 37,
+        "expected": "wartość promienia nie jest równa 7 m .",
+        "generated": "wartość promienia nie jest równa 7 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 38,
+        "expected": "promień nie wynosi 12 m .",
+        "generated": "promień nie wynosi 12 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 39,
+        "expected": "wartość promienia nie jest równa 12 m .",
+        "generated": "wartość promienia nie jest równa 12 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 40,
+        "expected": "promień wynosi 2 mm .",
+        "generated": "promień wynosi 2 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 43,
+        "expected": "wartość promienia to 3 mm .",
+        "generated": "wartość promienia to 3 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 45,
+        "expected": "wartość promienia to 7 mm .",
+        "generated": "wartość promienia to 7 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 46,
+        "expected": "promień wynosi 12 mm .",
+        "generated": "promień wynosi 12 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 47,
+        "expected": "wartość promienia to 12 mm .",
+        "generated": "wartość promienia to 12 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 48,
+        "expected": "ile wynosi promień w mm ?",
+        "generated": "ile wynosi promień w mm ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 50,
+        "expected": "brakuje promienia . podaj promień w mm .",
+        "generated": "brakuje promienia . podaj promień w mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 53,
+        "expected": "wartość promienia nie jest równa 2 mm .",
+        "generated": "wartość promienia nie jest równa 2 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 55,
+        "expected": "wartość promienia nie jest równa 3 mm .",
+        "generated": "wartość promienia nie jest równa 3 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 56,
+        "expected": "promień nie wynosi 7 mm .",
+        "generated": "promień nie wynosi 7 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 58,
+        "expected": "promień nie wynosi 12 mm .",
+        "generated": "promień nie wynosi 12 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 60,
+        "expected": "wysokość wynosi 2 cm .",
+        "generated": "wysokość wynosi 2 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 61,
+        "expected": "wartość wysokości to 2 cm .",
+        "generated": "wartość wysokości to 2 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 63,
+        "expected": "wartość wysokości to 3 cm .",
+        "generated": "wartość wysokości to 3 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 65,
+        "expected": "wartość wysokości to 7 cm .",
+        "generated": "wartość wysokości to 7 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 66,
+        "expected": "wysokość wynosi 12 cm .",
+        "generated": "wysokość wynosi 12 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 68,
+        "expected": "ile wynosi wysokość w cm ?",
+        "generated": "ile wynosi wysokość w cm ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 70,
+        "expected": "brakuje wysokości . podaj wysokość w cm .",
+        "generated": "brakuje wysokości . podaj wysokość w cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 71,
+        "expected": "podaj wartość wysokości w cm .",
+        "generated": "podaj wartość wysokości w cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 73,
+        "expected": "wartość wysokości nie jest równa 2 cm .",
+        "generated": "wartość wysokości nie jest równa 2 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 74,
+        "expected": "wysokość nie wynosi 3 cm .",
+        "generated": "wysokość nie wynosi 3 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 75,
+        "expected": "wartość wysokości nie jest równa 3 cm .",
+        "generated": "wartość wysokości nie jest równa 3 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 76,
+        "expected": "wysokość nie wynosi 7 cm .",
+        "generated": "wysokość nie wynosi 7 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 78,
+        "expected": "wysokość nie wynosi 12 cm .",
+        "generated": "wysokość nie wynosi 12 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 81,
+        "expected": "wartość wysokości to 2 m .",
+        "generated": "wartość wysokości to 2 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 82,
+        "expected": "wysokość wynosi 3 m .",
+        "generated": "wysokość wynosi 3 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 83,
+        "expected": "wartość wysokości to 3 m .",
+        "generated": "wartość wysokości to 3 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 84,
+        "expected": "wysokość wynosi 7 m .",
+        "generated": "wysokość wynosi 7 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 86,
+        "expected": "wysokość wynosi 12 m .",
+        "generated": "wysokość wynosi 12 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 89,
+        "expected": "jaka jest wartość wysokości w m ?",
+        "generated": "jaka jest wartość wysokości w m ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 91,
+        "expected": "podaj wartość wysokości w m .",
+        "generated": "podaj wartość wysokości w m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 92,
+        "expected": "wysokość nie wynosi 2 m .",
+        "generated": "wysokość nie wynosi 2 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 94,
+        "expected": "wysokość nie wynosi 3 m .",
+        "generated": "wysokość nie wynosi 3 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 96,
+        "expected": "wysokość nie wynosi 7 m .",
+        "generated": "wysokość nie wynosi 7 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 97,
+        "expected": "wartość wysokości nie jest równa 7 m .",
+        "generated": "wartość wysokości nie jest równa 7 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 99,
+        "expected": "wartość wysokości nie jest równa 12 m .",
+        "generated": "wartość wysokości nie jest równa 12 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 100,
+        "expected": "wysokość wynosi 2 mm .",
+        "generated": "wysokość wynosi 2 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 102,
+        "expected": "wysokość wynosi 3 mm .",
+        "generated": "wysokość wynosi 3 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 104,
+        "expected": "wysokość wynosi 7 mm .",
+        "generated": "wysokość wynosi 7 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 105,
+        "expected": "wartość wysokości to 7 mm .",
+        "generated": "wartość wysokości to 7 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 107,
+        "expected": "wartość wysokości to 12 mm .",
+        "generated": "wartość wysokości to 12 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 108,
+        "expected": "ile wynosi wysokość w mm ?",
+        "generated": "ile wynosi wysokość w mm ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 109,
+        "expected": "jaka jest wartość wysokości w mm ?",
+        "generated": "jaka jest wartość wysokości w mm ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 110,
+        "expected": "brakuje wysokości . podaj wysokość w mm .",
+        "generated": "brakuje wysokości . podaj wysokość w mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 112,
+        "expected": "wysokość nie wynosi 2 mm .",
+        "generated": "wysokość nie wynosi 2 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 115,
+        "expected": "wartość wysokości nie jest równa 3 mm .",
+        "generated": "wartość wysokości nie jest równa 3 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 117,
+        "expected": "wartość wysokości nie jest równa 7 mm .",
+        "generated": "wartość wysokości nie jest równa 7 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 118,
+        "expected": "wysokość nie wynosi 12 mm .",
+        "generated": "wysokość nie wynosi 12 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 119,
+        "expected": "wartość wysokości nie jest równa 12 mm .",
+        "generated": "wartość wysokości nie jest równa 12 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 120,
+        "expected": "bok wynosi 2 cm .",
+        "generated": "bok wynosi 2 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 122,
+        "expected": "bok wynosi 3 cm .",
+        "generated": "bok wynosi 3 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 125,
+        "expected": "wartość boku to 7 cm .",
+        "generated": "wartość boku to 7 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 127,
+        "expected": "wartość boku to 12 cm .",
+        "generated": "wartość boku to 12 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 128,
+        "expected": "ile wynosi bok w cm ?",
+        "generated": "ile wynosi bok w cm ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 130,
+        "expected": "brakuje boku . podaj bok w cm .",
+        "generated": "brakuje boku . podaj bok w cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 132,
+        "expected": "bok nie wynosi 2 cm .",
+        "generated": "bok nie wynosi 2 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 133,
+        "expected": "wartość boku nie jest równa 2 cm .",
+        "generated": "wartość boku nie jest równa 2 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 135,
+        "expected": "wartość boku nie jest równa 3 cm .",
+        "generated": "wartość boku nie jest równa 3 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 137,
+        "expected": "wartość boku nie jest równa 7 cm .",
+        "generated": "wartość boku nie jest równa 7 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 138,
+        "expected": "bok nie wynosi 12 cm .",
+        "generated": "bok nie wynosi 12 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 140,
+        "expected": "bok wynosi 2 m .",
+        "generated": "bok wynosi 2 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 141,
+        "expected": "wartość boku to 2 m .",
+        "generated": "wartość boku to 2 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 143,
+        "expected": "wartość boku to 3 m .",
+        "generated": "wartość boku to 3 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 145,
+        "expected": "wartość boku to 7 m .",
+        "generated": "wartość boku to 7 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 146,
+        "expected": "bok wynosi 12 m .",
+        "generated": "bok wynosi 12 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 148,
+        "expected": "ile wynosi bok w m ?",
+        "generated": "ile wynosi bok w m ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 150,
+        "expected": "brakuje boku . podaj bok w m .",
+        "generated": "brakuje boku . podaj bok w m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 151,
+        "expected": "podaj wartość boku w m .",
+        "generated": "podaj wartość boku w m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 153,
+        "expected": "wartość boku nie jest równa 2 m .",
+        "generated": "wartość boku nie jest równa 2 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 154,
+        "expected": "bok nie wynosi 3 m .",
+        "generated": "bok nie wynosi 3 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 155,
+        "expected": "wartość boku nie jest równa 3 m .",
+        "generated": "wartość boku nie jest równa 3 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 156,
+        "expected": "bok nie wynosi 7 m .",
+        "generated": "bok nie wynosi 7 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 158,
+        "expected": "bok nie wynosi 12 m .",
+        "generated": "bok nie wynosi 12 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 161,
+        "expected": "wartość boku to 2 mm .",
+        "generated": "wartość boku to 2 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 162,
+        "expected": "bok wynosi 3 mm .",
+        "generated": "bok wynosi 3 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 163,
+        "expected": "wartość boku to 3 mm .",
+        "generated": "wartość boku to 3 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 164,
+        "expected": "bok wynosi 7 mm .",
+        "generated": "bok wynosi 7 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 166,
+        "expected": "bok wynosi 12 mm .",
+        "generated": "bok wynosi 12 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 169,
+        "expected": "jaka jest wartość boku w mm ?",
+        "generated": "jaka jest wartość boku w mm ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 171,
+        "expected": "podaj wartość boku w mm .",
+        "generated": "podaj wartość boku w mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 172,
+        "expected": "bok nie wynosi 2 mm .",
+        "generated": "bok nie wynosi 2 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 174,
+        "expected": "bok nie wynosi 3 mm .",
+        "generated": "bok nie wynosi 3 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 176,
+        "expected": "bok nie wynosi 7 mm .",
+        "generated": "bok nie wynosi 7 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 177,
+        "expected": "wartość boku nie jest równa 7 mm .",
+        "generated": "wartość boku nie jest równa 7 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 179,
+        "expected": "wartość boku nie jest równa 12 mm .",
+        "generated": "wartość boku nie jest równa 12 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 181,
+        "expected": "wartość masy to 2 g .",
+        "generated": "wartość masy to 2 g .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 182,
+        "expected": "masa wynosi 3 g .",
+        "generated": "masa wynosi 3 g .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 184,
+        "expected": "masa wynosi 7 g .",
+        "generated": "masa wynosi 7 g .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 186,
+        "expected": "masa wynosi 12 g .",
+        "generated": "masa wynosi 12 g .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 187,
+        "expected": "wartość masy to 12 g .",
+        "generated": "wartość masy to 12 g .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 189,
+        "expected": "jaka jest wartość masy w g ?",
+        "generated": "jaka jest wartość masy w g ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 191,
+        "expected": "podaj wartość masy w g .",
+        "generated": "podaj wartość masy w g .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 192,
+        "expected": "masa nie wynosi 2 g .",
+        "generated": "masa nie wynosi 2 g .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 194,
+        "expected": "masa nie wynosi 3 g .",
+        "generated": "masa nie wynosi 3 g .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 197,
+        "expected": "wartość masy nie jest równa 7 g .",
+        "generated": "wartość masy nie jest równa 7 g .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 199,
+        "expected": "wartość masy nie jest równa 12 g .",
+        "generated": "wartość masy nie jest równa 12 g .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 200,
+        "expected": "masa wynosi 2 kg .",
+        "generated": "masa wynosi 2 kg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 202,
+        "expected": "masa wynosi 3 kg .",
+        "generated": "masa wynosi 3 kg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 205,
+        "expected": "wartość masy to 7 kg .",
+        "generated": "wartość masy to 7 kg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 207,
+        "expected": "wartość masy to 12 kg .",
+        "generated": "wartość masy to 12 kg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 208,
+        "expected": "ile wynosi masa w kg ?",
+        "generated": "ile wynosi masa w kg ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 210,
+        "expected": "brakuje masy . podaj masa w kg .",
+        "generated": "brakuje masy . podaj masa w kg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 212,
+        "expected": "masa nie wynosi 2 kg .",
+        "generated": "masa nie wynosi 2 kg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 213,
+        "expected": "wartość masy nie jest równa 2 kg .",
+        "generated": "wartość masy nie jest równa 2 kg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 215,
+        "expected": "wartość masy nie jest równa 3 kg .",
+        "generated": "wartość masy nie jest równa 3 kg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 217,
+        "expected": "wartość masy nie jest równa 7 kg .",
+        "generated": "wartość masy nie jest równa 7 kg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 218,
+        "expected": "masa nie wynosi 12 kg .",
+        "generated": "masa nie wynosi 12 kg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 220,
+        "expected": "masa wynosi 2 mg .",
+        "generated": "masa wynosi 2 mg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 221,
+        "expected": "wartość masy to 2 mg .",
+        "generated": "wartość masy to 2 mg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 223,
+        "expected": "wartość masy to 3 mg .",
+        "generated": "wartość masy to 3 mg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 225,
+        "expected": "wartość masy to 7 mg .",
+        "generated": "wartość masy to 7 mg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 226,
+        "expected": "masa wynosi 12 mg .",
+        "generated": "masa wynosi 12 mg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 228,
+        "expected": "ile wynosi masa w mg ?",
+        "generated": "ile wynosi masa w mg ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 230,
+        "expected": "brakuje masy . podaj masa w mg .",
+        "generated": "brakuje masy . podaj masa w mg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 231,
+        "expected": "podaj wartość masy w mg .",
+        "generated": "podaj wartość masy w mg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 233,
+        "expected": "wartość masy nie jest równa 2 mg .",
+        "generated": "wartość masy nie jest równa 2 mg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 234,
+        "expected": "masa nie wynosi 3 mg .",
+        "generated": "masa nie wynosi 3 mg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 235,
+        "expected": "wartość masy nie jest równa 3 mg .",
+        "generated": "wartość masy nie jest równa 3 mg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 236,
+        "expected": "masa nie wynosi 7 mg .",
+        "generated": "masa nie wynosi 7 mg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 238,
+        "expected": "masa nie wynosi 12 mg .",
+        "generated": "masa nie wynosi 12 mg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 241,
+        "expected": "wartość prędkości to 2 m/s .",
+        "generated": "wartość prędkości to 2 m/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 243,
+        "expected": "wartość prędkości to 3 m/s .",
+        "generated": "wartość prędkości to 3 m/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 244,
+        "expected": "prędkość wynosi 7 m/s .",
+        "generated": "prędkość wynosi 7 m/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 245,
+        "expected": "wartość prędkości to 7 m/s .",
+        "generated": "wartość prędkości to 7 m/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 246,
+        "expected": "prędkość wynosi 12 m/s .",
+        "generated": "prędkość wynosi 12 m/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 248,
+        "expected": "ile wynosi prędkość w m/s ?",
+        "generated": "ile wynosi prędkość w m/s ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 249,
+        "expected": "jaka jest wartość prędkości w m/s ?",
+        "generated": "jaka jest wartość prędkości w m/s ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 251,
+        "expected": "podaj wartość prędkości w m/s .",
+        "generated": "podaj wartość prędkości w m/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 253,
+        "expected": "wartość prędkości nie jest równa 2 m/s .",
+        "generated": "wartość prędkości nie jest równa 2 m/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 254,
+        "expected": "prędkość nie wynosi 3 m/s .",
+        "generated": "prędkość nie wynosi 3 m/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 256,
+        "expected": "prędkość nie wynosi 7 m/s .",
+        "generated": "prędkość nie wynosi 7 m/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 258,
+        "expected": "prędkość nie wynosi 12 m/s .",
+        "generated": "prędkość nie wynosi 12 m/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 259,
+        "expected": "wartość prędkości nie jest równa 12 m/s .",
+        "generated": "wartość prędkości nie jest równa 12 m/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 261,
+        "expected": "wartość prędkości to 2 km/h .",
+        "generated": "wartość prędkości to 2 km/h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 262,
+        "expected": "prędkość wynosi 3 km/h .",
+        "generated": "prędkość wynosi 3 km/h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 264,
+        "expected": "prędkość wynosi 7 km/h .",
+        "generated": "prędkość wynosi 7 km/h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 266,
+        "expected": "prędkość wynosi 12 km/h .",
+        "generated": "prędkość wynosi 12 km/h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 267,
+        "expected": "wartość prędkości to 12 km/h .",
+        "generated": "wartość prędkości to 12 km/h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 269,
+        "expected": "jaka jest wartość prędkości w km/h ?",
+        "generated": "jaka jest wartość prędkości w km/h ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 271,
+        "expected": "podaj wartość prędkości w km/h .",
+        "generated": "podaj wartość prędkości w km/h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 272,
+        "expected": "prędkość nie wynosi 2 km/h .",
+        "generated": "prędkość nie wynosi 2 km/h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 274,
+        "expected": "prędkość nie wynosi 3 km/h .",
+        "generated": "prędkość nie wynosi 3 km/h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 277,
+        "expected": "wartość prędkości nie jest równa 7 km/h .",
+        "generated": "wartość prędkości nie jest równa 7 km/h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 279,
+        "expected": "wartość prędkości nie jest równa 12 km/h .",
+        "generated": "wartość prędkości nie jest równa 12 km/h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 280,
+        "expected": "prędkość wynosi 2 cm/s .",
+        "generated": "prędkość wynosi 2 cm/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 282,
+        "expected": "prędkość wynosi 3 cm/s .",
+        "generated": "prędkość wynosi 3 cm/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 285,
+        "expected": "wartość prędkości to 7 cm/s .",
+        "generated": "wartość prędkości to 7 cm/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 287,
+        "expected": "wartość prędkości to 12 cm/s .",
+        "generated": "wartość prędkości to 12 cm/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 288,
+        "expected": "ile wynosi prędkość w cm/s ?",
+        "generated": "ile wynosi prędkość w cm/s ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 290,
+        "expected": "brakuje prędkości . podaj prędkość w cm/s .",
+        "generated": "brakuje prędkości . podaj prędkość w cm/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 292,
+        "expected": "prędkość nie wynosi 2 cm/s .",
+        "generated": "prędkość nie wynosi 2 cm/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 293,
+        "expected": "wartość prędkości nie jest równa 2 cm/s .",
+        "generated": "wartość prędkości nie jest równa 2 cm/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 295,
+        "expected": "wartość prędkości nie jest równa 3 cm/s .",
+        "generated": "wartość prędkości nie jest równa 3 cm/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 297,
+        "expected": "wartość prędkości nie jest równa 7 cm/s .",
+        "generated": "wartość prędkości nie jest równa 7 cm/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 298,
+        "expected": "prędkość nie wynosi 12 cm/s .",
+        "generated": "prędkość nie wynosi 12 cm/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 300,
+        "expected": "objętość wynosi 2 l .",
+        "generated": "objętość wynosi 2 l .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 302,
+        "expected": "objętość wynosi 3 l .",
+        "generated": "objętość wynosi 3 l .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 303,
+        "expected": "wartość objętości to 3 l .",
+        "generated": "wartość objętości to 3 l .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 305,
+        "expected": "wartość objętości to 7 l .",
+        "generated": "wartość objętości to 7 l .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 307,
+        "expected": "wartość objętości to 12 l .",
+        "generated": "wartość objętości to 12 l .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 308,
+        "expected": "ile wynosi objętość w l ?",
+        "generated": "ile wynosi objętość w l ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 310,
+        "expected": "brakuje objętości . podaj objętość w l .",
+        "generated": "brakuje objętości . podaj objętość w l .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 313,
+        "expected": "wartość objętości nie jest równa 2 l .",
+        "generated": "wartość objętości nie jest równa 2 l .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 315,
+        "expected": "wartość objętości nie jest równa 3 l .",
+        "generated": "wartość objętości nie jest równa 3 l .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 316,
+        "expected": "objętość nie wynosi 7 l .",
+        "generated": "objętość nie wynosi 7 l .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 317,
+        "expected": "wartość objętości nie jest równa 7 l .",
+        "generated": "wartość objętości nie jest równa 7 l .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 318,
+        "expected": "objętość nie wynosi 12 l .",
+        "generated": "objętość nie wynosi 12 l .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 321,
+        "expected": "wartość objętości to 2 ml .",
+        "generated": "wartość objętości to 2 ml .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 323,
+        "expected": "wartość objętości to 3 ml .",
+        "generated": "wartość objętości to 3 ml .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 324,
+        "expected": "objętość wynosi 7 ml .",
+        "generated": "objętość wynosi 7 ml .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 325,
+        "expected": "wartość objętości to 7 ml .",
+        "generated": "wartość objętości to 7 ml .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 326,
+        "expected": "objętość wynosi 12 ml .",
+        "generated": "objętość wynosi 12 ml .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 328,
+        "expected": "ile wynosi objętość w ml ?",
+        "generated": "ile wynosi objętość w ml ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 329,
+        "expected": "jaka jest wartość objętości w ml ?",
+        "generated": "jaka jest wartość objętości w ml ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 331,
+        "expected": "podaj wartość objętości w ml .",
+        "generated": "podaj wartość objętości w ml .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 333,
+        "expected": "wartość objętości nie jest równa 2 ml .",
+        "generated": "wartość objętości nie jest równa 2 ml .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 334,
+        "expected": "objętość nie wynosi 3 ml .",
+        "generated": "objętość nie wynosi 3 ml .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 336,
+        "expected": "objętość nie wynosi 7 ml .",
+        "generated": "objętość nie wynosi 7 ml .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 338,
+        "expected": "objętość nie wynosi 12 ml .",
+        "generated": "objętość nie wynosi 12 ml .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 339,
+        "expected": "wartość objętości nie jest równa 12 ml .",
+        "generated": "wartość objętości nie jest równa 12 ml .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 341,
+        "expected": "wartość objętości to 2 m³ .",
+        "generated": "wartość objętości to 2 m³ .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 342,
+        "expected": "objętość wynosi 3 m³ .",
+        "generated": "objętość wynosi 3 m³ .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 344,
+        "expected": "objętość wynosi 7 m³ .",
+        "generated": "objętość wynosi 7 m³ .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 346,
+        "expected": "objętość wynosi 12 m³ .",
+        "generated": "objętość wynosi 12 m³ .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 347,
+        "expected": "wartość objętości to 12 m³ .",
+        "generated": "wartość objętości to 12 m³ .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 349,
+        "expected": "jaka jest wartość objętości w m³ ?",
+        "generated": "jaka jest wartość objętości w m³ ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 351,
+        "expected": "podaj wartość objętości w m³ .",
+        "generated": "podaj wartość objętości w m³ .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 352,
+        "expected": "objętość nie wynosi 2 m³ .",
+        "generated": "objętość nie wynosi 2 m³ .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 354,
+        "expected": "objętość nie wynosi 3 m³ .",
+        "generated": "objętość nie wynosi 3 m³ .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 357,
+        "expected": "wartość objętości nie jest równa 7 m³ .",
+        "generated": "wartość objętości nie jest równa 7 m³ .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 359,
+        "expected": "wartość objętości nie jest równa 12 m³ .",
+        "generated": "wartość objętości nie jest równa 12 m³ .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 360,
+        "expected": "czas wynosi 2 s .",
+        "generated": "czas wynosi 2 s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 361,
+        "expected": "wartość czasu to 2 s .",
+        "generated": "wartość czasu to 2 s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 362,
+        "expected": "czas wynosi 3 s .",
+        "generated": "czas wynosi 3 s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 364,
+        "expected": "czas wynosi 7 s .",
+        "generated": "czas wynosi 7 s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 367,
+        "expected": "wartość czasu to 12 s .",
+        "generated": "wartość czasu to 12 s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 369,
+        "expected": "jaka jest wartość czasu w s ?",
+        "generated": "jaka jest wartość czasu w s ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 370,
+        "expected": "brakuje czasu . podaj czas w s .",
+        "generated": "brakuje czasu . podaj czas w s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 371,
+        "expected": "podaj wartość czasu w s .",
+        "generated": "podaj wartość czasu w s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 372,
+        "expected": "czas nie wynosi 2 s .",
+        "generated": "czas nie wynosi 2 s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 374,
+        "expected": "czas nie wynosi 3 s .",
+        "generated": "czas nie wynosi 3 s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 375,
+        "expected": "wartość czasu nie jest równa 3 s .",
+        "generated": "wartość czasu nie jest równa 3 s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 377,
+        "expected": "wartość czasu nie jest równa 7 s .",
+        "generated": "wartość czasu nie jest równa 7 s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 379,
+        "expected": "wartość czasu nie jest równa 12 s .",
+        "generated": "wartość czasu nie jest równa 12 s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 380,
+        "expected": "czas wynosi 2 min .",
+        "generated": "czas wynosi 2 min .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 382,
+        "expected": "czas wynosi 3 min .",
+        "generated": "czas wynosi 3 min .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 383,
+        "expected": "wartość czasu to 3 min .",
+        "generated": "wartość czasu to 3 min .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 385,
+        "expected": "wartość czasu to 7 min .",
+        "generated": "wartość czasu to 7 min .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 387,
+        "expected": "wartość czasu to 12 min .",
+        "generated": "wartość czasu to 12 min .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 388,
+        "expected": "ile wynosi czas w min ?",
+        "generated": "ile wynosi czas w min ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 390,
+        "expected": "brakuje czasu . podaj czas w min .",
+        "generated": "brakuje czasu . podaj czas w min .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 393,
+        "expected": "wartość czasu nie jest równa 2 min .",
+        "generated": "wartość czasu nie jest równa 2 min .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 395,
+        "expected": "wartość czasu nie jest równa 3 min .",
+        "generated": "wartość czasu nie jest równa 3 min .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 396,
+        "expected": "czas nie wynosi 7 min .",
+        "generated": "czas nie wynosi 7 min .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 397,
+        "expected": "wartość czasu nie jest równa 7 min .",
+        "generated": "wartość czasu nie jest równa 7 min .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 398,
+        "expected": "czas nie wynosi 12 min .",
+        "generated": "czas nie wynosi 12 min .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 401,
+        "expected": "wartość czasu to 2 h .",
+        "generated": "wartość czasu to 2 h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 403,
+        "expected": "wartość czasu to 3 h .",
+        "generated": "wartość czasu to 3 h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 404,
+        "expected": "czas wynosi 7 h .",
+        "generated": "czas wynosi 7 h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 405,
+        "expected": "wartość czasu to 7 h .",
+        "generated": "wartość czasu to 7 h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 406,
+        "expected": "czas wynosi 12 h .",
+        "generated": "czas wynosi 12 h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 408,
+        "expected": "ile wynosi czas w h ?",
+        "generated": "ile wynosi czas w h ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 409,
+        "expected": "jaka jest wartość czasu w h ?",
+        "generated": "jaka jest wartość czasu w h ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 411,
+        "expected": "podaj wartość czasu w h .",
+        "generated": "podaj wartość czasu w h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 413,
+        "expected": "wartość czasu nie jest równa 2 h .",
+        "generated": "wartość czasu nie jest równa 2 h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 414,
+        "expected": "czas nie wynosi 3 h .",
+        "generated": "czas nie wynosi 3 h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 416,
+        "expected": "czas nie wynosi 7 h .",
+        "generated": "czas nie wynosi 7 h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 418,
+        "expected": "czas nie wynosi 12 h .",
+        "generated": "czas nie wynosi 12 h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 419,
+        "expected": "wartość czasu nie jest równa 12 h .",
+        "generated": "wartość czasu nie jest równa 12 h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 421,
+        "expected": "wartość pola to 2 cm² .",
+        "generated": "wartość pola to 2 cm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 423,
+        "expected": "wartość pola to 3 cm² .",
+        "generated": "wartość pola to 3 cm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 424,
+        "expected": "pole wynosi 7 cm² .",
+        "generated": "pole wynosi 7 cm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 426,
+        "expected": "pole wynosi 12 cm² .",
+        "generated": "pole wynosi 12 cm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 429,
+        "expected": "jaka jest wartość pola w cm² ?",
+        "generated": "jaka jest wartość pola w cm² ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 431,
+        "expected": "podaj wartość pola w cm² .",
+        "generated": "podaj wartość pola w cm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 432,
+        "expected": "pole nie wynosi 2 cm² .",
+        "generated": "pole nie wynosi 2 cm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 433,
+        "expected": "wartość pola nie jest równa 2 cm² .",
+        "generated": "wartość pola nie jest równa 2 cm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 434,
+        "expected": "pole nie wynosi 3 cm² .",
+        "generated": "pole nie wynosi 3 cm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 436,
+        "expected": "pole nie wynosi 7 cm² .",
+        "generated": "pole nie wynosi 7 cm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 439,
+        "expected": "wartość pola nie jest równa 12 cm² .",
+        "generated": "wartość pola nie jest równa 12 cm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 440,
+        "expected": "pole wynosi 2 m² .",
+        "generated": "pole wynosi 2 m² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 441,
+        "expected": "wartość pola to 2 m² .",
+        "generated": "wartość pola to 2 m² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 442,
+        "expected": "pole wynosi 3 m² .",
+        "generated": "pole wynosi 3 m² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 444,
+        "expected": "pole wynosi 7 m² .",
+        "generated": "pole wynosi 7 m² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 447,
+        "expected": "wartość pola to 12 m² .",
+        "generated": "wartość pola to 12 m² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 449,
+        "expected": "jaka jest wartość pola w m² ?",
+        "generated": "jaka jest wartość pola w m² ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 450,
+        "expected": "brakuje pola . podaj pole w m² .",
+        "generated": "brakuje pola . podaj pole w m² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 451,
+        "expected": "podaj wartość pola w m² .",
+        "generated": "podaj wartość pola w m² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 452,
+        "expected": "pole nie wynosi 2 m² .",
+        "generated": "pole nie wynosi 2 m² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 454,
+        "expected": "pole nie wynosi 3 m² .",
+        "generated": "pole nie wynosi 3 m² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 455,
+        "expected": "wartość pola nie jest równa 3 m² .",
+        "generated": "wartość pola nie jest równa 3 m² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 457,
+        "expected": "wartość pola nie jest równa 7 m² .",
+        "generated": "wartość pola nie jest równa 7 m² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 459,
+        "expected": "wartość pola nie jest równa 12 m² .",
+        "generated": "wartość pola nie jest równa 12 m² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 460,
+        "expected": "pole wynosi 2 mm² .",
+        "generated": "pole wynosi 2 mm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 462,
+        "expected": "pole wynosi 3 mm² .",
+        "generated": "pole wynosi 3 mm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 463,
+        "expected": "wartość pola to 3 mm² .",
+        "generated": "wartość pola to 3 mm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 465,
+        "expected": "wartość pola to 7 mm² .",
+        "generated": "wartość pola to 7 mm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 467,
+        "expected": "wartość pola to 12 mm² .",
+        "generated": "wartość pola to 12 mm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 468,
+        "expected": "ile wynosi pole w mm² ?",
+        "generated": "ile wynosi pole w mm² ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 470,
+        "expected": "brakuje pola . podaj pole w mm² .",
+        "generated": "brakuje pola . podaj pole w mm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 473,
+        "expected": "wartość pola nie jest równa 2 mm² .",
+        "generated": "wartość pola nie jest równa 2 mm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 475,
+        "expected": "wartość pola nie jest równa 3 mm² .",
+        "generated": "wartość pola nie jest równa 3 mm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 476,
+        "expected": "pole nie wynosi 7 mm² .",
+        "generated": "pole nie wynosi 7 mm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 477,
+        "expected": "wartość pola nie jest równa 7 mm² .",
+        "generated": "wartość pola nie jest równa 7 mm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 478,
+        "expected": "pole nie wynosi 12 mm² .",
+        "generated": "pole nie wynosi 12 mm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      }
+    ]
+  },
+  "validation": {
+    "total": 95,
+    "exact": 95,
+    "meaning_preserved": 95,
+    "reader_meaning_correct": 95,
+    "reader_slots_correct": 95,
+    "cases": [
+      {
+        "id": 0,
+        "expected": "promień wynosi 2 cm .",
+        "generated": "promień wynosi 2 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 7,
+        "expected": "wartość promienia to 12 cm .",
+        "generated": "wartość promienia to 12 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 10,
+        "expected": "brakuje promienia . podaj promień w cm .",
+        "generated": "brakuje promienia . podaj promień w cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 15,
+        "expected": "wartość promienia nie jest równa 3 cm .",
+        "generated": "wartość promienia nie jest równa 3 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 23,
+        "expected": "wartość promienia to 3 m .",
+        "generated": "wartość promienia to 3 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 33,
+        "expected": "wartość promienia nie jest równa 2 m .",
+        "generated": "wartość promienia nie jest równa 2 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 36,
+        "expected": "promień nie wynosi 7 m .",
+        "generated": "promień nie wynosi 7 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 41,
+        "expected": "wartość promienia to 2 mm .",
+        "generated": "wartość promienia to 2 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 44,
+        "expected": "promień wynosi 7 mm .",
+        "generated": "promień wynosi 7 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 49,
+        "expected": "jaka jest wartość promienia w mm ?",
+        "generated": "jaka jest wartość promienia w mm ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 51,
+        "expected": "podaj wartość promienia w mm .",
+        "generated": "podaj wartość promienia w mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 54,
+        "expected": "promień nie wynosi 3 mm .",
+        "generated": "promień nie wynosi 3 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 59,
+        "expected": "wartość promienia nie jest równa 12 mm .",
+        "generated": "wartość promienia nie jest równa 12 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 64,
+        "expected": "wysokość wynosi 7 cm .",
+        "generated": "wysokość wynosi 7 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 69,
+        "expected": "jaka jest wartość wysokości w cm ?",
+        "generated": "jaka jest wartość wysokości w cm ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 72,
+        "expected": "wysokość nie wynosi 2 cm .",
+        "generated": "wysokość nie wynosi 2 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 79,
+        "expected": "wartość wysokości nie jest równa 12 cm .",
+        "generated": "wartość wysokości nie jest równa 12 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 80,
+        "expected": "wysokość wynosi 2 m .",
+        "generated": "wysokość wynosi 2 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 87,
+        "expected": "wartość wysokości to 12 m .",
+        "generated": "wartość wysokości to 12 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 90,
+        "expected": "brakuje wysokości . podaj wysokość w m .",
+        "generated": "brakuje wysokości . podaj wysokość w m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 95,
+        "expected": "wartość wysokości nie jest równa 3 m .",
+        "generated": "wartość wysokości nie jest równa 3 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 103,
+        "expected": "wartość wysokości to 3 mm .",
+        "generated": "wartość wysokości to 3 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 113,
+        "expected": "wartość wysokości nie jest równa 2 mm .",
+        "generated": "wartość wysokości nie jest równa 2 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 116,
+        "expected": "wysokość nie wynosi 7 mm .",
+        "generated": "wysokość nie wynosi 7 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 123,
+        "expected": "wartość boku to 3 cm .",
+        "generated": "wartość boku to 3 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 126,
+        "expected": "bok wynosi 12 cm .",
+        "generated": "bok wynosi 12 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 136,
+        "expected": "bok nie wynosi 7 cm .",
+        "generated": "bok nie wynosi 7 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 144,
+        "expected": "bok wynosi 7 m .",
+        "generated": "bok wynosi 7 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 149,
+        "expected": "jaka jest wartość boku w m ?",
+        "generated": "jaka jest wartość boku w m ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 152,
+        "expected": "bok nie wynosi 2 m .",
+        "generated": "bok nie wynosi 2 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 159,
+        "expected": "wartość boku nie jest równa 12 m .",
+        "generated": "wartość boku nie jest równa 12 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 160,
+        "expected": "bok wynosi 2 mm .",
+        "generated": "bok wynosi 2 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 167,
+        "expected": "wartość boku to 12 mm .",
+        "generated": "wartość boku to 12 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 170,
+        "expected": "brakuje boku . podaj bok w mm .",
+        "generated": "brakuje boku . podaj bok w mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 175,
+        "expected": "wartość boku nie jest równa 3 mm .",
+        "generated": "wartość boku nie jest równa 3 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 180,
+        "expected": "masa wynosi 2 g .",
+        "generated": "masa wynosi 2 g .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 185,
+        "expected": "wartość masy to 7 g .",
+        "generated": "wartość masy to 7 g .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 188,
+        "expected": "ile wynosi masa w g ?",
+        "generated": "ile wynosi masa w g ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 190,
+        "expected": "brakuje masy . podaj masa w g .",
+        "generated": "brakuje masy . podaj masa w g .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 195,
+        "expected": "wartość masy nie jest równa 3 g .",
+        "generated": "wartość masy nie jest równa 3 g .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 198,
+        "expected": "masa nie wynosi 12 g .",
+        "generated": "masa nie wynosi 12 g .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 203,
+        "expected": "wartość masy to 3 kg .",
+        "generated": "wartość masy to 3 kg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 206,
+        "expected": "masa wynosi 12 kg .",
+        "generated": "masa wynosi 12 kg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 216,
+        "expected": "masa nie wynosi 7 kg .",
+        "generated": "masa nie wynosi 7 kg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 224,
+        "expected": "masa wynosi 7 mg .",
+        "generated": "masa wynosi 7 mg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 229,
+        "expected": "jaka jest wartość masy w mg ?",
+        "generated": "jaka jest wartość masy w mg ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 232,
+        "expected": "masa nie wynosi 2 mg .",
+        "generated": "masa nie wynosi 2 mg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 239,
+        "expected": "wartość masy nie jest równa 12 mg .",
+        "generated": "wartość masy nie jest równa 12 mg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 242,
+        "expected": "prędkość wynosi 3 m/s .",
+        "generated": "prędkość wynosi 3 m/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 252,
+        "expected": "prędkość nie wynosi 2 m/s .",
+        "generated": "prędkość nie wynosi 2 m/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 257,
+        "expected": "wartość prędkości nie jest równa 7 m/s .",
+        "generated": "wartość prędkości nie jest równa 7 m/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 260,
+        "expected": "prędkość wynosi 2 km/h .",
+        "generated": "prędkość wynosi 2 km/h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 265,
+        "expected": "wartość prędkości to 7 km/h .",
+        "generated": "wartość prędkości to 7 km/h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 268,
+        "expected": "ile wynosi prędkość w km/h ?",
+        "generated": "ile wynosi prędkość w km/h ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 270,
+        "expected": "brakuje prędkości . podaj prędkość w km/h .",
+        "generated": "brakuje prędkości . podaj prędkość w km/h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 275,
+        "expected": "wartość prędkości nie jest równa 3 km/h .",
+        "generated": "wartość prędkości nie jest równa 3 km/h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 278,
+        "expected": "prędkość nie wynosi 12 km/h .",
+        "generated": "prędkość nie wynosi 12 km/h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 283,
+        "expected": "wartość prędkości to 3 cm/s .",
+        "generated": "wartość prędkości to 3 cm/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 286,
+        "expected": "prędkość wynosi 12 cm/s .",
+        "generated": "prędkość wynosi 12 cm/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 296,
+        "expected": "prędkość nie wynosi 7 cm/s .",
+        "generated": "prędkość nie wynosi 7 cm/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 301,
+        "expected": "wartość objętości to 2 l .",
+        "generated": "wartość objętości to 2 l .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 306,
+        "expected": "objętość wynosi 12 l .",
+        "generated": "objętość wynosi 12 l .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 311,
+        "expected": "podaj wartość objętości w l .",
+        "generated": "podaj wartość objętości w l .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 314,
+        "expected": "objętość nie wynosi 3 l .",
+        "generated": "objętość nie wynosi 3 l .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 322,
+        "expected": "objętość wynosi 3 ml .",
+        "generated": "objętość wynosi 3 ml .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 332,
+        "expected": "objętość nie wynosi 2 ml .",
+        "generated": "objętość nie wynosi 2 ml .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 337,
+        "expected": "wartość objętości nie jest równa 7 ml .",
+        "generated": "wartość objętości nie jest równa 7 ml .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 340,
+        "expected": "objętość wynosi 2 m³ .",
+        "generated": "objętość wynosi 2 m³ .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 345,
+        "expected": "wartość objętości to 7 m³ .",
+        "generated": "wartość objętości to 7 m³ .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 348,
+        "expected": "ile wynosi objętość w m³ ?",
+        "generated": "ile wynosi objętość w m³ ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 350,
+        "expected": "brakuje objętości . podaj objętość w m³ .",
+        "generated": "brakuje objętości . podaj objętość w m³ .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 355,
+        "expected": "wartość objętości nie jest równa 3 m³ .",
+        "generated": "wartość objętości nie jest równa 3 m³ .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 358,
+        "expected": "objętość nie wynosi 12 m³ .",
+        "generated": "objętość nie wynosi 12 m³ .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 365,
+        "expected": "wartość czasu to 7 s .",
+        "generated": "wartość czasu to 7 s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 368,
+        "expected": "ile wynosi czas w s ?",
+        "generated": "ile wynosi czas w s ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 373,
+        "expected": "wartość czasu nie jest równa 2 s .",
+        "generated": "wartość czasu nie jest równa 2 s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 378,
+        "expected": "czas nie wynosi 12 s .",
+        "generated": "czas nie wynosi 12 s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 381,
+        "expected": "wartość czasu to 2 min .",
+        "generated": "wartość czasu to 2 min .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 386,
+        "expected": "czas wynosi 12 min .",
+        "generated": "czas wynosi 12 min .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 391,
+        "expected": "podaj wartość czasu w min .",
+        "generated": "podaj wartość czasu w min .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 394,
+        "expected": "czas nie wynosi 3 min .",
+        "generated": "czas nie wynosi 3 min .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 402,
+        "expected": "czas wynosi 3 h .",
+        "generated": "czas wynosi 3 h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 412,
+        "expected": "czas nie wynosi 2 h .",
+        "generated": "czas nie wynosi 2 h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 417,
+        "expected": "wartość czasu nie jest równa 7 h .",
+        "generated": "wartość czasu nie jest równa 7 h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 422,
+        "expected": "pole wynosi 3 cm² .",
+        "generated": "pole wynosi 3 cm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 427,
+        "expected": "wartość pola to 12 cm² .",
+        "generated": "wartość pola to 12 cm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 437,
+        "expected": "wartość pola nie jest równa 7 cm² .",
+        "generated": "wartość pola nie jest równa 7 cm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 445,
+        "expected": "wartość pola to 7 m² .",
+        "generated": "wartość pola to 7 m² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 448,
+        "expected": "ile wynosi pole w m² ?",
+        "generated": "ile wynosi pole w m² ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 453,
+        "expected": "wartość pola nie jest równa 2 m² .",
+        "generated": "wartość pola nie jest równa 2 m² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 458,
+        "expected": "pole nie wynosi 12 m² .",
+        "generated": "pole nie wynosi 12 m² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 461,
+        "expected": "wartość pola to 2 mm² .",
+        "generated": "wartość pola to 2 mm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 466,
+        "expected": "pole wynosi 12 mm² .",
+        "generated": "pole wynosi 12 mm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 471,
+        "expected": "podaj wartość pola w mm² .",
+        "generated": "podaj wartość pola w mm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 474,
+        "expected": "pole nie wynosi 3 mm² .",
+        "generated": "pole nie wynosi 3 mm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      }
+    ]
+  },
+  "test": {
+    "total": 95,
+    "exact": 95,
+    "meaning_preserved": 95,
+    "reader_meaning_correct": 94,
+    "reader_slots_correct": 94,
+    "cases": [
+      {
+        "id": 5,
+        "expected": "wartość promienia to 7 cm .",
+        "generated": "wartość promienia to 7 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 8,
+        "expected": "ile wynosi promień w cm ?",
+        "generated": "ile wynosi promień w cm ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 13,
+        "expected": "wartość promienia nie jest równa 2 cm .",
+        "generated": "wartość promienia nie jest równa 2 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 18,
+        "expected": "promień nie wynosi 12 cm .",
+        "generated": "promień nie wynosi 12 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 21,
+        "expected": "wartość promienia to 2 m .",
+        "generated": "wartość promienia to 2 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 26,
+        "expected": "promień wynosi 12 m .",
+        "generated": "promień wynosi 12 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 31,
+        "expected": "podaj wartość promienia w m .",
+        "generated": "podaj wartość promienia w m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 34,
+        "expected": "promień nie wynosi 3 m .",
+        "generated": "promień nie wynosi 3 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 42,
+        "expected": "promień wynosi 3 mm .",
+        "generated": "promień wynosi 3 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 52,
+        "expected": "promień nie wynosi 2 mm .",
+        "generated": "promień nie wynosi 2 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 57,
+        "expected": "wartość promienia nie jest równa 7 mm .",
+        "generated": "wartość promienia nie jest równa 7 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 62,
+        "expected": "wysokość wynosi 3 cm .",
+        "generated": "wysokość wynosi 3 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 67,
+        "expected": "wartość wysokości to 12 cm .",
+        "generated": "wartość wysokości to 12 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 77,
+        "expected": "wartość wysokości nie jest równa 7 cm .",
+        "generated": "wartość wysokości nie jest równa 7 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 85,
+        "expected": "wartość wysokości to 7 m .",
+        "generated": "wartość wysokości to 7 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 88,
+        "expected": "ile wynosi wysokość w m ?",
+        "generated": "ile wynosi wysokość w m ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 93,
+        "expected": "wartość wysokości nie jest równa 2 m .",
+        "generated": "wartość wysokości nie jest równa 2 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 98,
+        "expected": "wysokość nie wynosi 12 m .",
+        "generated": "wysokość nie wynosi 12 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 101,
+        "expected": "wartość wysokości to 2 mm .",
+        "generated": "wartość wysokości to 2 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 106,
+        "expected": "wysokość wynosi 12 mm .",
+        "generated": "wysokość wynosi 12 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 111,
+        "expected": "podaj wartość wysokości w mm .",
+        "generated": "podaj wartość wysokości w mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 114,
+        "expected": "wysokość nie wynosi 3 mm .",
+        "generated": "wysokość nie wynosi 3 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 121,
+        "expected": "wartość boku to 2 cm .",
+        "generated": "wartość boku to 2 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 124,
+        "expected": "bok wynosi 7 cm .",
+        "generated": "bok wynosi 7 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 129,
+        "expected": "jaka jest wartość boku w cm ?",
+        "generated": "jaka jest wartość boku w cm ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 131,
+        "expected": "podaj wartość boku w cm .",
+        "generated": "podaj wartość boku w cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 134,
+        "expected": "bok nie wynosi 3 cm .",
+        "generated": "bok nie wynosi 3 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 139,
+        "expected": "wartość boku nie jest równa 12 cm .",
+        "generated": "wartość boku nie jest równa 12 cm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 142,
+        "expected": "bok wynosi 3 m .",
+        "generated": "bok wynosi 3 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 147,
+        "expected": "wartość boku to 12 m .",
+        "generated": "wartość boku to 12 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 157,
+        "expected": "wartość boku nie jest równa 7 m .",
+        "generated": "wartość boku nie jest równa 7 m .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 165,
+        "expected": "wartość boku to 7 mm .",
+        "generated": "wartość boku to 7 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 168,
+        "expected": "ile wynosi bok w mm ?",
+        "generated": "ile wynosi bok w mm ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 173,
+        "expected": "wartość boku nie jest równa 2 mm .",
+        "generated": "wartość boku nie jest równa 2 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 178,
+        "expected": "bok nie wynosi 12 mm .",
+        "generated": "bok nie wynosi 12 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 183,
+        "expected": "wartość masy to 3 g .",
+        "generated": "wartość masy to 3 g .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 193,
+        "expected": "wartość masy nie jest równa 2 g .",
+        "generated": "wartość masy nie jest równa 2 g .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 196,
+        "expected": "masa nie wynosi 7 g .",
+        "generated": "masa nie wynosi 7 g .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 201,
+        "expected": "wartość masy to 2 kg .",
+        "generated": "wartość masy to 2 kg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 204,
+        "expected": "masa wynosi 7 kg .",
+        "generated": "masa wynosi 7 kg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 209,
+        "expected": "jaka jest wartość masy w kg ?",
+        "generated": "jaka jest wartość masy w kg ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 211,
+        "expected": "podaj wartość masy w kg .",
+        "generated": "podaj wartość masy w kg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 214,
+        "expected": "masa nie wynosi 3 kg .",
+        "generated": "masa nie wynosi 3 kg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 219,
+        "expected": "wartość masy nie jest równa 12 kg .",
+        "generated": "wartość masy nie jest równa 12 kg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 222,
+        "expected": "masa wynosi 3 mg .",
+        "generated": "masa wynosi 3 mg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 227,
+        "expected": "wartość masy to 12 mg .",
+        "generated": "wartość masy to 12 mg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 237,
+        "expected": "wartość masy nie jest równa 7 mg .",
+        "generated": "wartość masy nie jest równa 7 mg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 240,
+        "expected": "prędkość wynosi 2 m/s .",
+        "generated": "prędkość wynosi 2 m/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 247,
+        "expected": "wartość prędkości to 12 m/s .",
+        "generated": "wartość prędkości to 12 m/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 250,
+        "expected": "brakuje prędkości . podaj prędkość w m/s .",
+        "generated": "brakuje prędkości . podaj prędkość w m/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 255,
+        "expected": "wartość prędkości nie jest równa 3 m/s .",
+        "generated": "wartość prędkości nie jest równa 3 m/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 263,
+        "expected": "wartość prędkości to 3 km/h .",
+        "generated": "wartość prędkości to 3 km/h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 273,
+        "expected": "wartość prędkości nie jest równa 2 km/h .",
+        "generated": "wartość prędkości nie jest równa 2 km/h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 276,
+        "expected": "prędkość nie wynosi 7 km/h .",
+        "generated": "prędkość nie wynosi 7 km/h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 281,
+        "expected": "wartość prędkości to 2 cm/s .",
+        "generated": "wartość prędkości to 2 cm/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 284,
+        "expected": "prędkość wynosi 7 cm/s .",
+        "generated": "prędkość wynosi 7 cm/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 289,
+        "expected": "jaka jest wartość prędkości w cm/s ?",
+        "generated": "jaka jest wartość prędkości w cm/s ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 291,
+        "expected": "podaj wartość prędkości w cm/s .",
+        "generated": "podaj wartość prędkości w cm/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 294,
+        "expected": "prędkość nie wynosi 3 cm/s .",
+        "generated": "prędkość nie wynosi 3 cm/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 299,
+        "expected": "wartość prędkości nie jest równa 12 cm/s .",
+        "generated": "wartość prędkości nie jest równa 12 cm/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 304,
+        "expected": "objętość wynosi 7 l .",
+        "generated": "objętość wynosi 7 l .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 309,
+        "expected": "jaka jest wartość objętości w l ?",
+        "generated": "jaka jest wartość objętości w l ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 312,
+        "expected": "objętość nie wynosi 2 l .",
+        "generated": "objętość nie wynosi 2 l .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 319,
+        "expected": "wartość objętości nie jest równa 12 l .",
+        "generated": "wartość objętości nie jest równa 12 l .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 320,
+        "expected": "objętość wynosi 2 ml .",
+        "generated": "objętość wynosi 2 ml .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 327,
+        "expected": "wartość objętości to 12 ml .",
+        "generated": "wartość objętości to 12 ml .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 330,
+        "expected": "brakuje objętości . podaj objętość w ml .",
+        "generated": "brakuje objętości . podaj objętość w ml .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 335,
+        "expected": "wartość objętości nie jest równa 3 ml .",
+        "generated": "wartość objętości nie jest równa 3 ml .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 343,
+        "expected": "wartość objętości to 3 m³ .",
+        "generated": "wartość objętości to 3 m³ .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 353,
+        "expected": "wartość objętości nie jest równa 2 m³ .",
+        "generated": "wartość objętości nie jest równa 2 m³ .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 356,
+        "expected": "objętość nie wynosi 7 m³ .",
+        "generated": "objętość nie wynosi 7 m³ .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 363,
+        "expected": "wartość czasu to 3 s .",
+        "generated": "wartość czasu to 3 s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 366,
+        "expected": "czas wynosi 12 s .",
+        "generated": "czas wynosi 12 s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 376,
+        "expected": "czas nie wynosi 7 s .",
+        "generated": "czas nie wynosi 7 s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 384,
+        "expected": "czas wynosi 7 min .",
+        "generated": "czas wynosi 7 min .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 389,
+        "expected": "jaka jest wartość czasu w min ?",
+        "generated": "jaka jest wartość czasu w min ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 392,
+        "expected": "czas nie wynosi 2 min .",
+        "generated": "czas nie wynosi 2 min .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 399,
+        "expected": "wartość czasu nie jest równa 12 min .",
+        "generated": "wartość czasu nie jest równa 12 min .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 400,
+        "expected": "czas wynosi 2 h .",
+        "generated": "czas wynosi 2 h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 407,
+        "expected": "wartość czasu to 12 h .",
+        "generated": "wartość czasu to 12 h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 410,
+        "expected": "brakuje czasu . podaj czas w h .",
+        "generated": "brakuje czasu . podaj czas w h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 415,
+        "expected": "wartość czasu nie jest równa 3 h .",
+        "generated": "wartość czasu nie jest równa 3 h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 420,
+        "expected": "pole wynosi 2 cm² .",
+        "generated": "pole wynosi 2 cm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 425,
+        "expected": "wartość pola to 7 cm² .",
+        "generated": "wartość pola to 7 cm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 428,
+        "expected": "ile wynosi pole w cm² ?",
+        "generated": "ile wynosi pole w cm² ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 430,
+        "expected": "brakuje pola . podaj pole w cm² .",
+        "generated": "brakuje pola . podaj pole w cm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 435,
+        "expected": "wartość pola nie jest równa 3 cm² .",
+        "generated": "wartość pola nie jest równa 3 cm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 438,
+        "expected": "pole nie wynosi 12 cm² .",
+        "generated": "pole nie wynosi 12 cm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 443,
+        "expected": "wartość pola to 3 m² .",
+        "generated": "wartość pola to 3 m² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 446,
+        "expected": "pole wynosi 12 m² .",
+        "generated": "pole wynosi 12 m² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 456,
+        "expected": "pole nie wynosi 7 m² .",
+        "generated": "pole nie wynosi 7 m² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 464,
+        "expected": "pole wynosi 7 mm² .",
+        "generated": "pole wynosi 7 mm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 469,
+        "expected": "jaka jest wartość pola w mm² ?",
+        "generated": "jaka jest wartość pola w mm² ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": false,
+        "reader_meaning_correct": false,
+        "status": "verified"
+      },
+      {
+        "id": 472,
+        "expected": "pole nie wynosi 2 mm² .",
+        "generated": "pole nie wynosi 2 mm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      },
+      {
+        "id": 479,
+        "expected": "wartość pola nie jest równa 12 mm² .",
+        "generated": "wartość pola nie jest równa 12 mm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "reader_slots_correct": true,
+        "reader_meaning_correct": true,
+        "status": "verified"
+      }
+    ]
+  },
+  "scope": "Authored closed grammar, eight quantities, three compatible units each, four values; statement/question/clarification/denied statement, two phrasings. Same vocabulary across splits, held-out combinations only. Independent formal semantic audit is closed-grammar, not general Polish. No unit conversion, audio or active-core deployment."
+}

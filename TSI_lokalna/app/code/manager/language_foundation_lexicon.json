@@ -1,0 +1,1272 @@
+{
+  "schema": "tsi.language_foundations/1",
+  "status": "experimental_manual_seed",
+  "source_policy": "Authored seed analyses, not an imported full dictionary; ambiguous forms retain all listed analyses. General category references only, no copied lesson content.",
+  "sources": [
+    "https://zpe.gov.pl/a/jak-zbudowane-sa-formy-gramatyczne-wyrazow/DXW9agUrW",
+    "https://rjp.pan.pl/zasady-pisowni-i-interpunkcji-polskiej-2/"
+  ],
+  "analyses": [
+    {
+      "form": "pokrywka",
+      "lemma": "pokrywka",
+      "pos": "noun",
+      "concept": "top",
+      "gender": "f",
+      "case": "nom",
+      "number": "sg"
+    },
+    {
+      "form": "pokrywki",
+      "lemma": "pokrywka",
+      "pos": "noun",
+      "concept": "top",
+      "gender": "f",
+      "case": "gen",
+      "number": "sg"
+    },
+    {
+      "form": "pokrywki",
+      "lemma": "pokrywka",
+      "pos": "noun",
+      "concept": "top",
+      "gender": "f",
+      "case": "nom",
+      "number": "pl"
+    },
+    {
+      "form": "pokrywkę",
+      "lemma": "pokrywka",
+      "pos": "noun",
+      "concept": "top",
+      "gender": "f",
+      "case": "acc",
+      "number": "sg"
+    },
+    {
+      "form": "pokrywką",
+      "lemma": "pokrywka",
+      "pos": "noun",
+      "concept": "top",
+      "gender": "f",
+      "case": "ins",
+      "number": "sg"
+    },
+    {
+      "form": "dno",
+      "lemma": "dno",
+      "pos": "noun",
+      "concept": "bottom",
+      "gender": "n",
+      "case": "nom",
+      "number": "sg"
+    },
+    {
+      "form": "dno",
+      "lemma": "dno",
+      "pos": "noun",
+      "concept": "bottom",
+      "gender": "n",
+      "case": "acc",
+      "number": "sg"
+    },
+    {
+      "form": "dna",
+      "lemma": "dno",
+      "pos": "noun",
+      "concept": "bottom",
+      "gender": "n",
+      "case": "gen",
+      "number": "sg"
+    },
+    {
+      "form": "dna",
+      "lemma": "dno",
+      "pos": "noun",
+      "concept": "bottom",
+      "gender": "n",
+      "case": "nom",
+      "number": "pl"
+    },
+    {
+      "form": "dnem",
+      "lemma": "dno",
+      "pos": "noun",
+      "concept": "bottom",
+      "gender": "n",
+      "case": "ins",
+      "number": "sg"
+    },
+    {
+      "form": "dekiel",
+      "lemma": "dekiel",
+      "pos": "noun",
+      "concept": "top",
+      "gender": "m",
+      "case": "nom",
+      "number": "sg"
+    },
+    {
+      "form": "dekiel",
+      "lemma": "dekiel",
+      "pos": "noun",
+      "concept": "top",
+      "gender": "m",
+      "case": "acc",
+      "number": "sg"
+    },
+    {
+      "form": "dekla",
+      "lemma": "dekiel",
+      "pos": "noun",
+      "concept": "top",
+      "gender": "m",
+      "case": "gen",
+      "number": "sg"
+    },
+    {
+      "form": "deklem",
+      "lemma": "dekiel",
+      "pos": "noun",
+      "concept": "top",
+      "gender": "m",
+      "case": "ins",
+      "number": "sg"
+    },
+    {
+      "form": "wieko",
+      "lemma": "wieko",
+      "pos": "noun",
+      "concept": "top",
+      "gender": "n",
+      "case": "nom",
+      "number": "sg"
+    },
+    {
+      "form": "wieko",
+      "lemma": "wieko",
+      "pos": "noun",
+      "concept": "top",
+      "gender": "n",
+      "case": "acc",
+      "number": "sg"
+    },
+    {
+      "form": "wieka",
+      "lemma": "wieko",
+      "pos": "noun",
+      "concept": "top",
+      "gender": "n",
+      "case": "gen",
+      "number": "sg"
+    },
+    {
+      "form": "wiekiem",
+      "lemma": "wieko",
+      "pos": "noun",
+      "concept": "top",
+      "gender": "n",
+      "case": "ins",
+      "number": "sg"
+    },
+    {
+      "form": "pudełko",
+      "lemma": "pudełko",
+      "pos": "noun",
+      "concept": "box",
+      "gender": "n",
+      "case": "nom",
+      "number": "sg"
+    },
+    {
+      "form": "pudełko",
+      "lemma": "pudełko",
+      "pos": "noun",
+      "concept": "box",
+      "gender": "n",
+      "case": "acc",
+      "number": "sg"
+    },
+    {
+      "form": "pudełka",
+      "lemma": "pudełko",
+      "pos": "noun",
+      "concept": "box",
+      "gender": "n",
+      "case": "gen",
+      "number": "sg"
+    },
+    {
+      "form": "pudełkiem",
+      "lemma": "pudełko",
+      "pos": "noun",
+      "concept": "box",
+      "gender": "n",
+      "case": "ins",
+      "number": "sg"
+    },
+    {
+      "form": "karton",
+      "lemma": "karton",
+      "pos": "noun",
+      "concept": "material",
+      "gender": "m",
+      "case": "nom",
+      "number": "sg"
+    },
+    {
+      "form": "karton",
+      "lemma": "karton",
+      "pos": "noun",
+      "concept": "material",
+      "gender": "m",
+      "case": "acc",
+      "number": "sg"
+    },
+    {
+      "form": "kartonu",
+      "lemma": "karton",
+      "pos": "noun",
+      "concept": "material",
+      "gender": "m",
+      "case": "gen",
+      "number": "sg"
+    },
+    {
+      "form": "kartonem",
+      "lemma": "karton",
+      "pos": "noun",
+      "concept": "material",
+      "gender": "m",
+      "case": "ins",
+      "number": "sg"
+    },
+    {
+      "form": "kąt",
+      "lemma": "kąt",
+      "pos": "noun",
+      "concept": "angle",
+      "gender": "m",
+      "case": "nom",
+      "number": "sg"
+    },
+    {
+      "form": "kąt",
+      "lemma": "kąt",
+      "pos": "noun",
+      "concept": "angle",
+      "gender": "m",
+      "case": "acc",
+      "number": "sg"
+    },
+    {
+      "form": "kąta",
+      "lemma": "kąt",
+      "pos": "noun",
+      "concept": "angle",
+      "gender": "m",
+      "case": "gen",
+      "number": "sg"
+    },
+    {
+      "form": "kątem",
+      "lemma": "kąt",
+      "pos": "noun",
+      "concept": "angle",
+      "gender": "m",
+      "case": "ins",
+      "number": "sg"
+    },
+    {
+      "form": "kat",
+      "lemma": "kat",
+      "pos": "noun",
+      "concept": "executioner",
+      "gender": "m",
+      "case": "nom",
+      "number": "sg"
+    },
+    {
+      "form": "kata",
+      "lemma": "kat",
+      "pos": "noun",
+      "concept": "executioner",
+      "gender": "m",
+      "case": "gen",
+      "number": "sg"
+    },
+    {
+      "form": "katem",
+      "lemma": "kat",
+      "pos": "noun",
+      "concept": "executioner",
+      "gender": "m",
+      "case": "ins",
+      "number": "sg"
+    },
+    {
+      "form": "pole",
+      "lemma": "pole",
+      "pos": "noun",
+      "concept": null,
+      "gender": "n",
+      "case": "nom",
+      "number": "sg"
+    },
+    {
+      "form": "pole",
+      "lemma": "pole",
+      "pos": "noun",
+      "concept": null,
+      "gender": "n",
+      "case": "acc",
+      "number": "sg"
+    },
+    {
+      "form": "pola",
+      "lemma": "pole",
+      "pos": "noun",
+      "concept": null,
+      "gender": "n",
+      "case": "gen",
+      "number": "sg"
+    },
+    {
+      "form": "polem",
+      "lemma": "pole",
+      "pos": "noun",
+      "concept": null,
+      "gender": "n",
+      "case": "ins",
+      "number": "sg"
+    },
+    {
+      "form": "pierwiastek",
+      "lemma": "pierwiastek",
+      "pos": "noun",
+      "concept": null,
+      "gender": "m",
+      "case": "nom",
+      "number": "sg"
+    },
+    {
+      "form": "pierwiastek",
+      "lemma": "pierwiastek",
+      "pos": "noun",
+      "concept": null,
+      "gender": "m",
+      "case": "acc",
+      "number": "sg"
+    },
+    {
+      "form": "pierwiastka",
+      "lemma": "pierwiastek",
+      "pos": "noun",
+      "concept": null,
+      "gender": "m",
+      "case": "gen",
+      "number": "sg"
+    },
+    {
+      "form": "pierwiastkiem",
+      "lemma": "pierwiastek",
+      "pos": "noun",
+      "concept": null,
+      "gender": "m",
+      "case": "ins",
+      "number": "sg"
+    },
+    {
+      "form": "kwadrat",
+      "lemma": "kwadrat",
+      "pos": "noun",
+      "concept": "square",
+      "gender": "m",
+      "case": "nom",
+      "number": "sg"
+    },
+    {
+      "form": "kwadratu",
+      "lemma": "kwadrat",
+      "pos": "noun",
+      "concept": "square",
+      "gender": "m",
+      "case": "gen",
+      "number": "sg"
+    },
+    {
+      "form": "kwadratem",
+      "lemma": "kwadrat",
+      "pos": "noun",
+      "concept": "square",
+      "gender": "m",
+      "case": "ins",
+      "number": "sg"
+    },
+    {
+      "form": "prostokąt",
+      "lemma": "prostokąt",
+      "pos": "noun",
+      "concept": "rectangle",
+      "gender": "m",
+      "case": "nom",
+      "number": "sg"
+    },
+    {
+      "form": "prostokąta",
+      "lemma": "prostokąt",
+      "pos": "noun",
+      "concept": "rectangle",
+      "gender": "m",
+      "case": "gen",
+      "number": "sg"
+    },
+    {
+      "form": "prostokątem",
+      "lemma": "prostokąt",
+      "pos": "noun",
+      "concept": "rectangle",
+      "gender": "m",
+      "case": "ins",
+      "number": "sg"
+    },
+    {
+      "form": "poprawka",
+      "lemma": "poprawka",
+      "pos": "noun",
+      "concept": "revision",
+      "gender": "f",
+      "case": "nom",
+      "number": "sg"
+    },
+    {
+      "form": "poprawki",
+      "lemma": "poprawka",
+      "pos": "noun",
+      "concept": "revision",
+      "gender": "f",
+      "case": "gen",
+      "number": "sg"
+    },
+    {
+      "form": "poprawkę",
+      "lemma": "poprawka",
+      "pos": "noun",
+      "concept": "revision",
+      "gender": "f",
+      "case": "acc",
+      "number": "sg"
+    },
+    {
+      "form": "elektryczny",
+      "lemma": "elektryczny",
+      "pos": "adjective",
+      "concept": null,
+      "gender": "m",
+      "case": "nom",
+      "number": "sg"
+    },
+    {
+      "form": "elektryczna",
+      "lemma": "elektryczny",
+      "pos": "adjective",
+      "concept": null,
+      "gender": "f",
+      "case": "nom",
+      "number": "sg"
+    },
+    {
+      "form": "elektryczne",
+      "lemma": "elektryczny",
+      "pos": "adjective",
+      "concept": null,
+      "gender": "n",
+      "case": "nom",
+      "number": "sg"
+    },
+    {
+      "form": "elektrycznego",
+      "lemma": "elektryczny",
+      "pos": "adjective",
+      "concept": null,
+      "gender": "m",
+      "case": "gen",
+      "number": "sg"
+    },
+    {
+      "form": "elektrycznego",
+      "lemma": "elektryczny",
+      "pos": "adjective",
+      "concept": null,
+      "gender": "n",
+      "case": "gen",
+      "number": "sg"
+    },
+    {
+      "form": "magnetyczny",
+      "lemma": "magnetyczny",
+      "pos": "adjective",
+      "concept": null,
+      "gender": "m",
+      "case": "nom",
+      "number": "sg"
+    },
+    {
+      "form": "magnetyczna",
+      "lemma": "magnetyczny",
+      "pos": "adjective",
+      "concept": null,
+      "gender": "f",
+      "case": "nom",
+      "number": "sg"
+    },
+    {
+      "form": "magnetyczne",
+      "lemma": "magnetyczny",
+      "pos": "adjective",
+      "concept": null,
+      "gender": "n",
+      "case": "nom",
+      "number": "sg"
+    },
+    {
+      "form": "magnetycznego",
+      "lemma": "magnetyczny",
+      "pos": "adjective",
+      "concept": null,
+      "gender": "m",
+      "case": "gen",
+      "number": "sg"
+    },
+    {
+      "form": "magnetycznego",
+      "lemma": "magnetyczny",
+      "pos": "adjective",
+      "concept": null,
+      "gender": "n",
+      "case": "gen",
+      "number": "sg"
+    },
+    {
+      "form": "chemiczny",
+      "lemma": "chemiczny",
+      "pos": "adjective",
+      "concept": null,
+      "gender": "m",
+      "case": "nom",
+      "number": "sg"
+    },
+    {
+      "form": "chemiczna",
+      "lemma": "chemiczny",
+      "pos": "adjective",
+      "concept": null,
+      "gender": "f",
+      "case": "nom",
+      "number": "sg"
+    },
+    {
+      "form": "chemiczne",
+      "lemma": "chemiczny",
+      "pos": "adjective",
+      "concept": null,
+      "gender": "n",
+      "case": "nom",
+      "number": "sg"
+    },
+    {
+      "form": "chemicznego",
+      "lemma": "chemiczny",
+      "pos": "adjective",
+      "concept": null,
+      "gender": "m",
+      "case": "gen",
+      "number": "sg"
+    },
+    {
+      "form": "chemicznego",
+      "lemma": "chemiczny",
+      "pos": "adjective",
+      "concept": null,
+      "gender": "n",
+      "case": "gen",
+      "number": "sg"
+    },
+    {
+      "form": "równy",
+      "lemma": "równy",
+      "pos": "adjective",
+      "concept": null,
+      "gender": "m",
+      "case": "nom",
+      "number": "sg"
+    },
+    {
+      "form": "równa",
+      "lemma": "równy",
+      "pos": "adjective",
+      "concept": null,
+      "gender": "f",
+      "case": "nom",
+      "number": "sg"
+    },
+    {
+      "form": "równe",
+      "lemma": "równy",
+      "pos": "adjective",
+      "concept": null,
+      "gender": "n",
+      "case": "nom",
+      "number": "sg"
+    },
+    {
+      "form": "równego",
+      "lemma": "równy",
+      "pos": "adjective",
+      "concept": null,
+      "gender": "m",
+      "case": "gen",
+      "number": "sg"
+    },
+    {
+      "form": "równego",
+      "lemma": "równy",
+      "pos": "adjective",
+      "concept": null,
+      "gender": "n",
+      "case": "gen",
+      "number": "sg"
+    },
+    {
+      "form": "dodaj",
+      "lemma": "dodać",
+      "pos": "verb",
+      "concept": null,
+      "action": "include",
+      "aspect": "perfective",
+      "object_case": "acc",
+      "mood": "imperative",
+      "person": "2",
+      "number": "sg"
+    },
+    {
+      "form": "dodawaj",
+      "lemma": "dodawać",
+      "pos": "verb",
+      "concept": null,
+      "action": "include",
+      "aspect": "imperfective",
+      "object_case": "acc",
+      "mood": "imperative",
+      "person": "2",
+      "number": "sg"
+    },
+    {
+      "form": "uwzględnij",
+      "lemma": "uwzględnić",
+      "pos": "verb",
+      "concept": null,
+      "action": "include",
+      "aspect": "perfective",
+      "object_case": "acc",
+      "mood": "imperative",
+      "person": "2",
+      "number": "sg"
+    },
+    {
+      "form": "uwzględniaj",
+      "lemma": "uwzględniać",
+      "pos": "verb",
+      "concept": null,
+      "action": "include",
+      "aspect": "imperfective",
+      "object_case": "acc",
+      "mood": "imperative",
+      "person": "2",
+      "number": "sg"
+    },
+    {
+      "form": "pomiń",
+      "lemma": "pominąć",
+      "pos": "verb",
+      "concept": null,
+      "action": "exclude",
+      "aspect": "perfective",
+      "object_case": "acc",
+      "mood": "imperative",
+      "person": "2",
+      "number": "sg"
+    },
+    {
+      "form": "pomijaj",
+      "lemma": "pomijać",
+      "pos": "verb",
+      "concept": null,
+      "action": "exclude",
+      "aspect": "imperfective",
+      "object_case": "acc",
+      "mood": "imperative",
+      "person": "2",
+      "number": "sg"
+    },
+    {
+      "form": "usuń",
+      "lemma": "usunąć",
+      "pos": "verb",
+      "concept": null,
+      "action": "exclude",
+      "aspect": "perfective",
+      "object_case": "acc",
+      "mood": "imperative",
+      "person": "2",
+      "number": "sg"
+    },
+    {
+      "form": "usuwaj",
+      "lemma": "usuwać",
+      "pos": "verb",
+      "concept": null,
+      "action": "exclude",
+      "aspect": "imperfective",
+      "object_case": "acc",
+      "mood": "imperative",
+      "person": "2",
+      "number": "sg"
+    },
+    {
+      "form": "oblicz",
+      "lemma": "obliczyć",
+      "pos": "verb",
+      "concept": null,
+      "action": "calculate",
+      "aspect": "perfective",
+      "object_case": "acc",
+      "mood": "imperative",
+      "person": "2",
+      "number": "sg"
+    },
+    {
+      "form": "licz",
+      "lemma": "liczyć",
+      "pos": "verb",
+      "concept": null,
+      "action": "calculate",
+      "aspect": "imperfective",
+      "object_case": "acc",
+      "mood": "imperative",
+      "person": "2",
+      "number": "sg"
+    },
+    {
+      "form": "wyznacz",
+      "lemma": "wyznaczyć",
+      "pos": "verb",
+      "concept": null,
+      "action": "calculate",
+      "aspect": "perfective",
+      "object_case": "acc",
+      "mood": "imperative",
+      "person": "2",
+      "number": "sg"
+    },
+    {
+      "form": "jest",
+      "lemma": "być",
+      "pos": "verb",
+      "concept": null,
+      "mood": "indicative",
+      "tense": "present",
+      "person": "3",
+      "number": "sg"
+    },
+    {
+      "form": "są",
+      "lemma": "być",
+      "pos": "verb",
+      "concept": null,
+      "mood": "indicative",
+      "tense": "present",
+      "person": "3",
+      "number": "pl"
+    },
+    {
+      "form": "ma",
+      "lemma": "mieć",
+      "pos": "verb",
+      "concept": null,
+      "mood": "indicative",
+      "tense": "present",
+      "person": "3",
+      "number": "sg"
+    },
+    {
+      "form": "istnieje",
+      "lemma": "istnieć",
+      "pos": "verb",
+      "concept": null,
+      "mood": "indicative",
+      "tense": "present",
+      "person": "3",
+      "number": "sg"
+    },
+    {
+      "form": "proszę",
+      "lemma": "prosić",
+      "pos": "verb",
+      "concept": null,
+      "mood": "indicative",
+      "tense": "present",
+      "person": "1",
+      "number": "sg"
+    },
+    {
+      "form": "nie",
+      "lemma": "nie",
+      "pos": "particle",
+      "concept": null,
+      "role": "negation"
+    },
+    {
+      "form": "z",
+      "lemma": "z",
+      "pos": "preposition",
+      "concept": null,
+      "role": "source",
+      "requires_case": "gen"
+    },
+    {
+      "form": "z",
+      "lemma": "z",
+      "pos": "preposition",
+      "concept": null,
+      "role": "with",
+      "requires_case": "ins"
+    },
+    {
+      "form": "ze",
+      "lemma": "z",
+      "pos": "preposition",
+      "concept": null,
+      "role": "source",
+      "requires_case": "gen"
+    },
+    {
+      "form": "ze",
+      "lemma": "z",
+      "pos": "preposition",
+      "concept": null,
+      "role": "with",
+      "requires_case": "ins"
+    },
+    {
+      "form": "bez",
+      "lemma": "bez",
+      "pos": "preposition",
+      "concept": null,
+      "role": "exclude",
+      "requires_case": "gen"
+    },
+    {
+      "form": "i",
+      "lemma": "i",
+      "pos": "conjunction",
+      "concept": null,
+      "role": "coordination"
+    },
+    {
+      "form": "oraz",
+      "lemma": "oraz",
+      "pos": "conjunction",
+      "concept": null,
+      "role": "coordination"
+    },
+    {
+      "form": "ani",
+      "lemma": "ani",
+      "pos": "conjunction",
+      "concept": null,
+      "role": "negative_coordination"
+    },
+    {
+      "form": "lub",
+      "lemma": "lub",
+      "pos": "conjunction",
+      "concept": null,
+      "role": "alternative"
+    },
+    {
+      "form": "albo",
+      "lemma": "albo",
+      "pos": "conjunction",
+      "concept": null,
+      "role": "alternative"
+    },
+    {
+      "form": "jeśli",
+      "lemma": "jeśli",
+      "pos": "conjunction",
+      "concept": null,
+      "role": "condition"
+    },
+    {
+      "form": "jednak",
+      "lemma": "jednak",
+      "pos": "conjunction",
+      "concept": null,
+      "role": "contrast"
+    },
+    {
+      "form": "jednak",
+      "lemma": "jednak",
+      "pos": "particle",
+      "concept": null,
+      "role": "revision"
+    },
+    {
+      "form": "właściwie",
+      "lemma": "właściwie",
+      "pos": "adverb",
+      "concept": null
+    },
+    {
+      "form": "dokładnie",
+      "lemma": "dokładnie",
+      "pos": "adverb",
+      "concept": null
+    },
+    {
+      "form": "szybko",
+      "lemma": "szybko",
+      "pos": "adverb",
+      "concept": null
+    },
+    {
+      "form": "każdy",
+      "lemma": "każdy",
+      "pos": "pronoun",
+      "concept": null,
+      "role": "universal",
+      "gender": "m",
+      "case": "nom",
+      "number": "sg"
+    },
+    {
+      "form": "każda",
+      "lemma": "każdy",
+      "pos": "pronoun",
+      "concept": null,
+      "role": "universal",
+      "gender": "f",
+      "case": "nom",
+      "number": "sg"
+    },
+    {
+      "form": "każde",
+      "lemma": "każdy",
+      "pos": "pronoun",
+      "concept": null,
+      "role": "universal",
+      "gender": "n",
+      "case": "nom",
+      "number": "sg"
+    },
+    {
+      "form": "dwa",
+      "lemma": "dwa",
+      "pos": "numeral",
+      "concept": null,
+      "value": 2,
+      "case": "nom",
+      "gender": "m"
+    },
+    {
+      "form": "dwie",
+      "lemma": "dwa",
+      "pos": "numeral",
+      "concept": null,
+      "value": 2,
+      "case": "nom",
+      "gender": "f"
+    },
+    {
+      "form": "trzy",
+      "lemma": "trzy",
+      "pos": "numeral",
+      "concept": null,
+      "value": 3,
+      "case": "nom",
+      "gender": null
+    },
+    {
+      "form": "cztery",
+      "lemma": "cztery",
+      "pos": "numeral",
+      "concept": null,
+      "value": 4,
+      "case": "nom",
+      "gender": null
+    },
+    {
+      "form": "pięć",
+      "lemma": "pięć",
+      "pos": "numeral",
+      "concept": null,
+      "value": 5,
+      "case": "nom",
+      "gender": null
+    },
+    {
+      "form": "och",
+      "lemma": "och",
+      "pos": "interjection",
+      "concept": null
+    },
+    {
+      "form": "hej",
+      "lemma": "hej",
+      "pos": "interjection",
+      "concept": null
+    },
+    {
+      "form": "elektryczny",
+      "lemma": "elektryczny",
+      "pos": "adjective",
+      "concept": null,
+      "gender": "m",
+      "case": "acc",
+      "number": "sg"
+    },
+    {
+      "form": "elektryczną",
+      "lemma": "elektryczny",
+      "pos": "adjective",
+      "concept": null,
+      "gender": "f",
+      "case": "acc",
+      "number": "sg"
+    },
+    {
+      "form": "elektryczne",
+      "lemma": "elektryczny",
+      "pos": "adjective",
+      "concept": null,
+      "gender": "n",
+      "case": "acc",
+      "number": "sg"
+    },
+    {
+      "form": "magnetyczny",
+      "lemma": "magnetyczny",
+      "pos": "adjective",
+      "concept": null,
+      "gender": "m",
+      "case": "acc",
+      "number": "sg"
+    },
+    {
+      "form": "magnetyczną",
+      "lemma": "magnetyczny",
+      "pos": "adjective",
+      "concept": null,
+      "gender": "f",
+      "case": "acc",
+      "number": "sg"
+    },
+    {
+      "form": "magnetyczne",
+      "lemma": "magnetyczny",
+      "pos": "adjective",
+      "concept": null,
+      "gender": "n",
+      "case": "acc",
+      "number": "sg"
+    },
+    {
+      "form": "chemiczny",
+      "lemma": "chemiczny",
+      "pos": "adjective",
+      "concept": null,
+      "gender": "m",
+      "case": "acc",
+      "number": "sg"
+    },
+    {
+      "form": "chemiczną",
+      "lemma": "chemiczny",
+      "pos": "adjective",
+      "concept": null,
+      "gender": "f",
+      "case": "acc",
+      "number": "sg"
+    },
+    {
+      "form": "chemiczne",
+      "lemma": "chemiczny",
+      "pos": "adjective",
+      "concept": null,
+      "gender": "n",
+      "case": "acc",
+      "number": "sg"
+    },
+    {
+      "form": "równy",
+      "lemma": "równy",
+      "pos": "adjective",
+      "concept": null,
+      "gender": "m",
+      "case": "acc",
+      "number": "sg"
+    },
+    {
+      "form": "równą",
+      "lemma": "równy",
+      "pos": "adjective",
+      "concept": null,
+      "gender": "f",
+      "case": "acc",
+      "number": "sg"
+    },
+    {
+      "form": "równe",
+      "lemma": "równy",
+      "pos": "adjective",
+      "concept": null,
+      "gender": "n",
+      "case": "acc",
+      "number": "sg"
+    },
+    {
+      "form": "a",
+      "lemma": "a",
+      "pos": "conjunction",
+      "role": "coordination"
+    },
+    {
+      "form": "ale",
+      "lemma": "ale",
+      "pos": "conjunction",
+      "role": "coordination"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "spelling",
+      "requires": []
+    },
+    {
+      "id": "parts_of_speech",
+      "requires": [
+        "spelling"
+      ]
+    },
+    {
+      "id": "inflection",
+      "requires": [
+        "parts_of_speech"
+      ]
+    },
+    {
+      "id": "phrases",
+      "requires": [
+        "inflection"
+      ]
+    },
+    {
+      "id": "simple_sentences",
+      "requires": [
+        "phrases"
+      ]
+    },
+    {
+      "id": "negation_and_coordination",
+      "requires": [
+        "simple_sentences"
+      ]
+    },
+    {
+      "id": "meaning_and_word_problems",
+      "requires": [
+        "negation_and_coordination"
+      ]
+    }
+  ],
+  "curriculum_scope": "Engineering dependency order, not a claim of official educational sequencing or completed learning.",
+  "orthography_rules": [
+    {
+      "id": "nfc",
+      "automatic": "normalize_lookup_only",
+      "meaning": "Normalize equivalent Unicode spellings while preserving the original input and offsets."
+    },
+    {
+      "id": "casefold",
+      "automatic": "lookup_only",
+      "meaning": "Case-insensitive lookup does not erase observed capitalization."
+    },
+    {
+      "id": "diacritics",
+      "automatic": false,
+      "meaning": "Diacritics can distinguish known words, e.g. kąt and kat; do not silently remove them."
+    },
+    {
+      "id": "negation_verb",
+      "automatic": false,
+      "meaning": "For known unprefixed verb forms, suggest checking separate spelling of nie; never rewrite or extend to all words."
+    },
+    {
+      "id": "punctuation",
+      "automatic": false,
+      "meaning": "Record punctuation and possible sentence boundaries; abbreviations require later contextual rules."
+    }
+  ],
+  "architecture": [
+    {
+      "number": 1,
+      "id": "sentence_controller",
+      "role": "master",
+      "children": [
+        "nouns",
+        "adjectives",
+        "verbs",
+        "function_words",
+        "inflection",
+        "semantics"
+      ],
+      "status": "controlled_sentence_patterns"
+    },
+    {
+      "number": 2,
+      "id": "nouns",
+      "role": "child"
+    },
+    {
+      "number": 3,
+      "id": "adjectives",
+      "role": "child"
+    },
+    {
+      "number": 4,
+      "id": "verbs",
+      "role": "child"
+    },
+    {
+      "number": 5,
+      "id": "function_words",
+      "role": "child"
+    },
+    {
+      "number": 6,
+      "id": "inflection",
+      "role": "child"
+    },
+    {
+      "number": 7,
+      "id": "semantics",
+      "role": "child"
+    },
+    {
+      "number": 8,
+      "id": "orthography",
+      "role": "supporting_validation"
+    }
+  ]
+}

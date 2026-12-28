@@ -1,0 +1,19 @@
+{
+  "checkpoint": "C:\\Users\\jback\\Documents\\Codex\\2026-11-20\\new-chat-5\\TSI_lokalna\\tsi_native\\tsi_rebuild_20261028\\runs\\dictionary-semantics-joint-20261102-3\\snapshots\\step-00005217-19d0523b\\checkpoint.pt",
+  "sha256": "77227adcead9f53134808fed08545b04b6e73f53883bcdd43293d5d755d7dc9f",
+  "model_id": "TSI-grounded-step-5217",
+  "scope": "named fields and source clauses; dictionary-definition input; free dialogue still in training",
+  "semantic_dictionary": true,
+  "qualified_on": "2026-11-02",
+  "qualification": {
+    "source_conversation": 30,
+    "application": 10,
+    "context": 48,
+    "transfer": 17
+  },
+  "input_features": {
+    "relation_channels": 13,
+    "definition_channels": 132
+  },
+  "free_conversation_qualified": false
+}

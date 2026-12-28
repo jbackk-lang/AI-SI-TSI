@@ -1,0 +1,10 @@
+{
+  "regression_passed": 326,
+  "path_tests_passed": 3,
+  "pl_en_browser": "passed",
+  "portable_browser": "passed",
+  "portable_offline_manager": "passed",
+  "relocated_with_spaces": true,
+  "protected_unchanged": 11,
+  "tested_other_physical_computer": false
+}

@@ -1,0 +1,93 @@
+{
+  "status": "solved",
+  "root": "n5",
+  "rows": [
+    {
+      "kind": "number",
+      "value": "13",
+      "id": "n1",
+      "source": "13",
+      "expression": "13",
+      "result": "13"
+    },
+    {
+      "kind": "number",
+      "value": "17",
+      "id": "n2",
+      "source": "17",
+      "expression": "17",
+      "result": "17"
+    },
+    {
+      "kind": "operation",
+      "op": "add",
+      "args": [
+        "n1",
+        "n2"
+      ],
+      "id": "n3",
+      "source": "13 + 17",
+      "expression": "(13 + 17)",
+      "result": "30",
+      "roles": [
+        "pierwszy argument",
+        "drugi argument"
+      ]
+    },
+    {
+      "kind": "number",
+      "value": "2",
+      "id": "n4",
+      "source": "2",
+      "expression": "2",
+      "result": "2"
+    },
+    {
+      "kind": "operation",
+      "op": "mul",
+      "args": [
+        "n3",
+        "n4"
+      ],
+      "id": "n5",
+      "source": "(13 + 17) * 2",
+      "expression": "((13 + 17) × 2)",
+      "result": "60",
+      "roles": [
+        "pierwszy argument",
+        "drugi argument"
+      ]
+    }
+  ],
+  "expression": "((13 + 17) × 2)",
+  "result": "60",
+  "missing": [],
+  "evaluation_order": [
+    "n1",
+    "n2",
+    "n3",
+    "n4",
+    "n5"
+  ],
+  "method": "exact_dependency_matrix",
+  "neural_arithmetic": false,
+  "reader": "symbolic_syntax",
+  "task_kind": "persistent_memory",
+  "input": "Pomnóż sumę 13 i 17 przez 2.",
+  "answers": [
+    {
+      "text": "((13 + 17) × 2) = 60",
+      "meaning_preserved": true
+    }
+  ],
+  "verified": true,
+  "memory": {
+    "status": "recalled",
+    "entry_id": "09f6e5a949b38daae0b0ada65730c5ff",
+    "source": "confirmed_training_case:8891d9fb3716005175ab2311",
+    "match": "exact_normalized_text",
+    "scope": "Znaczenie potwierdzono wcześniej; rachunek przeliczono ponownie. Nie jest to dowód rozumienia dowolnej parafrazy."
+  },
+  "meanings": [],
+  "report_error": "Obliczenie wykonano, ale raport przekracza obsługiwany zakres."
+}

@@ -1,0 +1,13 @@
+{
+  "active_cores": [
+    2
+  ],
+  "disabled_cores": [
+    1
+  ],
+  "coupling_enabled": false,
+  "mode": "single_half_ablation",
+  "weights_deleted": false,
+  "reason": "User requested disabling one half",
+  "qualification": "Original dual-mode qualification does not establish single-half performance."
+}

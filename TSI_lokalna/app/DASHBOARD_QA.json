@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "symbolInsertion": true,
+  "caretPlacement": true,
+  "examples": true,
+  "metricsNavigation": true,
+  "widths": [
+    320,
+    768,
+    1366
+  ],
+  "horizontalOverflow": false,
+  "liveExecution": {
+    "solutions": [
+      "-8",
+      "8"
+    ],
+    "status": "completed"
+  },
+  "consoleErrors": []
+}

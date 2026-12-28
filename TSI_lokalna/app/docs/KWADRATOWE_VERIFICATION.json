@@ -1,0 +1,34 @@
+{
+  "date": "2026-10-16",
+  "tests": {
+    "passed": 169,
+    "failed": 0,
+    "skipped": 0,
+    "previous_cases": 81,
+    "new_cases": 88
+  },
+  "language": {
+    "challenge_sha256": "b6cded788dce6a69b15cee4a00f655f0b6cbb9241322a7e47734f38f975b970d",
+    "n": 12,
+    "modeled": 6,
+    "clarification": 6,
+    "wrong_models": 0,
+    "well_defined_cases": 10,
+    "well_defined_modeled": 6,
+    "control_refusals_correct": 2
+  },
+  "browser": {
+    "examples": 5,
+    "quadratic_details": true,
+    "domain_filter": true,
+    "widths": [
+      1366,
+      390
+    ],
+    "javascript_errors": 0
+  },
+  "protected_files_unchanged": 11,
+  "active_checkpoint_unchanged": true,
+  "training_performed": false,
+  "scope": "Three additional controlled families of quadratic text problems; not full high-school coverage."
+}

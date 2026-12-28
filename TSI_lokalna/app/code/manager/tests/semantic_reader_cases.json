@@ -1,0 +1,52 @@
+[
+  {
+    "id": "gimnazjum-2019-8",
+    "source": "https://egzaminy.gov.pl/pliki/19119/503630c96d3d17df8a0e9822b363272571df97d9bc068a4b2c08f167a2bcdc6c",
+    "input": "Do zbiornika wypełnionego w 65% wodą dolano 12 litrów wody. Teraz woda wypełnia 80% pojemności zbiornika. Ile litrów wody jest teraz w zbiorniku? Wybierz właściwą odpowiedź spośród podanych. A. 52 litry B. 64 litry C. 77 litrów D. 80 litrów"
+  },
+  {
+    "id": "gimnazjum-2019-22",
+    "source": "https://egzaminy.gov.pl/pliki/19119/503630c96d3d17df8a0e9822b363272571df97d9bc068a4b2c08f167a2bcdc6c",
+    "input": "Na statku wycieczkowym są 33 miejsca dla pasażerów. Uczniowie klas IIIa i IIIb planują wycieczkę tym statkiem. W każdej z tych klas jest mniej niż 33 uczniów. Aby wszystkie miejsca dla pasażerów były na statku zajęte, należy do wszystkich uczniów klasy IIIa dołączyć 1/3 uczniów klasy IIIb albo do wszystkich uczniów klasy IIIb dołączyć 1/4 uczniów klasy IIIa. Ilu uczniów jest w każdej z tych klas? Zapisz obliczenia."
+  },
+  {
+    "id": "matura-2025-9",
+    "source": "https://egzaminy.gov.pl/pliki/6290/c46a406b89597a0d223e393a5bed0f8d65a5a8bfd1199f265b6f0b83ed296e22",
+    "input": "Zarząd firmy wydzielił z budżetu kwotę 1200000 złotych łącznie na projekty badawcze dla dwóch zespołów: A i B. W pierwszym półroczu realizacji tych projektów oba zespoły wykorzystały łącznie 146700 złotych – zespół A wykorzystał 13% przyznanych mu środków, a zespół B wykorzystał 11% przyznanych mu środków. Oblicz kwotę przyznaną zespołowi A na realizację projektu badawczego. Zapisz obliczenia."
+  },
+  {
+    "id": "matura-2025-15",
+    "source": "https://egzaminy.gov.pl/pliki/6290/c46a406b89597a0d223e393a5bed0f8d65a5a8bfd1199f265b6f0b83ed296e22",
+    "input": "Wyznacz wartość m, dla której trzywyrazowy ciąg (2m+11, m^2+3, 5-m) jest arytmetyczny i malejący. Zapisz obliczenia."
+  },
+  {
+    "id": "matura-2025-25",
+    "source": "https://egzaminy.gov.pl/pliki/6290/c46a406b89597a0d223e393a5bed0f8d65a5a8bfd1199f265b6f0b83ed296e22",
+    "input": "Tworząca stożka ma długość 8. Kąt rozwarcia tego stożka ma miarę 120°. Oblicz objętość tego stożka. Zapisz obliczenia."
+  },
+  {
+    "id": "matura-2025-31",
+    "source": "https://egzaminy.gov.pl/pliki/6290/c46a406b89597a0d223e393a5bed0f8d65a5a8bfd1199f265b6f0b83ed296e22",
+    "input": "Rozważamy wszystkie prostopadłościany ABCDEFGH, w których krawędź BC ma długość 4 oraz suma długości wszystkich krawędzi wychodzących z wierzchołka B jest równa 15 (zobacz rysunek). Niech P(x) oznacza funkcję pola powierzchni całkowitej takiego prostopadłościanu w zależności od długości x krawędzi AB. Wyznacz wzór i dziedzinę funkcji P. Oblicz długość x krawędzi AB tego z rozważanych prostopadłościanów, którego pole powierzchni całkowitej jest największe. Zapisz obliczenia."
+  },
+  {
+    "id": "zpe-rownania-11",
+    "source": "https://zpe.gov.pl/a/przed-egzaminem---rownania/D1Hb4vfE2",
+    "input": "Rozwiąż równanie 2(x-1)-3(4-x)=x+2."
+  },
+  {
+    "id": "zpe-rownania-12",
+    "source": "https://zpe.gov.pl/a/przed-egzaminem---rownania/D1Hb4vfE2",
+    "input": "Wykaż, że równanie (2x-3)/4-(x+1/2)/10+3/5=(3x+5(x-1))/20 nie ma rozwiązań."
+  },
+  {
+    "id": "zpe-rownania-13",
+    "source": "https://zpe.gov.pl/a/przed-egzaminem---rownania/D1Hb4vfE2",
+    "input": "Wiadomo, że 10% pewnej liczby jest o 4 mniejsze od 20% tej liczby. Wyznacz tę liczbę."
+  },
+  {
+    "id": "zpe-rownania-14",
+    "source": "https://zpe.gov.pl/a/przed-egzaminem---rownania/D1Hb4vfE2",
+    "input": "W trapezie prostokątnym miara kąta rozwartego jest o 20° mniejsza od sumy miar pozostałych kątów. Wyznacz miary kątów tego trapezu."
+  }
+]

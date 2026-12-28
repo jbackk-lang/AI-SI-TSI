@@ -1,0 +1,33 @@
+{
+  "version": "0.6.0",
+  "files": {
+    "adapters.py": "2061e3a0326ee6eeb9584ac205876886efce58a5287845646b0e46a8f4c37a38",
+    "core.py": "13f348effa11c746f2d753de3d1bfbd8cab7758a4784b06d69efeb9839509e76",
+    "evidence.py": "e03106feca844a4a2be3867804ea38aeac9ee407dcf729a686edc5848437f33e",
+    "evidence_model.py": "bbe233abee05b2258597a1f1dcb29b1e63d357b79a2e1afb090bb8334e3f97b5",
+    "goal_dictionary.json": "6c40406253dd526ed6dc26017beb4c990b969651b8667a907fc45f51c0a3b7c7",
+    "goal_tools.py": "5d2c4d0bd1e72fa30f4cb74d0f50e3e97af47dce44ebca6c426e925b71746ff4",
+    "hardware.py": "2e98c5da5c6348c3a06e4660102c403f52d58608ba4d1ec4f9056dd336369835",
+    "local_tools.py": "c7d5a5a8e1527f24c9de5c945d438581988e938dcd38e0c9bff6969e3fed1b83",
+    "matrix_schema.py": "669901f96a23e76c57694bb3f24d3b15f0916ed21383aea7f4732dae2dce1e89",
+    "planner.py": "64a43468e54d9c479f023af11f2b6d9ce06c05bca4c5ece5c1d312bffe79f42d",
+    "roles.py": "ab7f5085618a27680e39bd58dfe5699b57dc7ee204417ed6757e743eff4c0f71",
+    "tasks.py": "ee9bc1dded9846a750a560ef98b2c9a8c3fc57e2a16bcfb3af5a269133e3f892",
+    "timdr_transformer.py": "61660f9668a5f7188fd78b47d032d1689a8c8b17f425452e05b4ea0793845055",
+    "unified.py": "fb62296f0339b9d92f4239262d224ae52f528776a2e502031af1f00e6a7916c7",
+    "workflow.py": "c69caeefce0214466d24c34a4c2f6ad0498e63335d5d3892991f352e5436b4ce",
+    "workflow_checks.py": "cb1adf2c10ea00e3be45b4cbac4190db75ae09bc4bede81c60fdb27d014f70d7",
+    "__init__.py": "2024b4f053cb97ac6be86b78387e349d08d6b77d27197ad036931ed3924d671f",
+    "__main__.py": "66ac9f6ff20f3618afd3bbef1592a91540b9ed43a01d58ad2881c35503eeb102",
+    "fused_native/language.py": "dfa4b5bfa7451a3510df2a23f0bb61d93739ac482fd671caa9429b80538795ab",
+    "fused_native/network.py": "f910dfc29b272f863c99b890e2e4bec786f8855d32dc3c3759233fb9903d0ed6",
+    "fused_native/word_attention.py": "aff6904e8a90aab8df01cf5af257813fe7b9b3ac3fae430ef9d4982b1a309a6b",
+    "fused_native/word_context_expansion.py": "ef5c9163edb3fa3c090003e4fce0bfdff6433031dc56543b396738377157f196",
+    "fused_native/word_language.py": "ab7ad0f9b9ca313b3e1816dee136d0f0c9d549599bbafd1a3a38d3b8f3a574b7",
+    "fused_native/word_lexical_attention.py": "3749116032bed5eadcc4cd98adc5dfc19095ab6a2e0234cf016153337b366746",
+    "fused_native/word_vector_geometry_core.py": "4f12e9f21d50100cb1d5efc651f1ba834543bfc38c6e9816555835e5e0d02ab2",
+    "fused_native/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/shared_evidence/active.json": "a665cd68b7b30ef066cfb39958e6b268c1fa67881a572bd189d90c18aaf2738d",
+    "artifacts/shared_evidence/model.pt": "7573fd65218ec35c13e67482971a5ea65b434d37defb5a01e958a4cf1d57f80c"
+  }
+}

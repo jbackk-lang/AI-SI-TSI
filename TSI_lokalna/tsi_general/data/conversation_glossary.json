@@ -1,0 +1,218 @@
+[
+  {
+    "id": "0",
+    "terms": [
+      "programowanie",
+      "programming"
+    ],
+    "pl": "Programowanie to tworzenie instrukcji, które komputer wykonuje, aby rozwiązać zadanie.",
+    "en": "Programming means creating instructions that a computer executes to solve a task."
+  },
+  {
+    "id": "1",
+    "terms": [
+      "algorytm",
+      "algorithm"
+    ],
+    "pl": "Algorytm to uporządkowany zestaw kroków prowadzących do rozwiązania określonego zadania.",
+    "en": "An algorithm is an ordered set of steps for solving a specified task."
+  },
+  {
+    "id": "2",
+    "terms": [
+      "zmienna",
+      "variable"
+    ],
+    "pl": "Zmienna to nazwana wielkość, której wartość może zależeć od warunków zadania.",
+    "en": "A variable is a named quantity whose value can depend on the conditions of a task."
+  },
+  {
+    "id": "3",
+    "terms": [
+      "funkcja",
+      "function"
+    ],
+    "pl": "Funkcja przypisuje każdemu argumentowi ze swojej dziedziny dokładnie jedną wartość.",
+    "en": "A function assigns exactly one value to each argument in its domain."
+  },
+  {
+    "id": "4",
+    "terms": [
+      "pętla",
+      "loop"
+    ],
+    "pl": "Pętla w programie powtarza instrukcje określoną liczbę razy lub do spełnienia warunku.",
+    "en": "A loop in a program repeats instructions a specified number of times or until a condition is met."
+  },
+  {
+    "id": "5",
+    "terms": [
+      "warunek",
+      "condition"
+    ],
+    "pl": "Warunek określa, kiedy należy wykonać wskazaną czynność lub wybrać dany wariant.",
+    "en": "A condition specifies when to perform an action or choose a particular alternative."
+  },
+  {
+    "id": "6",
+    "terms": [
+      "lista",
+      "list"
+    ],
+    "pl": "Lista to uporządkowany zbiór elementów, które można odczytywać według ich pozycji.",
+    "en": "A list is an ordered collection of elements that can be accessed by their positions."
+  },
+  {
+    "id": "7",
+    "terms": [
+      "słownik",
+      "dictionary"
+    ],
+    "pl": "Słownik w programowaniu wiąże klucze z wartościami i pozwala szukać wartości według klucza.",
+    "en": "A dictionary in programming associates keys with values and allows lookup by key."
+  },
+  {
+    "id": "8",
+    "terms": [
+      "macierz",
+      "matrix"
+    ],
+    "pl": "Macierz to prostokątna tablica elementów ułożonych w wiersze i kolumny.",
+    "en": "A matrix is a rectangular array of elements arranged in rows and columns."
+  },
+  {
+    "id": "9",
+    "terms": [
+      "wektor",
+      "vector"
+    ],
+    "pl": "Wektor można opisać uporządkowaną listą współrzędnych w wybranej bazie.",
+    "en": "A vector can be described by an ordered list of coordinates in a chosen basis."
+  },
+  {
+    "id": "10",
+    "terms": [
+      "równanie",
+      "equation"
+    ],
+    "pl": "Równanie jest równością zawierającą niewiadome, dla których szukamy odpowiednich wartości.",
+    "en": "An equation is an equality containing unknowns whose suitable values we seek."
+  },
+  {
+    "id": "11",
+    "terms": [
+      "pochodna",
+      "derivative"
+    ],
+    "pl": "Pochodna opisuje lokalne tempo zmiany funkcji względem jej argumentu.",
+    "en": "A derivative describes the local rate of change of a function with respect to its argument."
+  },
+  {
+    "id": "12",
+    "terms": [
+      "całka",
+      "integral"
+    ],
+    "pl": "Całka oznaczona opisuje sumowanie wkładów funkcji na danym przedziale z uwzględnieniem znaku.",
+    "en": "A definite integral describes accumulation of a function over an interval while accounting for its sign."
+  },
+  {
+    "id": "13",
+    "terms": [
+      "obwód",
+      "perimeter"
+    ],
+    "pl": "Obwód figury to łączna długość jej brzegu.",
+    "en": "The perimeter of a figure is the total length of its boundary."
+  },
+  {
+    "id": "14",
+    "terms": [
+      "pole",
+      "area"
+    ],
+    "pl": "Pole mierzy wielkość powierzchni figury i wyrażamy je w jednostkach kwadratowych.",
+    "en": "Area measures the size of a surface and is expressed in square units."
+  },
+  {
+    "id": "15",
+    "terms": [
+      "objętość",
+      "volume"
+    ],
+    "pl": "Objętość mierzy przestrzeń zajmowaną przez bryłę i wyrażamy ją w jednostkach sześciennych.",
+    "en": "Volume measures the space occupied by a solid and is expressed in cubic units."
+  },
+  {
+    "id": "16",
+    "terms": [
+      "prędkość",
+      "velocity"
+    ],
+    "pl": "Prędkość opisuje zmianę położenia w czasie i ma kierunek oraz zwrot.",
+    "en": "Velocity describes change of position over time and has a direction."
+  },
+  {
+    "id": "17",
+    "terms": [
+      "energia",
+      "energy"
+    ],
+    "pl": "Energia jest wielkością fizyczną zachowywaną w układzie izolowanym.",
+    "en": "Energy is a physical quantity conserved in an isolated system."
+  },
+  {
+    "id": "18",
+    "terms": [
+      "temperatura",
+      "temperature"
+    ],
+    "pl": "Temperatura określa stan cieplny ciała i wpływa na kierunek przepływu ciepła.",
+    "en": "Temperature characterises thermal state and determines the direction of heat transfer."
+  },
+  {
+    "id": "19",
+    "terms": [
+      "budżet",
+      "budget"
+    ],
+    "pl": "Budżet zestawia przewidywane wpływy i wydatki w określonym okresie.",
+    "en": "A budget sets out expected income and expenses over a specified period."
+  },
+  {
+    "id": "20",
+    "terms": [
+      "oszczędności",
+      "savings"
+    ],
+    "pl": "Oszczędności to środki zachowane zamiast wydane na bieżącą konsumpcję.",
+    "en": "Savings are resources kept rather than spent on current consumption."
+  },
+  {
+    "id": "21",
+    "terms": [
+      "procent",
+      "percentage"
+    ],
+    "pl": "Procent oznacza jedną setną całości, czyli ułamek o mianowniku sto.",
+    "en": "One percent means one hundredth of a whole."
+  },
+  {
+    "id": "22",
+    "terms": [
+      "średnia",
+      "average"
+    ],
+    "pl": "Średnia arytmetyczna to suma wartości podzielona przez liczbę tych wartości.",
+    "en": "The arithmetic mean is the sum of values divided by the number of those values."
+  },
+  {
+    "id": "23",
+    "terms": [
+      "kąt",
+      "angle"
+    ],
+    "pl": "Kąt można określić jako parę półprostych o wspólnym początku wraz z wybranym obszarem.",
+    "en": "An angle can be described by two rays with a common endpoint and a chosen region."
+  }
+]

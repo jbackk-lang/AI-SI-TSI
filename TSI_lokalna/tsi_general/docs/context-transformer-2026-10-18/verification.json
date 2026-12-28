@@ -1,0 +1,69 @@
+{
+  "module": {
+    "tests": "33",
+    "failures": "0",
+    "errors": "0",
+    "time": "25.450"
+  },
+  "staged_regression": {
+    "tests": "65",
+    "failures": "0",
+    "errors": "0",
+    "time": "23.871"
+  },
+  "integration": {
+    "integration_passed": true,
+    "live_answers": [
+      {
+        "source": "Anna ma mapę.",
+        "question": "Czy Anna ma mapę?",
+        "answer": "Tak — podany tekst to potwierdza.\n„Anna ma mapę.”",
+        "state": "T",
+        "model_id": "TSI-CONTEXT-TRANSFORMER-P266391-f46d61cf"
+      },
+      {
+        "source": "Anna nie ma mapy.",
+        "question": "Czy Anna ma mapę?",
+        "answer": "Nie — podany tekst temu zaprzecza.\n„Anna nie ma mapy.”",
+        "state": "F",
+        "model_id": "TSI-CONTEXT-TRANSFORMER-P266391-f46d61cf"
+      },
+      {
+        "source": "Piotr ma mapę.",
+        "question": "Czy Anna ma mapę?",
+        "answer": "W podanym tekście brakuje tej informacji.\n„Piotr ma mapę.”",
+        "state": "U",
+        "model_id": "TSI-CONTEXT-TRANSFORMER-P266391-f46d61cf"
+      },
+      {
+        "source": "Anna ma mapę. Anna nie ma mapy.",
+        "question": "Czy Anna ma mapę?",
+        "answer": "Tekst zawiera sprzeczne informacje.\n„Anna ma mapę.”\n„Anna nie ma mapy.”",
+        "state": "U",
+        "model_id": "TSI-CONTEXT-TRANSFORMER-P266391-f46d61cf"
+      }
+    ],
+    "old_sentence_path_passed": true,
+    "memory_unchanged": true,
+    "stress_n": 512,
+    "stress_neural_correct": 512,
+    "audit_fallbacks": 0
+  },
+  "raw_token_test_correct": 306,
+  "matrix_test_correct": 640,
+  "test_n": 640,
+  "native_core_replaced": false,
+  "automatic_training": false,
+  "baseline_regression": {
+    "tests": "238",
+    "failures": "1",
+    "errors": "0",
+    "time": "1065.189"
+  },
+  "baseline_recheck": {
+    "tests": "1",
+    "failures": "0",
+    "errors": "0",
+    "time": "29.367"
+  }
+}

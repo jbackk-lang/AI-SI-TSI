@@ -1,0 +1,202 @@
+{
+  "title": "Pomoc TSI",
+  "intro": "Napisz, co chcesz uzyskać. Poniższe przykłady pokazują sposób korzystania z narzędzi; własną treść wpisz po dwukropku.",
+  "keyboard": "Enter wysyła. Shift+Enter dodaje nowy wiersz.",
+  "sections": [
+    {
+      "id": "tekst",
+      "title": "Tekst i rozmowa",
+      "items": [
+        {
+          "label": "Przeczytaj tekst",
+          "mode": "auto",
+          "example": "Przeczytaj: Spotkanie odbędzie się w piątek. Sala nie jest jeszcze potwierdzona."
+        },
+        {
+          "label": "Pytanie po wczytaniu tekstu",
+          "mode": "auto",
+          "example": "Kiedy odbędzie się spotkanie?"
+        },
+        {
+          "label": "Streszczenie",
+          "mode": "auto",
+          "example": "Streść: Remont wymaga zgody wspólnoty. Zgody jeszcze nie udzielono. Prace nie mogą się rozpocząć."
+        },
+        {
+          "label": "Wiadomość",
+          "mode": "auto",
+          "example": "Przygotuj wiadomość do zespołu: Proszę potwierdzić udział w spotkaniu."
+        },
+        {
+          "label": "Lista zadań",
+          "mode": "auto",
+          "example": "Ułóż plan: sprawdzić dokumenty; przygotować pytania; uzgodnić termin"
+        },
+        {
+          "label": "Połącz informacje — T/F/U",
+          "mode": "auto",
+          "example": "Połącz informacje: Alicja daje książkę Oskarowi. Oskar daje książkę Markowi."
+        },
+        {
+          "label": "Macierz przyczyn i warunków",
+          "mode": "auto",
+          "example": "Macierz przyczynowa: Fakt: pada deszcz. Jeśli pada deszcz, to ulica jest mokra. Deszcz powoduje wzrost poziomu wody."
+        }
+      ],
+      "note": "Po „Przeczytaj: …” możesz pytać o osoby, przedmioty i czas. W obsługiwanych zdaniach TSI układa pełną odpowiedź i zachowuje cytat. Sprawdź znaczenie: pozwala wykryć zmianę sensu i otrzymać propozycję zgodną ze źródłem."
+    },
+    {
+      "id": "poprawki",
+      "title": "Dalszy ciąg rozmowy",
+      "items": [
+        {
+          "label": "Zamiana fragmentu",
+          "mode": "auto",
+          "example": "Zmień piątek na poniedziałek"
+        },
+        {
+          "label": "Cofnięcie zmiany",
+          "mode": "auto",
+          "example": "Cofnij"
+        },
+        {
+          "label": "Punkty",
+          "mode": "auto",
+          "example": "W punktach"
+        },
+        {
+          "label": "Nowy temat",
+          "mode": "auto",
+          "example": "Nowy temat"
+        }
+      ]
+    },
+    {
+      "id": "pamiec",
+      "title": "Pamięć",
+      "items": [
+        {
+          "label": "Zapisz notatkę",
+          "mode": "auto",
+          "example": "Zapamiętaj, że przegląd roweru jest w sobotę."
+        },
+        {
+          "label": "Odczytaj notatkę",
+          "mode": "auto",
+          "example": "Co pamiętasz o przeglądzie roweru?"
+        }
+      ]
+    },
+    {
+      "id": "matematyka",
+      "title": "Obliczenia i narzędzia",
+      "items": [
+        {
+          "label": "Obliczenie",
+          "mode": "math",
+          "example": "2*(7+3)^2"
+        },
+        {
+          "label": "Całka",
+          "mode": "auto",
+          "example": "całka x^2 od 0 do 2"
+        },
+        {
+          "label": "Pochodna",
+          "mode": "auto",
+          "example": "pochodna sin(x)"
+        },
+        {
+          "label": "Fakty i logika",
+          "mode": "core",
+          "example": "Fakty: A=prawda; B=fałsz\nPytanie: czy A oraz B?"
+        },
+        {
+          "label": "Daty",
+          "mode": "dates",
+          "example": "Jaka data będzie 30 dni po 2026-10-18?"
+        }
+      ]
+    },
+    {
+      "id": "dokumenty",
+      "title": "Dokumenty",
+      "note": "Wybierz dział „Pytanie do dokumentów”, dodaj pliki, a potem wpisz pytanie.",
+      "items": [
+        {
+          "label": "Pytanie do dokumentów",
+          "mode": "documents",
+          "example": "Ile dni wynosi okres wypowiedzenia?"
+        }
+      ]
+    },
+    {
+      "id": "znaczenie",
+      "title": "Znaczenie i zgodność odpowiedzi",
+      "items": [
+        {
+          "label": "Tekst do rozumowania",
+          "mode": "auto",
+          "example": "Przeczytaj: Anna daje książkę Markowi. Magazyn nie pracuje w niedzielę."
+        },
+        {
+          "label": "Pytanie o odbiorcę",
+          "mode": "auto",
+          "example": "Komu Anna daje książkę?"
+        },
+        {
+          "label": "Pokaż zależności",
+          "mode": "auto",
+          "example": "Pokaż zależności"
+        },
+        {
+          "label": "Sprawdź znaczenie",
+          "mode": "auto",
+          "example": "Sprawdź znaczenie:\nŹródło: Anna daje książkę Markowi.\nOdpowiedź: Marek daje książkę Annie."
+        }
+      ]
+    },
+    {
+      "id": "polski",
+      "title": "Odmiana, gramatyka i zapis",
+      "items": [
+        {
+          "label": "Odmiana hasła",
+          "mode": "auto",
+          "example": "Odmień: książka"
+        },
+        {
+          "label": "Analiza odmiany",
+          "mode": "auto",
+          "example": "Analizuj odmianę: Alicja daje zieloną książkę Oskarowi."
+        },
+        {
+          "label": "Sprawdź zdanie",
+          "mode": "auto",
+          "example": "Sprawdź zdanie: Anna daje książka Markowi."
+        },
+        {
+          "label": "Sprawdź zapis",
+          "mode": "auto",
+          "example": "Sprawdź zapis: Anna czyta (książkę]."
+        },
+        {
+          "label": "Macierze reguł",
+          "mode": "auto",
+          "example": "Pokaż macierze reguł"
+        }
+      ]
+    },
+    {
+      "id": "signals",
+      "title": "Sygnały ogólne",
+      "items": [
+        {
+          "label": "Analiza serii liczbowej",
+          "mode": "signals",
+          "example": "[0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2.0, 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 2.8, 2.9, 3.0, 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8, 3.9, 4.0, 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 4.7, 4.8, 4.9, 5.0, 5.1, 5.2, 5.3, 5.4, 5.5, 5.6, 5.7, 5.8, 5.9, 6.0, 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 6.8, 6.9, 7.0, 7.1, 7.2, 7.3, 7.4, 7.5, 7.6, 7.7, 7.8, 7.9, 8.0, 8.1, 8.2, 8.3, 8.4, 8.5, 8.6, 8.7, 8.8, 8.9, 9.0, 9.1, 9.2, 9.3, 9.4, 9.5]"
+        }
+      ]
+    }
+  ]
+}

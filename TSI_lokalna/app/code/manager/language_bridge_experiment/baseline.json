@@ -1,0 +1,127 @@
+{
+  "fixture_sha256": "56407ea4e9a282ded0273adde875a0c0e8367d3e518af7b1568d55444775feb5",
+  "passed": 12,
+  "total": 24,
+  "cases": [
+    {
+      "id": 1,
+      "status": "needs_clarification",
+      "pass_status": false
+    },
+    {
+      "id": 2,
+      "status": "needs_clarification",
+      "pass_status": false
+    },
+    {
+      "id": 3,
+      "status": "needs_clarification",
+      "pass_status": false
+    },
+    {
+      "id": 4,
+      "status": "needs_clarification",
+      "pass_status": false
+    },
+    {
+      "id": 5,
+      "status": "needs_clarification",
+      "pass_status": false
+    },
+    {
+      "id": 6,
+      "status": "needs_clarification",
+      "pass_status": false
+    },
+    {
+      "id": 7,
+      "status": "needs_clarification",
+      "pass_status": false
+    },
+    {
+      "id": 8,
+      "status": "needs_clarification",
+      "pass_status": false
+    },
+    {
+      "id": 9,
+      "status": "needs_clarification",
+      "pass_status": false
+    },
+    {
+      "id": 10,
+      "status": "needs_clarification",
+      "pass_status": false
+    },
+    {
+      "id": 11,
+      "status": "needs_clarification",
+      "pass_status": false
+    },
+    {
+      "id": 12,
+      "status": "needs_clarification",
+      "pass_status": false
+    },
+    {
+      "id": 13,
+      "status": "needs_clarification",
+      "pass_status": true
+    },
+    {
+      "id": 14,
+      "status": "needs_clarification",
+      "pass_status": true
+    },
+    {
+      "id": 15,
+      "status": "needs_clarification",
+      "pass_status": true
+    },
+    {
+      "id": 16,
+      "status": "needs_clarification",
+      "pass_status": true
+    },
+    {
+      "id": 17,
+      "status": "needs_clarification",
+      "pass_status": true
+    },
+    {
+      "id": 18,
+      "status": "needs_clarification",
+      "pass_status": true
+    },
+    {
+      "id": 19,
+      "status": "needs_clarification",
+      "pass_status": true
+    },
+    {
+      "id": 20,
+      "status": "needs_clarification",
+      "pass_status": true
+    },
+    {
+      "id": 21,
+      "status": "needs_clarification",
+      "pass_status": true
+    },
+    {
+      "id": 22,
+      "status": "needs_clarification",
+      "pass_status": true
+    },
+    {
+      "id": 23,
+      "status": "needs_clarification",
+      "pass_status": true
+    },
+    {
+      "id": 24,
+      "status": "needs_clarification",
+      "pass_status": true
+    }
+  ]
+}

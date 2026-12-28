@@ -1,0 +1,101 @@
+{
+  "request": {
+    "subject": {
+      "lemma": "Ola",
+      "features": {
+        "pos": "subst",
+        "number": "sg",
+        "case": "nom"
+      }
+    },
+    "predicate": {
+      "lemma": "czytać",
+      "features": {
+        "pos": "fin",
+        "number": "sg",
+        "person": 3,
+        "tense": "present"
+      }
+    },
+    "object": {
+      "lemma": "książka",
+      "features": {
+        "pos": "subst",
+        "number": "sg",
+        "case": "acc"
+      }
+    }
+  },
+  "response": {
+    "text": "Ola czyta książkę.",
+    "termination": "model_eos",
+    "token_ids": [
+      83,
+      112,
+      101,
+      36,
+      103,
+      126,
+      125,
+      120,
+      101,
+      36,
+      111,
+      119,
+      109,
+      200,
+      137,
+      201,
+      192,
+      111,
+      200,
+      157,
+      50,
+      2
+    ],
+    "neural_plan_used": true,
+    "plan_complete": true,
+    "utf8_valid": true,
+    "emitted_tokens": 21,
+    "planned_tokens": 21,
+    "neural_windows": 1,
+    "planned_windows": 1,
+    "status": "constructed",
+    "answer_path": "learned_plan_decoder",
+    "plan_match": true,
+    "raw_reader_generation_used": true,
+    "reference_used_for_verification_only": true,
+    "all_steps_executed": true,
+    "planning": "dynamic_role_matrix",
+    "plan_id": "3a8a6567f562644e138a1d902b00a5ffa3b087fd2f5f95b9d5e85bef547c7f21",
+    "clauses": [
+      {
+        "fields": [
+          "subject",
+          "predicate",
+          "object"
+        ],
+        "dependencies": [
+          [
+            "predicate",
+            "object"
+          ],
+          [
+            "subject",
+            "object"
+          ],
+          [
+            "subject",
+            "predicate"
+          ]
+        ]
+      }
+    ],
+    "plan_frozen_during_output": true,
+    "inflection_source": "local_TSI_SQLite",
+    "native_morphology_engine_used": false
+  },
+  "native_import_blocked": true,
+  "native_imported": false,
+  "passed": true
+}

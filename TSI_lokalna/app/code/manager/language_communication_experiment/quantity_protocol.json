@@ -1,0 +1,12 @@
+{
+  "schema": "tsi.quantity_protocol/1",
+  "split": "Deterministic formula in dataset(); held-out combinations, not held-out vocabulary. Validation selects checkpoint; test is evaluated only before/after training.",
+  "training_seeds": [
+    17,
+    29,
+    43
+  ],
+  "v1_source_sha256": "93a244a96107f6b8c229887a2c68816cdc1d544e7005081134128c36d34b40e4",
+  "degradation_rule": "Stop a seed after eight validation checks without improvement and restore best validation checkpoint. Keep first test results; never overwrite them with repaired scores.",
+  "limits": "Small manually authored closed grammar; no claims about general language, all units, or production deployment."
+}

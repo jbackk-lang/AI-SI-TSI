@@ -1,0 +1,206 @@
+{
+  "scope": "22 explicitly constructed command cases for the newly integrated reader; not a representative benchmark of all validator tasks",
+  "cases": 22,
+  "before_answered": 0,
+  "after_correct": 22,
+  "rows": [
+    {
+      "input": "Dodaj 3 do 4",
+      "expected": "7",
+      "before_status": "unsupported",
+      "before_result": null,
+      "after_status": "solved",
+      "after_answer": "7",
+      "after_correct": true
+    },
+    {
+      "input": "Odejmij 3 od 10",
+      "expected": "7",
+      "before_status": "unsupported",
+      "before_result": null,
+      "after_status": "solved",
+      "after_answer": "7",
+      "after_correct": true
+    },
+    {
+      "input": "Od 10 odejmij 3",
+      "expected": "7",
+      "before_status": "unsupported",
+      "before_result": null,
+      "after_status": "solved",
+      "after_answer": "7",
+      "after_correct": true
+    },
+    {
+      "input": "Pomnóż 3 przez 4",
+      "expected": "12",
+      "before_status": "verified",
+      "before_result": null,
+      "after_status": "solved",
+      "after_answer": "12",
+      "after_correct": true
+    },
+    {
+      "input": "Podziel 12 przez 4",
+      "expected": "3",
+      "before_status": "verified",
+      "before_result": null,
+      "after_status": "solved",
+      "after_answer": "3",
+      "after_correct": true
+    },
+    {
+      "input": "Pomnóż 3 przez 4, potem dodaj 2",
+      "expected": "14",
+      "before_status": "unsupported",
+      "before_result": null,
+      "after_status": "solved",
+      "after_answer": "14",
+      "after_correct": true
+    },
+    {
+      "input": "Pomnóż 3 przez 4, potem odejmij 2",
+      "expected": "10",
+      "before_status": "unsupported",
+      "before_result": null,
+      "after_status": "solved",
+      "after_answer": "10",
+      "after_correct": true
+    },
+    {
+      "input": "Dodaj 3 do 4, potem pomnóż wynik przez 2",
+      "expected": "14",
+      "before_status": "unsupported",
+      "before_result": null,
+      "after_status": "solved",
+      "after_answer": "14",
+      "after_correct": true
+    },
+    {
+      "input": "Odejmij 3 od 11, potem podziel wynik przez 2",
+      "expected": "4",
+      "before_status": "unsupported",
+      "before_result": null,
+      "after_status": "solved",
+      "after_answer": "4",
+      "after_correct": true
+    },
+    {
+      "input": "Kupiono 3 sztuk po 4 zl, zaplacono 20 zl. Ile reszty",
+      "expected": "8",
+      "before_status": "unsupported",
+      "before_result": null,
+      "after_status": "solved",
+      "after_answer": "8",
+      "after_correct": true
+    },
+    {
+      "input": "Add 3 to 4",
+      "expected": "7",
+      "before_status": "unsupported",
+      "before_result": null,
+      "after_status": "solved",
+      "after_answer": "7",
+      "after_correct": true
+    },
+    {
+      "input": "Subtract 3 from 10",
+      "expected": "7",
+      "before_status": "unsupported",
+      "before_result": null,
+      "after_status": "solved",
+      "after_answer": "7",
+      "after_correct": true
+    },
+    {
+      "input": "Multiply 3 by 4",
+      "expected": "12",
+      "before_status": "unsupported",
+      "before_result": null,
+      "after_status": "solved",
+      "after_answer": "12",
+      "after_correct": true
+    },
+    {
+      "input": "Divide 12 by 4",
+      "expected": "3",
+      "before_status": "unsupported",
+      "before_result": null,
+      "after_status": "solved",
+      "after_answer": "3",
+      "after_correct": true
+    },
+    {
+      "input": "Multiply 3 by 4, then add 2",
+      "expected": "14",
+      "before_status": "unsupported",
+      "before_result": null,
+      "after_status": "solved",
+      "after_answer": "14",
+      "after_correct": true
+    },
+    {
+      "input": "Multiply 3 by 4, then subtract 2",
+      "expected": "10",
+      "before_status": "unsupported",
+      "before_result": null,
+      "after_status": "solved",
+      "after_answer": "10",
+      "after_correct": true
+    },
+    {
+      "input": "Add 3 to 4, then multiply the result by 2",
+      "expected": "14",
+      "before_status": "unsupported",
+      "before_result": null,
+      "after_status": "solved",
+      "after_answer": "14",
+      "after_correct": true
+    },
+    {
+      "input": "Subtract 3 from 11, then divide the result by 2",
+      "expected": "4",
+      "before_status": "unsupported",
+      "before_result": null,
+      "after_status": "solved",
+      "after_answer": "4",
+      "after_correct": true
+    },
+    {
+      "input": "Dodaj -3 do 4",
+      "expected": "1",
+      "before_status": "unsupported",
+      "before_result": null,
+      "after_status": "solved",
+      "after_answer": "1",
+      "after_correct": true
+    },
+    {
+      "input": "Odejmij -3 od -10",
+      "expected": "-7",
+      "before_status": "unsupported",
+      "before_result": null,
+      "after_status": "solved",
+      "after_answer": "-7",
+      "after_correct": true
+    },
+    {
+      "input": "Dodaj 0,1 do 0,2",
+      "expected": "3/10",
+      "before_status": "unsupported",
+      "before_result": null,
+      "after_status": "solved",
+      "after_answer": "3/10 ≈ 0.300000000000000",
+      "after_correct": true
+    },
+    {
+      "input": "Podziel 2 przez 7",
+      "expected": "2/7",
+      "before_status": "verified",
+      "before_result": null,
+      "after_status": "solved",
+      "after_answer": "2/7 ≈ 0.285714285714286",
+      "after_correct": true
+    }
+  ]
+}

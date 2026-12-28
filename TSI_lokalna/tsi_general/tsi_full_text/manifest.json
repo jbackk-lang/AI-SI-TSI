@@ -1,0 +1,51 @@
+{
+  "format": "tsi_full_text_h512_v1",
+  "qualified": false,
+  "enabled": false,
+  "parameters": 4958102,
+  "trainable_parameters": 2344997,
+  "checkpoint_bytes": 20031875,
+  "selected_step": 75,
+  "stop_reason": "development regression",
+  "fresh_test": {
+    "source_definition": {
+      "exact": 0,
+      "selection": 8,
+      "total": 16
+    },
+    "dialogue_grounded": {
+      "exact": 5,
+      "selection": 16,
+      "total": 16
+    },
+    "missing_source": {
+      "exact": 2,
+      "selection": 4,
+      "total": 8
+    }
+  },
+  "same_test_previous_generator": {
+    "source_definition": {
+      "exact": 0,
+      "selection": 8,
+      "total": 16
+    },
+    "dialogue_grounded": {
+      "exact": 5,
+      "selection": 15,
+      "total": 16
+    },
+    "missing_source": {
+      "exact": 7,
+      "selection": 8,
+      "total": 8
+    }
+  },
+  "input_limit_tokens": 512,
+  "source_ids": [
+    1,
+    2
+  ],
+  "parent_tensors_unchanged": true,
+  "active_app_changes": "Only source-memory registry fix; this neural candidate is not selected."
+}

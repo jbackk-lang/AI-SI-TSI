@@ -1,0 +1,154 @@
+{
+  "scope": "Fresh diagnostic after first scope repair. Records initial outcome before further repair. Conservative contract: contrary constraints without explicit revision are unresolved.",
+  "cases": [
+    {
+      "kind": "sense",
+      "text": "Zbadaj pole elektrycznego układu.",
+      "expected": [
+        "field_physics"
+      ]
+    },
+    {
+      "kind": "sense",
+      "text": "Pole kwadratu oraz pole rolnego gospodarstwa.",
+      "expected": [
+        "area",
+        "field_agriculture"
+      ]
+    },
+    {
+      "kind": "sense",
+      "text": "Pierwiastkiem chemicznym jest tlen.",
+      "expected": [
+        "element_chemistry"
+      ]
+    },
+    {
+      "kind": "sense",
+      "text": "W równaniu pierwiastek jest nieznany.",
+      "expected": [
+        "root_math"
+      ]
+    },
+    {
+      "kind": "sense",
+      "text": "Pole prostokąta oraz pole.",
+      "expected": [
+        "area",
+        "ambiguous"
+      ]
+    },
+    {
+      "kind": "sense",
+      "text": "Pole elektryczne, a pole prostokąta.",
+      "expected": [
+        "field_physics",
+        "area"
+      ]
+    },
+    {
+      "kind": "sense",
+      "text": "Pierwiastek równania. Pierwiastek.",
+      "expected": [
+        "root_math",
+        "ambiguous"
+      ]
+    },
+    {
+      "kind": "sense",
+      "text": "Pole nowego rodzaju.",
+      "expected": [
+        "ambiguous"
+      ]
+    },
+    {
+      "kind": "frame",
+      "text": "Nie pomiń dna.",
+      "expected": {
+        "bottom": true
+      }
+    },
+    {
+      "kind": "frame",
+      "text": "Nie uwzględnij wieka ani dna.",
+      "expected": {
+        "top": false,
+        "bottom": false
+      }
+    },
+    {
+      "kind": "frame",
+      "text": "Bez wieka i dekla.",
+      "expected": {
+        "top": false
+      }
+    },
+    {
+      "kind": "frame",
+      "text": "Bez dna i nie bez dekla.",
+      "expected": {
+        "bottom": false,
+        "top": true
+      }
+    },
+    {
+      "kind": "frame",
+      "text": "Z dnem albo bez pokrywki.",
+      "expected": {
+        "bottom": null,
+        "top": null
+      }
+    },
+    {
+      "kind": "frame",
+      "text": "Bez dna. Jednak dodaj dno.",
+      "expected": {
+        "bottom": true
+      }
+    },
+    {
+      "kind": "frame",
+      "text": "Bez dna. Dodaj dno.",
+      "expected": {
+        "bottom": null
+      }
+    },
+    {
+      "kind": "frame",
+      "text": "Nie dodawaj pokrywki, a dno uwzględnij.",
+      "expected": {
+        "top": false,
+        "bottom": true
+      }
+    },
+    {
+      "kind": "frame",
+      "text": "Pokrywki nie dodawaj.",
+      "expected": {
+        "top": false
+      }
+    },
+    {
+      "kind": "frame",
+      "text": "Dno pomiń.",
+      "expected": {
+        "bottom": false
+      }
+    },
+    {
+      "kind": "frame",
+      "text": "Wieka nie pomijaj.",
+      "expected": {
+        "top": true
+      }
+    },
+    {
+      "kind": "frame",
+      "text": "Nie pomijaj dna i dekla.",
+      "expected": {
+        "bottom": true,
+        "top": true
+      }
+    }
+  ]
+}

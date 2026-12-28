@@ -1,0 +1,9 @@
+{
+  "initial_targeted_passed": 68,
+  "initial_targeted_seconds": 81.74,
+  "native_trace_rechecks": 3,
+  "native_trace_seconds": 51.38,
+  "final_context_passed": 38,
+  "final_context_seconds": 58.01,
+  "prior_full_regression": 200
+}

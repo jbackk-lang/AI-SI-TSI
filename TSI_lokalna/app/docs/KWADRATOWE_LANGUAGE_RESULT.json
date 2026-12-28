@@ -1,0 +1,73 @@
+{
+  "challenge_sha256": "b6cded788dce6a69b15cee4a00f655f0b6cbb9241322a7e47734f38f975b970d",
+  "n": 12,
+  "modeled": 6,
+  "clarification": 6,
+  "wrong_models": 0,
+  "rows": [
+    {
+      "text": "Pole prostokąta wynosi 48 cm². Jeden bok jest o 2 cm dłuższy od drugiego.",
+      "status": "modeled",
+      "correct_when_answered": true
+    },
+    {
+      "text": "Jeden bok prostokąta jest o 2 cm dłuższy od drugiego. Pole wynosi 48 cm².",
+      "status": "modeled",
+      "correct_when_answered": true
+    },
+    {
+      "text": "Prostokąt ma powierzchnię 48 cm²; jego boki różnią się o 2 cm.",
+      "status": "needs_clarification",
+      "correct_when_answered": null
+    },
+    {
+      "text": "Szukam dwóch liczb. Ich suma to 13, a iloczyn to 40.",
+      "status": "needs_clarification",
+      "correct_when_answered": null
+    },
+    {
+      "text": "Dwie liczby mają sumę 13 i iloczyn 40.",
+      "status": "modeled",
+      "correct_when_answered": true
+    },
+    {
+      "text": "Suma dwóch liczb rzeczywistych jest równa 13, a ich iloczyn jest równy 40.",
+      "status": "modeled",
+      "correct_when_answered": true
+    },
+    {
+      "text": "Iloczyn dwóch kolejnych liczb całkowitych wynosi 12.",
+      "status": "modeled",
+      "correct_when_answered": true
+    },
+    {
+      "text": "Pomnożono sąsiednie liczby całkowite i otrzymano 12. Wyznacz je.",
+      "status": "needs_clarification",
+      "correct_when_answered": null
+    },
+    {
+      "text": "Dwie kolejne dodatnie liczby całkowite mają iloczyn 12.",
+      "status": "modeled",
+      "correct_when_answered": true
+    },
+    {
+      "text": "Prostokąt ma pole 48 cm² i obwód 28 cm.",
+      "status": "needs_clarification",
+      "correct_when_answered": null
+    },
+    {
+      "text": "Pole prostokąta wynosi 48 cm². Jeden bok jest o 2 cm dłuższy od drugiego. Dłuższy bok ma 9 cm.",
+      "status": "needs_clarification",
+      "correct_when_answered": true
+    },
+    {
+      "text": "Pole prostokąta wynosi 48 cm². Jeden bok jest o 2 m dłuższy od drugiego.",
+      "status": "needs_clarification",
+      "correct_when_answered": true
+    }
+  ],
+  "scope": "Maly, recznie przygotowany zestaw; nie dowod ogolnego rozumienia.",
+  "well_defined_cases": 10,
+  "well_defined_modeled": 6,
+  "control_refusals_correct": 2
+}

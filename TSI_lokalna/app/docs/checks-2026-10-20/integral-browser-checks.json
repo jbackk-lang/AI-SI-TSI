@@ -1,0 +1,10 @@
+{
+  "passed": 5,
+  "checks": [
+    "signed value area and primitive",
+    "stale plot cleared",
+    "no false finite area across pole",
+    "English",
+    "topic isolation"
+  ]
+}

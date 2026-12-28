@@ -1,0 +1,10 @@
+{
+  "model": "MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli",
+  "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+  "path": "code/manager/pretrained_cache/models--MoritzLaurer--multilingual-MiniLMv2-L6-mnli-xnli/snapshots/0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+  "source": "https://huggingface.co/MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli",
+  "license": "mit",
+  "remote_code": false,
+  "token_used": false,
+  "scope": "Public language encoder; all later inference local. Its prior language training is external to TSI."
+}

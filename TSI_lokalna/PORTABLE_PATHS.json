@@ -1,0 +1,89 @@
+[
+  {
+    "file": "app/LOCAL_PACKAGE_VERIFICATION.json",
+    "pointer": [
+      "relocated_root"
+    ],
+    "target": "app"
+  },
+  {
+    "file": "tsi_general/config.json",
+    "pointer": [
+      "engine"
+    ],
+    "target": "app"
+  },
+  {
+    "file": "tsi_general/config.json",
+    "pointer": [
+      "grounded_sentence",
+      "python"
+    ],
+    "target": "python/python.exe"
+  },
+  {
+    "file": "tsi_general/config.json",
+    "pointer": [
+      "grounded_sentence",
+      "worker"
+    ],
+    "target": "tsi_native/grounded_sentence_worker_20261101.py"
+  },
+  {
+    "file": "tsi_general/config.json",
+    "pointer": [
+      "grounded_sentence",
+      "manifest"
+    ],
+    "target": "tsi_native/GROUNDED_RUNTIME_20261101.json"
+  },
+  {
+    "file": "tsi_native/GROUNDED_RUNTIME_20261101.json",
+    "pointer": [
+      "checkpoint"
+    ],
+    "target": "tsi_native/tsi_rebuild_20261028/runs/dictionary-semantics-joint-20261102-3/snapshots/step-00005217-19d0523b/checkpoint.pt"
+  },
+  {
+    "file": "tsi_general/integrated_math/manifest.json",
+    "pointer": [
+      "backup"
+    ],
+    "target": "app/backups/before-consolidated-math-20261023-063843"
+  },
+  {
+    "file": "tsi_general/integrated_math/manifest.json",
+    "pointer": [
+      "canonical_service"
+    ],
+    "target": "tsi_general/integrated_math"
+  },
+  {
+    "file": "tsi_native/data/native_lexical_sources.json",
+    "pointer": [
+      "dictionary"
+    ],
+    "target": "tsi_general/data/offline_dictionary/dictionary.sqlite"
+  },
+  {
+    "file": "tsi_native/data/native_lexical_sources.json",
+    "pointer": [
+      "network"
+    ],
+    "target": "tsi_general/data/meaning_network/network.sqlite"
+  },
+  {
+    "file": "tsi_native/data/native_lexical_sources.json",
+    "pointer": [
+      "morphology_runtime"
+    ],
+    "target": "tsi_native/native_morphology_runtime"
+  },
+  {
+    "file": "tsi_native/tsi_rebuild_20261028/data/tool_sources.json",
+    "pointer": [
+      "math_manager"
+    ],
+    "target": "app/code/manager"
+  }
+]

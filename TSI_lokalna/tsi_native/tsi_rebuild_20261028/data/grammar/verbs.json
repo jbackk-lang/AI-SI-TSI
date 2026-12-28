@@ -1,0 +1,23 @@
+{
+  "schema": "tsi.verb-construction/1",
+  "tenses": [
+    "present",
+    "past",
+    "future"
+  ],
+  "aspects": [
+    "imperf",
+    "perf"
+  ],
+  "moods": [
+    "indicative",
+    "conditional"
+  ],
+  "auxiliary": "być",
+  "conditional_particle": "by",
+  "vowels": "aąeęioóuy",
+  "sources": [
+    "https://zpe.gov.pl/a/aspekt-i-tryb-czasownika/DPyWEtI3p",
+    "https://morfeusz.sgjp.pl/doc/about/"
+  ]
+}

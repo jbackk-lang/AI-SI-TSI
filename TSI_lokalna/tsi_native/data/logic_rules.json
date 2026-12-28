@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "ternary_semantics": "strong_Kleene",
+  "modes": {
+    "binary": {
+      "states": [
+        "T",
+        "F"
+      ],
+      "unknown_is_false": false,
+      "tables": {
+        "NOT": {
+          "T": "F",
+          "F": "T"
+        },
+        "AND": {
+          "T T": "T",
+          "T F": "F",
+          "F T": "F",
+          "F F": "F"
+        },
+        "OR": {
+          "T T": "T",
+          "T F": "T",
+          "F T": "T",
+          "F F": "F"
+        },
+        "IMPLIES": {
+          "T T": "T",
+          "T F": "F",
+          "F T": "T",
+          "F F": "T"
+        },
+        "EQUIV": {
+          "T T": "T",
+          "T F": "F",
+          "F T": "F",
+          "F F": "T"
+        }
+      }
+    },
+    "ternary": {
+      "states": [
+        "T",
+        "F",
+        "U"
+      ],
+      "unknown_is_false": false,
+      "tables": {
+        "NOT": {
+          "T": "F",
+          "F": "T",
+          "U": "U"
+        },
+        "AND": {
+          "T T": "T",
+          "T F": "F",
+          "T U": "U",
+          "F T": "F",
+          "F F": "F",
+          "F U": "F",
+          "U T": "U",
+          "U F": "F",
+          "U U": "U"
+        },
+        "OR": {
+          "T T": "T",
+          "T F": "T",
+          "T U": "T",
+          "F T": "T",
+          "F F": "F",
+          "F U": "U",
+          "U T": "T",
+          "U F": "U",
+          "U U": "U"
+        },
+        "IMPLIES": {
+          "T T": "T",
+          "T F": "F",
+          "T U": "U",
+          "F T": "T",
+          "F F": "T",
+          "F U": "T",
+          "U T": "T",
+          "U F": "U",
+          "U U": "U"
+        },
+        "EQUIV": {
+          "T T": "T",
+          "T F": "F",
+          "T U": "U",
+          "F T": "F",
+          "F F": "T",
+          "F U": "U",
+          "U T": "U",
+          "U F": "U",
+          "U U": "U"
+        }
+      }
+    }
+  }
+}

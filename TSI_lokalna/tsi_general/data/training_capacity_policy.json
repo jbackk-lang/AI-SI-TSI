@@ -1,0 +1,32 @@
+{
+  "schema": "tsi.training.capacity_policy/1",
+  "requested_by_user": true,
+  "scope": "future explicitly authorized training; no unattended runtime growth",
+  "trigger": "repeatable loss of previously correct cases on retained regression sets",
+  "actions": [
+    "preserve current and earlier checkpoints",
+    "compare answers and identify regressing module",
+    "increase capacity of that module and train with replay",
+    "compare on unchanged retention cases and separate new-task evaluation",
+    "activate only after improvement and retention checks"
+  ],
+  "native_width_now": 512,
+  "native_width_candidates": [
+    640,
+    768,
+    1024
+  ],
+  "auxiliary_capacity": "increase hidden width of the regressing auxiliary module when evidence identifies that module",
+  "never_replace_with_regressed_weights": true,
+  "automatic_training_enabled": false,
+  "context_transformer": {
+    "current_width": 128,
+    "width_candidates": [
+      192,
+      256,
+      512
+    ],
+    "trigger": "repeatable retention regression; preserve old checkpoint and train with replay",
+    "runtime_growth": false
+  }
+}

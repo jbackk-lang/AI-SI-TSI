@@ -1,0 +1,9 @@
+{
+  "id": "tsi-math-first",
+  "task": "solve_equation",
+  "expression": "2*x-4",
+  "variable": "x",
+  "plot": true,
+  "x_min": -2,
+  "x_max": 5
+}

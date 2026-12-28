@@ -1,0 +1,26 @@
+"""Continue learning with reference attention on both lessons and protective replay."""
+from pathlib import Path
+import ast
+W=Path(__file__).resolve().parent
+src=(W/'run_balanced_continuation.py').read_text(encoding='utf-8')
+src=src.replace("R=W/'balanced-continuation-20261023-v1'","R=W/'consolidation-20261024-v1'")
+src=src.replace('a110958babd0a811ad1cfb84e3c6c98f016b6cf1c196d1331ae678673748cb11','1a9389d09d79332e3120b7c7956dfca7b5ecc2296acafce59e7caeb3183e45b7')
+src=src.replace('torch.manual_seed(231030)','torch.manual_seed(241001)')
+src=src.replace("base=W/'continued-rehearsal-20261023-v1'","base=W/'balanced-continuation-20261023-v1'")
+src=src.replace('assert len(protected)==117','assert len(protected)==118')
+src=src.replace("base/'logic-16.json'","base/'logic-8.json'").replace("base/'hours-16.json'","base/'hours-8.json'")
+src=src.replace("(W/'chronological-replay-20261023-v1/stage-5.pt',protected[109:])", "(W/'chronological-replay-20261023-v1/stage-5.pt',protected[109:117]),\n                        (W/'continued-rehearsal-20261023-v1/snapshot-16.pt',protected[117:])")
+src=src.replace('rng=random.Random(231030)','rng=random.Random(241001)')
+src=src.replace("facts=[r for r in protected[:48] if", "facts=[r for r in protected if")
+src=src.replace('assert facts and all(replay_by_state.values())', "failed_protected=json.loads((base/'protected-8.json').read_text(encoding='utf-8'))\nfailed_fact_keys={key(r) for r in failed_protected if not r['correct'] and r['kind']!='gate'}\nhard_facts=[r for r in facts if key(r) in failed_fact_keys]\nassert facts and hard_facts and all(replay_by_state.values())")
+src=src.replace("if not replay and r['kind']=='gate':", "if r['kind']=='gate':")
+src=src.replace('value=value-.3*decoder.cross_attention_weights','value=value-1.0*decoder.cross_attention_weights')
+src=src.replace('lr=3e-5','lr=2e-5').replace('lr=3e-4','lr=2e-4')
+src=src.replace('learning_rate_added=3e-5,learning_rate_gate=3e-4','learning_rate_added=2e-5,learning_rate_gate=2e-4')
+src=src.replace('reference_in_encoder_only=True,output_substitution=False,internet_training=False,application_deployed=False)', 'reference_in_encoder_only=True,output_substitution=False,internet_training=False,application_deployed=False,\n    attention_on_replay=True,attention_coefficient=1.0,hard_facts_replayed=True)')
+src=src.replace('replay.extend(facts[(3*(step-1)+i)%len(facts)] for i in range(3))', 'replay.append(hard_facts[(step-1)%len(hard_facts)])\n    replay.extend(facts[(2*(step-1)+i)%len(facts)] for i in range(2))')
+src=src.replace('balanced_continuation_step=8','consolidation_step=8')
+ast.parse(src)
+target=W/'run_consolidation_20261024.py';assert not target.exists()
+target.write_text(src,encoding='utf-8')
+print('Prepared 8 consolidation updates; full replay state balance and attention supervision.')

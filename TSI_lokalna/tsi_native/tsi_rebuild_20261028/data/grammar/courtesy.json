@@ -1,0 +1,92 @@
+{
+  "schema": "tsi.courtesy/1",
+  "phrases": {
+    "greeting": [
+      "hej",
+      "cześć",
+      "witaj",
+      "witam",
+      "dzień dobry",
+      "dobry wieczór",
+      "hello",
+      "hi",
+      "hey",
+      "good morning",
+      "good evening"
+    ],
+    "thanks": [
+      "dziękuję",
+      "dzięki",
+      "bardzo dziękuję",
+      "thanks",
+      "thank you",
+      "thank you very much"
+    ],
+    "farewell": [
+      "do widzenia",
+      "na razie",
+      "dobranoc",
+      "pa",
+      "goodbye",
+      "bye",
+      "good night"
+    ],
+    "welcome": [
+      "proszę",
+      "please"
+    ]
+  },
+  "responses": {
+    "pl": {
+      "greeting": "Cześć! W czym mogę pomóc?",
+      "thanks": "Proszę bardzo!",
+      "farewell": "Do zobaczenia!",
+      "welcome": "Słucham. W czym mogę pomóc?",
+      "boundary": "Porozmawiajmy bez obrażania. Napisz, w czym mogę pomóc.",
+      "frustration": "Rozumiem zdenerwowanie. Napisz, co mam pomóc rozwiązać."
+    },
+    "en": {
+      "greeting": "Hello! How can I help?",
+      "thanks": "You're welcome!",
+      "farewell": "Goodbye!",
+      "welcome": "How can I help?",
+      "boundary": "Please keep the conversation respectful. Tell me what you need help with.",
+      "frustration": "I understand you're frustrated. Tell me what you need help with."
+    }
+  },
+  "insults": [
+    "idiota",
+    "idioto",
+    "debil",
+    "debilu",
+    "kretyn",
+    "kretynie",
+    "głupku",
+    "idiot",
+    "moron",
+    "asshole"
+  ],
+  "profanity": [
+    "kurwa",
+    "cholera",
+    "fuck",
+    "shit"
+  ],
+  "address_words": [
+    "ty",
+    "jesteś",
+    "ts i",
+    "tsi",
+    "you",
+    "are",
+    "a",
+    "an",
+    "hej"
+  ],
+  "hostile_phrases": [
+    "spierdalaj",
+    "wypierdalaj",
+    "pierdol się",
+    "fuck you"
+  ]
+}

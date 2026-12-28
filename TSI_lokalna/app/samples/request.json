@@ -1,0 +1,7 @@
+{
+  "instruction": "obok obrazu funkcji przygotuj obliczenie jej pierwiastków",
+  "expression": "x**2-64",
+  "variable": "x",
+  "x_min": -10,
+  "x_max": 10
+}

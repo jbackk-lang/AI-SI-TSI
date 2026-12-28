@@ -1,0 +1,69 @@
+{
+  "schema": "tsi.context-commands/1",
+  "operations": [
+    "list_people",
+    "list_actions",
+    "compare",
+    "contradictions"
+  ],
+  "verbs": {
+    "wypisać": [
+      "list_people",
+      "list_actions",
+      "contradictions"
+    ],
+    "wymienić": [
+      "list_people",
+      "list_actions",
+      "contradictions"
+    ],
+    "pokazać": [
+      "list_people",
+      "list_actions",
+      "contradictions"
+    ],
+    "wskazać": [
+      "list_people",
+      "list_actions",
+      "contradictions"
+    ],
+    "porównać": [
+      "compare"
+    ]
+  },
+  "targets": {
+    "osoba": "list_people",
+    "czynność": "list_actions",
+    "zdanie": "compare",
+    "sprzeczność": "contradictions"
+  },
+  "human_heads": [
+    "człowiek",
+    "osoba"
+  ],
+  "other_heads": [
+    "dokument",
+    "publikacja",
+    "przedmiot",
+    "rzecz",
+    "zwierzę",
+    "roślina",
+    "treść",
+    "plik",
+    "urządzenie",
+    "budynek",
+    "pojęcie",
+    "zjawisko",
+    "sytuacja",
+    "gra",
+    "pomieszczenie",
+    "miejsce",
+    "placówka",
+    "ród",
+    "rodzina",
+    "dynastia",
+    "proces",
+    "obiekt",
+    "dzieło"
+  ]
+}

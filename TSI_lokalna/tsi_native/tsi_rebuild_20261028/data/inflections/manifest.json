@@ -1,0 +1,15 @@
+{
+  "format": "tsi.inflection-lexicon/1",
+  "source": "SGJP via one-time local export",
+  "license": "BSD-2-Clause",
+  "license_url": "https://morfeusz.sgjp.pl/doc/license/en",
+  "seed_count": "115719",
+  "processed_seeds": "49663",
+  "complete_seed_pass": "False",
+  "runtime_native_dependency": "none",
+  "row_count": "1874187",
+  "lemma_count": "43847",
+  "supplemental_lemmas": "[\"wskazać\", \"sprzeczność\"]",
+  "bytes": 370405376,
+  "sha256": "9d7e916b484312af19775e5a756bd0c15959bd13c6b291ec6bc92ee5fcb1fb0d"
+}

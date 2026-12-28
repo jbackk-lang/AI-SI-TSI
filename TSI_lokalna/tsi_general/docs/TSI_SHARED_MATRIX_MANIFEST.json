@@ -1,0 +1,29 @@
+{
+  "version": "0.4.0",
+  "files": {
+    "tsi_shared/adapters.py": "2061e3a0326ee6eeb9584ac205876886efce58a5287845646b0e46a8f4c37a38",
+    "tsi_shared/core.py": "9b671e9556f6ae2c54c7b90e54608808b0c03d33c0b197854a8a8ece316d1746",
+    "tsi_shared/evidence.py": "724c868d69fc0b3237fcc4639b9ae1ceaae0bf179150c13557bafabd51280d6b",
+    "tsi_shared/evidence_model.py": "3138a1ea2a3a02bd14213a7909463fd621ba82f07f9ca19d8e32af91fbc9da9e",
+    "tsi_shared/goal_dictionary.json": "6c40406253dd526ed6dc26017beb4c990b969651b8667a907fc45f51c0a3b7c7",
+    "tsi_shared/goal_tools.py": "5d2c4d0bd1e72fa30f4cb74d0f50e3e97af47dce44ebca6c426e925b71746ff4",
+    "tsi_shared/local_tools.py": "c7d5a5a8e1527f24c9de5c945d438581988e938dcd38e0c9bff6969e3fed1b83",
+    "tsi_shared/planner.py": "6495e1d1e0266016cb2ed4d4c8a2b880dbd9f8561fc63312fa0fd0e64d9413b3",
+    "tsi_shared/roles.py": "ab7f5085618a27680e39bd58dfe5699b57dc7ee204417ed6757e743eff4c0f71",
+    "tsi_shared/tasks.py": "e4d4194a03300afb6935986589d10cebac63bb3b9b427f6ec13ab58c9b2340f6",
+    "tsi_shared/timdr_transformer.py": "61660f9668a5f7188fd78b47d032d1689a8c8b17f425452e05b4ea0793845055",
+    "tsi_shared/workflow.py": "c69caeefce0214466d24c34a4c2f6ad0498e63335d5d3892991f352e5436b4ce",
+    "tsi_shared/workflow_checks.py": "cb1adf2c10ea00e3be45b4cbac4190db75ae09bc4bede81c60fdb27d014f70d7",
+    "tsi_shared/__init__.py": "92d7b4f18acbcd82f9d51352c52e1ce0adbd71d2c5ba3a8521e3eeb23b71d9d5",
+    "tsi_shared/__main__.py": "66ac9f6ff20f3618afd3bbef1592a91540b9ed43a01d58ad2881c35503eeb102",
+    "tsi_shared/artifacts/shared_evidence/active.json": "0ad5457164237d1d959560663f06dc3fd6b9b48c7aa738b6d395a814ae8ca8ce",
+    "tsi_shared/artifacts/shared_evidence/model.pt": "bc8e21c91fd1667e22b0075e84b6decbccf1bb97dc9a5caf1bd1cddfa485475c"
+  },
+  "tests": 48,
+  "text_to_plan_cases": 32,
+  "academic_cases": 24,
+  "reject_cases": 16,
+  "unsafe_reject_plans": 0,
+  "goal_classifier_enabled": false,
+  "matrix_reader_model": "TSI-SHARED-EVIDENCE-bc8e21c9"
+}

@@ -1,0 +1,43 @@
+{
+  "schema": "tsi.english.lexicon-manifest/1",
+  "sha256": "d77b2241843c9e57ed4a32c395332d9fa396c42b776ef54e9a4c81d14994de0f",
+  "bytes": 22916915,
+  "index_entries_by_pos": {
+    "n": 117798,
+    "v": 11529,
+    "a": 21479,
+    "r": 4481
+  },
+  "unique_lemmas": 147306,
+  "noun_single_words": 55191,
+  "noun_monosemous": 41339,
+  "noun_monosemous_with_pronunciation": 14039,
+  "synsets": 117659,
+  "pronunciation_words": 117493,
+  "sources": [
+    {
+      "file": "wordnet.zip",
+      "url": "https://raw.githubusercontent.com/nltk/nltk_data/gh-pages/packages/corpora/wordnet.zip",
+      "bytes": 10775600,
+      "sha256": "cbda5ea6eef7f36a97a43d4a75f85e07fccbb4f23657d27b4ccbc93e2646ab59"
+    },
+    {
+      "file": "cmudict.dict",
+      "url": "https://raw.githubusercontent.com/cmusphinx/cmudict/master/cmudict.dict",
+      "bytes": 3618488,
+      "sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+    },
+    {
+      "file": "cmudict.LICENSE",
+      "url": "https://raw.githubusercontent.com/cmusphinx/cmudict/master/LICENSE",
+      "bytes": 1754,
+      "sha256": "bd4ce8e44170a5f9f481310ca85c51de3c4f851a65e679b40e603b143bd3542a"
+    }
+  ],
+  "licenses": [
+    "WordNet.LICENSE.txt",
+    "CMUdict.LICENSE.txt"
+  ],
+  "noun_lexical_with_pronunciation": 24428,
+  "reviewed_bilingual_bridges": 27
+}

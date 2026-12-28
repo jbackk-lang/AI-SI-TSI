@@ -1,0 +1,109 @@
+{
+  "cases": [
+    {
+      "text": "Czy każdy romb musi mieć równe przekątne?",
+      "expected_truth": false
+    },
+    {
+      "text": "Czy istnieje romb z równymi przekątnymi?",
+      "expected_truth": true
+    },
+    {
+      "text": "Czy kwadrat nie może mieć nierównych boków?",
+      "expected_truth": true
+    },
+    {
+      "text": "Czy prostokąt musi mieć prostopadłe przekątne?",
+      "expected_truth": false
+    },
+    {
+      "text": "Czy istnieje równoległobok z czterema kątami prostymi?",
+      "expected_truth": true
+    },
+    {
+      "text": "Czy każdy kwadrat ma przekątne prostopadłe?",
+      "expected_truth": true
+    },
+    {
+      "text": "Czy każdy prostokąt ma przekątne równej długości?",
+      "expected_truth": true
+    },
+    {
+      "text": "Czy każdy romb ma przekątne przecinające się w połowie?",
+      "expected_truth": true
+    },
+    {
+      "text": "Czy trójkąt równoboczny musi być ostrokątny?",
+      "expected_truth": true
+    },
+    {
+      "text": "Czy trójkąt równoramienny może być prostokątny?",
+      "expected_truth": true
+    },
+    {
+      "text": "Czy każdy trójkąt równoramienny jest ostrokątny?",
+      "expected_truth": false
+    },
+    {
+      "text": "Czy trójkąt różnoboczny może być rozwartokątny?",
+      "expected_truth": true
+    },
+    {
+      "text": "Czy trójkąt prostokątny może być równoboczny?",
+      "expected_truth": false
+    },
+    {
+      "text": "Czy każdy trójkąt rozwartokątny jest różnoboczny?",
+      "expected_truth": false
+    },
+    {
+      "text": "Czy trójkąt może mieć największy kąt równy 59°?",
+      "expected_truth": false
+    },
+    {
+      "text": "Czy trójkąt może mieć największy kąt równy 61°?",
+      "expected_truth": true
+    },
+    {
+      "text": "Czy trójkąt może mieć dokładnie dwa kąty proste?",
+      "expected_truth": false
+    },
+    {
+      "text": "Czy trójkąt może mieć dokładnie jeden kąt rozwarty?",
+      "expected_truth": true
+    },
+    {
+      "text": "Czy z odcinków 7 cm, 8 cm i 15 cm można ułożyć niezdegenerowany trójkąt?",
+      "expected_truth": false
+    },
+    {
+      "text": "Czy z odcinków 7 cm, 8 cm i 14 cm można ułożyć niezdegenerowany trójkąt?",
+      "expected_truth": true
+    },
+    {
+      "text": "Czy trójkąt z kątami 20°, 70° i 90° jest równoramienny?",
+      "expected_truth": false
+    },
+    {
+      "text": "Czy trójkąt z kątami 45°, 45° i 90° jest równoramienny?",
+      "expected_truth": true
+    },
+    {
+      "text": "Czy trójkąt o dwóch równych bokach musi być rozwartokątny?",
+      "expected_truth": false
+    },
+    {
+      "text": "Czy trójkąt z trzema równymi kątami może mieć kąt prosty?",
+      "expected_truth": false
+    }
+  ],
+  "controls": [
+    "Czy każdy romb ma równe przekątne pod warunkiem opisanym na obrazku?",
+    "Czy trójkąt może mieć największy kąt równy 61° i pole równe 17?",
+    "Czy istnieje romb z równymi przekątnymi i magicznym bokiem?",
+    "Czy kwadrat ze zdjęcia ma boki różnej długości?",
+    "Czy trójkąt z kątami 0°, 90° i 90° jest prostokątny?",
+    "Czy trójkąt z kątami 40°, 50° i 80° jest ostrokątny?"
+  ],
+  "note": "Frozen before implementing property solver. Authored separately; final evaluation only, no training."
+}

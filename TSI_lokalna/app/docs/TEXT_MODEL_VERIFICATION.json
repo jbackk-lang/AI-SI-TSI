@@ -1,0 +1,31 @@
+{
+  "date": "2026-10-16",
+  "scope": "controlled text-to-model grammar; no model training",
+  "tests": {
+    "passed": 81,
+    "failed": 0,
+    "skipped": 0
+  },
+  "families": 4,
+  "browser": {
+    "widths": [
+      1366,
+      390
+    ],
+    "all_families_validated": true,
+    "ambiguity_refused": true,
+    "javascript_errors": 0
+  },
+  "legacy_smoke": {
+    "expression": "x**2-9",
+    "solutions": [
+      "-3",
+      "3"
+    ],
+    "passed": true
+  },
+  "protected_files_unchanged": 11,
+  "active_checkpoint_unchanged": true,
+  "earlier_80_and_240_case_evaluations_rerun": false,
+  "limitation": "Tests developed with grammar; not independent evidence of general language understanding."
+}

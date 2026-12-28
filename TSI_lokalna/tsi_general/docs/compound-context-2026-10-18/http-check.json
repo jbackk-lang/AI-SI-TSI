@@ -1,0 +1,30 @@
+{
+  "http_passed": true,
+  "session_cookie_preserved": true,
+  "answers": [
+    {
+      "source": "Anna nie ma mapy, ale Piotr ma książkę.",
+      "question": "Czy Anna ma mapę?",
+      "answer": "Nie — podany tekst temu zaprzecza.\n„Anna nie ma mapy, ale Piotr ma książkę.”",
+      "state": "F"
+    },
+    {
+      "source": "Anna ma mapę lub Piotr ma mapę.",
+      "question": "Czy Anna ma mapę?",
+      "answer": "Podany tekst nie rozstrzyga tej informacji.\n„Anna ma mapę lub Piotr ma mapę.”",
+      "state": "U"
+    },
+    {
+      "source": "Anna ma mapę lub Piotr ma mapę. Anna nie ma mapy.",
+      "question": "Czy Piotr ma mapę?",
+      "answer": "Tak — podany tekst to potwierdza.\n„Anna ma mapę lub Piotr ma mapę.”\n„Anna nie ma mapy.”",
+      "state": "T"
+    },
+    {
+      "source": "Jeśli Anna ma mapę, to Piotr ma książkę.",
+      "question": "Czy Piotr ma książkę?",
+      "answer": "Podany tekst nie rozstrzyga tej informacji.\n„Jeśli Anna ma mapę, to Piotr ma książkę.”",
+      "state": "U"
+    }
+  ]
+}

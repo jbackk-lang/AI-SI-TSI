@@ -1,0 +1,42 @@
+{
+  "total": 972,
+  "passed": 972,
+  "groups": {
+    "added_conflict": {
+      "total": 36,
+      "passed": 36
+    },
+    "all_six_fact_permutations": {
+      "total": 720,
+      "passed": 720
+    },
+    "changed_actor": {
+      "total": 36,
+      "passed": 36
+    },
+    "duplicate_negative": {
+      "total": 36,
+      "passed": 36
+    },
+    "duplicate_positive": {
+      "total": 36,
+      "passed": 36
+    },
+    "new_word_negative": {
+      "total": 36,
+      "passed": 36
+    },
+    "new_word_positive": {
+      "total": 36,
+      "passed": 36
+    },
+    "reversed_conflict": {
+      "total": 36,
+      "passed": 36
+    }
+  },
+  "trained": false,
+  "weights_changed": false,
+  "scope": "New dictionary nouns/names, negation, changed actor, duplicates, contradiction and exhaustive six-fact order permutations; bounded canonical possession statements.",
+  "failures": []
+}

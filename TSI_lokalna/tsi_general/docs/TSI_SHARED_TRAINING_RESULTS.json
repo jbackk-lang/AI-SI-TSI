@@ -1,0 +1,127 @@
+{
+  "model_id": "TSI-SHARED-EVIDENCE-e33cfcce",
+  "sha256": "e33cfcce8f602ba3caa18bc88994cf7c5270765745a449d9135ab70196e885c8",
+  "parameters": 266907,
+  "parent_model": "TSI-CONTEXT-TRANSFORMER-P266391-f46d61cf",
+  "parent_sha256": "f46d61cf3691968cb87a08460cfab36bd9e5841ca44ba1e454b86988df98ea8d",
+  "selected_step": 225,
+  "initial_dev": {
+    "n": 480,
+    "correct": 62,
+    "loss": 1.7495833079020182
+  },
+  "training_n": 2400,
+  "dev_n": 480,
+  "test": {
+    "n": 720,
+    "correct": 713,
+    "loss": 0.02994434769368834
+  },
+  "by_domain": {
+    "subject_tutor": {
+      "n": 240,
+      "correct": 236
+    },
+    "budget_manager": {
+      "n": 240,
+      "correct": 239
+    },
+    "signal_analyst": {
+      "n": 240,
+      "correct": 238
+    }
+  },
+  "by_class": {
+    "0": {
+      "n": 180,
+      "correct": 180
+    },
+    "1": {
+      "n": 180,
+      "correct": 180
+    },
+    "2": {
+      "n": 180,
+      "correct": 180
+    },
+    "3": {
+      "n": 180,
+      "correct": 173
+    }
+  },
+  "retention_baseline": 640,
+  "retention_after": 640,
+  "retention_n": 640,
+  "gates": {
+    "test_at_least_98_percent": true,
+    "each_domain_at_least_95_percent": true,
+    "each_class_at_least_95_percent": true,
+    "retention_not_lower": true
+  },
+  "qualified": true,
+  "history": [
+    {
+      "step": 25,
+      "dev_correct": 456,
+      "dev_n": 480,
+      "dev_loss": 0.24731189409891766
+    },
+    {
+      "step": 50,
+      "dev_correct": 467,
+      "dev_n": 480,
+      "dev_loss": 0.0676931860546271
+    },
+    {
+      "step": 75,
+      "dev_correct": 469,
+      "dev_n": 480,
+      "dev_loss": 0.06216750020782153
+    },
+    {
+      "step": 100,
+      "dev_correct": 470,
+      "dev_n": 480,
+      "dev_loss": 0.057328238834937414
+    },
+    {
+      "step": 125,
+      "dev_correct": 469,
+      "dev_n": 480,
+      "dev_loss": 0.06048848188171784
+    },
+    {
+      "step": 150,
+      "dev_correct": 470,
+      "dev_n": 480,
+      "dev_loss": 0.051736039978762464
+    },
+    {
+      "step": 175,
+      "dev_correct": 470,
+      "dev_n": 480,
+      "dev_loss": 0.05044685710842411
+    },
+    {
+      "step": 200,
+      "dev_correct": 471,
+      "dev_n": 480,
+      "dev_loss": 0.04683851664885878
+    },
+    {
+      "step": 225,
+      "dev_correct": 472,
+      "dev_n": 480,
+      "dev_loss": 0.045720501244068144
+    },
+    {
+      "step": 250,
+      "dev_correct": 471,
+      "dev_n": 480,
+      "dev_loss": 0.04591455866272251
+    }
+  ],
+  "seconds": 122.95233821868896,
+  "data_sha256": "bc116f43a08e8e38d0a83d5a0b5c62d865e1c3f004dd55c32785fbaa5f167411",
+  "scope": "Synthetic explicit typed facts; no raw language, independent numerical analysis or full-role qualification."
+}

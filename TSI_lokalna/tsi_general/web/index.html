@@ -1,0 +1,510 @@
+<!doctype html><html lang="pl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TSI — lokalny asystent</title>
+<style>
+:root{font-family:Segoe UI,system-ui,sans-serif;color:#183c38;background:#eef4f3;font-size:16px}*{box-sizing:border-box}body{margin:0}header{background:#153c38;color:white;padding:24px max(5vw,20px)}header strong{font-size:26px}header span{display:block;opacity:.8;margin-top:5px}main{max-width:1250px;margin:28px auto;padding:0 20px}.layout{display:grid;grid-template-columns:minmax(0,2fr) minmax(270px,1fr);gap:22px}.card{background:white;border:1px solid #d5e4df;border-radius:16px;padding:25px;margin-bottom:20px;min-width:0}h1{font-size:28px;margin:0 0 8px}h2{font-size:19px;margin:0 0 15px}p{line-height:1.65}label{display:block;font-weight:600;margin:16px 0 7px}input,select,textarea,button{font:inherit}input,select,textarea{width:100%;border:1px solid #aac8bf;border-radius:9px;padding:12px;color:#183c38;background:#f8fbfa}textarea{min-height:150px;resize:vertical}button,.link{display:inline-block;border:0;border-radius:9px;padding:12px 17px;background:#16765c;color:white;text-decoration:none;cursor:pointer}button:disabled{opacity:.5;cursor:wait}.secondary{background:#e9f3ef;color:#20574a;border:1px solid #bfd9cf}.buttons{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}.examples{display:grid;grid-template-columns:1fr 1fr;gap:8px}.examples button{text-align:left;padding:11px;font-size:14px;min-height:56px}small,.muted{color:#617e77;font-size:13px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;line-height:1.65}.message{padding:16px;border-radius:11px;margin:12px 0;background:#f0f6f3;border:1px solid #dce9e3}.message.user{background:#edf3f8;border-color:#dbe6ed}.message b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.07em;color:#527b6b}.message pre{margin-bottom:0}.error{color:#a22b2b}summary{cursor:pointer;font-weight:600;margin:10px 0}.record{border-top:1px solid #d5e4df;margin-top:10px;padding-top:12px}#conversation:empty:before{content:'Wpisz polecenie lub wybierz przykład. Historia rozmowy zostaje na tym komputerze.';color:#617e77}#conversation{max-height:650px;overflow:auto}#uploaded{font-size:14px;line-height:1.7}#status{overflow-wrap:anywhere}@media(max-width:800px){.layout{grid-template-columns:1fr}.card{padding:20px}.examples{grid-template-columns:1fr}}
+
+.chat-column{display:flex;flex-direction:column;height:calc(100dvh - 165px);min-height:520px;position:sticky;top:16px;min-width:0}
+.history-card{display:flex;flex-direction:column;flex:1;min-height:160px;margin-bottom:12px;padding:20px}
+.history-card h1{font-size:23px;margin:0}.chat-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:12px}.chat-heading button{padding:8px 12px}#chat-notice{font-size:13px;color:#20574a}
+#conversation{flex:1;min-height:0;max-height:none;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable}
+.composer{flex:none;margin-bottom:0;padding:16px 20px;box-shadow:0 -4px 18px #153c3808}
+.composer label{margin:0 0 5px;font-size:14px}.composer select{padding:8px 10px;margin-bottom:10px}
+.composer textarea{min-height:64px;max-height:160px;resize:none;overflow-y:auto;margin-bottom:5px}
+.composer .buttons{margin-top:10px}.composer .error:empty{display:none}
+#keyboard-help{display:block;font-size:12px}
+@media(max-width:800px){.chat-column{height:calc(100dvh - 150px);min-height:480px;position:static}.composer,.history-card{padding:15px}main{margin-top:18px}.history-card h1{font-size:21px}}
+#response-details{flex:none;max-height:45%;overflow-y:auto;border-top:1px solid #d5e4df;margin-top:10px;padding-top:2px}#response-details pre{max-height:none;font-size:13px;margin-bottom:0}#detail-choice{padding:7px;font-size:13px}#response-details label{margin:4px 0}
+
+.chat-column{height:auto;min-height:0;position:static}
+.history-card{flex:none;min-height:380px}
+#conversation{height:18rem;min-height:17rem;flex:none;resize:vertical;overflow:auto;line-height:1.65}
+#conversation:empty:before{content:attr(data-empty)}
+#response-details{max-height:400px}
+.ui-language{display:flex;align-items:center;gap:8px;margin-top:15px}.ui-language button{padding:6px 12px;background:#ffffff18;border:1px solid #ffffff70;color:white}.ui-language button[aria-pressed="true"]{background:white;color:#153c38}
+
+/* Keep conversation and input together; auxiliary controls stay outside. */
+.history-card .composer{padding:14px 0 0;margin:0;border:0;border-top:1px solid #d5e4df;border-radius:0;background:transparent}.history-card .composer label{margin-top:0}.response-data:has(>details[hidden]){display:none}.response-data #response-details{margin:0;padding:0;border:0}.chat-column{gap:0}
+
+/* Unified, centered conversation workspace. */
+header{padding:15px 2vw;display:flex;align-items:center;gap:20px;flex-wrap:wrap}header strong{font-size:23px}header>span{margin:0;flex:1;font-size:14px}.ui-language{margin:0}
+main{width:98%;max-width:2100px;margin:16px auto;padding:0 12px}.layout{grid-template-columns:minmax(135px,1fr) minmax(0,6fr) minmax(175px,1fr);gap:14px;align-items:start}.card{padding:16px;margin-bottom:14px}.chat-column{min-width:0}.history-card{min-height:480px;height:calc(100dvh - 174px);display:flex;flex-direction:column;margin-bottom:14px}#conversation{height:auto;min-height:250px;flex:1;resize:none;padding:6px 4px}.history-card .composer{flex:none;padding:14px 2px 0}.composer textarea{min-height:76px;max-height:180px;background:white}.composer .buttons{gap:7px}.composer #send{min-width:125px}.response-data{margin-bottom:0}.help-column,.tools-column{font-size:13px;min-width:0}.help-column h2,.tools-column h2{font-size:15px}.help-column .examples{grid-template-columns:1fr}.help-column .examples button{font-size:12px;min-height:36px;padding:8px}.tools-column label{margin-top:11px}.tools-column input,.tools-column select{padding:8px;font-size:13px}.tools-column textarea{min-height:90px}.tools-column .buttons{gap:6px}.tools-column button,.tools-column .link{padding:8px 10px;font-size:12px}.tools-column summary,.help-column summary{overflow-wrap:anywhere}.tools-column pre{max-height:230px;overflow:auto}
+.workspace-toolbar{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:9px 13px;margin-bottom:14px;background:white;border:1px solid #d5e4df;border-radius:12px;position:relative;z-index:4}.settings-menu{margin:0}.settings-menu>summary{list-style:none;white-space:nowrap;margin:0;padding:9px 12px;background:#e9f3ef;border-radius:8px;color:#20574a}.settings-menu>summary:after{content:' ▾'}.settings-menu[open]>summary{background:#20574a;color:white}.settings-body{position:absolute;left:0;top:calc(100% + 5px);width:min(740px,96vw);max-height:75dvh;overflow:auto;padding:20px;background:white;border:1px solid #aac8bf;box-shadow:0 14px 35px #153c3830;border-radius:13px}.settings-body label{font-size:13px}.settings-body input,.settings-body select{padding:9px}.settings-body textarea{min-height:65px}.settings-body #teacher-records{max-height:300px;overflow:auto}.settings-body pre{font-size:13px}.engine-status{display:flex;align-items:center;gap:8px;flex-wrap:wrap;flex:1}.engine-chip{font-size:11px;display:flex;align-items:center;gap:6px;padding:6px 8px;background:#f1f6f4;border-radius:6px;border:1px solid #e1ebe6;white-space:nowrap}.engine-chip i{height:10px;width:10px;background:#a4b8ae;display:inline-block;border-radius:1px}.engine-chip.used i{background:#15803d}.engine-chip.active{border-color:#4ade80;background:#f0fdf4}.engine-chip.active i{background:#15803d;animation:engine-pulse .8s ease-in-out infinite}.engine-chip.unavailable i{background:#bd746b}#activity-summary{margin-left:auto;font-size:12px;color:#617e77}.message-sources{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;margin-top:12px}.message-sources a{color:#17664e}@keyframes engine-pulse{0%,100%{opacity:1;box-shadow:0 0 0 2px #15803d30}50%{opacity:.55;box-shadow:0 0 0 4px #15803d18}}@media(prefers-reduced-motion:reduce){.engine-chip.active i{animation:none;outline:2px solid #15803d70}}@media(max-width:1100px){.layout{display:flex;flex-direction:column}.chat-column{width:100%;order:0}.help-column{width:100%;order:1}.tools-column{width:100%;order:2}.history-card{height:75dvh;min-height:480px}.help-column .examples{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}.workspace-toolbar{gap:10px}.engine-chip{font-size:10px;padding:5px}.settings-body{width:min(740px,94vw)}}@media(max-width:550px){header>span{display:none}main{padding:0 5px}.chat-heading h1{font-size:20px}.chat-heading button{font-size:12px}.engine-status{gap:5px}.settings-body{padding:14px}.composer .buttons button{padding:10px;font-size:12px}.history-card{padding:12px}.engine-chip{padding:4px}#activity-summary{display:none}}
+
+.history-card .composer{padding:0;margin:0;border-top:0;box-shadow:none}.composer #form>label[for="text"]{margin:5px 0 2px;font-size:12px;font-weight:500;color:#617e77}.composer #text{display:block;margin:0}.history-card #conversation{margin-bottom:0;padding-bottom:0}
+
+.workspace-toolbar{position:sticky;top:8px;z-index:30;box-shadow:0 5px 18px #153c3810}html{scroll-padding-top:100px}.settings-body{top:calc(100% + 5px)}
+
+#form{position:relative}.input-suggestions{position:absolute;bottom:calc(100% - 4px);left:0;right:0;padding:5px;background:white;border:1px solid #aac8bf;border-radius:10px;box-shadow:0 -5px 22px #153c3818;z-index:5;max-height:190px;overflow:auto}.input-suggestions[hidden]{display:none}.input-suggestions button{display:block;width:100%;text-align:left;padding:9px 12px;border-radius:6px;background:white;color:#20574a;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.input-suggestions button[aria-selected="true"]{background:#e5f4ec}.input-suggestions button:hover{background:#d4ebdf}
+</style><style id="tsi-workspace-design">
+:root{font-family:'Inter','Segoe UI',system-ui,sans-serif;color:#172339;background:#eef2f7;--ink:#172339;--muted:#54647b;--line:#dbe3ed;--accent:#224caf;--surface:#fff;color-scheme:light}
+header{background:#132341;padding:15px clamp(18px,3vw,48px);gap:16px}
+header strong{font-size:20px;letter-spacing:.12em}
+header>span{font-size:13px;color:#e2eaff;opacity:1}
+.ui-language button[aria-pressed=true]{color:#132341}
+main{width:100%;max-width:1640px;margin:20px auto;padding:0 clamp(12px,2vw,28px)}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 302px;gap:16px;align-items:start}
+.chat-column{grid-column:1;grid-row:1 / span 2}
+.tools-column{grid-column:2;grid-row:1}
+.help-column{grid-column:2;grid-row:2}
+.layout,.chat-column{min-width:0}
+.card,.workspace-toolbar{border-color:var(--line);border-radius:14px;box-shadow:0 2px 6px #1323410a}
+.workspace-toolbar{gap:12px;padding:10px 12px;background:#fff}
+.history-card{height:calc(100dvh - 155px);min-height:550px;padding:0;overflow:hidden}
+.chat-heading{padding:16px 20px;border-bottom:1px solid var(--line);margin:0}
+.chat-heading h1{font-size:20px;letter-spacing:-.025em}
+.history-card #conversation{padding:18px 20px;min-height:200px;background:#f9fbfe}
+#conversation:empty:before{color:var(--muted)}
+#chat-notice{margin:8px 20px}
+.history-card .composer{padding:14px 20px 16px;border-top:1px solid var(--line);background:var(--surface)}
+.composer #form>label[for=text]{color:var(--muted)}
+input,select,textarea{border-color:#bfccdf;color:var(--ink);background:#f8faff}
+button,.link{background:var(--accent);border-radius:8px}
+button:hover:not(:disabled),.link:hover{filter:brightness(.94)}
+.secondary,.settings-menu>summary{background:#edf3ff;color:#203e82;border-color:#d4e0fa}
+.settings-menu[open]>summary{background:var(--accent);color:#fff}
+.settings-body{border-color:var(--line);box-shadow:0 14px 36px #13234126}
+.engine-chip{background:#f3f6fb;border-color:#e0e7f1;color:#33465f}
+.engine-chip i{border-radius:50%;background:#8294ad}
+
+
+#activity-summary,.muted,small{color:var(--muted)}
+.message{max-width:78ch;background:#fff;border-color:var(--line)}
+.message.user{width:fit-content;max-width:min(74ch,90%);margin-left:auto;background:#eaf1ff;border-color:#d6e3fd}
+.message b,.message-sources a{color:#26478d}
+.message-follow-up{margin:14px 0 0;padding:10px 12px;border-left:3px solid #7398ff;background:#edf3ff;border-radius:0 7px 7px 0;color:#203e82}
+button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #5b7cf0;outline-offset:3px}
+.tools-column,.help-column{font-size:14px}
+.tools-column h2,.help-column h2{font-size:15px}
+.tools-column .card,.help-column .card{margin-bottom:12px}
+#tsi-quick-actions{display:grid;gap:8px;margin-bottom:14px}
+#tsi-quick-actions button{text-align:left;font-size:13px;padding:9px 11px}
+@media(max-width:900px){.layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.chat-column{grid-column:1/-1;grid-row:1}.tools-column{grid-column:1;grid-row:2}.help-column{grid-column:2;grid-row:2}.history-card{height:72dvh;min-height:480px}}
+@media(max-width:570px){.layout{display:flex;gap:8px}.tools-column{order:1}.help-column{order:2}.chat-heading,.history-card #conversation,.history-card .composer{padding-left:12px;padding-right:12px}.workspace-toolbar{position:relative;top:auto}.engine-chip{font-size:10px}.message,.message.user{max-width:100%}}
+</style><style id="tsi-dictionary-layout">
+@media(min-width:901px){.chat-column{grid-row:1}.help-column{grid-column:1;grid-row:2}.tools-column{grid-column:2;grid-row:1 / span 2}}
+@media(max-width:900px){.chat-column{grid-column:1/-1;grid-row:1}.help-column{grid-column:1;grid-row:2}.tools-column{grid-column:2;grid-row:2}}
+@media(max-width:570px){.tools-column{order:1}.help-column{order:2}}
+#support-tools .card{border:0;box-shadow:none;padding:6px 0;margin-bottom:0}
+#lexicon-network-card .dictionary-counts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:12px 0}
+.dictionary-counts div{padding:8px 5px;border:1px solid var(--line);border-radius:8px;background:#f8faff;text-align:center}
+.dictionary-counts strong,.dictionary-counts small{display:block}
+.dictionary-counts strong{font-variant-numeric:tabular-nums}
+#lexicon-network-card textarea{min-height:66px}
+#lexicon-network-card ol{padding-inline-start:20px}
+#lexicon-network-card li{margin:6px 0}
+#left-help .examples{grid-template-columns:repeat(auto-fit,minmax(135px,1fr))}
+</style><header><strong>TSI</strong><span>Jeden warsztat · zadania, dokumenty i pamięć</span><nav class="ui-language" aria-label="Język / Language"><button type="button" data-lang="pl" aria-pressed="true">PL</button><button type="button" data-lang="en" aria-pressed="false">EN</button></nav></header><main><div class="workspace-toolbar"><details id="teacher-panel" class="settings-menu"><summary id="teacher-heading">Ustawienia AI i źródeł</summary><div class="settings-body"><p id="teacher-note" class="muted"></p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px"><label><span id="teacher-provider-label"></span><select id="teacher-provider"><option value="gemini">Google Gemini</option><option value="openai">OpenAI</option><option value="anthropic">Anthropic Claude</option><option value="none">—</option></select></label><label><span id="teacher-model-label"></span><input id="teacher-model" list="teacher-models" maxlength="120"><datalist id="teacher-models"></datalist></label><label><span id="teacher-key-label"></span><input id="teacher-key" type="password" autocomplete="new-password" maxlength="1000"></label></div><label><input id="teacher-enable" type="checkbox" style="width:auto"><span id="teacher-enable-label"></span></label><label><input id="teacher-online" type="checkbox" style="width:auto"><span id="teacher-online-label"></span></label><div class="buttons"><button type="button" id="teacher-save"></button><button type="button" id="teacher-load-models" class="secondary"></button><button type="button" id="teacher-clear-key" class="secondary"></button></div><p id="teacher-state" role="status"></p><div class="buttons"><button type="button" id="teacher-lessons" class="secondary"></button><button type="button" id="teacher-export" class="secondary"></button></div><div id="teacher-records"></div></div></details><div class="engine-status" aria-label="Aktywność narzędzi"><div class="engine-chip" data-engine="tsi"><i aria-hidden="true"></i><span>TSI / narzędzia</span></div><div class="engine-chip" data-engine="online"><i aria-hidden="true"></i><span>On-line</span></div><div class="engine-chip" data-engine="ai"><i aria-hidden="true"></i><span>Konsultant AI</span></div><div class="engine-chip" data-engine="wikipedia"><i aria-hidden="true"></i><span>Wikipedia</span></div><div class="engine-chip" data-engine="search"><i aria-hidden="true"></i><span>Wyszukiwarka</span></div><div class="engine-chip" data-engine="local"><i aria-hidden="true"></i><span>Własna baza</span></div><span id="activity-summary" role="status">Gotowe</span></div></div><div class="layout"><aside class="help-column" id="left-help"><section class="card"><details id="help-panel"><summary>Pomoc TSI</summary><p class="muted">Wpisz pytanie własnymi słowami albo kliknij przykład. Enter wysyła wiadomość, Shift+Enter dodaje nowy wiersz.</p><div id="examples"></div></details></section><div hidden><div id="support-tools"><section class="card"><div id="tsi-quick-actions" aria-label="Szybkie działania"><button type="button" class="secondary" data-tsi-action="knowledge">Zapytaj o fakt</button><button type="button" class="secondary" data-tsi-action="material">Dodaj materiał źródłowy</button></div><select id="mode" hidden aria-hidden="true" tabindex="-1"><option value="auto">Rozmowa i zadania</option><option value="signals">Sygnały TIMDR — kanały i pole</option><option value="math">Obliczenia i równania</option><option value="scientific">Kalkulator naukowy</option><option value="code">Programowanie — sprawdzone przykłady</option><option value="graph">Relacje i połączenia</option><option value="story">Zadanie tekstowe</option><option value="core">Rdzeń TSI — fakty i logika</option><option value="language">Słownik i budowa zdań</option><option value="documents">Pytanie do dokumentów</option><option value="remember">Zapisz w pamięci</option><option value="memory">Wyszukaj w pamięci</option><option value="source">Przeczytaj źródło internetowe</option><option value="dates">Daty i odstępy czasu</option><option value="register">Udostępnij ścieżkę do odczytu</option><option value="files">Lista udostępnionych plików</option><option value="read">Odczytaj udostępniony plik</option></select><details id="motor-audio"><summary>Dźwięk silnika / Engine audio</summary><label for="motor-audio-profile">Profil analizy / Analysis profile</label><select id="motor-audio-profile"><option value="engine">Silnik · ogólny / Engine · general</option><option value="bearing">Łożysko · cechy Industrial / Bearing · Industrial features</option></select><label for="motor-audio-role">Rodzaj nagrania / Recording type</label><select id="motor-audio-role"><option value="measurement">Pomiar / Measurement</option><option value="reference">Sprawny układ · referencja / Healthy reference</option></select><label for="motor-audio-rpm">Obroty / RPM (opcjonalnie / optional)</label><input id="motor-audio-rpm" type="number" min="1" max="30000" step="1"><div class="buttons"><button type="button" id="motor-record">Nagraj / Record</button><button type="button" id="motor-stop" disabled>Stop</button><button type="button" id="motor-analyze" disabled>Analizuj / Analyze</button></div><audio id="motor-preview" controls hidden style="width:100%"></audio><p id="motor-audio-status" class="muted" role="status"></p></details></section><section class="card"><h2>Pamięć i narzędzia</h2><p id="status">Wczytuję stan…</p><div class="buttons"><button id="history" class="secondary">Wczytaj historię</button><button id="export" class="secondary">Pobierz historię</button></div></section></div></div></aside><div class="chat-column"><section class="card history-card"><div class="chat-heading"><h1>Rozmowa z TSI</h1><button type="button" id="new-conversation" class="secondary" disabled>Nowa rozmowa</button></div><p id="chat-notice" role="status" hidden></p><div id="conversation" aria-live="polite" role="log" aria-label="Historia rozmowy"></div><div class="composer"><form id="form"><textarea id="text" rows="2" aria-describedby="keyboard-help" required maxlength="12000" placeholder="Np. Przygotuj wiadomość do zespołu: …"></textarea><label for="text">Polecenie lub pytanie</label><small id="keyboard-help">Tab — podpowiedź · Enter — wyślij · Shift+Enter — nowy wiersz</small><div class="buttons"><button id="send">Wykonaj</button><button type="button" id="audit-response" class="secondary">Sprawdź odpowiedź</button><button type="button" id="new" class="secondary">Nowe polecenie</button></div><p id="error" class="error" role="alert"></p></form><details id="documents"><summary>Dokumenty i tekst źródłowy</summary><p class="muted">TXT, DOC, DOCX, PDF, MD, CSV. Stary DOC wymaga Microsoft Word.</p><label for="upload">Dodaj pliki</label><input id="upload" type="file" accept=".txt,.md,.pdf,.doc,.docx,.csv" multiple><p class="muted">Do 10 plików; 8 MB na plik, 32 MB łącznie.</p><label for="material-name">Nazwa materiału</label><input id="material-name" value="Wklejony tekst" maxlength="160"><label for="material-text">Wklej całą treść dokumentu</label><textarea id="material-text" rows="10" maxlength="500000" placeholder="Wklej tutaj tekst dokumentu…"></textarea><small id="material-count">0 / 500 000</small><div class="buttons"><button type="button" id="material-add">Dodaj wklejony tekst</button><button type="button" id="material-clear" class="secondary">Wyczyść materiał</button></div><p id="material-status" class="muted" role="status"></p><div id="uploaded"></div><label><input type="checkbox" id="use-material" style="width:auto"> Odpowiadaj na podstawie materiału</label><details><summary>Podgląd odczytanej treści</summary><pre id="material-preview" style="max-height:300px;overflow:auto"></pre><small>Podgląd obejmuje do 12 000 znaków. Do analizy trafia cały wczytany materiał.</small></details><div class="buttons"><button type="button" id="material-copy" class="secondary">Kopiuj cały materiał</button><button type="button" id="material-export" class="secondary">Pobierz materiał JSON</button></div></details></div></section><section class="card response-data"><details id="response-details" hidden><summary>Dane i szczegóły</summary><label for="detail-choice" class="muted">Odpowiedź</label><select id="detail-choice"></select><pre id="detail-content"></pre></details></section></div><aside class="tools-column" id="right-tools"><section class="card"><h2>Dokumenty</h2><p class="muted">Otwórz „Dokumenty i tekst źródłowy” pod polem rozmowy. Dodaj plik lub wklej tekst, a potem poproś o streszczenie albo zapytaj o konkretny fragment.</p><h2>Zadania</h2><p class="muted">W rozmowie poproś o wyjaśnienie pojęcia, rozwiązanie zadania matematycznego krok po kroku albo przygotowanie wiadomości.</p></section></aside></div></main>
+<script>
+(()=>{const catalogue={"Sygnały ogólne":"General signals","Analiza serii liczbowej":"Analyse a numerical series","Sygnały TIMDR — kanały i pole":"TIMDR signals — channels and field","Przebieg sygnału":"Signal trace","Sprawdź odpowiedź":"Check response","Pytanie po wczytaniu tekstu":"Question after loading the text","Kopiuj cały materiał":"Copy complete material","Pobierz materiał JSON":"Download material JSON","Walidator matematyczny":"Math validator","wzorów do sprawdzenia":"formulas to review","Skopiowano materiał":"Material copied","TXT, DOC, DOCX, PDF, MD, CSV. Stary DOC wymaga Microsoft Word.":"TXT, DOC, DOCX, PDF, MD, CSV. Legacy DOC requires Microsoft Word.","Dokumenty i tekst źródłowy":"Documents and source text","Dokumenty": "Documents", "Otwórz „Dokumenty i tekst źródłowy” pod polem rozmowy. Dodaj plik lub wklej tekst, a potem poproś o streszczenie albo zapytaj o konkretny fragment.": "Open “Documents and source text” below the message box. Add a file or paste text, then ask for a summary or about a specific passage.", "Zadania": "Tasks", "W rozmowie poproś o wyjaśnienie pojęcia, rozwiązanie zadania matematycznego krok po kroku albo przygotowanie wiadomości.": "In chat, ask for an explanation, a step-by-step math solution, or a draft message.","Dodaj pliki":"Add files","Nazwa materiału":"Material name","Wklej całą treść dokumentu":"Paste the complete document text","Dodaj wklejony tekst":"Add pasted text","Wyczyść materiał":"Clear material","Odpowiadaj na podstawie materiału":"Answer using the material","Podgląd odczytanej treści":"Extracted text preview","Podgląd obejmuje do 12 000 znaków. Do analizy trafia cały wczytany materiał.":"The preview shows up to 12,000 characters. Analysis uses the complete loaded material.","Materiał gotowy":"Material ready","Brak materiału":"No material loaded","źródeł":"sources","znaków":"characters","Pominięto duplikaty":"Duplicates skipped","Nowa rozmowa":"New conversation","Rozpoczęto nową rozmowę. Zapisane notatki pozostają w pamięci.":"Started a new conversation. Saved notes remain in memory.","TSI — lokalny asystent": "TSI — local assistant", "Jeden warsztat · zadania, dokumenty i pamięć": "One workspace · tasks, documents and memory", "Rozmowa z TSI": "Conversation with TSI", "Historia rozmowy": "Conversation history", "Dane i szczegóły": "Data and details", "Odpowiedź": "Response", "Dział": "Mode", "Rozmowa i zadania": "Conversation and tasks", "Obliczenia i równania": "Calculations and equations", "Kalkulator naukowy": "Scientific calculator", "Programowanie — sprawdzone przykłady": "Programming — reviewed examples", "Relacje i połączenia": "Relations and connections", "Zadanie tekstowe": "Word problem", "Rdzeń TSI — fakty i logika": "TSI core — facts and logic", "Słownik i budowa zdań": "Dictionary and sentence structure", "Pytanie do dokumentów": "Ask about documents", "Zapisz w pamięci": "Save to memory", "Wyszukaj w pamięci": "Search memory", "Przeczytaj źródło internetowe": "Read an online source", "Daty i odstępy czasu": "Dates and time intervals", "Udostępnij ścieżkę do odczytu": "Allow a path for reading", "Lista udostępnionych plików": "List allowed files", "Odczytaj udostępniony plik": "Read an allowed file", "Dokumenty": "Documents", "Do 10 plików; 8 MB na plik, 32 MB łącznie.": "Up to 10 files; 8 MB per file, 32 MB total.", "Polecenie lub pytanie": "Instruction or question", "Tab — podpowiedź · Enter — wyślij · Shift+Enter — nowy wiersz": "Tab — suggestion · Enter — send · Shift+Enter — new line", "Wykonaj": "Send", "Nowe polecenie": "Clear input", "Pomoc i przykłady": "Help and examples", "Wybierz przykład lub wpisz pytanie własnymi słowami. Możesz też wpisać „pomoc” albo „pomoc tekst”.": "Choose an example and replace its content. Polish text commands remain available as shown in the examples.", "Pamięć i narzędzia": "Memory and tools", "Wczytuję stan…": "Loading status…", "Wczytaj historię": "Load history", "Pobierz historię": "Download history", "Warsztat matematyczny": "Mathematics workspace", "Jak pracować": "How to work", "W pamięci zapisuj „nazwa = treść”. Do źródła podaj adres HTTPS. Dokumenty wybierz z dysku, a potem wpisz pytanie. Ścieżkę lokalną najpierw udostępnij do odczytu.": "Save memory as “name = content”. Provide an HTTPS address for a source. Select documents, then enter a question. Allow a local path before reading it.", "Rdzeń przyjmuje fakty, np. „Fakty: A=prawda; B=fałsz” i w kolejnym wierszu „Pytanie: czy A oraz B?”. Następne pytanie może odwoływać się do tych samych faktów.": "The core accepts facts, for example “Fakty: A=prawda; B=fałsz”, followed by “Pytanie: czy A oraz B?” on a new line. Further questions can refer to the same facts.", "Relacje: „Alice links to Bob.”, potem „Potwierdź relację: źródło użytkownika”. Odczyt: „Idź od Alice przez 1 relacje”. Kod pochodzi ze sprawdzonego katalogu; program go nie uruchamia.": "Relations: “Alice links to Bob.”, then “Potwierdź relację: źródło użytkownika”. Read with “Idź od Alice przez 1 relacje”. Code comes from a reviewed catalogue and is not executed.", "Tekst i rozmowa": "Text and conversation", "Przeczytaj tekst": "Read text", "Pytanie do tekstu": "Ask about text", "Streszczenie": "Summary", "Wiadomość": "Message", "Lista zadań": "Task list", "Połącz informacje — T/F/U": "Connect information — T/F/U", "Macierz przyczyn i warunków": "Cause and condition matrix", "Dalszy ciąg rozmowy": "Continue the conversation", "Zamiana fragmentu": "Replace a fragment", "Cofnięcie zmiany": "Undo a change", "Punkty": "Bullet points", "Nowy temat": "New topic", "Pamięć": "Memory", "Zapisz notatkę": "Save a note", "Odczytaj notatkę": "Read a note", "Obliczenia i narzędzia": "Calculations and tools", "Obliczenie": "Calculation", "Całka": "Integral", "Pochodna": "Derivative", "Fakty i logika": "Facts and logic", "Daty": "Dates", "Znaczenie i zgodność odpowiedzi": "Meaning and answer consistency", "Tekst do rozumowania": "Text for reasoning", "Pytanie o odbiorcę": "Ask about the recipient", "Pokaż zależności": "Show relations", "Sprawdź znaczenie": "Check meaning", "Odmiana, gramatyka i zapis": "Inflection, grammar and writing", "Odmiana hasła": "Inflect a word", "Analiza odmiany": "Inflection analysis", "Sprawdź zdanie": "Check a sentence", "Sprawdź zapis": "Check writing", "Macierze reguł": "Rule matrices", "Wybierz dział „Pytanie do dokumentów”, dodaj pliki, a potem wpisz pytanie.": "Choose “Ask about documents”, add files, then enter a question.", "Po „Przeczytaj: …” możesz pytać o osoby, przedmioty i czas. W obsługiwanych zdaniach TSI układa pełną odpowiedź i zachowuje cytat. Sprawdź znaczenie: pozwala wykryć zmianę sensu i otrzymać propozycję zgodną ze źródłem.": "After “Przeczytaj: …”, ask about people, objects and time. For supported sentences, TSI produces an answer with a quotation. “Sprawdź znaczenie:” checks meaning against the source.", "Pracuję…": "Working…", "Wybierz do 10 plików, 8 MB na plik i 32 MB łącznie.": "Select up to 10 files, 8 MB each and 32 MB total.", "Wczytuję pliki…": "Loading files…", "Nie udało się wykonać operacji.": "The operation could not be completed.", "Ty": "You", "Wpis przeniesiony z pamięci AI-SI": "Entry imported from AI-SI memory", "Notatka użytkownika": "User note", "Zapisane źródło": "Saved source", "Rdzeń TSI aktywny. Notatki i źródła: ": "TSI core active. Notes and sources: ", " wpisów. Nowa matryca słownika: aktywna.": " entries. New dictionary matrix: active.", "Wpisz polecenie lub wybierz przykład. Historia rozmowy zostaje na tym komputerze.": "Enter an instruction or choose an example. Conversation history stays on this computer."};let language='pl';try{language=localStorage.getItem('tsi.ui.language')==='en'?'en':'pl';}catch{}
+const originals=new WeakMap();const reverse=new Map(Object.entries(catalogue).map(([a,b])=>[b,a]));
+function t(value){return language==='en'?(catalogue[value]||value):value;}
+function refresh(){if(document.documentElement.lang!==language)document.documentElement.lang=language;document.title=t('TSI — lokalny asystent');
+ const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;
+ while(n=walker.nextNode()){if(n.parentElement?.closest('script,style,#conversation,#detail-content,#detail-choice,#error,.incubator-source'))continue;
+  const value=n.textContent.trim();let original=originals.get(n);
+  if(!original||![original,catalogue[original]].includes(value)){original=catalogue[value]?value:reverse.get(value);if(original)originals.set(n,original);}
+  if(original&&value!==t(original))n.textContent=n.textContent.replace(value,t(original));
+ }
+ document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===language)));
+ const status=document.getElementById('status');if(status.dataset.count){const value=t('Rdzeń TSI aktywny. Notatki i źródła: ')+status.dataset.count+t(' wpisów. Nowa matryca słownika: aktywna.');if(status.textContent!==value)status.textContent=value;}
+ document.querySelectorAll('.message.user>b').forEach(n=>{if(n.textContent!==t('Ty'))n.textContent=t('Ty');});
+ document.querySelectorAll('#detail-choice option').forEach(n=>{const value=n.textContent.replace(/^(Odpowiedź|Response)(?= \d)/,t('Odpowiedź'));if(n.textContent!==value)n.textContent=value;});
+
+ const empty=t('Wpisz polecenie lub wybierz przykład. Historia rozmowy zostaje na tym komputerze.');if(document.getElementById('conversation').dataset.empty!==empty)document.getElementById('conversation').dataset.empty=empty;
+ document.getElementById('conversation').setAttribute('aria-label',t('Historia rozmowy'));
+ document.getElementById('text').placeholder=language==='en'?'E.g. Read: Anna has a telescope.':'Np. Przygotuj wiadomość do zespołu: …';
+}
+window.TSI_UI={t,refresh,get language(){return language;}};
+document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{language=b.dataset.lang;try{localStorage.setItem('tsi.ui.language',language);}catch{}refresh();});
+let queued=false;new MutationObserver(()=>{if(!queued){queued=true;queueMicrotask(()=>{queued=false;refresh();});}}).observe(document.querySelector('main'),{childList:true,subtree:true,characterData:true});
+refresh();})();
+</script>
+<script>
+(()=>{const t=window.TSI_UI.t;const q=s=>document.querySelector(s),mode=q('#mode'),text=q('#text'),conversation=q('#conversation');let paths=[],history=[],detailResults=[],busy=false,loading=false,uploading=false;
+async function loadHelp(){const help=await api('/api/help');for(const section of help.sections){node('h2',section.title,q('#examples'));if(section.note)node('p',section.note,q('#examples'));const list=node('div',null,q('#examples'));list.className='examples';for(const item of section.items){const b=node('button',item.label,list);b.className='secondary';b.title=item.example;b.onclick=()=>{mode.value=item.mode;mode.dispatchEvent(new Event('change'));text.value=item.example;sizeInput();text.focus();};}}}
+function sizeInput(){text.style.height='auto';text.style.height=Math.min(160,Math.max(64,text.scrollHeight))+'px';}
+text.addEventListener('input',sizeInput);text.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing&&e.keyCode!==229){e.preventDefault();if(!busy&&!q('#send').disabled&&text.value.trim())q('#form').requestSubmit();}});
+mode.onchange=()=>{if(mode.value==='documents')q('#documents').open=true;q('#error').textContent='';};q('#new').onclick=()=>{mode.value='auto';text.value='';sizeInput();q('#error').textContent='';text.focus();};
+function resetControls(){q('#audit-response').disabled=busy||loading||uploading||history.length===0;for(const id of ['material-add','material-clear','material-copy','material-export','upload'])q('#'+id).disabled=busy||loading||uploading;q('#new-conversation').disabled=busy||loading||uploading;q('#history').disabled=busy||loading||uploading;}
+q('#new-conversation').onclick=async()=>{if(busy||loading||uploading)return;loading=true;resetControls();q('#send').disabled=true;q('#error').textContent='';try{await api('/api/new-conversation',{});history=[];detailResults=[];paths=[];conversation.replaceChildren();q('#detail-choice').replaceChildren();q('#detail-content').textContent='';q('#response-details').hidden=true;text.value='';mode.value='auto';mode.dispatchEvent(new Event('change'));q('#upload').value='';q('#uploaded').replaceChildren();q('#material-text').value='';q('#material-count').textContent='0 / 500 000';q('#material-preview').textContent='';q('#material-status').textContent=t('Brak materiału');q('#use-material').checked=false;sizeInput();q('#chat-notice').hidden=false;q('#chat-notice').textContent=t('Rozpoczęto nową rozmowę. Zapisane notatki pozostają w pamięci.');text.focus();}catch(e){q('#error').textContent=e.message;}finally{loading=false;q('#send').disabled=busy||uploading;resetControls();}};
+async function api(url,data){const track=url==='/api/message';if(track)window.TSI_ACTIVITY?.start();try{const r=await fetch(url,data?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)}:{});const v=await r.json();if(!r.ok)throw Error(v.error||t("Nie udało się wykonać operacji."));return v;}finally{if(track)await window.TSI_ACTIVITY?.finish();}}
+function node(tag,value,parent){const n=document.createElement(tag);if(value!=null)n.textContent=value;parent.append(n);return n;}
+function showFieldSignals(result,box){
+ if(!Array.isArray(result?.signal_series))return;
+ const ns='http://www.w3.org/2000/svg', english=window.TSI_UI.language==='en';
+ const plot=(tag,attrs,parent)=>{const el=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))el.setAttribute(k,v);parent.append(el);return el;};
+ for(const series of result.signal_series){
+  const a=series.values, time=series.time;
+  if(!Array.isArray(a)||!Array.isArray(time)||a.length!==time.length||a.length<2||!a.every(Number.isFinite)||!time.every(Number.isFinite))continue;
+  const first=time[0], last=time[time.length-1], lo=Math.min(...a), hi=Math.max(...a);
+  const x=value=>12+616*(value-first)/(last-first), y=value=>hi===lo?52:94-82*(value-lo)/(hi-lo);
+  const caption=node('small',series.channel+' · '+first+'–'+last+(result.axis==='seconds'?' s':english?' samples':' próbki'),box);
+  caption.style.display='block';caption.style.marginTop='8px';
+  const svg=plot('svg',{viewBox:'0 0 640 106',role:'img','aria-label':series.channel,style:'width:100%;max-height:125px;background:#102033;border-radius:8px'},box);
+  plot('polyline',{points:a.map((v,i)=>x(time[i])+','+y(v)).join(' '),fill:'none',stroke:'#67e8f9','stroke-width':2},svg);
+  for(const mark of series.markers||[])plot('circle',{cx:x(mark.time),cy:y(mark.value),r:3,fill:'#fbbf24'},svg);
+ }
+}
+
+function show(role,value,result){const box=node('div',null,conversation);box.className='message '+role;node('b',role==='user'?t("Ty"):'TSI',box);node('pre',String(value??''),box);
+if(result?.correction_memory){const note=node('small',window.TSI_UI.language==='en'?'Applied an exact-question correction saved by you. It is not independently verified as fact.':'Zastosowano zapisaną przez Ciebie poprawkę do identycznego pytania. Nie jest niezależnie potwierdzonym faktem.',box);note.style.display='block';}
+if(role==='assistant'&&result?.feedback_ref){const panel=node('details',null,box);panel.style.cssText='margin-top:12px;padding:10px;border:1px solid #dbe3ed;border-radius:8px';node('summary',window.TSI_UI.language==='en'?'Correct this answer and remember it':'Popraw odpowiedź i zapamiętaj',panel);const area=node('textarea',null,panel);area.rows=4;area.maxLength=12000;area.placeholder=window.TSI_UI.language==='en'?'Enter the corrected answer. Saving approves it as your correction for this exact question.':'Wpisz poprawioną odpowiedź. Zapisanie zatwierdzi ją jako Twoją poprawkę do tego dokładnego pytania.';area.style.cssText='width:100%;margin-top:8px';const save=node('button',window.TSI_UI.language==='en'?'Save correction':'Zapisz poprawkę',panel);save.type='button';save.style.marginTop='8px';const state=node('small','',panel);state.setAttribute('role','status');state.style.display='block';save.onclick=async()=>{if(!area.value.trim()){state.textContent=window.TSI_UI.language==='en'?'Enter a correction first.':'Najpierw wpisz poprawioną odpowiedź.';return;}save.disabled=true;try{const response=await fetch('/api/feedback',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({response_ref:result.feedback_ref,correction:area.value})});const data=await response.json();if(!response.ok)throw Error(data.error||'Feedback failed');state.textContent=window.TSI_UI.language==='en'?'Saved. This correction will be reused only for the same normalized question.':'Zapisano. Poprawka będzie używana tylko przy tym samym, znormalizowanym pytaniu.';area.disabled=true;save.disabled=true;}catch(error){state.textContent=error.message;save.disabled=false;}};}if(typeof result?.follow_up_question==='string'){const followUp=node('p',result.follow_up_question,box);followUp.className='message-follow-up';}showFieldSignals(result,box);showFieldSignals(result?.focused_detail,box);if(Array.isArray(result?.signal_preview)&&result.signal_preview.length>1){const a=result.signal_preview;if(a.every(Number.isFinite)){const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg'),line=document.createElementNS(ns,'polyline');svg.setAttribute('viewBox','0 0 640 160');svg.setAttribute('role','img');svg.setAttribute('aria-label',t('Przebieg sygnału'));svg.style.cssText='width:100%;max-height:200px;background:#102033;border-radius:8px;margin-top:10px';const lo=Math.min(...a),hi=Math.max(...a),span=hi-lo||1;line.setAttribute('points',a.map((v,i)=>(12+616*i/(a.length-1))+','+(hi===lo?80:148-136*(v-lo)/span)).join(' '));line.setAttribute('fill','none');line.setAttribute('stroke','#67e8f9');line.setAttribute('stroke-width','2');svg.append(line);box.append(svg);}}if(Array.isArray(result?.sources)){const links=node('div',null,box);links.className='message-sources';for(const source of result.sources){if(!source.url?.startsWith('https://'))continue;const a=node('a',source.title||source.url,links);a.href=source.url;a.target='_blank';a.rel='noopener noreferrer';}}if(result?.records)for(const r of result.records){const row=node('div',null,box);row.className='record';node('strong',r.title,row);node('pre',r.body,row);node('small',r.kind==='imported_fact'?t("Wpis przeniesiony z pamięci AI-SI"):r.kind==='user_note'?t("Notatka użytkownika"):t("Zapisane źródło"),row);}if(result){detailResults.push(result);const select=q('#detail-choice'),option=node('option',t('Odpowiedź')+' '+detailResults.length+' — '+String(value??'').replace(/\s+/g,' ').slice(0,65),select);option.value=String(detailResults.length-1);select.value=option.value;q('#detail-content').textContent=JSON.stringify(result,null,2);q('#response-details').hidden=false;}conversation.scrollTop=conversation.scrollHeight;if(result){document.dispatchEvent(new CustomEvent('tsi-memory-updated',{detail:result}));if(result.response_timing){const ms=result.response_timing.server_ms??result.response_timing.application_ms;const timing=node('small',null,box);timing.dataset.responseTime=ms;timing.textContent=(window.TSI_UI.language==='en'?'Response time: ':'Czas odpowiedzi: ')+(ms/1000).toFixed(3)+' s';}}}
+async function status(){const s=await api('/api/status');q('#status').dataset.count=String(Object.values(s.memory).reduce((a,b)=>a+b,0));q('#status').textContent=t("Rdzeń TSI aktywny. Notatki i źródła: ")+q('#status').dataset.count+t(" wpisów. Nowa matryca słownika: aktywna.");}
+const recordButton=q('#motor-record'), stopButton=q('#motor-stop'), analyzeButton=q('#motor-analyze'), audioPreview=q('#motor-preview'), audioStatus=q('#motor-audio-status');
+let recording=null, recorded=null, recordingURL=null, recordTimer=null;
+const audioText=(pl,en)=>window.TSI_UI.language==='en'?en:pl;
+recordButton.onclick=async()=>{
+ if(recording)return;
+ recordButton.disabled=true;
+ analyzeButton.disabled=true;
+ audioStatus.textContent=audioText('Oczekiwanie na mikrofon…','Waiting for the microphone…');
+ let stream;
+ try{
+  if(!navigator.mediaDevices?.getUserMedia||typeof MediaRecorder!=='function')throw new Error(audioText('Nagrywanie wymaga obsługi mikrofonu w przeglądarce.','Recording requires microphone support in the browser.'));
+  stream=await navigator.mediaDevices.getUserMedia({audio:{channelCount:1,echoCancellation:false,noiseSuppression:false,autoGainControl:false}});
+  const chunks=[], recorder=new MediaRecorder(stream);
+  recording=recorder;
+  recorder.ondataavailable=event=>{if(event.data.size)chunks.push(event.data);};
+  recorder.onerror=()=>{audioStatus.textContent=audioText('Nagranie przerwane.','Recording interrupted.');stream.getTracks().forEach(track=>track.stop());};
+  recorder.onstop=()=>{
+   clearTimeout(recordTimer);
+   stream.getTracks().forEach(track=>track.stop());
+   recording=null;
+   recordButton.disabled=false;
+   stopButton.disabled=true;
+   if(!chunks.length){audioStatus.textContent=audioText('Mikrofon nie zwrócił nagrania.','No recording was captured.');return;}
+   recorded=new Blob(chunks,{type:recorder.mimeType});
+   if(recordingURL)URL.revokeObjectURL(recordingURL);
+   recordingURL=URL.createObjectURL(recorded);
+   audioPreview.src=recordingURL;
+   audioPreview.hidden=false;
+   analyzeButton.disabled=false;
+   audioStatus.textContent=audioText('Nagranie gotowe do odsłuchu i analizy.','Recording ready for playback and analysis.');
+  };
+  recorder.start();
+  stopButton.disabled=false;
+  audioStatus.textContent=audioText('Nagrywam · do 4 s','Recording · up to 4 s');
+  recordTimer=setTimeout(()=>{if(recorder.state==='recording')recorder.stop();},4000);
+ }catch(error){
+  stream?.getTracks().forEach(track=>track.stop());
+  recording=null;
+  recordButton.disabled=false;
+  analyzeButton.disabled=!recorded;
+  audioStatus.textContent=error.message;
+ }
+};
+stopButton.onclick=()=>{if(recording?.state==='recording')recording.stop();};
+analyzeButton.onclick=async()=>{
+ if(!recorded||busy||loading||uploading)return;
+ busy=true;
+ analyzeButton.disabled=true;
+ recordButton.disabled=true;
+ const sendButton=q('#send');
+ sendButton.disabled=true;
+ audioStatus.textContent=audioText('Analizuję nagranie lokalnie…','Analyzing audio locally…');
+ try{
+  const decoder=new OfflineAudioContext(1,1,8000);
+  const decoded=await decoder.decodeAudioData(await recorded.arrayBuffer());
+  const n=Math.min(decoded.length,32000);
+  if(n<8000)throw new Error(audioText('Nagraj co najmniej sekundę dźwięku.','Record at least one second of audio.'));
+  const samples=decoded.getChannelData(0), pcm=new DataView(new ArrayBuffer(2*n));
+  for(let i=0;i<n;i++)pcm.setInt16(i*2,Math.round(Math.max(-1,Math.min(1,samples[i]))*32767),true);
+  const bytes=new Uint8Array(pcm.buffer);
+  let binary='';
+  for(let i=0;i<bytes.length;i+=4096)binary+=String.fromCharCode(...bytes.subarray(i,i+4096));
+  const profile=q('#motor-audio-profile').value;
+  const prompt=profile==='bearing'?audioText('Analiza akustyczna łożyska','Bearing acoustic analysis'):audioText('Nagranie pracy silnika','Engine audio recording');
+  const response=await api('/api/message',{mode:'signals',text:prompt,signal_audio:btoa(binary),signal_audio_profile:profile,signal_audio_role:q('#motor-audio-role').value,signal_audio_rpm:q('#motor-audio-rpm').valueAsNumber||null,response_language:window.TSI_UI.language});
+  show('user',prompt);
+  show('assistant',response.answer,response);
+  audioStatus.textContent=audioText('Analiza zakończona.','Analysis complete.');
+ }catch(error){audioStatus.textContent=error.message;}
+ finally{busy=false;sendButton.disabled=false;analyzeButton.disabled=false;recordButton.disabled=false;}
+};
+window.addEventListener('pagehide',()=>{
+ recording?.stream.getTracks().forEach(track=>track.stop());
+ if(recordingURL)URL.revokeObjectURL(recordingURL);
+});
+
+q('#form').onsubmit=async e=>{e.preventDefault();if(busy||loading||uploading||!text.value.trim())return;busy=true;resetControls();q('#chat-notice').hidden=true;q('#send').disabled=true;q('#send').textContent=t("Pracuję…");q('#error').textContent='';const request={mode:mode.value,text:text.value,paths,use_material:q('#use-material').checked,response_language:window.TSI_UI.language};mode.value='auto';try{const result=await api('/api/message',request);if(result.dialogue?.intent==='reset'){showMaterial({sources:[],loaded:false,preview:'',characters:0});paths=[];q('#upload').value='';}show('user',request.text);show('assistant',result.answer,result);history.push({request,response:result});if(text.value===request.text){text.value='';sizeInput();}await status().catch(()=>{});if(result.context_summary?.sources)showMaterial(await api('/api/material',{action:'status'}),false);}catch(e){q('#error').textContent=e.message;}finally{busy=false;resetControls();q('#send').disabled=loading||uploading;q('#send').textContent=t("Wykonaj");if(document.activeElement===q('#send')||document.activeElement===text)text.focus();}};
+function showMaterial(result,select=true){q('#uploaded').replaceChildren();for(const source of result.sources||[]){node('div','✓ '+source.name+' — '+source.characters+' '+t('znaków'),q('#uploaded'));if(source.formula_count)node('small',source.formula_count+' '+t('wzorów do sprawdzenia'),q('#uploaded'));for(const warning of source.warnings||[])node('small',warning,q('#uploaded'));}for(const error of result.errors||[])node('div','⚠ '+error.name+': '+error.error,q('#uploaded'));q('#material-preview').textContent=result.preview||'';if(select)q('#use-material').checked=Boolean(result.loaded);q('#material-status').textContent=result.loaded?t('Materiał gotowy')+': '+result.sources.length+' '+t('źródeł')+', '+result.characters+' '+t('znaków'):t('Brak materiału');if(result.duplicates_skipped)q('#material-status').textContent+=' · '+t('Pominięto duplikaty')+': '+result.duplicates_skipped;}
+async function materialTask(action){if(busy||loading||uploading)return;uploading=true;resetControls();q('#send').disabled=true;q('#error').textContent='';try{return await action();}catch(e){q('#error').textContent=e.message;}finally{uploading=false;resetControls();q('#send').disabled=busy||loading;}}
+q('#audit-response').onclick=()=>materialTask(async()=>{const request={mode:'audit',text:t('Sprawdź odpowiedź'),response_language:window.TSI_UI.language};const result=await api('/api/message',request);show('user',request.text);show('assistant',result.answer,result);history.push({request,response:result});});
+q('#material-copy').onclick=()=>materialTask(async()=>{const result=await api('/api/material',{action:'export'});const value=result.sources.map(s=>s.paragraphs.map(p=>p[0]+':\n'+p[1]).join('\n\n')).join('\n\n');await navigator.clipboard.writeText(value);q('#material-status').textContent=t('Skopiowano materiał');});
+q('#material-export').onclick=()=>materialTask(async()=>{const result=await api('/api/material',{action:'export'});const url=URL.createObjectURL(new Blob([JSON.stringify(result,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='TSI-material.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);});
+q('#material-text').oninput=()=>q('#material-count').textContent=q('#material-text').value.length+' / 500 000';
+q('#material-add').onclick=()=>materialTask(async()=>{const result=await api('/api/material',{pasted_text:q('#material-text').value,name:q('#material-name').value});showMaterial(result);q('#material-text').value='';q('#material-count').textContent='0 / 500 000';});
+q('#material-clear').onclick=()=>materialTask(async()=>{showMaterial(await api('/api/material',{action:'clear'}));paths=[];q('#upload').value='';q('#material-text').value='';q('#material-count').textContent='0 / 500 000';});
+q('#upload').onchange=()=>materialTask(async()=>{const files=[...q('#upload').files];if(!files.length)return;if(files.length>10||files.some(f=>f.size>8*1024*1024)||files.reduce((n,f)=>n+f.size,0)>32*1024*1024)throw Error(t('Wybierz do 10 plików, 8 MB na plik i 32 MB łącznie.'));q('#material-status').textContent=t('Wczytuję pliki…');const items=await Promise.all(files.map(f=>new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve({name:f.name,data:reader.result.split(',')[1]});reader.onerror=reject;reader.readAsDataURL(f);})));const uploaded=await api('/api/upload',{files:items});paths=[];showMaterial(await api('/api/material',{paths:uploaded.files.map(f=>f.path)}));});
+api('/api/material',{action:'status'}).then(showMaterial).catch(e=>q('#error').textContent=e.message);
+q('#detail-choice').onchange=()=>{q('#detail-content').textContent=JSON.stringify(detailResults[Number(q('#detail-choice').value)],null,2);};
+async function loadHistory(){if(busy||uploading||loading)return;loading=true;resetControls();q('#send').disabled=true;try{const rows=await api('/api/history');detailResults=[];q('#detail-choice').replaceChildren();q('#detail-content').textContent='';q('#response-details').hidden=true;history=rows;conversation.replaceChildren();for(const h of history){show('user',h.request.text);show('assistant',h.response.answer,h.response);}}finally{loading=false;q('#send').disabled=busy||uploading;resetControls();}}
+q('#history').onclick=()=>loadHistory().catch(e=>q('#error').textContent=e.message);q('#export').onclick=async()=>{try{const rows=await api('/api/history'),url=URL.createObjectURL(new Blob([JSON.stringify(rows,null,2)],{type:'application/json'})),a=document.createElement('a');a.href=url;a.download='TSI-historia.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}catch(e){q('#error').textContent=e.message;}};
+loadHelp().catch(e=>q('#error').textContent=e.message);
+status().catch(e=>q('#error').textContent=e.message);loadHistory().catch(e=>q('#error').textContent=e.message);
+})();</script><script>
+(() => {
+  const L = (pl, en) => window.TSI_UI?.language === 'en' ? en : pl;
+  const create = (tag, text, parent) => {
+    const node = document.createElement(tag);
+    if (text !== undefined) node.textContent = text;
+    if (parent) parent.append(node);
+    return node;
+  };
+  const sidebar = document.querySelector('#support-tools');
+  const card = create('section', undefined, sidebar);
+  sidebar.prepend(card);
+  card.className = 'card';
+  card.id = 'memory-incubator-card';
+  const panel = create('details', undefined, card);
+  const title = create('summary', '', panel);
+  const note = create('p', '', panel); note.className = 'muted';
+  const enabledLabel = create('label', undefined, panel);
+  const enabled = create('input', undefined, enabledLabel); enabled.type = 'checkbox'; enabled.style.width = 'auto';
+  const enabledText = create('span', '', enabledLabel);
+  const stats = create('p', '', panel); stats.setAttribute('role', 'status');
+  const topicLabel = create('label', '', panel); topicLabel.htmlFor = 'incubator-topic';
+  const topics = create('select', undefined, panel); topics.id = 'incubator-topic';
+  const related = create('p', '', panel); related.className = 'muted';
+  const topicActions = create('div', undefined, panel); topicActions.className = 'buttons';
+  const actions = create('div', undefined, panel); actions.className = 'buttons';
+  const rows = create('div', undefined, panel); rows.style.cssText = 'max-height:440px;overflow:auto;margin:12px 0';
+  const pagination = create('div', undefined, panel); pagination.className = 'buttons';
+  const error = create('p', '', panel); error.className = 'error'; error.setAttribute('role', 'alert');
+  let snapshot = null, offset = 0, working = false;
+  async function api(data) {
+    const response = await fetch('/api/incubator', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
+    const result = await response.json();
+    if (!response.ok) throw new Error(result.error || 'Memory request failed');
+    return result;
+  }
+  const button = (parent, pl, en, fn) => {
+    const node = create('button', L(pl, en), parent); node.type = 'button'; node.className = 'secondary';
+    node.onclick = () => task(fn); return node;
+  };
+  async function task(fn) {
+    if (working) return;
+    working = true; error.textContent = '';
+    card.querySelectorAll('button,input,select').forEach(b => b.disabled = true);
+    try { await fn(); } catch (e) { error.textContent = e.message; }
+    finally { working = false; card.querySelectorAll('button,input,select').forEach(b => b.disabled = false); }
+  }
+  const mib = value => (value / 1048576).toFixed(1);
+  async function load() {
+    const selected = topics.value;
+    snapshot = await api({ action: 'status', offset, topic: selected || undefined });
+    render(selected);
+  }
+  async function act(data) { await api(data); await load(); }
+  function render(selected = topics.value) {
+    if (!snapshot) return;
+    title.textContent = L('Inkubator pamięci', 'Memory incubator');
+    note.textContent = L('Pamięć zostaje po rozpoczęciu nowej rozmowy. Tematy można uśpić lub zamknąć bez kasowania wpisów. Cytaty zachowują oryginalną treść.',
+      'Memory survives a new conversation. Topics can be suspended or closed without deleting entries. Quotations preserve their original wording.');
+    enabledText.textContent = ' ' + L('Zapis i odczyt pamięci', 'Store and recall memory'); enabled.checked = snapshot.enabled;
+    const c = snapshot.capacity, counts = snapshot.counts;
+    stats.textContent = L('Zapisane: ', 'Stored: ') + c.used_entries + ' · ' + L('Konflikty: ', 'Conflicts: ') + (counts.CONFLICT || 0) + '\n' +
+      L('Bufor adaptacyjny: ', 'Adaptive buffer: ') + c.entries.toLocaleString() + L(' wpisów · ', ' entries · ') + mib(c.text_bytes) + ' MiB\n' +
+      L('Tekst: ', 'Text: ') + mib(c.used_text_bytes) + ' MiB · ' + L('maks. ', 'max. ') + c.maximum_entries.toLocaleString() + ' / ' + mib(c.maximum_text_bytes) + ' MiB';
+    stats.style.whiteSpace = 'pre-line';
+    topicLabel.textContent = L('Temat i kontekst', 'Topic and context');
+    topics.replaceChildren(); const all = create('option', L('Bieżące tematy', 'Active topics'), topics); all.value = '';
+    for (const topic of snapshot.topics || []) {
+      const suffix = topic.state === 'ACTIVE' ? '' : topic.state === 'CLOSED' ? L(' — zamknięty', ' — closed') : L(' — uśpiony', ' — suspended');
+      const option = create('option', topic.label + suffix + ' (' + topic.records + ')', topics); option.value = topic.topic;
+    }
+    if ([...topics.options].some(o => o.value === selected)) topics.value = selected;
+    related.textContent = (snapshot.related_topics || []).length ? L('Powiązane: ', 'Related: ') + snapshot.related_topics.map(t => t.label).join(', ') : '';
+    topicActions.replaceChildren();
+    button(topicActions, 'Rozwijaj ten temat', 'Focus this topic', async () => {
+      if (!topics.value) throw new Error(L('Wybierz temat.', 'Select a topic.'));
+      await act({ action: 'focus', topic: topics.value });
+    });
+    button(topicActions, 'Uśpij temat', 'Suspend topic', async () => {
+      if (!topics.value) throw new Error(L('Wybierz temat.', 'Select a topic.'));
+      await act({ action: 'sleep', topic: topics.value });
+    });
+    button(topicActions, 'Zamknij temat', 'Close topic', async () => {
+      if (!topics.value) throw new Error(L('Wybierz temat.', 'Select a topic.'));
+      await act({ action: 'close', topic: topics.value });
+    });
+    actions.replaceChildren();
+    button(actions, 'Odśwież', 'Refresh', load);
+    button(actions, 'Cofnij', 'Undo', () => act({ action: 'undo', count: 1 }));
+    button(actions, 'Cofnij 2', 'Undo 2', () => act({ action: 'undo', count: 2 }));
+    button(actions, 'Eksport JSON', 'Export JSON', async () => {
+      const data = await api({ action: 'export' });
+      const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }));
+      const a = create('a'); a.href = url; a.download = 'TSI-pamiec.json'; a.click(); setTimeout(() => URL.revokeObjectURL(url), 1000);
+    });
+    button(actions, 'Wyczyść pamięć', 'Clear memory', async () => {
+      if (confirm(L('Usunąć wszystkie wpisy inkubatora? Historii rozmów to nie usuwa. Tej operacji nie można cofnąć.',
+        'Delete all incubator entries? Conversation history is retained. This action cannot be undone.'))) { offset = 0; await act({ action: 'clear', confirmed: true }); }
+    });
+    rows.replaceChildren();
+    if (!snapshot.records.length) create('p', L('Brak wpisów w tym widoku.', 'No entries in this view.'), rows);
+    for (const row of snapshot.records) {
+      const item = create('div', undefined, rows); item.className = 'record';
+      const source = create('details', undefined, item); source.className = 'incubator-source';
+      create('summary', row.source.length > 130 ? row.source.slice(0, 130) + '…' : row.source, source);
+      const body = create('pre', row.source, source); body.style.cssText = 'white-space:pre-wrap;overflow-wrap:anywhere';
+      const label = row.state === 'CONFLICT' ? L('Sprzeczne wersje', 'Conflicting versions') : row.state === 'PENDING' ? L('Oczekuje', 'Pending') : row.kind === 'fact' ? L('Spójny zapis użytkownika', 'Consistent user assertion') : L('Cytat użytkownika', 'User quotation');
+      create('small', (row.topic_label || '') + ' · ' + label, item);
+      const buttons = create('div', undefined, item); buttons.className = 'buttons';
+      if (row.state === 'CONFLICT' || row.state === 'PENDING') button(buttons, 'Przyjmij tę wersję', 'Use this version', () => act({ action: 'approve', id: row.id }));
+      button(buttons, 'Odrzuć', 'Reject', () => act({ action: 'reject', id: row.id }));
+      button(buttons, 'Zapomnij', 'Forget', () => act({ action: 'forget', id: row.id }));
+    }
+    pagination.replaceChildren();
+    if (offset) button(pagination, 'Poprzednie', 'Previous', async () => { offset = Math.max(0, offset - 20); await load(); });
+    if (snapshot.records.length === 20) button(pagination, 'Następne', 'Next', async () => { offset += 20; await load(); });
+  }
+  topics.onchange = () => task(async () => { offset = 0; await load(); });
+  enabled.onchange = () => task(() => act({ action: 'enabled', enabled: enabled.checked }));
+  document.addEventListener('tsi-memory-updated', e => {
+    if (e.detail?.memory_context_question || e.detail?.memory_conflicts) panel.open = true;
+    if (e.detail) task(load);
+  });
+  document.addEventListener('click', e => { if (e.target.closest('[data-lang]')) queueMicrotask(() => {
+    render(); document.querySelectorAll('[data-response-time]').forEach(node => {
+      node.textContent = L('Czas odpowiedzi: ', 'Response time: ') + (Number(node.dataset.responseTime) / 1000).toFixed(3) + ' s';
+    });
+  }); });
+  panel.ontoggle = () => { if (panel.open) task(load); };
+  task(load);
+})();
+
+</script><script>
+(() => {
+ const host=document.querySelector('#right-tools'); if(!host)return;
+ const el=(tag,text,parent)=>{const node=document.createElement(tag);if(text!==undefined)node.textContent=text;if(parent)parent.append(node);return node;};
+ const card=el('section',undefined,host);card.className='card';card.id='lexicon-network-card';
+ const title=el('h2','Dodaj do słownika',card);
+ const details=el('div',undefined,card);
+ const stats=el('div',undefined,details);stats.className='dictionary-counts';stats.setAttribute('aria-live','polite');
+ const guide=el('details',undefined,details);const guideTitle=el('summary','Jak dodać hasło',guide);
+ const guideList=el('ol',undefined,guide);const guideSteps=Array.from({length:4},()=>el('li','',guideList));
+ const wordLabel=el('label','Nowe słowo lub pojęcie',details);const word=el('input',undefined,wordLabel);word.maxLength=80;
+ const definitionLabel=el('label','Własna definicja',details);const directDefinition=el('textarea',undefined,definitionLabel);directDefinition.rows=2;directDefinition.maxLength=2000;
+ const options=el('details',undefined,details);const optionsTitle=el('summary','Kontekst i źródło',options);
+ const kindLabel=el('label','Rodzaj',options);const kind=el('select',undefined,kindLabel);for(const [value,text] of [['word','Słowo'],['name','Imię']]){const o=el('option',text,kind);o.value=value;}
+ const contextLabel=el('label','Zdanie lub sąsiednie słowa',options);const context=el('textarea',undefined,contextLabel);context.rows=2;context.maxLength=4000;
+ const topicLabel=el('label','Temat',options);const topic=el('input',undefined,topicLabel);topic.value='';topic.maxLength=160;
+ const webLabel=el('label',undefined,options);const web=el('input',undefined,webLabel);web.type='checkbox';web.checked=false;const webText=el('span',' Sprawdź w Wikisłowniku przy dodaniu',webLabel);web.style.width='auto';
+ const buttons=el('div',undefined,details);buttons.className='buttons';const lookup=el('button','Pokaż gałęzie',buttons);const add=el('button','Dodaj hasło',buttons);const refresh=el('button','Odśwież',buttons);
+ const status=el('p','',details);status.setAttribute('role','status');const branches=el('div',undefined,details);const entries=el('div',undefined,details);let busy=false,lastEntries=null,lastBranches=null;
+ const L=(pl,en)=>window.TSI_UI?.language==='en'?en:pl;
+ const stateLabel=value=>({NEW:L('Nowe','New'),NEEDS_CONTEXT:L('Wybierz znaczenie','Choose meaning'),SELECTED:L('Wybrane','Selected'),USER_DEFINED:L('Wyjaśnione przez Ciebie','Your definition'),REVIEW:L('Sprawdź zmianę','Review change'),NEEDS_EXPLANATION:L('Potrzebne wyjaśnienie','Explanation needed')}[value]||value);
+ async function api(data){const response=await fetch('/api/lexicon',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});const result=await response.json();if(!response.ok)throw Error(result.error||'Błąd');return result;}
+ async function run(data,showBranches=false){if(busy)return;busy=true;for(const b of [lookup,add,refresh])b.disabled=true;status.textContent=L('Sprawdzam…','Checking…');try{const result=await api(data);if(showBranches)renderBranches(result);else render(result);status.textContent=data.action==='add'||data.action==='define'?L('Hasło zapisane lokalnie.','Entry saved locally.'):'';}catch(e){status.textContent=e.message;}finally{busy=false;for(const b of [lookup,add,refresh])b.disabled=false;}}
+ function renderBranches(result){lastBranches=result;branches.replaceChildren();if(result.selected_in_topic){el('p',L('Znaczenie wybrane w tym temacie: ','Meaning selected in this topic: ')+result.selected_in_topic.meaning.glosses.join('; '),branches);if(!result.candidates.length)return;}el('p',result.candidates.length?L('Wybierz znaczenie zgodne z kontekstem.','Choose the meaning that fits the context.'):L('Nie znam tego znaczenia. Dodaj słowo i podaj wyjaśnienie.','No meaning found. Add the word and explain it.'),branches);for(const b of result.candidates.slice(0,25)){const item=el('details',undefined,branches);el('summary',b.word+' · '+b.pos+' · '+b.glosses.join('; '),item);el('p',b.path.map(p=>p.value||p.id).join(' → '),item);el('p',L('Tematy: ','Topics: ')+b.topics.join(', '),item);el('p',L('Wskazówki z kontekstu: ','Context clues: ')+b.context_evidence.join(', '),item);const a=el('a',L('Źródło','Source'),item);a.href=b.source;a.target='_blank';a.rel='noopener';}}
+ function render(result){lastEntries=result;entries.replaceChildren();stats.replaceChildren();const n=result.network||{};const fmt=new Intl.NumberFormat(L('pl-PL','en-GB'));for(const [label,value] of [[L('Słowa','Words'),n.normalized_words],[L('Znaczenia','Meanings'),n.senses],[L('Pojęcia z lekcji','Course concepts'),result.course_concepts]]){const metric=el('div',undefined,stats);el('strong',Number.isFinite(value)?fmt.format(value):'—',metric);el('small',label,metric);}for(const row of result.entries){const item=el('details',undefined,entries);el('summary',row.word+' · '+stateLabel(row.state)+(row.kind==='name'?L(' · imię',' · given name'):''),item);el('p',row.context,item);if(row.error)el('p',row.error,item);if(row.selected)el('p',L('Wybrane: ','Selected: ')+row.selected.glosses.join('; '),item);const controls=el('div',undefined,item);controls.className='buttons';const check=el('button',L('Sprawdź w sieci','Check online'),controls);check.onclick=()=>run({action:'check',id:row.id});const undo=el('button',L('Cofnij zmianę','Undo change'),controls);undo.onclick=()=>run({action:'undo',id:row.id});for(const candidate of row.candidates){const label=candidate.glosses.join('; ');const b=el('button',label,item);b.className='secondary';b.onclick=()=>run({action:'choose',id:row.id,candidate_id:candidate.id});}const definition=el('textarea',undefined,item);definition.rows=2;definition.maxLength=2000;definition.setAttribute('aria-label',L('Twoje wyjaśnienie znaczenia','Your explanation of the meaning'));const save=el('button',L('Zapisz moje znaczenie','Save my meaning'),item);save.onclick=()=>run({action:'define',id:row.id,definition:definition.value});}}
+ lookup.onclick=()=>run({action:'lookup',word:word.value,context:context.value,topic:topic.value.trim()||'general'},true);
+ add.onclick=()=>run({action:'add',word:word.value,context:context.value,kind:kind.value,topic:topic.value.trim()||'general',definition:directDefinition.value.trim(),consult_web:web.checked});
+ refresh.onclick=()=>run({action:'status'});
+ function language(){topic.placeholder=L('Ogólny lub nazwa tematu','General or a topic name');wordLabel.firstChild.nodeValue=L('Nowe słowo lub pojęcie','New word or concept');definitionLabel.firstChild.nodeValue=L('Własna definicja (opcjonalnie)','Your definition (optional)');optionsTitle.textContent=L('Kontekst i źródło','Context and source');guideTitle.textContent=L('Jak dodać hasło','How to add an entry');kindLabel.firstChild.nodeValue=L('Rodzaj','Type');contextLabel.firstChild.nodeValue=L('Zdanie lub sąsiednie słowa','Sentence or neighbouring words');topicLabel.firstChild.nodeValue=L('Temat','Topic');kind.options[0].textContent=L('Słowo','Word');kind.options[1].textContent=L('Imię','Given name');title.textContent=L('Dodaj do słownika','Add to dictionary');word.placeholder=L('np. retencja wody','e.g. water retention');directDefinition.placeholder=L('Napisz, czym jest to pojęcie','Explain what the concept means');guideSteps[0].textContent=L('Wpisz nowe słowo lub krótką nazwę pojęcia.','Enter a new word or a short concept name.');guideSteps[1].textContent=L('Jeśli znasz znaczenie, wpisz własną definicję. W razie potrzeby rozwiń „Kontekst i źródło”, żeby dodać zdanie, temat albo sprawdzić Wikisłownik.','Add your definition if you know it. Open Context and source to add a sentence or topic, or check Wiktionary.');guideSteps[2].textContent=L('Kliknij „Dodaj hasło”. Jeśli definicja została pusta, rozwiń zapisane hasło i wybierz znaczenie albo dopisz własne.','Select Add entry. If you left the definition blank, open the saved entry and select a meaning or write your own.');guideSteps[3].textContent=L('W rozmowie zapytaj „Co to jest …?”. Dodane znaczenie zapisuje się w Twoim słowniku.','Ask “What is …?” in chat. The definition is saved to your dictionary.');lookup.textContent=L('Pokaż gałęzie','Show branches');add.textContent=L('Dodaj hasło','Add entry');refresh.textContent=L('Odśwież','Refresh');webText.textContent=L(' Sprawdź w Wikisłowniku przy dodaniu',' Consult Wiktionary when adding');}
+ document.addEventListener('click',event=>{if(event.target.closest('[data-lang]'))queueMicrotask(()=>{language();if(lastEntries)render(lastEntries);if(lastBranches)renderBranches(lastBranches);});});language();run({action:'status'});
+})();
+
+</script>
+<script id="tsi-teacher-script">
+(()=>{
+ const $=id=>document.getElementById('teacher-'+id);let cfg=null;const en=()=>document.documentElement.lang==='en';const L=(pl,eng)=>en()?eng:pl;
+ async function api(data){const r=await fetch('/api/teacher',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});const out=await r.json();if(!r.ok)throw Error(out.error||L('Operacja nie powiodła się.','Request failed.'));return out;}
+ function state(){if(!cfg)return;const p=$('provider').value,item=cfg.providers.find(x=>x.id===p);$('key').placeholder=item?.key_saved?L('Klucz zapisany — pozostaw puste','Key saved — leave blank'):L('Wklej lokalnie klucz API','Paste API key locally');$('state').textContent=p==='none'?L('AI wyłączone. Pozostają źródła i własna baza.','AI disabled. Sources and local knowledge remain available.'):item?.key_saved?L('Klucz zapisany. Wybierz model i zapisz ustawienia.','Key saved. Select a model and save settings.'):L('Brak klucza: AI będzie pomijane.','No key: AI will be skipped.');}
+ function labels(){const texts={heading:['Ustawienia AI i źródeł','AI and source settings'],note:['Pytania wpisuj w jednym polu pod rozmową. Bez zapisanego AI: Wikipedia → wyszukiwarka → własna baza. Maks. 3 wyniki i 1 odczytane źródło.','Use the single input below the conversation. Without configured AI: Wikipedia → search → local knowledge. Up to 3 results and 1 source page.'],'provider-label':['Dostawca','Provider'],'model-label':['Model','Model'],'key-label':['Klucz API — zapis zaszyfrowany na tym komputerze','API key — encrypted on this computer'],'enable-label':[' Konsultacje AI przy braku lokalnej odpowiedzi',' Consult AI when no local answer is available'],'online-label':[' Dostęp do internetu: AI, Wikipedia i wyszukiwarka',' Internet access: AI, Wikipedia and search'],save:['Zapisz i zwiń','Save and close'],'load-models':['Pobierz modele','Load models'],'clear-key':['Usuń klucz dostawcy','Remove provider key'],lessons:['Wiedza do sprawdzenia','Review knowledge'],export:['Eksport zatwierdzonej wiedzy','Export approved knowledge']};for(const [id,pair] of Object.entries(texts))$(id).textContent=L(...pair);$('provider').options[3].textContent=L('Bez AI','No AI');state();}
+ function showProvider(){const p=$('provider').value;$('model').value=cfg.models[p]||'';$('key').value='';state();}
+ async function load(){cfg=await api({action:'status'});$('provider').value=cfg.provider;$('enable').checked=cfg.teacher_enabled;$('online').checked=cfg.online;showProvider();}
+ async function run(fn){for(const b of $('panel').querySelectorAll('button'))b.disabled=true;try{await fn();}catch(e){$('state').textContent=e.message;}finally{for(const b of $('panel').querySelectorAll('button'))b.disabled=false;}}
+ $('provider').onchange=()=>{if(cfg)showProvider();};$('save').onclick=()=>run(async()=>{cfg=await api({action:'save',provider:$('provider').value,model:$('model').value.trim(),key:$('key').value,teacher_enabled:$('enable').checked,online:$('online').checked});$('key').value='';showProvider();$('panel').open=false;});
+ $('load-models').onclick=()=>run(async()=>{const data=await api({action:'models',provider:$('provider').value});$('models').replaceChildren(...data.models.map(value=>{const o=document.createElement('option');o.value=value;return o;}));$('state').textContent=data.models.length?L('Lista modeli pobrana. Wybierz model i zapisz.','Models loaded. Select a model and save.'):L('Najpierw zapisz klucz dostawcy.','Save a provider key first.');});
+ $('clear-key').onclick=()=>run(async()=>{cfg=await api({action:'clear_key',provider:$('provider').value});showProvider();});
+ async function lessons(){const data=await api({action:'lessons'});$('records').replaceChildren();for(const row of data.lessons){const d=document.createElement('details'),summary=document.createElement('summary');summary.textContent='#'+row.id+' · '+({pending_review:L('do sprawdzenia','pending review'),approved_by_user:L('zatwierdzone przez użytkownika','approved by user'),rejected:L('odrzucone','rejected')}[row.state]||row.state)+' · '+row.question;d.append(summary);const body=document.createElement('pre');body.textContent=row.answer;d.append(body);const note=document.createElement('textarea');note.rows=2;note.placeholder=L('Jak sprawdzono tę odpowiedź?','How was this answer checked?');note.value=row.review;d.append(note);for(const [state,label] of [['approved_by_user',L('Zatwierdź wiedzę','Approve knowledge')],['rejected',L('Odrzuć','Reject')]]){const b=document.createElement('button');b.type='button';b.textContent=label;b.onclick=()=>run(async()=>{await api({action:'review',id:row.id,state,note:note.value});await lessons();});d.append(b);}$('records').append(d);}}
+ $('lessons').onclick=()=>run(lessons);$('export').onclick=()=>run(async()=>{const data=await api({action:'export'});const url=URL.createObjectURL(new Blob([data.records.map(r=>JSON.stringify(r)).join('\n')],{type:'application/x-ndjson'}));const a=document.createElement('a');a.href=url;a.download='tsi-approved-knowledge.jsonl';a.click();URL.revokeObjectURL(url);});
+ document.addEventListener('pointerdown',event=>{if($('panel').open&&!$('panel').contains(event.target))$('panel').open=false;});document.addEventListener('keydown',event=>{if(event.key==='Escape')$('panel').open=false;});
+ new MutationObserver(labels).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});labels();load().catch(e=>$('state').textContent=e.message);
+})();
+
+</script><script id="tsi-activity-script">
+(()=>{
+ const chips=[...document.querySelectorAll('[data-engine]')],en=()=>document.documentElement.lang==='en';let timer=null,last={busy:false,used:[]};
+ const names={tsi:['TSI / narzędzia','TSI / tools'],online:['On-line','Online'],ai:['Konsultant AI','AI consultant'],wikipedia:['Wikipedia','Wikipedia'],search:['Wyszukiwarka','Search'],local:['Własna baza','Local knowledge']};
+ function render(s){last=s;for(const chip of chips){const id=chip.dataset.engine,remote=['ai','wikipedia','search'].includes(s.phase),active=s.busy&&(id===s.phase||(id==='online'&&remote));chip.classList.toggle('active',Boolean(active));chip.classList.toggle('used',(s.used||[]).includes(id));chip.classList.toggle('unavailable',id==='online'&&!navigator.onLine);chip.querySelector('span').textContent=names[id][en()?1:0];chip.title=id==='online'?(navigator.onLine?(en()?'Network interface available; Internet access is checked when querying.':'Połączenie sieciowe dostępne; dostęp do internetu sprawdzany przy zapytaniu.'):(en()?'Offline':'Brak połączenia')):(active?(en()?'Active now':'Teraz pracuje'):(s.used||[]).includes(id)?(en()?'Used in the last request':'Użyto w ostatnim zapytaniu'):(en()?'Not active':'Nie pracuje'));}const label=document.getElementById('activity-summary');label.textContent=s.busy?(en()?'Working…':'Pracuję…'):(en()?'Ready':'Gotowe');}
+ async function poll(){try{const r=await fetch('/api/activity');if(r.ok)render(await r.json());}catch{render({busy:false,used:[]});}}
+ window.TSI_ACTIVITY={start(){clearInterval(timer);render({phase:'tsi',busy:true,used:['tsi']});timer=setInterval(poll,650);},async finish(){clearInterval(timer);timer=null;await poll();}};
+ window.addEventListener('online',()=>render(last));window.addEventListener('offline',()=>render(last));new MutationObserver(()=>render(last)).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});render(last);
+})();
+
+</script><script id="tsi-lifecycle-script">
+(()=>{const id=crypto.randomUUID();let timer=null;
+function send(action,closing=false){const data=JSON.stringify({id,action});if(closing){navigator.sendBeacon('/api/client',new Blob([data],{type:'application/json'}));return;}fetch('/api/client',{method:'POST',headers:{'Content-Type':'application/json'},body:data,keepalive:true}).catch(()=>{});}
+function open(){send('open');clearInterval(timer);timer=setInterval(()=>send('ping'),20000);}
+window.addEventListener('pagehide',()=>{clearInterval(timer);send('close',true);});window.addEventListener('pageshow',open);open();})();
+</script><script id="tsi-autocomplete-script">
+(()=>{
+ const input=document.getElementById('text'),box=document.createElement('div');box.id='input-suggestions';box.className='input-suggestions';box.hidden=true;box.setAttribute('role','listbox');input.insertAdjacentElement('afterend',box);input.setAttribute('aria-autocomplete','list');input.setAttribute('aria-controls',box.id);let rows=[],selected=0;
+ const fold=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ł/g,'l').toLowerCase();
+ const samples={pl:['Oblicz całkę: x^2','Oblicz całkę oznaczoną: x^2; od 0 do 2','Wyznacz pochodną: x^3','Rozwiąż równanie: x^2-9=0','Oblicz wyznacznik macierzy: [[1,2],[3,4]]','Dodaj dwa do ośmiu','Podziel 21 przez 3','Przeczytaj: ','Streść: ','Zapamiętaj: ','Przypomnij: ','Jakie są dni świąteczne w Polsce?'],en:['Compute integral: x^2','Compute derivative: x^3','Solve equation: x^2-9=0','What is 12 minus 5?','Read: ','Summarize: ','Remember: ']};
+ function hide(){box.hidden=true;input.setAttribute('aria-expanded','false');input.removeAttribute('aria-activedescendant');}
+ function paint(){[...box.children].forEach((n,i)=>n.setAttribute('aria-selected',String(i===selected)));input.setAttribute('aria-activedescendant','suggestion-'+selected);}
+ function accept(index){const value=rows[index];if(!value)return;input.value=value;hide();input.dispatchEvent(new Event('input',{bubbles:true}));hide();input.focus();input.setSelectionRange(value.length,value.length);}
+ function update(){const value=input.value.trim();if(value.length<2||value.includes('\n'))return hide();const language=document.documentElement.lang==='en'?'en':'pl';const history=[...document.querySelectorAll('#conversation .message.user pre')].map(n=>n.textContent).filter(v=>v.length<180&&!v.includes('\n')).slice(-12);const examples=language==='pl'?[...document.querySelectorAll('#examples button')].map(n=>n.title):[];rows=[...new Set([...history.reverse(),...samples[language],...examples])].filter(v=>v&&fold(v).startsWith(fold(value))&&v.trim()!==value).slice(0,4);selected=0;box.replaceChildren();if(!rows.length)return hide();rows.forEach((value,i)=>{const button=document.createElement('button');button.type='button';button.id='suggestion-'+i;button.setAttribute('role','option');button.textContent=value;button.addEventListener('pointerdown',event=>event.preventDefault());button.onclick=()=>accept(i);box.append(button);});box.hidden=false;box.setAttribute('aria-label',language==='en'?'Command suggestions. Tab to insert.':'Podpowiedzi poleceń. Tab, aby wstawić.');input.setAttribute('aria-expanded','true');paint();}
+ input.addEventListener('input',update);input.addEventListener('keydown',event=>{if(box.hidden||event.ctrlKey||event.metaKey||event.altKey||(event.shiftKey&&event.key==='Tab'))return;if(event.key==='Escape'){event.preventDefault();hide();}else if(event.key==='Tab'){event.preventDefault();accept(selected);}else if(event.key==='ArrowDown'||event.key==='ArrowUp'){event.preventDefault();selected=(selected+(event.key==='ArrowDown'?1:rows.length-1))%rows.length;paint();}else if(event.key==='Enter'){hide();}});input.addEventListener('blur',()=>setTimeout(hide,180));document.addEventListener('pointerdown',event=>{if(event.target!==input&&!box.contains(event.target))hide();});new MutationObserver(hide).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});hide();
+})();
+
+</script></html>
+
+<script id="tsi-quick-actions-script">
+(() => {
+  const actions = document.getElementById('tsi-quick-actions');
+  const text = document.getElementById('text');
+  const mode = document.getElementById('mode');
+  const updateLanguage = () => {
+    const en = document.documentElement.lang === 'en';
+    actions.setAttribute('aria-label', en ? 'Quick actions' : 'Szybkie działania');
+    actions.querySelector('[data-tsi-action="knowledge"]').textContent = en ? 'Ask about a fact' : 'Zapytaj o fakt';
+    actions.querySelector('[data-tsi-action="material"]').textContent = en ? 'Add source material' : 'Dodaj materiał źródłowy';
+  };
+  new MutationObserver(updateLanguage).observe(document.documentElement, {attributes:true, attributeFilter:['lang']});
+  actions.addEventListener('click', event => {
+    const action = event.target.closest('button')?.dataset.tsiAction;
+    if (action === 'knowledge') {
+      mode.value = 'auto';
+      mode.dispatchEvent(new Event('change', {bubbles:true}));
+      text.focus();
+      if (!text.value.trim()) {
+        text.value = document.documentElement.lang === 'en' ? 'When was Maria Skłodowska-Curie born?' : 'Kiedy urodziła się Maria Skłodowska-Curie?';
+        text.select();
+        text.dispatchEvent(new Event('input', {bubbles:true}));
+      }
+    }
+    if (action === 'material') {
+      document.getElementById('documents').open = true;
+      document.getElementById('material-text').focus();
+    }
+  });
+  updateLanguage();
+})();
+</script>
+
+<section style="margin:1rem;padding:1rem;border:1px solid">
+  <h2>TSI 1.4-dev · Chronoproces</h2>
+  <button type="button" id="chrono-inspect">Sprawdź plik WorkflowRunner</button>
+  <pre id="chrono-result" aria-live="polite"></pre>
+</section>
+<script>
+document.getElementById('chrono-inspect').onclick = async function () {
+  const output = document.getElementById('chrono-result');
+  this.disabled = true;
+  try {
+    const response = await fetch('/api/chronoproces/inspect', {
+      method: 'POST', headers: {'Content-Type':'application/json'}, body: '{}'
+    });
+    const data = await response.json();
+    output.textContent = JSON.stringify(data, null, 2);
+  } catch (error) {
+    output.textContent = String(error);
+  } finally {
+    this.disabled = false;
+  }
+};
+</script>

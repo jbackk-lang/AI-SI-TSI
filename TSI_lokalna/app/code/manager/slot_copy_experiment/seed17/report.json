@@ -1,0 +1,1104 @@
+{
+  "schema": "tsi.slot_copy_writer/1",
+  "seed": 17,
+  "epochs": 275,
+  "parameters": 33554,
+  "initial_test": {
+    "total": 13,
+    "exact": 0,
+    "meaning_preserved": 0,
+    "cases": [
+      {
+        "plan": [
+          0,
+          0,
+          0
+        ],
+        "expected": "promień wynosi <value> <unit> .",
+        "generated": "wynosi jest wynosi pole promień wartość wartość promień wartość wartość <value> promień wartość prędkość czas . promień jest",
+        "rendered": "wynosi jest wynosi pole promień wartość wartość promień wartość wartość 123.45 promień wartość prędkość czas . promień jest",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "plan": [
+          0,
+          2,
+          1
+        ],
+        "expected": "podaj wartość promienia w <unit> .",
+        "generated": "wynosi wynosi pole jaka wynosi pole jaka pole nie pole nie wysokości prędkość czas <pad> wynosi pole jaka",
+        "rendered": "wynosi wynosi pole jaka wynosi pole jaka pole nie pole nie wysokości prędkość czas <pad> wynosi pole jaka",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "plan": [
+          1,
+          1,
+          0
+        ],
+        "expected": "ile wynosi wysokość w <unit> ?",
+        "generated": "wynosi brakuje prędkość brakuje prędkość brakuje prędkość brakuje prędkość brakuje prędkość brakuje prędkość brakuje prędkość brakuje prędkość brakuje",
+        "rendered": "wynosi brakuje prędkość brakuje prędkość brakuje prędkość brakuje prędkość brakuje prędkość brakuje prędkość brakuje prędkość brakuje prędkość brakuje",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "plan": [
+          1,
+          3,
+          1
+        ],
+        "expected": "wartość wysokości nie jest równa <value> <unit> .",
+        "generated": "wynosi wynosi jest pole nie pole nie wartość wartość wartość wartość <value> wysokość wynosi pole nie wartość wartość",
+        "rendered": "wynosi wynosi jest pole nie pole nie wartość wartość wartość wartość 123.45 wysokość wynosi pole nie wartość wartość",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "plan": [
+          2,
+          2,
+          0
+        ],
+        "expected": "brakuje boku . podaj bok w <unit> .",
+        "generated": "wynosi <pad> <pad> ile <value> <value> <value> czas <pad> czas <pad> czas <pad> <pad> czas <pad> ile <value>",
+        "rendered": "wynosi <pad> <pad> ile <unexpected_value> <unexpected_value> <unexpected_value> czas <pad> czas <pad> czas <pad> <pad> czas <pad> ile <unexpected_value>",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "plan": [
+          3,
+          0,
+          0
+        ],
+        "expected": "masa wynosi <value> <unit> .",
+        "generated": "prędkość czas <pad> wartość prędkość czas . promień wartość wartość prędkość czas wartość promień wartość wartość <value> promień",
+        "rendered": "prędkość czas <pad> wartość prędkość czas . promień wartość wartość prędkość czas wartość promień wartość wartość 123.45 promień",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "plan": [
+          3,
+          3,
+          0
+        ],
+        "expected": "masa nie wynosi <value> <unit> .",
+        "generated": "wynosi wynosi jest pole nie nie nie wysokości prędkość czas <pad> wartość czas wartość wartość <value> prędkość czas",
+        "rendered": "wynosi wynosi jest pole nie nie nie wysokości prędkość czas <pad> wartość czas wartość wartość 123.45 prędkość czas",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "plan": [
+          4,
+          1,
+          0
+        ],
+        "expected": "ile wynosi prędkość w <unit> ?",
+        "generated": "wynosi <pad> wartość prędkość czas wartość prędkość czas wartość prędkość czas wartość prędkość czas wartość prędkość czas wartość",
+        "rendered": "wynosi <pad> wartość prędkość czas wartość prędkość czas wartość prędkość czas wartość prędkość czas wartość prędkość czas wartość",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "plan": [
+          5,
+          0,
+          1
+        ],
+        "expected": "wartość objętości to <value> <unit> .",
+        "generated": "prędkość czas wartość wartość wartość wartość wartość <value> <value> jest masy wartość wartość wartość wartość <value> <value> jest",
+        "rendered": "prędkość czas wartość wartość wartość wartość wartość 123.45 123.45 jest masy wartość wartość wartość wartość 123.45 123.45 jest",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "plan": [
+          5,
+          2,
+          0
+        ],
+        "expected": "brakuje objętości . podaj objętość w <unit> .",
+        "generated": "prędkość czas <pad> prędkość czas <pad> prędkość czas <pad> prędkość czas <pad> prędkość czas <pad> prędkość czas <pad>",
+        "rendered": "prędkość czas <pad> prędkość czas <pad> prędkość czas <pad> prędkość czas <pad> prędkość czas <pad> prędkość czas <pad>",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "plan": [
+          6,
+          1,
+          1
+        ],
+        "expected": "jaka jest wartość czasu w <unit> ?",
+        "generated": "wynosi jest wynosi pole nie nie wysokości prędkość prędkość <unit> wartość wartość wartość prędkość czas wartość wartość bok",
+        "rendered": "wynosi jest wynosi pole nie nie wysokości prędkość prędkość h wartość wartość wartość prędkość czas wartość wartość bok",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "plan": [
+          6,
+          3,
+          0
+        ],
+        "expected": "czas nie wynosi <value> <unit> .",
+        "generated": "wynosi wynosi jest wynosi pole nie nie wysokości promienia nie nie wysokości nie nie wysokości nie nie wysokości",
+        "rendered": "wynosi wynosi jest wynosi pole nie nie wysokości promienia nie nie wysokości nie nie wysokości nie nie wysokości",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "plan": [
+          7,
+          2,
+          1
+        ],
+        "expected": "podaj wartość pola w <unit> .",
+        "generated": "wynosi wynosi pole nie nie wysokości <value> nie nie nie wysokości <value> <value> nie nie nie wysokości <value>",
+        "rendered": "wynosi wynosi pole nie nie wysokości <unexpected_value> nie nie nie wysokości <unexpected_value> <unexpected_value> nie nie nie wysokości <unexpected_value>",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      }
+    ]
+  },
+  "history": [
+    {
+      "epoch": 25,
+      "loss": 0.27062416076660156,
+      "validation_writer": 0,
+      "total": 13
+    },
+    {
+      "epoch": 50,
+      "loss": 0.01481874380260706,
+      "validation_writer": 4,
+      "total": 13
+    },
+    {
+      "epoch": 75,
+      "loss": 0.004117811098694801,
+      "validation_writer": 5,
+      "total": 13
+    },
+    {
+      "epoch": 100,
+      "loss": 0.0025436095893383026,
+      "validation_writer": 4,
+      "total": 13
+    },
+    {
+      "epoch": 125,
+      "loss": 0.001891775755211711,
+      "validation_writer": 4,
+      "total": 13
+    },
+    {
+      "epoch": 150,
+      "loss": 0.0014963302528485656,
+      "validation_writer": 4,
+      "total": 13
+    },
+    {
+      "epoch": 175,
+      "loss": 0.0012231339933350682,
+      "validation_writer": 4,
+      "total": 13
+    },
+    {
+      "epoch": 200,
+      "loss": 0.0010230937041342258,
+      "validation_writer": 4,
+      "total": 13
+    },
+    {
+      "epoch": 225,
+      "loss": 0.0008710629772394896,
+      "validation_writer": 4,
+      "total": 13
+    },
+    {
+      "epoch": 250,
+      "loss": 0.0007522713858634233,
+      "validation_writer": 4,
+      "total": 13
+    },
+    {
+      "epoch": 275,
+      "loss": 0.0006573720602318645,
+      "validation_writer": 4,
+      "total": 13
+    }
+  ],
+  "train": {
+    "total": 38,
+    "exact": 38,
+    "meaning_preserved": 38,
+    "cases": [
+      {
+        "plan": [
+          0,
+          0,
+          1
+        ],
+        "expected": "wartość promienia to <value> <unit> .",
+        "generated": "wartość promienia to <value> <unit> .",
+        "rendered": "wartość promienia to 123.45 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          0,
+          1,
+          1
+        ],
+        "expected": "jaka jest wartość promienia w <unit> ?",
+        "generated": "jaka jest wartość promienia w <unit> ?",
+        "rendered": "jaka jest wartość promienia w mm ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          0,
+          2,
+          0
+        ],
+        "expected": "brakuje promienia . podaj promień w <unit> .",
+        "generated": "brakuje promienia . podaj promień w <unit> .",
+        "rendered": "brakuje promienia . podaj promień w mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          0,
+          3,
+          0
+        ],
+        "expected": "promień nie wynosi <value> <unit> .",
+        "generated": "promień nie wynosi <value> <unit> .",
+        "rendered": "promień nie wynosi 123.45 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          0,
+          3,
+          1
+        ],
+        "expected": "wartość promienia nie jest równa <value> <unit> .",
+        "generated": "wartość promienia nie jest równa <value> <unit> .",
+        "rendered": "wartość promienia nie jest równa 123.45 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          1,
+          0,
+          0
+        ],
+        "expected": "wysokość wynosi <value> <unit> .",
+        "generated": "wysokość wynosi <value> <unit> .",
+        "rendered": "wysokość wynosi 123.45 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          1,
+          1,
+          1
+        ],
+        "expected": "jaka jest wartość wysokości w <unit> ?",
+        "generated": "jaka jest wartość wysokości w <unit> ?",
+        "rendered": "jaka jest wartość wysokości w mm ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          1,
+          2,
+          1
+        ],
+        "expected": "podaj wartość wysokości w <unit> .",
+        "generated": "podaj wartość wysokości w <unit> .",
+        "rendered": "podaj wartość wysokości w mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          1,
+          3,
+          0
+        ],
+        "expected": "wysokość nie wynosi <value> <unit> .",
+        "generated": "wysokość nie wynosi <value> <unit> .",
+        "rendered": "wysokość nie wynosi 123.45 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          2,
+          0,
+          0
+        ],
+        "expected": "bok wynosi <value> <unit> .",
+        "generated": "bok wynosi <value> <unit> .",
+        "rendered": "bok wynosi 123.45 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          2,
+          0,
+          1
+        ],
+        "expected": "wartość boku to <value> <unit> .",
+        "generated": "wartość boku to <value> <unit> .",
+        "rendered": "wartość boku to 123.45 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          2,
+          1,
+          0
+        ],
+        "expected": "ile wynosi bok w <unit> ?",
+        "generated": "ile wynosi bok w <unit> ?",
+        "rendered": "ile wynosi bok w mm ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          2,
+          2,
+          1
+        ],
+        "expected": "podaj wartość boku w <unit> .",
+        "generated": "podaj wartość boku w <unit> .",
+        "rendered": "podaj wartość boku w mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          2,
+          3,
+          1
+        ],
+        "expected": "wartość boku nie jest równa <value> <unit> .",
+        "generated": "wartość boku nie jest równa <value> <unit> .",
+        "rendered": "wartość boku nie jest równa 123.45 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          3,
+          0,
+          1
+        ],
+        "expected": "wartość masy to <value> <unit> .",
+        "generated": "wartość masy to <value> <unit> .",
+        "rendered": "wartość masy to 123.45 mg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          3,
+          1,
+          0
+        ],
+        "expected": "ile wynosi masa w <unit> ?",
+        "generated": "ile wynosi masa w <unit> ?",
+        "rendered": "ile wynosi masa w mg ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          3,
+          1,
+          1
+        ],
+        "expected": "jaka jest wartość masy w <unit> ?",
+        "generated": "jaka jest wartość masy w <unit> ?",
+        "rendered": "jaka jest wartość masy w mg ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          3,
+          2,
+          0
+        ],
+        "expected": "brakuje masy . podaj masa w <unit> .",
+        "generated": "brakuje masy . podaj masa w <unit> .",
+        "rendered": "brakuje masy . podaj masa w mg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          3,
+          3,
+          1
+        ],
+        "expected": "wartość masy nie jest równa <value> <unit> .",
+        "generated": "wartość masy nie jest równa <value> <unit> .",
+        "rendered": "wartość masy nie jest równa 123.45 mg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          4,
+          0,
+          0
+        ],
+        "expected": "prędkość wynosi <value> <unit> .",
+        "generated": "prędkość wynosi <value> <unit> .",
+        "rendered": "prędkość wynosi 123.45 cm/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          4,
+          1,
+          1
+        ],
+        "expected": "jaka jest wartość prędkości w <unit> ?",
+        "generated": "jaka jest wartość prędkości w <unit> ?",
+        "rendered": "jaka jest wartość prędkości w cm/s ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          4,
+          2,
+          0
+        ],
+        "expected": "brakuje prędkości . podaj prędkość w <unit> .",
+        "generated": "brakuje prędkości . podaj prędkość w <unit> .",
+        "rendered": "brakuje prędkości . podaj prędkość w cm/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          4,
+          2,
+          1
+        ],
+        "expected": "podaj wartość prędkości w <unit> .",
+        "generated": "podaj wartość prędkości w <unit> .",
+        "rendered": "podaj wartość prędkości w cm/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          4,
+          3,
+          0
+        ],
+        "expected": "prędkość nie wynosi <value> <unit> .",
+        "generated": "prędkość nie wynosi <value> <unit> .",
+        "rendered": "prędkość nie wynosi 123.45 cm/s .",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          5,
+          0,
+          0
+        ],
+        "expected": "objętość wynosi <value> <unit> .",
+        "generated": "objętość wynosi <value> <unit> .",
+        "rendered": "objętość wynosi 123.45 m³ .",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          5,
+          1,
+          0
+        ],
+        "expected": "ile wynosi objętość w <unit> ?",
+        "generated": "ile wynosi objętość w <unit> ?",
+        "rendered": "ile wynosi objętość w m³ ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          5,
+          2,
+          1
+        ],
+        "expected": "podaj wartość objętości w <unit> .",
+        "generated": "podaj wartość objętości w <unit> .",
+        "rendered": "podaj wartość objętości w m³ .",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          5,
+          3,
+          0
+        ],
+        "expected": "objętość nie wynosi <value> <unit> .",
+        "generated": "objętość nie wynosi <value> <unit> .",
+        "rendered": "objętość nie wynosi 123.45 m³ .",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          5,
+          3,
+          1
+        ],
+        "expected": "wartość objętości nie jest równa <value> <unit> .",
+        "generated": "wartość objętości nie jest równa <value> <unit> .",
+        "rendered": "wartość objętości nie jest równa 123.45 m³ .",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          6,
+          0,
+          1
+        ],
+        "expected": "wartość czasu to <value> <unit> .",
+        "generated": "wartość czasu to <value> <unit> .",
+        "rendered": "wartość czasu to 123.45 h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          6,
+          1,
+          0
+        ],
+        "expected": "ile wynosi czas w <unit> ?",
+        "generated": "ile wynosi czas w <unit> ?",
+        "rendered": "ile wynosi czas w h ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          6,
+          2,
+          0
+        ],
+        "expected": "brakuje czasu . podaj czas w <unit> .",
+        "generated": "brakuje czasu . podaj czas w <unit> .",
+        "rendered": "brakuje czasu . podaj czas w h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          6,
+          3,
+          1
+        ],
+        "expected": "wartość czasu nie jest równa <value> <unit> .",
+        "generated": "wartość czasu nie jest równa <value> <unit> .",
+        "rendered": "wartość czasu nie jest równa 123.45 h .",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          7,
+          0,
+          0
+        ],
+        "expected": "pole wynosi <value> <unit> .",
+        "generated": "pole wynosi <value> <unit> .",
+        "rendered": "pole wynosi 123.45 mm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          7,
+          0,
+          1
+        ],
+        "expected": "wartość pola to <value> <unit> .",
+        "generated": "wartość pola to <value> <unit> .",
+        "rendered": "wartość pola to 123.45 mm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          7,
+          1,
+          1
+        ],
+        "expected": "jaka jest wartość pola w <unit> ?",
+        "generated": "jaka jest wartość pola w <unit> ?",
+        "rendered": "jaka jest wartość pola w mm² ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          7,
+          2,
+          0
+        ],
+        "expected": "brakuje pola . podaj pole w <unit> .",
+        "generated": "brakuje pola . podaj pole w <unit> .",
+        "rendered": "brakuje pola . podaj pole w mm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          7,
+          3,
+          0
+        ],
+        "expected": "pole nie wynosi <value> <unit> .",
+        "generated": "pole nie wynosi <value> <unit> .",
+        "rendered": "pole nie wynosi 123.45 mm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      }
+    ]
+  },
+  "validation": {
+    "total": 13,
+    "exact": 5,
+    "meaning_preserved": 5,
+    "cases": [
+      {
+        "plan": [
+          0,
+          1,
+          0
+        ],
+        "expected": "ile wynosi promień w <unit> ?",
+        "generated": "ile wynosi czas w <unit> ?",
+        "rendered": "ile wynosi czas w mm ?",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "plan": [
+          1,
+          0,
+          1
+        ],
+        "expected": "wartość wysokości to <value> <unit> .",
+        "generated": "wartość promienia to <value> <unit> .",
+        "rendered": "wartość promienia to 123.45 mm .",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "plan": [
+          1,
+          2,
+          0
+        ],
+        "expected": "brakuje wysokości . podaj wysokość w <unit> .",
+        "generated": "brakuje promienia . podaj czas w <unit> .",
+        "rendered": "brakuje promienia . podaj czas w mm .",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "plan": [
+          2,
+          1,
+          1
+        ],
+        "expected": "jaka jest wartość boku w <unit> ?",
+        "generated": "jaka jest wartość boku w <unit> ?",
+        "rendered": "jaka jest wartość boku w mm ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          2,
+          3,
+          0
+        ],
+        "expected": "bok nie wynosi <value> <unit> .",
+        "generated": "bok wynosi <value> <unit> .",
+        "rendered": "bok wynosi 123.45 mm .",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "plan": [
+          3,
+          2,
+          1
+        ],
+        "expected": "podaj wartość masy w <unit> .",
+        "generated": "podaj wartość masy w <unit> .",
+        "rendered": "podaj wartość masy w mg .",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          4,
+          0,
+          1
+        ],
+        "expected": "wartość prędkości to <value> <unit> .",
+        "generated": "wartość boku to <value> <unit> .",
+        "rendered": "wartość boku to 123.45 cm/s .",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "plan": [
+          4,
+          3,
+          1
+        ],
+        "expected": "wartość prędkości nie jest równa <value> <unit> .",
+        "generated": "wartość boku nie jest równa <value> <unit> .",
+        "rendered": "wartość boku nie jest równa 123.45 cm/s .",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "plan": [
+          5,
+          1,
+          1
+        ],
+        "expected": "jaka jest wartość objętości w <unit> ?",
+        "generated": "jaka jest wartość objętości w <unit> ?",
+        "rendered": "jaka jest wartość objętości w m³ ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          6,
+          0,
+          0
+        ],
+        "expected": "czas wynosi <value> <unit> .",
+        "generated": "wysokość wynosi <value> <unit> .",
+        "rendered": "wysokość wynosi 123.45 h .",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "plan": [
+          6,
+          2,
+          1
+        ],
+        "expected": "podaj wartość czasu w <unit> .",
+        "generated": "podaj wartość boku w <unit> .",
+        "rendered": "podaj wartość boku w h .",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "plan": [
+          7,
+          1,
+          0
+        ],
+        "expected": "ile wynosi pole w <unit> ?",
+        "generated": "ile wynosi pole w <unit> ?",
+        "rendered": "ile wynosi pole w mm² ?",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          7,
+          3,
+          1
+        ],
+        "expected": "wartość pola nie jest równa <value> <unit> .",
+        "generated": "wartość pola nie jest równa <value> <unit> .",
+        "rendered": "wartość pola nie jest równa 123.45 mm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      }
+    ]
+  },
+  "test": {
+    "total": 13,
+    "exact": 4,
+    "meaning_preserved": 4,
+    "cases": [
+      {
+        "plan": [
+          0,
+          0,
+          0
+        ],
+        "expected": "promień wynosi <value> <unit> .",
+        "generated": "promień wynosi <value> <unit> .",
+        "rendered": "promień wynosi 123.45 mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          0,
+          2,
+          1
+        ],
+        "expected": "podaj wartość promienia w <unit> .",
+        "generated": "podaj wartość promienia w <unit> .",
+        "rendered": "podaj wartość promienia w mm .",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          1,
+          1,
+          0
+        ],
+        "expected": "ile wynosi wysokość w <unit> ?",
+        "generated": "ile wynosi czas w <unit> ?",
+        "rendered": "ile wynosi czas w mm ?",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "plan": [
+          1,
+          3,
+          1
+        ],
+        "expected": "wartość wysokości nie jest równa <value> <unit> .",
+        "generated": "wartość promienia nie jest równa <value> <unit> .",
+        "rendered": "wartość promienia nie jest równa 123.45 mm .",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "plan": [
+          2,
+          2,
+          0
+        ],
+        "expected": "brakuje boku . podaj bok w <unit> .",
+        "generated": "brakuje prędkości . podaj prędkość w <unit> .",
+        "rendered": "brakuje prędkości . podaj prędkość w mm .",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "plan": [
+          3,
+          0,
+          0
+        ],
+        "expected": "masa wynosi <value> <unit> .",
+        "generated": "masy wynosi <value> <unit> .",
+        "rendered": "masy wynosi 123.45 mg .",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "plan": [
+          3,
+          3,
+          0
+        ],
+        "expected": "masa nie wynosi <value> <unit> .",
+        "generated": "objętość nie wynosi <value> <unit> .",
+        "rendered": "objętość nie wynosi 123.45 mg .",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "plan": [
+          4,
+          1,
+          0
+        ],
+        "expected": "ile wynosi prędkość w <unit> ?",
+        "generated": "ile wynosi bok w <unit> ?",
+        "rendered": "ile wynosi bok w cm/s ?",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "plan": [
+          5,
+          0,
+          1
+        ],
+        "expected": "wartość objętości to <value> <unit> .",
+        "generated": "wartość objętości to <value> <unit> .",
+        "rendered": "wartość objętości to 123.45 m³ .",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      },
+      {
+        "plan": [
+          5,
+          2,
+          0
+        ],
+        "expected": "brakuje objętości . podaj objętość w <unit> .",
+        "generated": "brakuje masy . podaj masa w <unit> .",
+        "rendered": "brakuje masy . podaj masa w m³ .",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "plan": [
+          6,
+          1,
+          1
+        ],
+        "expected": "jaka jest wartość czasu w <unit> ?",
+        "generated": "jaka jest wartość wysokości w <unit> ?",
+        "rendered": "jaka jest wartość wysokości w h ?",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "plan": [
+          6,
+          3,
+          0
+        ],
+        "expected": "czas nie wynosi <value> <unit> .",
+        "generated": "wysokość nie wynosi <value> <unit> .",
+        "rendered": "wysokość nie wynosi 123.45 h .",
+        "exact": false,
+        "meaning_preserved": false,
+        "status": "generation_rejected"
+      },
+      {
+        "plan": [
+          7,
+          2,
+          1
+        ],
+        "expected": "podaj wartość pola w <unit> .",
+        "generated": "podaj wartość pola w <unit> .",
+        "rendered": "podaj wartość pola w mm² .",
+        "exact": true,
+        "meaning_preserved": true,
+        "status": "verified"
+      }
+    ]
+  },
+  "limits": "Hybrid: learned grammar, explicit numerical and unit copying. Synthetic held-out template combinations; same vocabulary. Rule-based closed parser audits text. No arithmetic, unit conversion, general NLP, audio or active-core deployment."
+}

@@ -1,0 +1,453 @@
+{
+  "schema": "tsi.polish.rules/1",
+  "edition": "2026-10-18",
+  "sources": [
+    "https://morfeusz.sgjp.pl/doc/about/",
+    "https://morfeusz.sgjp.pl/doc/license/en",
+    "https://zpe.gov.pl/a/wsrod-rzeczownikow/DnlcUoa5M",
+    "https://zpe.gov.pl/a/aspekt-i-tryb-czasownika/DPyWEtI3p",
+    "https://rjp.pan.pl/zasady-pisowni-i-interpunkcji-polskiej-2/",
+    "https://rjp.pan.pl/komunikat-rady-jezyka-polskiego-przy-prezydium-pan-z-dnia-7-listopada-2025-r/"
+  ],
+  "cases": {
+    "nom": {
+      "name": "mianownik",
+      "questions": [
+        "kto?",
+        "co?"
+      ],
+      "role": "subject"
+    },
+    "gen": {
+      "name": "dopełniacz",
+      "questions": [
+        "kogo?",
+        "czego?"
+      ]
+    },
+    "dat": {
+      "name": "celownik",
+      "questions": [
+        "komu?",
+        "czemu?"
+      ],
+      "role": "recipient"
+    },
+    "acc": {
+      "name": "biernik",
+      "questions": [
+        "kogo?",
+        "co?"
+      ],
+      "role": "direct_object"
+    },
+    "inst": {
+      "name": "narzędnik",
+      "questions": [
+        "kim?",
+        "czym?"
+      ]
+    },
+    "loc": {
+      "name": "miejscownik",
+      "questions": [
+        "o kim?",
+        "o czym?"
+      ]
+    },
+    "voc": {
+      "name": "wołacz",
+      "role": "address"
+    }
+  },
+  "agreement": {
+    "noun_modifier": [
+      "case",
+      "number",
+      "gender"
+    ],
+    "subject_finite": [
+      "number"
+    ],
+    "subject_past": [
+      "number",
+      "gender"
+    ]
+  },
+  "negation": {
+    "direct_acc_to_gen": true,
+    "scope": "nie immediately before predicate; other scopes unresolved"
+  },
+  "prepositions": {
+    "do": [
+      "gen"
+    ],
+    "bez": [
+      "gen"
+    ],
+    "dla": [
+      "gen"
+    ],
+    "od": [
+      "gen"
+    ],
+    "przez": [
+      "acc"
+    ],
+    "w": [
+      "acc",
+      "loc"
+    ],
+    "we": [
+      "acc",
+      "loc"
+    ],
+    "na": [
+      "acc",
+      "loc"
+    ],
+    "z": [
+      "gen",
+      "inst"
+    ],
+    "ze": [
+      "gen",
+      "inst"
+    ],
+    "o": [
+      "acc",
+      "loc"
+    ],
+    "przy": [
+      "loc"
+    ],
+    "nad": [
+      "acc",
+      "inst"
+    ],
+    "pod": [
+      "acc",
+      "inst"
+    ],
+    "przed": [
+      "acc",
+      "inst"
+    ],
+    "po": [
+      "acc",
+      "loc"
+    ]
+  },
+  "valency": {
+    "dawać": {
+      "object_case": "acc",
+      "recipient": true,
+      "object_required": true
+    },
+    "przekazywać": {
+      "object_case": "acc",
+      "recipient": true,
+      "object_required": true
+    },
+    "wręczać": {
+      "object_case": "acc",
+      "recipient": true,
+      "object_required": true
+    },
+    "dać": {
+      "object_case": "acc",
+      "recipient": true,
+      "object_required": true
+    },
+    "przekazać": {
+      "object_case": "acc",
+      "recipient": true,
+      "object_required": true
+    },
+    "wręczyć": {
+      "object_case": "acc",
+      "recipient": true,
+      "object_required": true
+    },
+    "wysyłać": {
+      "object_case": "acc",
+      "recipient": true,
+      "object_required": true
+    },
+    "wysłać": {
+      "object_case": "acc",
+      "recipient": true,
+      "object_required": true
+    },
+    "oddawać": {
+      "object_case": "acc",
+      "recipient": true,
+      "object_required": true
+    },
+    "oddać": {
+      "object_case": "acc",
+      "recipient": true,
+      "object_required": true
+    },
+    "zwracać": {
+      "object_case": "acc",
+      "recipient": true,
+      "object_required": true
+    },
+    "zwrócić": {
+      "object_case": "acc",
+      "recipient": true,
+      "object_required": true
+    },
+    "pokazywać": {
+      "object_case": "acc",
+      "recipient": true,
+      "object_required": true
+    },
+    "pokazać": {
+      "object_case": "acc",
+      "recipient": true,
+      "object_required": true
+    },
+    "czytać": {
+      "object_case": "acc",
+      "recipient": false,
+      "object_required": true
+    },
+    "przeczytać": {
+      "object_case": "acc",
+      "recipient": false,
+      "object_required": true
+    },
+    "naprawiać": {
+      "object_case": "acc",
+      "recipient": false,
+      "object_required": true
+    },
+    "naprawić": {
+      "object_case": "acc",
+      "recipient": false,
+      "object_required": true
+    },
+    "kupować": {
+      "object_case": "acc",
+      "recipient": false,
+      "object_required": true
+    },
+    "kupić": {
+      "object_case": "acc",
+      "recipient": false,
+      "object_required": true
+    },
+    "lubić": {
+      "object_case": "acc",
+      "recipient": false,
+      "object_required": true
+    },
+    "posiadać": {
+      "object_case": "acc",
+      "recipient": false,
+      "object_required": true
+    },
+    "mieć": {
+      "object_case": "acc",
+      "recipient": false,
+      "object_required": true
+    },
+    "otwierać": {
+      "object_case": "acc",
+      "recipient": false,
+      "object_required": true
+    },
+    "otworzyć": {
+      "object_case": "acc",
+      "recipient": false,
+      "object_required": true
+    },
+    "zamykać": {
+      "object_case": "acc",
+      "recipient": false,
+      "object_required": true
+    },
+    "zamknąć": {
+      "object_case": "acc",
+      "recipient": false,
+      "object_required": true
+    },
+    "odbierać": {
+      "object_case": "acc",
+      "recipient": false,
+      "object_required": true
+    },
+    "odebrać": {
+      "object_case": "acc",
+      "recipient": false,
+      "object_required": true
+    },
+    "widzieć": {
+      "object_case": "acc",
+      "recipient": false,
+      "object_required": true
+    },
+    "zobaczyć": {
+      "object_case": "acc",
+      "recipient": false,
+      "object_required": true
+    },
+    "znać": {
+      "object_case": "acc",
+      "recipient": false,
+      "object_required": true
+    },
+    "spotykać": {
+      "object_case": "acc",
+      "recipient": false,
+      "object_required": true
+    },
+    "spotkać": {
+      "object_case": "acc",
+      "recipient": false,
+      "object_required": true
+    },
+    "pisać": {
+      "object_case": "acc",
+      "recipient": false,
+      "object_required": true
+    },
+    "napisać": {
+      "object_case": "acc",
+      "recipient": false,
+      "object_required": true
+    },
+    "budować": {
+      "object_case": "acc",
+      "recipient": false,
+      "object_required": true
+    },
+    "zbudować": {
+      "object_case": "acc",
+      "recipient": false,
+      "object_required": true
+    },
+    "myć": {
+      "object_case": "acc",
+      "recipient": false,
+      "object_required": true
+    },
+    "umyć": {
+      "object_case": "acc",
+      "recipient": false,
+      "object_required": true
+    },
+    "rysować": {
+      "object_case": "acc",
+      "recipient": false,
+      "object_required": true
+    },
+    "narysować": {
+      "object_case": "acc",
+      "recipient": false,
+      "object_required": true
+    },
+    "gotować": {
+      "object_case": "acc",
+      "recipient": false,
+      "object_required": true
+    },
+    "ugotować": {
+      "object_case": "acc",
+      "recipient": false,
+      "object_required": true
+    },
+    "szukać": {
+      "object_case": "gen",
+      "recipient": false,
+      "object_required": true
+    },
+    "potrzebować": {
+      "object_case": "gen",
+      "recipient": false,
+      "object_required": true
+    },
+    "unikać": {
+      "object_case": "gen",
+      "recipient": false,
+      "object_required": true
+    },
+    "oczekiwać": {
+      "object_case": "gen",
+      "recipient": false,
+      "object_required": true
+    },
+    "pomagać": {
+      "object_case": "dat",
+      "recipient": false,
+      "object_required": true
+    },
+    "pomóc": {
+      "object_case": "dat",
+      "recipient": false,
+      "object_required": true
+    },
+    "ufać": {
+      "object_case": "dat",
+      "recipient": false,
+      "object_required": true
+    },
+    "pracować": {
+      "object_case": null,
+      "recipient": false,
+      "object_required": false
+    },
+    "spać": {
+      "object_case": null,
+      "recipient": false,
+      "object_required": false
+    },
+    "płakać": {
+      "object_case": null,
+      "recipient": false,
+      "object_required": false
+    },
+    "odpoczywać": {
+      "object_case": null,
+      "recipient": false,
+      "object_required": false
+    },
+    "biegać": {
+      "object_case": null,
+      "recipient": false,
+      "object_required": false
+    },
+    "spacerować": {
+      "object_case": null,
+      "recipient": false,
+      "object_required": false
+    },
+    "interesować": {
+      "object_case": "inst",
+      "recipient": false,
+      "object_required": true,
+      "reflexive": true
+    }
+  },
+  "unresolved_syntax": [
+    "passive voice",
+    "compound tenses",
+    "conditional clitic by",
+    "coordination and quantifiers",
+    "relative clauses",
+    "pronoun coreference",
+    "numeral government",
+    "noun-noun dependencies",
+    "unlisted verb valencies"
+  ],
+  "writing_rules": [
+    "balanced brackets and paired quotes",
+    "space before comma/full stop is flagged outside numbers and code",
+    "missing whitespace after comma is flagged outside decimals",
+    "nie + finite verb separated when segmentation is unambiguous",
+    "unknown word is uncertainty, not proof of a spelling error"
+  ],
+  "orthography_scope": "Basic selected checks; not the complete RJP code. No automatic spelling or semantic rewrite."
+}

@@ -1,0 +1,651 @@
+{
+  "schema": "tsi.explicit_meanings/1",
+  "scope": "Rozszerzalny słownik pojęć; opisy znaczeń nie dowodzą opanowania pojęć przez sieć.",
+  "concepts": {
+    "bottom": {
+      "meaning": "Dolna ściana bryły; przy powierzchni dodaje a*b.",
+      "forms": [
+        "dno",
+        "dna",
+        "dnem",
+        "dnu",
+        "denko",
+        "denka",
+        "denkiem",
+        "denku",
+        "spód",
+        "spodu",
+        "spodem"
+      ]
+    },
+    "top": {
+      "meaning": "Górna ściana bryły; przy powierzchni dodaje a*b.",
+      "forms": [
+        "pokrywka",
+        "pokrywki",
+        "pokrywkę",
+        "pokrywką",
+        "przykrywka",
+        "przykrywki",
+        "przykrywkę",
+        "przykrywką",
+        "wieczko",
+        "wieczka",
+        "wieczkiem",
+        "wieko",
+        "wieka",
+        "wiekiem",
+        "dekiel",
+        "dekla",
+        "deklem"
+      ]
+    },
+    "box": {
+      "meaning": "Bryła o trzech wymiarach; w tym zakresie prostopadłościan.",
+      "forms": [
+        "pudełko",
+        "pudełka",
+        "pudełku",
+        "pudełkiem",
+        "pudło",
+        "pudła",
+        "pudłem",
+        "karton",
+        "kartonu",
+        "kartonem",
+        "skrzynia",
+        "skrzyni",
+        "skrzynię",
+        "skrzynią",
+        "pojemnik",
+        "pojemnika",
+        "pojemnikiem",
+        "prostopadłościan",
+        "prostopadłościanu",
+        "prostopadłościanem"
+      ]
+    },
+    "cube": {
+      "meaning": "Bryła o trzech równych krawędziach.",
+      "forms": [
+        "sześcian",
+        "sześcianu",
+        "sześcianem"
+      ]
+    },
+    "volume": {
+      "meaning": "Geometryczna objętość: iloczyn długości, szerokości i wysokości.",
+      "forms": [
+        "objętość",
+        "objętości",
+        "kubatura",
+        "kubaturę",
+        "kubatury"
+      ]
+    },
+    "capacity": {
+      "meaning": "Pojemność na ciecz; wymaga dna, nie jest powierzchnią.",
+      "forms": [
+        "pojemność",
+        "pojemności"
+      ]
+    },
+    "material": {
+      "meaning": "Powierzchnia materiału; suma pól uwzględnionych ścian.",
+      "forms": [
+        "powierzchnia",
+        "powierzchnię",
+        "powierzchni"
+      ]
+    },
+    "length": {
+      "meaning": "Pierwszy wymiar długości a.",
+      "forms": [
+        "długość",
+        "długości"
+      ]
+    },
+    "width": {
+      "meaning": "Drugi wymiar długości b.",
+      "forms": [
+        "szerokość",
+        "szerokości"
+      ]
+    },
+    "height": {
+      "meaning": "Wysokość zależy od figury i wybranej podstawy; jest związana z kierunkiem prostopadłym do podstawy. W modelu pudełka oznacza wymiar h.",
+      "forms": [
+        "wysokość",
+        "wysokości"
+      ]
+    },
+    "include": {
+      "meaning": "Uwzględnij wskazaną część; negacja może odwrócić polecenie.",
+      "forms": [
+        "dodaj",
+        "dodawać",
+        "dolicz",
+        "doliczać",
+        "uwzględnij",
+        "uwzględniaj",
+        "wlicz"
+      ]
+    },
+    "exclude": {
+      "meaning": "Pomiń wskazaną część; negacja może odwrócić polecenie.",
+      "forms": [
+        "bez",
+        "pomiń",
+        "pomijaj",
+        "wyklucz",
+        "wykluczaj",
+        "usuń"
+      ]
+    },
+    "negation": {
+      "meaning": "Neguje najbliższy obsługiwany warunek; znaczenie zależy od połączenia.",
+      "forms": [
+        "nie"
+      ]
+    },
+    "revision": {
+      "meaning": "Jawna zmiana wcześniejszego warunku.",
+      "forms": [
+        "poprawka",
+        "sprostowanie",
+        "koryguję",
+        "jednak",
+        "właściwie"
+      ]
+    },
+    "disk": {
+      "meaning": "Koło: punkty odległe od środka o co najwyżej promień, razem z brzegiem.",
+      "forms": [
+        "koło",
+        "koła",
+        "kołu",
+        "kołem",
+        "kole",
+        "kół",
+        "kołach"
+      ],
+      "source": "https://zpe.gov.pl/a/kola-i-okregi/DKZd9Hdak"
+    },
+    "circle": {
+      "meaning": "Okrąg: punkty odległe od środka dokładnie o promień; brzeg koła.",
+      "forms": [
+        "okrąg",
+        "okręgu",
+        "okręgiem",
+        "okręgów",
+        "okręgi",
+        "okręgach"
+      ],
+      "source": "https://zpe.gov.pl/a/kola-i-okregi/DKZd9Hdak"
+    },
+    "radius": {
+      "meaning": "Promień: odcinek od środka do brzegu albo jego długość r.",
+      "forms": [
+        "promień",
+        "promienia",
+        "promieniem",
+        "promieniowi",
+        "promienie",
+        "promieni",
+        "promieniach"
+      ],
+      "source": "https://zpe.gov.pl/a/kola-i-okregi/DKZd9Hdak"
+    },
+    "diameter": {
+      "meaning": "Średnica: cięciwa przechodząca przez środek; jej długość d = 2r.",
+      "forms": [
+        "średnica",
+        "średnicy",
+        "średnicę",
+        "średnicą",
+        "średnice",
+        "średnic",
+        "średnicach"
+      ],
+      "source": "https://zpe.gov.pl/a/kola-i-okregi/DKZd9Hdak"
+    },
+    "chord": {
+      "meaning": "Cięciwa: odcinek o obu końcach na okręgu. Średnica jest szczególną cięciwą.",
+      "forms": [
+        "cięciwa",
+        "cięciwy",
+        "cięciwę",
+        "cięciwą",
+        "cięciwie",
+        "cięciw",
+        "cięciwach"
+      ],
+      "source": "https://zpe.gov.pl/a/kola-i-okregi/DKZd9Hdak"
+    },
+    "center": {
+      "meaning": "Środek: punkt jednakowo odległy od wszystkich punktów okręgu.",
+      "forms": [
+        "środek",
+        "środka",
+        "środkiem",
+        "środku",
+        "środków",
+        "środki",
+        "środkami"
+      ],
+      "source": "https://zpe.gov.pl/a/kola-i-okregi/DKZd9Hdak"
+    },
+    "boundary": {
+      "meaning": "Brzeg koła jest okręgiem. Punkt na brzegu należy również do koła.",
+      "forms": [
+        "brzeg",
+        "brzegu",
+        "brzegiem",
+        "brzegi",
+        "brzegów"
+      ],
+      "source": "https://zpe.gov.pl/a/kola-i-okregi/DKZd9Hdak"
+    },
+    "interior": {
+      "meaning": "Wnętrze koła: odległość od środka jest ściśle mniejsza od promienia.",
+      "forms": [
+        "wewnątrz",
+        "wnętrze",
+        "wnętrza",
+        "wnętrzu"
+      ],
+      "source": "https://zpe.gov.pl/a/kola-i-okregi/DKZd9Hdak"
+    },
+    "exterior": {
+      "meaning": "Na zewnątrz koła: odległość od środka jest większa od promienia.",
+      "forms": [
+        "zewnątrz",
+        "zewnętrze",
+        "zewnętrza"
+      ],
+      "source": "https://zpe.gov.pl/a/kola-i-okregi/DKZd9Hdak"
+    },
+    "point": {
+      "meaning": "Punkt określa położenie i nie ma wymiarów.",
+      "forms": [
+        "punkt",
+        "punktu",
+        "punktem",
+        "punkcie",
+        "punkty",
+        "punktów"
+      ],
+      "source": "Jawna lekcja podstaw geometrii, 2026-10-16; oddzielny czytnik trenowany na opisach."
+    },
+    "line": {
+      "meaning": "Prosta biegnie bez ograniczenia w obu kierunkach; nie ma końców.",
+      "forms": [
+        "prosta",
+        "prostej",
+        "prostą",
+        "proste",
+        "prostych"
+      ],
+      "source": "Jawna lekcja podstaw geometrii, 2026-10-16; oddzielny czytnik trenowany na opisach."
+    },
+    "ray": {
+      "meaning": "Półprosta ma jeden początek i biegnie bez ograniczenia w jednym kierunku.",
+      "forms": [
+        "półprosta",
+        "półprostej",
+        "półprostą",
+        "półproste",
+        "półprostych"
+      ],
+      "source": "Jawna lekcja podstaw geometrii, 2026-10-16; oddzielny czytnik trenowany na opisach."
+    },
+    "segment": {
+      "meaning": "Odcinek jest ograniczony dwoma końcami i ma skończoną długość.",
+      "forms": [
+        "odcinek",
+        "odcinka",
+        "odcinkiem",
+        "odcinku",
+        "odcinki",
+        "odcinków"
+      ],
+      "source": "Jawna lekcja podstaw geometrii, 2026-10-16; oddzielny czytnik trenowany na opisach."
+    },
+    "distance": {
+      "meaning": "Odległość punktów jest nieujemna. Zamiana kolejności punktów nie zmienia wyniku.",
+      "forms": [
+        "odległość",
+        "odległości",
+        "odległością"
+      ],
+      "source": "Jawna lekcja podstaw geometrii, 2026-10-16; oddzielny czytnik trenowany na opisach."
+    },
+    "angle": {
+      "meaning": "Kąt ma ramiona będące półprostymi o wspólnym początku.",
+      "forms": [
+        "kąt",
+        "kąta",
+        "kątem",
+        "kącie",
+        "kąty",
+        "kątów"
+      ],
+      "source": "Jawna lekcja podstaw geometrii, 2026-10-16; oddzielny czytnik trenowany na opisach."
+    },
+    "acute_angle": {
+      "meaning": "Kąt ostry ma miarę większą od 0° i mniejszą od 90°.",
+      "forms": [
+        "kąt ostry",
+        "kąta ostrego",
+        "kątem ostrym"
+      ],
+      "source": "Jawna lekcja kątów i położenia prostych; cechy dokładne i osobny uczony czytnik relacji."
+    },
+    "right_angle": {
+      "meaning": "Kąt prosty ma miarę dokładnie 90°.",
+      "forms": [
+        "kąt prosty",
+        "kąta prostego",
+        "kątem prostym"
+      ],
+      "source": "Jawna lekcja kątów i położenia prostych; cechy dokładne i osobny uczony czytnik relacji."
+    },
+    "obtuse_angle": {
+      "meaning": "Kąt rozwarty ma miarę większą od 90° i mniejszą od 180°.",
+      "forms": [
+        "kąt rozwarty",
+        "kąta rozwartego",
+        "kątem rozwartym"
+      ],
+      "source": "Jawna lekcja kątów i położenia prostych; cechy dokładne i osobny uczony czytnik relacji."
+    },
+    "straight_angle": {
+      "meaning": "Kąt półpełny ma miarę 180°.",
+      "forms": [
+        "kąt półpełny",
+        "kąta półpełnego"
+      ],
+      "source": "Jawna lekcja kątów i położenia prostych; cechy dokładne i osobny uczony czytnik relacji."
+    },
+    "reflex_angle": {
+      "meaning": "Kąt wklęsły ma miarę większą od 180° i mniejszą od 360°.",
+      "forms": [
+        "kąt wklęsły",
+        "kąta wklęsłego"
+      ],
+      "source": "Jawna lekcja kątów i położenia prostych; cechy dokładne i osobny uczony czytnik relacji."
+    },
+    "full_angle": {
+      "meaning": "Kąt pełny ma miarę 360°.",
+      "forms": [
+        "kąt pełny",
+        "kąta pełnego"
+      ],
+      "source": "Jawna lekcja kątów i położenia prostych; cechy dokładne i osobny uczony czytnik relacji."
+    },
+    "zero_angle": {
+      "meaning": "Kąt zerowy ma miarę 0°.",
+      "forms": [
+        "kąt zerowy",
+        "kąta zerowego"
+      ],
+      "source": "Jawna lekcja kątów i położenia prostych; cechy dokładne i osobny uczony czytnik relacji."
+    },
+    "parallel_lines": {
+      "meaning": "Różne proste na jednej płaszczyźnie bez punktów wspólnych. Proste pokrywające się rozpatrujemy osobno.",
+      "forms": [
+        "równoległe",
+        "równoległych",
+        "równoległymi",
+        "równoległość"
+      ],
+      "source": "Jawna lekcja kątów i położenia prostych; cechy dokładne i osobny uczony czytnik relacji."
+    },
+    "perpendicular_lines": {
+      "meaning": "Proste przecinające się pod kątem prostym.",
+      "forms": [
+        "prostopadłe",
+        "prostopadłych",
+        "prostopadłymi",
+        "prostopadłość"
+      ],
+      "source": "Jawna lekcja kątów i położenia prostych; cechy dokładne i osobny uczony czytnik relacji."
+    },
+    "coincident_lines": {
+      "meaning": "Dwie nazwy tej samej prostej; wszystkie punkty są wspólne.",
+      "forms": [
+        "proste pokrywające się",
+        "prostej pokrywającej się"
+      ],
+      "source": "Jawna lekcja kątów i położenia prostych; cechy dokładne i osobny uczony czytnik relacji."
+    },
+    "vertex": {
+      "meaning": "Wierzchołek wielokąta jest wspólnym końcem sąsiednich boków.",
+      "forms": [
+        "wierzchołek",
+        "wierzchołka",
+        "wierzchołkiem",
+        "wierzchołki",
+        "wierzchołków"
+      ],
+      "source": "Jawna lekcja części i klas figur; trapez w konwencji co najmniej jednej pary boków równoległych, zgodnie z ZPE."
+    },
+    "side": {
+      "meaning": "Bok wielokąta jest odcinkiem brzegu łączącym kolejne wierzchołki.",
+      "forms": [
+        "bok",
+        "boku",
+        "bokiem",
+        "boki",
+        "boków"
+      ],
+      "source": "Jawna lekcja części i klas figur; trapez w konwencji co najmniej jednej pary boków równoległych, zgodnie z ZPE."
+    },
+    "base": {
+      "meaning": "Podstawa jest wybranym bokiem względem którego określamy wysokość; nie musi leżeć na dole rysunku.",
+      "forms": [
+        "podstawa",
+        "podstawy",
+        "podstawą",
+        "podstawę"
+      ],
+      "source": "Jawna lekcja części i klas figur; trapez w konwencji co najmniej jednej pary boków równoległych, zgodnie z ZPE."
+    },
+    "polygon": {
+      "meaning": "Wielokąt ma zamknięty brzeg z odcinków. W tym ćwiczeniu badamy wypukłe trójkąty i czworokąty.",
+      "forms": [
+        "wielokąt",
+        "wielokąta",
+        "wielokątem",
+        "wielokąty"
+      ],
+      "source": "Jawna lekcja części i klas figur; trapez w konwencji co najmniej jednej pary boków równoległych, zgodnie z ZPE."
+    },
+    "triangle": {
+      "meaning": "Trójkąt ma trzy boki i trzy wierzchołki.",
+      "forms": [
+        "trójkąt",
+        "trójkąta",
+        "trójkątem",
+        "trójkąty"
+      ],
+      "source": "Jawna lekcja części i klas figur; trapez w konwencji co najmniej jednej pary boków równoległych, zgodnie z ZPE."
+    },
+    "quadrilateral": {
+      "meaning": "Czworokąt ma cztery boki i cztery wierzchołki.",
+      "forms": [
+        "czworokąt",
+        "czworokąta",
+        "czworokątem",
+        "czworokąty"
+      ],
+      "source": "Jawna lekcja części i klas figur; trapez w konwencji co najmniej jednej pary boków równoległych, zgodnie z ZPE."
+    },
+    "trapezoid": {
+      "meaning": "Trapez ma co najmniej jedną parę boków równoległych.",
+      "forms": [
+        "trapez",
+        "trapezu",
+        "trapezem",
+        "trapezy"
+      ],
+      "source": "Jawna lekcja części i klas figur; trapez w konwencji co najmniej jednej pary boków równoległych, zgodnie z ZPE."
+    },
+    "parallelogram": {
+      "meaning": "Równoległobok ma dwie pary przeciwległych boków równoległych.",
+      "forms": [
+        "równoległobok",
+        "równoległoboku",
+        "równoległobokiem",
+        "równoległoboki"
+      ],
+      "source": "Jawna lekcja części i klas figur; trapez w konwencji co najmniej jednej pary boków równoległych, zgodnie z ZPE."
+    },
+    "rectangle": {
+      "meaning": "Prostokąt jest czworokątem o czterech kątach prostych.",
+      "forms": [
+        "prostokąt",
+        "prostokąta",
+        "prostokątem",
+        "prostokąty"
+      ],
+      "source": "Jawna lekcja części i klas figur; trapez w konwencji co najmniej jednej pary boków równoległych, zgodnie z ZPE."
+    },
+    "rhombus": {
+      "meaning": "Romb jest czworokątem o wszystkich bokach równej długości.",
+      "forms": [
+        "romb",
+        "rombu",
+        "rombem",
+        "romby"
+      ],
+      "source": "Jawna lekcja części i klas figur; trapez w konwencji co najmniej jednej pary boków równoległych, zgodnie z ZPE."
+    },
+    "square": {
+      "meaning": "Kwadrat ma cztery równe boki i cztery kąty proste; jest również prostokątem i rombem.",
+      "forms": [
+        "kwadrat",
+        "kwadratu",
+        "kwadratem",
+        "kwadraty"
+      ],
+      "source": "Jawna lekcja części i klas figur; trapez w konwencji co najmniej jednej pary boków równoległych, zgodnie z ZPE."
+    },
+    "area": {
+      "meaning": "Pole mierzy powierzchnię figury; wymaga jednostki kwadratowej.",
+      "forms": [
+        "pole",
+        "pola",
+        "polu",
+        "polem"
+      ],
+      "source": "Jawna definicja kursu geometrii; obliczenia wykonuje nauczyciel, czytnik opisów trygonometrii nie uzyskał kwalifikacji."
+    },
+    "perimeter": {
+      "meaning": "Obwód to długość brzegu; wielokąt ma obwód równy sumie długości boków.",
+      "forms": [
+        "obwód",
+        "obwodu",
+        "obwodem",
+        "obwodzie"
+      ],
+      "source": "Jawna definicja kursu geometrii; obliczenia wykonuje nauczyciel, czytnik opisów trygonometrii nie uzyskał kwalifikacji."
+    },
+    "unit": {
+      "meaning": "Jednostka określa miarę; pole i długość wymagają innych wymiarów jednostek.",
+      "forms": [
+        "jednostka",
+        "jednostki",
+        "jednostkę",
+        "jednostką"
+      ],
+      "source": "Jawna definicja kursu geometrii; obliczenia wykonuje nauczyciel, czytnik opisów trygonometrii nie uzyskał kwalifikacji."
+    },
+    "hypotenuse": {
+      "meaning": "Przeciwprostokątna leży naprzeciw kąta prostego i jest najdłuższym bokiem trójkąta prostokątnego.",
+      "forms": [
+        "przeciwprostokątna",
+        "przeciwprostokątnej",
+        "przeciwprostokątną"
+      ],
+      "source": "Jawna definicja kursu geometrii; obliczenia wykonuje nauczyciel, czytnik opisów trygonometrii nie uzyskał kwalifikacji."
+    },
+    "leg": {
+      "meaning": "Przyprostokątna jest jednym z boków tworzących kąt prosty. Jej rola przy kącie ostrym zależy od wyboru kąta.",
+      "forms": [
+        "przyprostokątna",
+        "przyprostokątnej",
+        "przyprostokątną",
+        "przyprostokątne"
+      ],
+      "source": "Jawna definicja kursu geometrii; obliczenia wykonuje nauczyciel, czytnik opisów trygonometrii nie uzyskał kwalifikacji."
+    },
+    "sin": {
+      "meaning": "Sinus: długość przyprostokątnej naprzeciw kąta podzielona przez przeciwprostokątną.",
+      "forms": [
+        "sinus",
+        "sinusa",
+        "sin"
+      ],
+      "source": "Jawna definicja kursu geometrii; obliczenia wykonuje nauczyciel, czytnik opisów trygonometrii nie uzyskał kwalifikacji."
+    },
+    "cos": {
+      "meaning": "Cosinus: długość przyprostokątnej przy kącie podzielona przez przeciwprostokątną.",
+      "forms": [
+        "cosinus",
+        "cosinusa",
+        "cos"
+      ],
+      "source": "Jawna definicja kursu geometrii; obliczenia wykonuje nauczyciel, czytnik opisów trygonometrii nie uzyskał kwalifikacji."
+    },
+    "tan": {
+      "meaning": "Tangens: długość przyprostokątnej naprzeciw kąta podzielona przez przyprostokątną przy kącie.",
+      "forms": [
+        "tangens",
+        "tangensa",
+        "tan",
+        "tg"
+      ],
+      "source": "Jawna definicja kursu geometrii; obliczenia wykonuje nauczyciel, czytnik opisów trygonometrii nie uzyskał kwalifikacji."
+    },
+    "cot": {
+      "meaning": "Cotangens: długość przyprostokątnej przy kącie podzielona przez przyprostokątną naprzeciw kąta.",
+      "forms": [
+        "cotangens",
+        "cotangensa",
+        "cot",
+        "ctg"
+      ],
+      "source": "Jawna definicja kursu geometrii; obliczenia wykonuje nauczyciel, czytnik opisów trygonometrii nie uzyskał kwalifikacji."
+    }
+  },
+  "lessons": [
+    {
+      "concept": "top",
+      "forms": [
+        "dekiel",
+        "dekla",
+        "deklem"
+      ],
+      "source": "Jawna lekcja użytkownika w lokalnym dashboardzie.",
+      "method": "explicit_supervised_assignment"
+    },
+    {
+      "lesson": "circle_concepts_1",
+      "concepts": [
+        "disk",
+        "circle",
+        "radius",
+        "diameter",
+        "chord",
+        "center",
+        "boundary",
+        "interior",
+        "exterior"
+      ],
+      "source": "https://zpe.gov.pl/a/kola-i-okregi/DKZd9Hdak",
+      "method": "explicit_definitions_and_structural_relations",
+      "neural_training": false
+    }
+  ]
+}

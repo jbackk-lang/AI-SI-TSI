@@ -1,0 +1,22 @@
+from pathlib import Path
+import torch,json
+from system import TSISystem
+from word_relational_residual import WordRelationalResidual
+from language import LANGUAGE_OPERATORS
+from word_language import tokenize
+ROOT=Path(__file__).parent;torch.set_num_threads(1);OUT=ROOT.parents[1]/'outputs/TSI_TWARDA_OCHRONA_STRATY_POKRYCIE.json'
+if OUT.exists():raise RuntimeError('Completed diagnosis exists')
+fixture=json.loads((ROOT/'artifacts/operator_guard_small_validation_frozen.json').read_text(encoding='utf-8'));baseline=next(iter(json.loads((ROOT.parents[1]/'outputs/TSI_OPERATORY_GUARD_MALY_TEST.json').read_text(encoding='utf-8'))['arms'].values()));current=json.loads((ROOT.parents[1]/'outputs/TSI_RELACJE_TWARDE_RETENCJA.json').read_text(encoding='utf-8'))['arms']['projected'];ids=[i for i,(a,b) in enumerate(zip(baseline['semantic_correct'],current['semantic_correct'])) if a and not b]
+cache=torch.load(ROOT/'artifacts/constrained_relational_head_cache/cache.pt',weights_only=True);examples=cache['examples'];protected=cache['protected_ids'];source=TSISystem(ROOT/'artifacts/best/word_operator_control_50.pt').language;cp=torch.load(ROOT/'artifacts/constrained_relational_heads/projected/step_50.pt',weights_only=True);model=WordRelationalResidual(source.memory);model.load_trainable_state(cp['weights']);model.relational_enabled=True;model.eval()
+def shape(text,names):return tuple('<ARG>' if word in names else word for word,a,b in tokenize(text))
+trainshapes=set();pools=[];marginlists=[];charcount=dict(ascii=0,nonascii=0)
+for i in protected:
+ e=examples[i];trainshapes.add(shape(e['row']['text'],e['names']));pools.append(e['pool']);gold=e['row']['operator'];wrong=e['op'].clone();wrong[gold]=-1e4;marginlists.append(float(e['op'][gold]-wrong.max()));charcount['ascii' if all(n.isascii() for n in e['names']) else 'nonascii']+=1
+X=torch.stack(pools);mean=X.mean(0);std=X.std(0).clamp_min(.01);Z=(X-mean)/std;cases=[]
+with torch.no_grad():
+ for index in ids:
+  r=fixture[index];o0,p0,t=source([r['instruction']]);o,p,_=model([r['instruction']]);z=model.context_states['relation_sequence'];pool=model.relation_pool(z).squeeze(-1).softmax(-1);phi=(pool[:,:,None]*z).sum(1)[0].double();distance=torch.norm(Z-(phi-mean)/std,dim=-1);near=distance.topk(3,largest=False).indices.tolist();gold=LANGUAGE_OPERATORS.index(r['operator']);wrong=o0[0].clone();wrong[gold]=-1e4;competitor=int(o[0].argmax());arity=1 if r['operator'] in ['READ','NOT'] else 2;expected=r['arguments'][:arity];argpred=[t[0][int(k)][0] for k in p[0].argmax(-1)[:arity]];oldarg=[t[0][int(k)][0] for k in p0[0].argmax(-1)[:arity]];margins=[]
+  for slot,name in enumerate(expected):
+   good=torch.tensor([word[0]==name for word in t[0]]);margins.append(dict(source=float(p0[0,slot,good].max()-p0[0,slot,~good].max()),candidate=float(p[0,slot,good].max()-p[0,slot,~good].max())))
+  cases.append(dict(index=index,group=r['group'],gold_operator=r['operator'],predicted_operator=LANGUAGE_OPERATORS[competitor],old_arguments=oldarg,new_arguments=argpred,operator_changed=competitor!=gold,arguments_changed=argpred!=expected,source_operator_margin=float(o0[0,gold]-wrong.max()),new_operator_gold_margin=float(o[0,gold]-torch.cat([o[0,:gold],o[0,gold+1:]]).max()),operator_delta_norm=float(model.context_states['relation_operator_delta'][0].norm()),argument_margins=margins,exact_normalized_frame_in_protected_train=shape(r['instruction'],expected) in trainshapes,names_ascii=all(n.isascii() for n in expected),nearest3_protected=[dict(training_index=protected[k],distance=float(distance[k]),operator=LANGUAGE_OPERATORS[examples[protected[k]]['row']['operator']],group=examples[protected[k]]['row']['group'],source_operator_margin=marginlists[k]) for k in near]))
+OUT.write_text(json.dumps(dict(scope='READONLY revealed5loss diagnosis ONLY. No testgoldnamestraining/constraints/threshold adjustment. Nearest frozen feature and exact normalized frame coverage diagnostic, not inference lookup or calibrated OOD score; overlap/correlation doesnotprove cause.',protected_examples=len(protected),protected_character_coverage=charcount,protected_frame_patterns=len(trainshapes),losses=len(cases),operator_failures=sum(c['operator_changed'] for c in cases),argument_failures=sum(c['arguments_changed'] for c in cases),cases=cases),ensure_ascii=False,indent=2),encoding='utf-8');print(json.dumps(dict(charcoverage=charcount,cases=cases),ensure_ascii=True),flush=True)

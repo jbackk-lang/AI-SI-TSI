@@ -1,0 +1,6 @@
+{
+  "engine": "../..",
+  "core_sha256": "9deec43dfe1645da790ef1cfa8f80e08aa5be13b18838910b70f4894cca68b48",
+  "model_id": "TSI-NATIVE-H512-P2054186-9deec43d",
+  "automatic_training": false
+}

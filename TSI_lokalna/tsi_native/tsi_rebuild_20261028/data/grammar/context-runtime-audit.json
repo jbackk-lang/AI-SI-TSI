@@ -1,0 +1,2078 @@
+{
+  "exact": 6,
+  "total": 6,
+  "controls_exact": 4,
+  "controls_total": 4,
+  "logic_verified": true,
+  "reference_rules_verified": true,
+  "scope": "dictionary reading of simple statements and third-person subject references",
+  "outputs": [
+    {
+      "input": "Ola śpi. Ona czyta.",
+      "expected": "Ola śpi. Ona czyta.",
+      "response": {
+        "text": "Ola śpi. Ona czyta.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          201,
+          159,
+          116,
+          109,
+          50,
+          36,
+          83,
+          114,
+          101,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 20,
+        "planned_tokens": 20,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "c13bd90bba8a96ed10597aa852a890b15696685a9cfb9aad27003a5382846537",
+        "clauses": [
+          {
+            "fields": [
+              "clause0_subject",
+              "clause0_predicate"
+            ],
+            "dependencies": [
+              [
+                "clause0_subject",
+                "clause0_predicate"
+              ]
+            ]
+          },
+          {
+            "fields": [
+              "clause1_subject",
+              "clause1_predicate"
+            ],
+            "dependencies": [
+              [
+                "clause1_subject",
+                "clause1_predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "reference_bindings": [
+          {
+            "clause": 1,
+            "role": "subject",
+            "pronoun": "ona",
+            "referent": "e0",
+            "candidates": [
+              "e0"
+            ]
+          }
+        ],
+        "reference_scope": "current_request",
+        "clause_agreement": [
+          {
+            "number": "sg",
+            "person": 3,
+            "tense": "present",
+            "mood": "indicative"
+          },
+          {
+            "number": "sg",
+            "person": 3,
+            "tense": "present",
+            "mood": "indicative"
+          }
+        ],
+        "context_readings": [
+          {
+            "status": "read",
+            "data": {
+              "subject": "Ola",
+              "predicate": "śpi"
+            },
+            "spans": {
+              "subject": [
+                {
+                  "text": "Ola",
+                  "start": 0,
+                  "end": 3
+                }
+              ],
+              "predicate": [
+                {
+                  "text": "śpi",
+                  "start": 4,
+                  "end": 7
+                }
+              ]
+            },
+            "predicate_lemma": "spać",
+            "predicate_features": {
+              "pos": "fin",
+              "number": "sg",
+              "person": "3",
+              "aspect": "imperf",
+              "tense": "present"
+            },
+            "object_case": null,
+            "subject_analysis": {
+              "lemma": "Ola",
+              "lexeme": "Ola",
+              "form": "Ola",
+              "tag": "subst:sg:nom:f",
+              "features": {
+                "pos": "subst",
+                "number": "sg",
+                "case": "nom",
+                "gender": "f"
+              }
+            },
+            "object_analysis": null,
+            "negative": false,
+            "tokens": [
+              {
+                "text": "Ola",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "text": "śpi",
+                "start": 4,
+                "end": 7
+              }
+            ],
+            "all_tokens_assigned": true,
+            "reading_path": "local_dictionary_and_grammar_constraints",
+            "native_morphology_engine_used": false
+          },
+          {
+            "status": "read",
+            "data": {
+              "subject": "Ona",
+              "predicate": "czyta"
+            },
+            "spans": {
+              "subject": [
+                {
+                  "text": "Ona",
+                  "start": 0,
+                  "end": 3
+                }
+              ],
+              "predicate": [
+                {
+                  "text": "czyta",
+                  "start": 4,
+                  "end": 9
+                }
+              ]
+            },
+            "predicate_lemma": "czytać",
+            "predicate_features": {
+              "pos": "fin",
+              "number": "sg",
+              "person": "3",
+              "aspect": "imperf",
+              "tense": "present"
+            },
+            "object_case": null,
+            "subject_analysis": {
+              "lemma": "on",
+              "lexeme": "on:S",
+              "form": "ona",
+              "tag": "ppron3:sg:nom:f:ter:akc:npraep",
+              "features": {
+                "pos": "ppron3",
+                "number": "sg",
+                "case": "nom",
+                "gender": "f",
+                "person": "3",
+                "accent": "akc",
+                "prepositional": "npraep"
+              }
+            },
+            "object_analysis": null,
+            "negative": false,
+            "tokens": [
+              {
+                "text": "Ona",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "text": "czyta",
+                "start": 4,
+                "end": 9
+              }
+            ],
+            "all_tokens_assigned": true,
+            "reading_path": "local_dictionary_and_grammar_constraints",
+            "native_morphology_engine_used": false
+          }
+        ],
+        "context_entities": {
+          "e0": {
+            "form": "Ola",
+            "number": "sg",
+            "gender": "f"
+          }
+        },
+        "roles_supplied_by_user": false
+      },
+      "exact": true
+    },
+    {
+      "input": "Ola śpi. Ona czytała.",
+      "expected": "Ola śpi. Ona czytała.",
+      "response": {
+        "text": "Ola śpi. Ona czytała.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          201,
+          159,
+          116,
+          109,
+          50,
+          36,
+          83,
+          114,
+          101,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          201,
+          134,
+          101,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 23,
+        "planned_tokens": 23,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "d164f708b38a1f5114bd156bf5af46c4abfe12647132bb3c91b822e586948f4c",
+        "clauses": [
+          {
+            "fields": [
+              "clause0_subject",
+              "clause0_predicate"
+            ],
+            "dependencies": [
+              [
+                "clause0_subject",
+                "clause0_predicate"
+              ]
+            ]
+          },
+          {
+            "fields": [
+              "clause1_subject",
+              "clause1_predicate"
+            ],
+            "dependencies": [
+              [
+                "clause1_subject",
+                "clause1_predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "reference_bindings": [
+          {
+            "clause": 1,
+            "role": "subject",
+            "pronoun": "ona",
+            "referent": "e0",
+            "candidates": [
+              "e0"
+            ]
+          }
+        ],
+        "reference_scope": "current_request",
+        "clause_agreement": [
+          {
+            "number": "sg",
+            "person": 3,
+            "tense": "present",
+            "mood": "indicative"
+          },
+          {
+            "number": "sg",
+            "person": 3,
+            "tense": "past",
+            "mood": "indicative"
+          }
+        ],
+        "context_readings": [
+          {
+            "status": "read",
+            "data": {
+              "subject": "Ola",
+              "predicate": "śpi"
+            },
+            "spans": {
+              "subject": [
+                {
+                  "text": "Ola",
+                  "start": 0,
+                  "end": 3
+                }
+              ],
+              "predicate": [
+                {
+                  "text": "śpi",
+                  "start": 4,
+                  "end": 7
+                }
+              ]
+            },
+            "predicate_lemma": "spać",
+            "predicate_features": {
+              "pos": "fin",
+              "number": "sg",
+              "person": "3",
+              "aspect": "imperf",
+              "tense": "present"
+            },
+            "object_case": null,
+            "subject_analysis": {
+              "lemma": "Ola",
+              "lexeme": "Ola",
+              "form": "Ola",
+              "tag": "subst:sg:nom:f",
+              "features": {
+                "pos": "subst",
+                "number": "sg",
+                "case": "nom",
+                "gender": "f"
+              }
+            },
+            "object_analysis": null,
+            "negative": false,
+            "tokens": [
+              {
+                "text": "Ola",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "text": "śpi",
+                "start": 4,
+                "end": 7
+              }
+            ],
+            "all_tokens_assigned": true,
+            "reading_path": "local_dictionary_and_grammar_constraints",
+            "native_morphology_engine_used": false
+          },
+          {
+            "status": "read",
+            "data": {
+              "subject": "Ona",
+              "predicate": "czytała"
+            },
+            "spans": {
+              "subject": [
+                {
+                  "text": "Ona",
+                  "start": 0,
+                  "end": 3
+                }
+              ],
+              "predicate": [
+                {
+                  "text": "czytała",
+                  "start": 4,
+                  "end": 11
+                }
+              ]
+            },
+            "predicate_lemma": "czytać",
+            "predicate_features": {
+              "pos": "praet",
+              "number": "sg",
+              "gender": "f",
+              "aspect": "imperf",
+              "tense": "past"
+            },
+            "object_case": null,
+            "subject_analysis": {
+              "lemma": "on",
+              "lexeme": "on:S",
+              "form": "ona",
+              "tag": "ppron3:sg:nom:f:ter:akc:npraep",
+              "features": {
+                "pos": "ppron3",
+                "number": "sg",
+                "case": "nom",
+                "gender": "f",
+                "person": "3",
+                "accent": "akc",
+                "prepositional": "npraep"
+              }
+            },
+            "object_analysis": null,
+            "negative": false,
+            "tokens": [
+              {
+                "text": "Ona",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "text": "czytała",
+                "start": 4,
+                "end": 11
+              }
+            ],
+            "all_tokens_assigned": true,
+            "reading_path": "local_dictionary_and_grammar_constraints",
+            "native_morphology_engine_used": false
+          }
+        ],
+        "context_entities": {
+          "e0": {
+            "form": "Ola",
+            "number": "sg",
+            "gender": "f"
+          }
+        },
+        "roles_supplied_by_user": false
+      },
+      "exact": true
+    },
+    {
+      "input": "Uczeń czyta książkę. On śpi.",
+      "expected": "Uczeń czyta książkę. On śpi.",
+      "response": {
+        "text": "Uczeń czyta książkę. On śpi.",
+        "termination": "model_eos",
+        "token_ids": [
+          89,
+          103,
+          126,
+          105,
+          201,
+          136,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          111,
+          200,
+          157,
+          50,
+          36,
+          83,
+          114,
+          36,
+          201,
+          159,
+          116,
+          109,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 33,
+        "planned_tokens": 33,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "fa7972fce1577b1617d39cd280df9d055d3e8c1b87e15e98b204b9140ad93672",
+        "clauses": [
+          {
+            "fields": [
+              "clause0_subject",
+              "clause0_predicate",
+              "clause0_object"
+            ],
+            "dependencies": [
+              [
+                "clause0_predicate",
+                "clause0_object"
+              ],
+              [
+                "clause0_subject",
+                "clause0_object"
+              ],
+              [
+                "clause0_subject",
+                "clause0_predicate"
+              ]
+            ]
+          },
+          {
+            "fields": [
+              "clause1_subject",
+              "clause1_predicate"
+            ],
+            "dependencies": [
+              [
+                "clause1_subject",
+                "clause1_predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "reference_bindings": [
+          {
+            "clause": 1,
+            "role": "subject",
+            "pronoun": "on",
+            "referent": "e0",
+            "candidates": [
+              "e0"
+            ]
+          }
+        ],
+        "reference_scope": "current_request",
+        "clause_agreement": [
+          {
+            "number": "sg",
+            "person": 3,
+            "tense": "present",
+            "mood": "indicative"
+          },
+          {
+            "number": "sg",
+            "person": 3,
+            "tense": "present",
+            "mood": "indicative"
+          }
+        ],
+        "context_readings": [
+          {
+            "status": "read",
+            "data": {
+              "subject": "Uczeń",
+              "predicate": "czyta",
+              "object": "książkę"
+            },
+            "spans": {
+              "subject": [
+                {
+                  "text": "Uczeń",
+                  "start": 0,
+                  "end": 5
+                }
+              ],
+              "predicate": [
+                {
+                  "text": "czyta",
+                  "start": 6,
+                  "end": 11
+                }
+              ],
+              "object": [
+                {
+                  "text": "książkę",
+                  "start": 12,
+                  "end": 19
+                }
+              ]
+            },
+            "predicate_lemma": "czytać",
+            "predicate_features": {
+              "pos": "fin",
+              "number": "sg",
+              "person": "3",
+              "aspect": "imperf",
+              "tense": "present"
+            },
+            "object_case": "acc",
+            "subject_analysis": {
+              "lemma": "uczeń",
+              "lexeme": "uczeń",
+              "form": "uczeń",
+              "tag": "subst:sg:nom:m1",
+              "features": {
+                "pos": "subst",
+                "number": "sg",
+                "case": "nom",
+                "gender": "m1"
+              }
+            },
+            "object_analysis": {
+              "lemma": "książka",
+              "lexeme": "książka",
+              "form": "książkę",
+              "tag": "subst:sg:acc:f",
+              "features": {
+                "pos": "subst",
+                "number": "sg",
+                "case": "acc",
+                "gender": "f"
+              }
+            },
+            "negative": false,
+            "tokens": [
+              {
+                "text": "Uczeń",
+                "start": 0,
+                "end": 5
+              },
+              {
+                "text": "czyta",
+                "start": 6,
+                "end": 11
+              },
+              {
+                "text": "książkę",
+                "start": 12,
+                "end": 19
+              }
+            ],
+            "all_tokens_assigned": true,
+            "reading_path": "local_dictionary_and_grammar_constraints",
+            "native_morphology_engine_used": false
+          },
+          {
+            "status": "read",
+            "data": {
+              "subject": "On",
+              "predicate": "śpi"
+            },
+            "spans": {
+              "subject": [
+                {
+                  "text": "On",
+                  "start": 0,
+                  "end": 2
+                }
+              ],
+              "predicate": [
+                {
+                  "text": "śpi",
+                  "start": 3,
+                  "end": 6
+                }
+              ]
+            },
+            "predicate_lemma": "spać",
+            "predicate_features": {
+              "pos": "fin",
+              "number": "sg",
+              "person": "3",
+              "aspect": "imperf",
+              "tense": "present"
+            },
+            "object_case": null,
+            "subject_analysis": {
+              "lemma": "on",
+              "lexeme": "on:S",
+              "form": "on",
+              "tag": "ppron3:sg:nom:m1:ter:akc:npraep",
+              "features": {
+                "pos": "ppron3",
+                "number": "sg",
+                "case": "nom",
+                "gender": "m1",
+                "person": "3",
+                "accent": "akc",
+                "prepositional": "npraep"
+              }
+            },
+            "object_analysis": null,
+            "negative": false,
+            "tokens": [
+              {
+                "text": "On",
+                "start": 0,
+                "end": 2
+              },
+              {
+                "text": "śpi",
+                "start": 3,
+                "end": 6
+              }
+            ],
+            "all_tokens_assigned": true,
+            "reading_path": "local_dictionary_and_grammar_constraints",
+            "native_morphology_engine_used": false
+          }
+        ],
+        "context_entities": {
+          "e0": {
+            "form": "uczeń",
+            "number": "sg",
+            "gender": "m1"
+          },
+          "e1": {
+            "form": "książka",
+            "number": "sg",
+            "gender": "f"
+          }
+        },
+        "roles_supplied_by_user": false
+      },
+      "exact": true
+    },
+    {
+      "input": "Książkę czyta uczeń. On śpi.",
+      "expected": "Uczeń czyta książkę. On śpi.",
+      "response": {
+        "text": "Uczeń czyta książkę. On śpi.",
+        "termination": "model_eos",
+        "token_ids": [
+          89,
+          103,
+          126,
+          105,
+          201,
+          136,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          111,
+          200,
+          157,
+          50,
+          36,
+          83,
+          114,
+          36,
+          201,
+          159,
+          116,
+          109,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 33,
+        "planned_tokens": 33,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "fa7972fce1577b1617d39cd280df9d055d3e8c1b87e15e98b204b9140ad93672",
+        "clauses": [
+          {
+            "fields": [
+              "clause0_subject",
+              "clause0_predicate",
+              "clause0_object"
+            ],
+            "dependencies": [
+              [
+                "clause0_predicate",
+                "clause0_object"
+              ],
+              [
+                "clause0_subject",
+                "clause0_object"
+              ],
+              [
+                "clause0_subject",
+                "clause0_predicate"
+              ]
+            ]
+          },
+          {
+            "fields": [
+              "clause1_subject",
+              "clause1_predicate"
+            ],
+            "dependencies": [
+              [
+                "clause1_subject",
+                "clause1_predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "reference_bindings": [
+          {
+            "clause": 1,
+            "role": "subject",
+            "pronoun": "on",
+            "referent": "e0",
+            "candidates": [
+              "e0"
+            ]
+          }
+        ],
+        "reference_scope": "current_request",
+        "clause_agreement": [
+          {
+            "number": "sg",
+            "person": 3,
+            "tense": "present",
+            "mood": "indicative"
+          },
+          {
+            "number": "sg",
+            "person": 3,
+            "tense": "present",
+            "mood": "indicative"
+          }
+        ],
+        "context_readings": [
+          {
+            "status": "read",
+            "data": {
+              "subject": "Uczeń",
+              "predicate": "czyta",
+              "object": "książkę"
+            },
+            "spans": {
+              "subject": [
+                {
+                  "text": "uczeń",
+                  "start": 14,
+                  "end": 19
+                }
+              ],
+              "predicate": [
+                {
+                  "text": "czyta",
+                  "start": 8,
+                  "end": 13
+                }
+              ],
+              "object": [
+                {
+                  "text": "Książkę",
+                  "start": 0,
+                  "end": 7
+                }
+              ]
+            },
+            "predicate_lemma": "czytać",
+            "predicate_features": {
+              "pos": "fin",
+              "number": "sg",
+              "person": "3",
+              "aspect": "imperf",
+              "tense": "present"
+            },
+            "object_case": "acc",
+            "subject_analysis": {
+              "lemma": "uczeń",
+              "lexeme": "uczeń",
+              "form": "uczeń",
+              "tag": "subst:sg:nom:m1",
+              "features": {
+                "pos": "subst",
+                "number": "sg",
+                "case": "nom",
+                "gender": "m1"
+              }
+            },
+            "object_analysis": {
+              "lemma": "książka",
+              "lexeme": "książka",
+              "form": "książkę",
+              "tag": "subst:sg:acc:f",
+              "features": {
+                "pos": "subst",
+                "number": "sg",
+                "case": "acc",
+                "gender": "f"
+              }
+            },
+            "negative": false,
+            "tokens": [
+              {
+                "text": "Książkę",
+                "start": 0,
+                "end": 7
+              },
+              {
+                "text": "czyta",
+                "start": 8,
+                "end": 13
+              },
+              {
+                "text": "uczeń",
+                "start": 14,
+                "end": 19
+              }
+            ],
+            "all_tokens_assigned": true,
+            "reading_path": "local_dictionary_and_grammar_constraints",
+            "native_morphology_engine_used": false
+          },
+          {
+            "status": "read",
+            "data": {
+              "subject": "On",
+              "predicate": "śpi"
+            },
+            "spans": {
+              "subject": [
+                {
+                  "text": "On",
+                  "start": 0,
+                  "end": 2
+                }
+              ],
+              "predicate": [
+                {
+                  "text": "śpi",
+                  "start": 3,
+                  "end": 6
+                }
+              ]
+            },
+            "predicate_lemma": "spać",
+            "predicate_features": {
+              "pos": "fin",
+              "number": "sg",
+              "person": "3",
+              "aspect": "imperf",
+              "tense": "present"
+            },
+            "object_case": null,
+            "subject_analysis": {
+              "lemma": "on",
+              "lexeme": "on:S",
+              "form": "on",
+              "tag": "ppron3:sg:nom:m1:ter:akc:npraep",
+              "features": {
+                "pos": "ppron3",
+                "number": "sg",
+                "case": "nom",
+                "gender": "m1",
+                "person": "3",
+                "accent": "akc",
+                "prepositional": "npraep"
+              }
+            },
+            "object_analysis": null,
+            "negative": false,
+            "tokens": [
+              {
+                "text": "On",
+                "start": 0,
+                "end": 2
+              },
+              {
+                "text": "śpi",
+                "start": 3,
+                "end": 6
+              }
+            ],
+            "all_tokens_assigned": true,
+            "reading_path": "local_dictionary_and_grammar_constraints",
+            "native_morphology_engine_used": false
+          }
+        ],
+        "context_entities": {
+          "e0": {
+            "form": "uczeń",
+            "number": "sg",
+            "gender": "m1"
+          },
+          "e1": {
+            "form": "książka",
+            "number": "sg",
+            "gender": "f"
+          }
+        },
+        "roles_supplied_by_user": false
+      },
+      "exact": true
+    },
+    {
+      "input": "Ewa śpi. Ona nie czyta książki.",
+      "expected": "Ewa śpi. Ona nie czyta książki.",
+      "response": {
+        "text": "Ewa śpi. Ona nie czyta książki.",
+        "termination": "model_eos",
+        "token_ids": [
+          73,
+          123,
+          101,
+          36,
+          201,
+          159,
+          116,
+          109,
+          50,
+          36,
+          83,
+          114,
+          101,
+          36,
+          114,
+          109,
+          105,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          111,
+          109,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 34,
+        "planned_tokens": 34,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "ac2fe21b1d66b20d8aa94bfbfc2b00880275ed116f13d557143faf3bc847f6e2",
+        "clauses": [
+          {
+            "fields": [
+              "clause0_subject",
+              "clause0_predicate"
+            ],
+            "dependencies": [
+              [
+                "clause0_subject",
+                "clause0_predicate"
+              ]
+            ]
+          },
+          {
+            "fields": [
+              "clause1_subject",
+              "clause1_predicate",
+              "clause1_object"
+            ],
+            "dependencies": [
+              [
+                "clause1_predicate",
+                "clause1_object"
+              ],
+              [
+                "clause1_subject",
+                "clause1_object"
+              ],
+              [
+                "clause1_subject",
+                "clause1_predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "reference_bindings": [
+          {
+            "clause": 1,
+            "role": "subject",
+            "pronoun": "ona",
+            "referent": "e0",
+            "candidates": [
+              "e0"
+            ]
+          }
+        ],
+        "reference_scope": "current_request",
+        "clause_agreement": [
+          {
+            "number": "sg",
+            "person": 3,
+            "tense": "present",
+            "mood": "indicative"
+          },
+          {
+            "number": "sg",
+            "person": 3,
+            "tense": "present",
+            "mood": "indicative"
+          }
+        ],
+        "context_readings": [
+          {
+            "status": "read",
+            "data": {
+              "subject": "Ewa",
+              "predicate": "śpi"
+            },
+            "spans": {
+              "subject": [
+                {
+                  "text": "Ewa",
+                  "start": 0,
+                  "end": 3
+                }
+              ],
+              "predicate": [
+                {
+                  "text": "śpi",
+                  "start": 4,
+                  "end": 7
+                }
+              ]
+            },
+            "predicate_lemma": "spać",
+            "predicate_features": {
+              "pos": "fin",
+              "number": "sg",
+              "person": "3",
+              "aspect": "imperf",
+              "tense": "present"
+            },
+            "object_case": null,
+            "subject_analysis": {
+              "lemma": "Ewa",
+              "lexeme": "Ewa",
+              "form": "Ewa",
+              "tag": "subst:sg:nom:f",
+              "features": {
+                "pos": "subst",
+                "number": "sg",
+                "case": "nom",
+                "gender": "f"
+              }
+            },
+            "object_analysis": null,
+            "negative": false,
+            "tokens": [
+              {
+                "text": "Ewa",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "text": "śpi",
+                "start": 4,
+                "end": 7
+              }
+            ],
+            "all_tokens_assigned": true,
+            "reading_path": "local_dictionary_and_grammar_constraints",
+            "native_morphology_engine_used": false
+          },
+          {
+            "status": "read",
+            "data": {
+              "subject": "Ona",
+              "predicate": "nie czyta",
+              "object": "książki"
+            },
+            "spans": {
+              "subject": [
+                {
+                  "text": "Ona",
+                  "start": 0,
+                  "end": 3
+                }
+              ],
+              "predicate": [
+                {
+                  "text": "nie",
+                  "start": 4,
+                  "end": 7
+                },
+                {
+                  "text": "czyta",
+                  "start": 8,
+                  "end": 13
+                }
+              ],
+              "object": [
+                {
+                  "text": "książki",
+                  "start": 14,
+                  "end": 21
+                }
+              ]
+            },
+            "predicate_lemma": "czytać",
+            "predicate_features": {
+              "pos": "fin",
+              "number": "sg",
+              "person": "3",
+              "aspect": "imperf",
+              "tense": "present"
+            },
+            "object_case": "gen",
+            "subject_analysis": {
+              "lemma": "on",
+              "lexeme": "on:S",
+              "form": "ona",
+              "tag": "ppron3:sg:nom:f:ter:akc:npraep",
+              "features": {
+                "pos": "ppron3",
+                "number": "sg",
+                "case": "nom",
+                "gender": "f",
+                "person": "3",
+                "accent": "akc",
+                "prepositional": "npraep"
+              }
+            },
+            "object_analysis": {
+              "lemma": "książka",
+              "lexeme": "książka",
+              "form": "książki",
+              "tag": "subst:sg:gen:f",
+              "features": {
+                "pos": "subst",
+                "number": "sg",
+                "case": "gen",
+                "gender": "f"
+              }
+            },
+            "negative": true,
+            "tokens": [
+              {
+                "text": "Ona",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "text": "nie",
+                "start": 4,
+                "end": 7
+              },
+              {
+                "text": "czyta",
+                "start": 8,
+                "end": 13
+              },
+              {
+                "text": "książki",
+                "start": 14,
+                "end": 21
+              }
+            ],
+            "all_tokens_assigned": true,
+            "reading_path": "local_dictionary_and_grammar_constraints",
+            "native_morphology_engine_used": false
+          }
+        ],
+        "context_entities": {
+          "e0": {
+            "form": "Ewa",
+            "number": "sg",
+            "gender": "f"
+          },
+          "e1": {
+            "form": "książka",
+            "number": "sg",
+            "gender": "f"
+          }
+        },
+        "roles_supplied_by_user": false
+      },
+      "exact": true
+    },
+    {
+      "input": "Ola śpi. Ewa czyta książkę.",
+      "expected": "Ola śpi. Ewa czyta książkę.",
+      "response": {
+        "text": "Ola śpi. Ewa czyta książkę.",
+        "termination": "model_eos",
+        "token_ids": [
+          83,
+          112,
+          101,
+          36,
+          201,
+          159,
+          116,
+          109,
+          50,
+          36,
+          73,
+          123,
+          101,
+          36,
+          103,
+          126,
+          125,
+          120,
+          101,
+          36,
+          111,
+          119,
+          109,
+          200,
+          137,
+          201,
+          192,
+          111,
+          200,
+          157,
+          50,
+          2
+        ],
+        "neural_plan_used": true,
+        "plan_complete": true,
+        "utf8_valid": true,
+        "emitted_tokens": 31,
+        "planned_tokens": 31,
+        "neural_windows": 1,
+        "planned_windows": 1,
+        "status": "constructed",
+        "answer_path": "learned_plan_decoder",
+        "plan_match": true,
+        "raw_reader_generation_used": true,
+        "reference_used_for_verification_only": true,
+        "all_steps_executed": true,
+        "planning": "dynamic_role_matrix",
+        "plan_id": "b04913cc497555867d290e7ee04dd60755e1c971c55e71973bd34adbd50c58f0",
+        "clauses": [
+          {
+            "fields": [
+              "clause0_subject",
+              "clause0_predicate"
+            ],
+            "dependencies": [
+              [
+                "clause0_subject",
+                "clause0_predicate"
+              ]
+            ]
+          },
+          {
+            "fields": [
+              "clause1_subject",
+              "clause1_predicate",
+              "clause1_object"
+            ],
+            "dependencies": [
+              [
+                "clause1_predicate",
+                "clause1_object"
+              ],
+              [
+                "clause1_subject",
+                "clause1_object"
+              ],
+              [
+                "clause1_subject",
+                "clause1_predicate"
+              ]
+            ]
+          }
+        ],
+        "plan_frozen_during_output": true,
+        "reference_bindings": [],
+        "reference_scope": "current_request",
+        "clause_agreement": [
+          {
+            "number": "sg",
+            "person": 3,
+            "tense": "present",
+            "mood": "indicative"
+          },
+          {
+            "number": "sg",
+            "person": 3,
+            "tense": "present",
+            "mood": "indicative"
+          }
+        ],
+        "context_readings": [
+          {
+            "status": "read",
+            "data": {
+              "subject": "Ola",
+              "predicate": "śpi"
+            },
+            "spans": {
+              "subject": [
+                {
+                  "text": "Ola",
+                  "start": 0,
+                  "end": 3
+                }
+              ],
+              "predicate": [
+                {
+                  "text": "śpi",
+                  "start": 4,
+                  "end": 7
+                }
+              ]
+            },
+            "predicate_lemma": "spać",
+            "predicate_features": {
+              "pos": "fin",
+              "number": "sg",
+              "person": "3",
+              "aspect": "imperf",
+              "tense": "present"
+            },
+            "object_case": null,
+            "subject_analysis": {
+              "lemma": "Ola",
+              "lexeme": "Ola",
+              "form": "Ola",
+              "tag": "subst:sg:nom:f",
+              "features": {
+                "pos": "subst",
+                "number": "sg",
+                "case": "nom",
+                "gender": "f"
+              }
+            },
+            "object_analysis": null,
+            "negative": false,
+            "tokens": [
+              {
+                "text": "Ola",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "text": "śpi",
+                "start": 4,
+                "end": 7
+              }
+            ],
+            "all_tokens_assigned": true,
+            "reading_path": "local_dictionary_and_grammar_constraints",
+            "native_morphology_engine_used": false
+          },
+          {
+            "status": "read",
+            "data": {
+              "subject": "Ewa",
+              "predicate": "czyta",
+              "object": "książkę"
+            },
+            "spans": {
+              "subject": [
+                {
+                  "text": "Ewa",
+                  "start": 0,
+                  "end": 3
+                }
+              ],
+              "predicate": [
+                {
+                  "text": "czyta",
+                  "start": 4,
+                  "end": 9
+                }
+              ],
+              "object": [
+                {
+                  "text": "książkę",
+                  "start": 10,
+                  "end": 17
+                }
+              ]
+            },
+            "predicate_lemma": "czytać",
+            "predicate_features": {
+              "pos": "fin",
+              "number": "sg",
+              "person": "3",
+              "aspect": "imperf",
+              "tense": "present"
+            },
+            "object_case": "acc",
+            "subject_analysis": {
+              "lemma": "Ewa",
+              "lexeme": "Ewa",
+              "form": "Ewa",
+              "tag": "subst:sg:nom:f",
+              "features": {
+                "pos": "subst",
+                "number": "sg",
+                "case": "nom",
+                "gender": "f"
+              }
+            },
+            "object_analysis": {
+              "lemma": "książka",
+              "lexeme": "książka",
+              "form": "książkę",
+              "tag": "subst:sg:acc:f",
+              "features": {
+                "pos": "subst",
+                "number": "sg",
+                "case": "acc",
+                "gender": "f"
+              }
+            },
+            "negative": false,
+            "tokens": [
+              {
+                "text": "Ewa",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "text": "czyta",
+                "start": 4,
+                "end": 9
+              },
+              {
+                "text": "książkę",
+                "start": 10,
+                "end": 17
+              }
+            ],
+            "all_tokens_assigned": true,
+            "reading_path": "local_dictionary_and_grammar_constraints",
+            "native_morphology_engine_used": false
+          }
+        ],
+        "context_entities": {
+          "e0": {
+            "form": "Ola",
+            "number": "sg",
+            "gender": "f"
+          },
+          "e1": {
+            "form": "Ewa",
+            "number": "sg",
+            "gender": "f"
+          },
+          "e2": {
+            "form": "książka",
+            "number": "sg",
+            "gender": "f"
+          }
+        },
+        "roles_supplied_by_user": false
+      },
+      "exact": true
+    }
+  ],
+  "controls": [
+    {
+      "input": "Ewa widzi Olę. Ona czyta.",
+      "response": {
+        "status": "needs_clarification",
+        "text": "",
+        "reason": "reference_ambiguous",
+        "candidates": [
+          "e0",
+          "e1"
+        ],
+        "pronoun": "ona",
+        "clause": 1,
+        "context_readings": [
+          {
+            "status": "read",
+            "data": {
+              "subject": "Ewa",
+              "predicate": "widzi",
+              "object": "Olę"
+            },
+            "spans": {
+              "subject": [
+                {
+                  "text": "Ewa",
+                  "start": 0,
+                  "end": 3
+                }
+              ],
+              "predicate": [
+                {
+                  "text": "widzi",
+                  "start": 4,
+                  "end": 9
+                }
+              ],
+              "object": [
+                {
+                  "text": "Olę",
+                  "start": 10,
+                  "end": 13
+                }
+              ]
+            },
+            "predicate_lemma": "widzieć",
+            "predicate_features": {
+              "pos": "fin",
+              "number": "sg",
+              "person": "3",
+              "aspect": "imperf",
+              "tense": "present"
+            },
+            "object_case": "acc",
+            "subject_analysis": {
+              "lemma": "Ewa",
+              "lexeme": "Ewa",
+              "form": "Ewa",
+              "tag": "subst:sg:nom:f",
+              "features": {
+                "pos": "subst",
+                "number": "sg",
+                "case": "nom",
+                "gender": "f"
+              }
+            },
+            "object_analysis": {
+              "lemma": "Ola",
+              "lexeme": "Ola",
+              "form": "Olę",
+              "tag": "subst:sg:acc:f",
+              "features": {
+                "pos": "subst",
+                "number": "sg",
+                "case": "acc",
+                "gender": "f"
+              }
+            },
+            "negative": false,
+            "tokens": [
+              {
+                "text": "Ewa",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "text": "widzi",
+                "start": 4,
+                "end": 9
+              },
+              {
+                "text": "Olę",
+                "start": 10,
+                "end": 13
+              }
+            ],
+            "all_tokens_assigned": true,
+            "reading_path": "local_dictionary_and_grammar_constraints",
+            "native_morphology_engine_used": false
+          },
+          {
+            "status": "read",
+            "data": {
+              "subject": "Ona",
+              "predicate": "czyta"
+            },
+            "spans": {
+              "subject": [
+                {
+                  "text": "Ona",
+                  "start": 0,
+                  "end": 3
+                }
+              ],
+              "predicate": [
+                {
+                  "text": "czyta",
+                  "start": 4,
+                  "end": 9
+                }
+              ]
+            },
+            "predicate_lemma": "czytać",
+            "predicate_features": {
+              "pos": "fin",
+              "number": "sg",
+              "person": "3",
+              "aspect": "imperf",
+              "tense": "present"
+            },
+            "object_case": null,
+            "subject_analysis": {
+              "lemma": "on",
+              "lexeme": "on:S",
+              "form": "ona",
+              "tag": "ppron3:sg:nom:f:ter:akc:npraep",
+              "features": {
+                "pos": "ppron3",
+                "number": "sg",
+                "case": "nom",
+                "gender": "f",
+                "person": "3",
+                "accent": "akc",
+                "prepositional": "npraep"
+              }
+            },
+            "object_analysis": null,
+            "negative": false,
+            "tokens": [
+              {
+                "text": "Ona",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "text": "czyta",
+                "start": 4,
+                "end": 9
+              }
+            ],
+            "all_tokens_assigned": true,
+            "reading_path": "local_dictionary_and_grammar_constraints",
+            "native_morphology_engine_used": false
+          }
+        ],
+        "context_entities": {
+          "e0": {
+            "form": "Ewa",
+            "number": "sg",
+            "gender": "f"
+          },
+          "e1": {
+            "form": "Ola",
+            "number": "sg",
+            "gender": "f"
+          }
+        },
+        "roles_supplied_by_user": false
+      },
+      "exact": true
+    },
+    {
+      "input": "Ona czyta.",
+      "response": {
+        "status": "needs_clarification",
+        "text": "",
+        "reason": "reference_missing",
+        "candidates": [],
+        "pronoun": "ona",
+        "clause": 0,
+        "context_readings": [
+          {
+            "status": "read",
+            "data": {
+              "subject": "Ona",
+              "predicate": "czyta"
+            },
+            "spans": {
+              "subject": [
+                {
+                  "text": "Ona",
+                  "start": 0,
+                  "end": 3
+                }
+              ],
+              "predicate": [
+                {
+                  "text": "czyta",
+                  "start": 4,
+                  "end": 9
+                }
+              ]
+            },
+            "predicate_lemma": "czytać",
+            "predicate_features": {
+              "pos": "fin",
+              "number": "sg",
+              "person": "3",
+              "aspect": "imperf",
+              "tense": "present"
+            },
+            "object_case": null,
+            "subject_analysis": {
+              "lemma": "on",
+              "lexeme": "on:S",
+              "form": "ona",
+              "tag": "ppron3:sg:nom:f:ter:akc:npraep",
+              "features": {
+                "pos": "ppron3",
+                "number": "sg",
+                "case": "nom",
+                "gender": "f",
+                "person": "3",
+                "accent": "akc",
+                "prepositional": "npraep"
+              }
+            },
+            "object_analysis": null,
+            "negative": false,
+            "tokens": [
+              {
+                "text": "Ona",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "text": "czyta",
+                "start": 4,
+                "end": 9
+              }
+            ],
+            "all_tokens_assigned": true,
+            "reading_path": "local_dictionary_and_grammar_constraints",
+            "native_morphology_engine_used": false
+          }
+        ],
+        "context_entities": {},
+        "roles_supplied_by_user": false
+      },
+      "exact": true
+    },
+    {
+      "input": "Ola czyta książkę. Ona śpi.",
+      "response": {
+        "status": "needs_clarification",
+        "text": "",
+        "reason": "reference_ambiguous",
+        "candidates": [
+          "e0",
+          "e1"
+        ],
+        "pronoun": "ona",
+        "clause": 1,
+        "context_readings": [
+          {
+            "status": "read",
+            "data": {
+              "subject": "Ola",
+              "predicate": "czyta",
+              "object": "książkę"
+            },
+            "spans": {
+              "subject": [
+                {
+                  "text": "Ola",
+                  "start": 0,
+                  "end": 3
+                }
+              ],
+              "predicate": [
+                {
+                  "text": "czyta",
+                  "start": 4,
+                  "end": 9
+                }
+              ],
+              "object": [
+                {
+                  "text": "książkę",
+                  "start": 10,
+                  "end": 17
+                }
+              ]
+            },
+            "predicate_lemma": "czytać",
+            "predicate_features": {
+              "pos": "fin",
+              "number": "sg",
+              "person": "3",
+              "aspect": "imperf",
+              "tense": "present"
+            },
+            "object_case": "acc",
+            "subject_analysis": {
+              "lemma": "Ola",
+              "lexeme": "Ola",
+              "form": "Ola",
+              "tag": "subst:sg:nom:f",
+              "features": {
+                "pos": "subst",
+                "number": "sg",
+                "case": "nom",
+                "gender": "f"
+              }
+            },
+            "object_analysis": {
+              "lemma": "książka",
+              "lexeme": "książka",
+              "form": "książkę",
+              "tag": "subst:sg:acc:f",
+              "features": {
+                "pos": "subst",
+                "number": "sg",
+                "case": "acc",
+                "gender": "f"
+              }
+            },
+            "negative": false,
+            "tokens": [
+              {
+                "text": "Ola",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "text": "czyta",
+                "start": 4,
+                "end": 9
+              },
+              {
+                "text": "książkę",
+                "start": 10,
+                "end": 17
+              }
+            ],
+            "all_tokens_assigned": true,
+            "reading_path": "local_dictionary_and_grammar_constraints",
+            "native_morphology_engine_used": false
+          },
+          {
+            "status": "read",
+            "data": {
+              "subject": "Ona",
+              "predicate": "śpi"
+            },
+            "spans": {
+              "subject": [
+                {
+                  "text": "Ona",
+                  "start": 0,
+                  "end": 3
+                }
+              ],
+              "predicate": [
+                {
+                  "text": "śpi",
+                  "start": 4,
+                  "end": 7
+                }
+              ]
+            },
+            "predicate_lemma": "spać",
+            "predicate_features": {
+              "pos": "fin",
+              "number": "sg",
+              "person": "3",
+              "aspect": "imperf",
+              "tense": "present"
+            },
+            "object_case": null,
+            "subject_analysis": {
+              "lemma": "on",
+              "lexeme": "on:S",
+              "form": "ona",
+              "tag": "ppron3:sg:nom:f:ter:akc:npraep",
+              "features": {
+                "pos": "ppron3",
+                "number": "sg",
+                "case": "nom",
+                "gender": "f",
+                "person": "3",
+                "accent": "akc",
+                "prepositional": "npraep"
+              }
+            },
+            "object_analysis": null,
+            "negative": false,
+            "tokens": [
+              {
+                "text": "Ona",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "text": "śpi",
+                "start": 4,
+                "end": 7
+              }
+            ],
+            "all_tokens_assigned": true,
+            "reading_path": "local_dictionary_and_grammar_constraints",
+            "native_morphology_engine_used": false
+          }
+        ],
+        "context_entities": {
+          "e0": {
+            "form": "Ola",
+            "number": "sg",
+            "gender": "f"
+          },
+          "e1": {
+            "form": "książka",
+            "number": "sg",
+            "gender": "f"
+          }
+        },
+        "roles_supplied_by_user": false
+      },
+      "exact": true
+    },
+    {
+      "input": "Ola śpi.. Ewa czyta.",
+      "response": {
+        "status": "needs_grammar_rule",
+        "text": "",
+        "reason": "context_separator_not_enabled"
+      },
+      "exact": true
+    }
+  ]
+}

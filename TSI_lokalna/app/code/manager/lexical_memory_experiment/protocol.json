@@ -1,0 +1,15 @@
+{
+  "status": "experimental_not_active",
+  "native_weights_changed": false,
+  "active_readers_changed": false,
+  "first_challenge": {
+    "correct": 10,
+    "total": 20
+  },
+  "first_fresh": {
+    "correct": 15,
+    "total": 20
+  },
+  "evaluation_warning": "These sets were inspected during repair; their final outcomes are acceptance results, not blind generalization.",
+  "next": "Separate family-held-out dictionary data and train/verify an adapter before connecting to native vector core."
+}

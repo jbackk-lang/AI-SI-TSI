@@ -1,0 +1,17 @@
+{
+  "scope": "Dodatkowe sformulowania i warunki. Nie sluzy do strojenia wzorcow po wyniku.",
+  "cases": [
+    {"text": "Pole prostokąta wynosi 48 cm². Jeden bok jest o 2 cm dłuższy od drugiego.", "solutions": [{"x":"8","y":"6"}]},
+    {"text": "Jeden bok prostokąta jest o 2 cm dłuższy od drugiego. Pole wynosi 48 cm².", "solutions": [{"x":"8","y":"6"}]},
+    {"text": "Prostokąt ma powierzchnię 48 cm²; jego boki różnią się o 2 cm.", "solutions": [{"x":"8","y":"6"}]},
+    {"text": "Szukam dwóch liczb. Ich suma to 13, a iloczyn to 40.", "solutions": [{"x":"5","y":"8"},{"x":"8","y":"5"}]},
+    {"text": "Dwie liczby mają sumę 13 i iloczyn 40.", "solutions": [{"x":"5","y":"8"},{"x":"8","y":"5"}]},
+    {"text": "Suma dwóch liczb rzeczywistych jest równa 13, a ich iloczyn jest równy 40.", "solutions": [{"x":"5","y":"8"},{"x":"8","y":"5"}]},
+    {"text": "Iloczyn dwóch kolejnych liczb całkowitych wynosi 12.", "solutions": [{"x":"-4","y":"-3"},{"x":"3","y":"4"}]},
+    {"text": "Pomnożono sąsiednie liczby całkowite i otrzymano 12. Wyznacz je.", "solutions": [{"x":"-4","y":"-3"},{"x":"3","y":"4"}]},
+    {"text": "Dwie kolejne dodatnie liczby całkowite mają iloczyn 12.", "solutions": [{"x":"3","y":"4"}]},
+    {"text": "Prostokąt ma pole 48 cm² i obwód 28 cm.", "solutions": [{"x":"8","y":"6"},{"x":"6","y":"8"}]},
+    {"text": "Pole prostokąta wynosi 48 cm². Jeden bok jest o 2 cm dłuższy od drugiego. Dłuższy bok ma 9 cm.", "must_clarify": true},
+    {"text": "Pole prostokąta wynosi 48 cm². Jeden bok jest o 2 m dłuższy od drugiego.", "must_clarify": true}
+  ]
+}

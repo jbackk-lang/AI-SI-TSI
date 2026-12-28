@@ -1,0 +1,578 @@
+[
+  {
+    "plan": [
+      0,
+      0,
+      0
+    ],
+    "text": "<noun> wynosi <value> <unit> .",
+    "split": "test"
+  },
+  {
+    "plan": [
+      0,
+      0,
+      1
+    ],
+    "text": "wartość <genitive> to <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      0,
+      1,
+      0
+    ],
+    "text": "ile wynosi <noun> w <unit> ?",
+    "split": "validation"
+  },
+  {
+    "plan": [
+      0,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość <genitive> w <unit> ?",
+    "split": "train"
+  },
+  {
+    "plan": [
+      0,
+      2,
+      0
+    ],
+    "text": "brakuje <genitive> . podaj <noun> w <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      0,
+      2,
+      1
+    ],
+    "text": "podaj wartość <genitive> w <unit> .",
+    "split": "test"
+  },
+  {
+    "plan": [
+      0,
+      3,
+      0
+    ],
+    "text": "<noun> nie wynosi <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      0,
+      3,
+      1
+    ],
+    "text": "wartość <genitive> nie jest równa <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      1,
+      0,
+      0
+    ],
+    "text": "<noun> wynosi <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      1,
+      0,
+      1
+    ],
+    "text": "wartość <genitive> to <value> <unit> .",
+    "split": "validation"
+  },
+  {
+    "plan": [
+      1,
+      1,
+      0
+    ],
+    "text": "ile wynosi <noun> w <unit> ?",
+    "split": "test"
+  },
+  {
+    "plan": [
+      1,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość <genitive> w <unit> ?",
+    "split": "train"
+  },
+  {
+    "plan": [
+      1,
+      2,
+      0
+    ],
+    "text": "brakuje <genitive> . podaj <noun> w <unit> .",
+    "split": "validation"
+  },
+  {
+    "plan": [
+      1,
+      2,
+      1
+    ],
+    "text": "podaj wartość <genitive> w <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      1,
+      3,
+      0
+    ],
+    "text": "<noun> nie wynosi <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      1,
+      3,
+      1
+    ],
+    "text": "wartość <genitive> nie jest równa <value> <unit> .",
+    "split": "test"
+  },
+  {
+    "plan": [
+      2,
+      0,
+      0
+    ],
+    "text": "<noun> wynosi <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      2,
+      0,
+      1
+    ],
+    "text": "wartość <genitive> to <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      2,
+      1,
+      0
+    ],
+    "text": "ile wynosi <noun> w <unit> ?",
+    "split": "train"
+  },
+  {
+    "plan": [
+      2,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość <genitive> w <unit> ?",
+    "split": "validation"
+  },
+  {
+    "plan": [
+      2,
+      2,
+      0
+    ],
+    "text": "brakuje <genitive> . podaj <noun> w <unit> .",
+    "split": "test"
+  },
+  {
+    "plan": [
+      2,
+      2,
+      1
+    ],
+    "text": "podaj wartość <genitive> w <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      2,
+      3,
+      0
+    ],
+    "text": "<noun> nie wynosi <value> <unit> .",
+    "split": "validation"
+  },
+  {
+    "plan": [
+      2,
+      3,
+      1
+    ],
+    "text": "wartość <genitive> nie jest równa <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      3,
+      0,
+      0
+    ],
+    "text": "<noun> wynosi <value> <unit> .",
+    "split": "test"
+  },
+  {
+    "plan": [
+      3,
+      0,
+      1
+    ],
+    "text": "wartość <genitive> to <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      3,
+      1,
+      0
+    ],
+    "text": "ile wynosi <noun> w <unit> ?",
+    "split": "train"
+  },
+  {
+    "plan": [
+      3,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość <genitive> w <unit> ?",
+    "split": "train"
+  },
+  {
+    "plan": [
+      3,
+      2,
+      0
+    ],
+    "text": "brakuje <genitive> . podaj <noun> w <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      3,
+      2,
+      1
+    ],
+    "text": "podaj wartość <genitive> w <unit> .",
+    "split": "validation"
+  },
+  {
+    "plan": [
+      3,
+      3,
+      0
+    ],
+    "text": "<noun> nie wynosi <value> <unit> .",
+    "split": "test"
+  },
+  {
+    "plan": [
+      3,
+      3,
+      1
+    ],
+    "text": "wartość <genitive> nie jest równa <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      4,
+      0,
+      0
+    ],
+    "text": "<noun> wynosi <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      4,
+      0,
+      1
+    ],
+    "text": "wartość <genitive> to <value> <unit> .",
+    "split": "validation"
+  },
+  {
+    "plan": [
+      4,
+      1,
+      0
+    ],
+    "text": "ile wynosi <noun> w <unit> ?",
+    "split": "test"
+  },
+  {
+    "plan": [
+      4,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość <genitive> w <unit> ?",
+    "split": "train"
+  },
+  {
+    "plan": [
+      4,
+      2,
+      0
+    ],
+    "text": "brakuje <genitive> . podaj <noun> w <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      4,
+      2,
+      1
+    ],
+    "text": "podaj wartość <genitive> w <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      4,
+      3,
+      0
+    ],
+    "text": "<noun> nie wynosi <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      4,
+      3,
+      1
+    ],
+    "text": "wartość <genitive> nie jest równa <value> <unit> .",
+    "split": "validation"
+  },
+  {
+    "plan": [
+      5,
+      0,
+      0
+    ],
+    "text": "<noun> wynosi <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      5,
+      0,
+      1
+    ],
+    "text": "wartość <genitive> to <value> <unit> .",
+    "split": "test"
+  },
+  {
+    "plan": [
+      5,
+      1,
+      0
+    ],
+    "text": "ile wynosi <noun> w <unit> ?",
+    "split": "train"
+  },
+  {
+    "plan": [
+      5,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość <genitive> w <unit> ?",
+    "split": "validation"
+  },
+  {
+    "plan": [
+      5,
+      2,
+      0
+    ],
+    "text": "brakuje <genitive> . podaj <noun> w <unit> .",
+    "split": "test"
+  },
+  {
+    "plan": [
+      5,
+      2,
+      1
+    ],
+    "text": "podaj wartość <genitive> w <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      5,
+      3,
+      0
+    ],
+    "text": "<noun> nie wynosi <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      5,
+      3,
+      1
+    ],
+    "text": "wartość <genitive> nie jest równa <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      6,
+      0,
+      0
+    ],
+    "text": "<noun> wynosi <value> <unit> .",
+    "split": "validation"
+  },
+  {
+    "plan": [
+      6,
+      0,
+      1
+    ],
+    "text": "wartość <genitive> to <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      6,
+      1,
+      0
+    ],
+    "text": "ile wynosi <noun> w <unit> ?",
+    "split": "train"
+  },
+  {
+    "plan": [
+      6,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość <genitive> w <unit> ?",
+    "split": "test"
+  },
+  {
+    "plan": [
+      6,
+      2,
+      0
+    ],
+    "text": "brakuje <genitive> . podaj <noun> w <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      6,
+      2,
+      1
+    ],
+    "text": "podaj wartość <genitive> w <unit> .",
+    "split": "validation"
+  },
+  {
+    "plan": [
+      6,
+      3,
+      0
+    ],
+    "text": "<noun> nie wynosi <value> <unit> .",
+    "split": "test"
+  },
+  {
+    "plan": [
+      6,
+      3,
+      1
+    ],
+    "text": "wartość <genitive> nie jest równa <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      7,
+      0,
+      0
+    ],
+    "text": "<noun> wynosi <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      7,
+      0,
+      1
+    ],
+    "text": "wartość <genitive> to <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      7,
+      1,
+      0
+    ],
+    "text": "ile wynosi <noun> w <unit> ?",
+    "split": "validation"
+  },
+  {
+    "plan": [
+      7,
+      1,
+      1
+    ],
+    "text": "jaka jest wartość <genitive> w <unit> ?",
+    "split": "train"
+  },
+  {
+    "plan": [
+      7,
+      2,
+      0
+    ],
+    "text": "brakuje <genitive> . podaj <noun> w <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      7,
+      2,
+      1
+    ],
+    "text": "podaj wartość <genitive> w <unit> .",
+    "split": "test"
+  },
+  {
+    "plan": [
+      7,
+      3,
+      0
+    ],
+    "text": "<noun> nie wynosi <value> <unit> .",
+    "split": "train"
+  },
+  {
+    "plan": [
+      7,
+      3,
+      1
+    ],
+    "text": "wartość <genitive> nie jest równa <value> <unit> .",
+    "split": "validation"
+  }
+]

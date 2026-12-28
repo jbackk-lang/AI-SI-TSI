@@ -1,0 +1,11 @@
+{
+  "model": "allegro/herbert-base-cased",
+  "revision": "50e33e0567be0c0b313832314c586e3df0dc2297",
+  "path": "code/manager/pretrained_cache/models--allegro--herbert-base-cased/snapshots/50e33e0567be0c0b313832314c586e3df0dc2297",
+  "source": "https://huggingface.co/allegro/herbert-base-cased",
+  "license": "CC BY 4.0",
+  "authors": "Allegro ML Research and Linguistic Engineering Group, Institute of Computer Science, Polish Academy of Sciences; Mroczkowski, Rybak, Wróblewska, Gawlik (2021)",
+  "weight_format": "pytorch_model.bin",
+  "remote_code": false,
+  "token_used": false
+}

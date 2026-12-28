@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "turns": 7,
+  "mobileOverflow": false,
+  "consoleErrors": [],
+  "answers": [
+    {
+      "text": "Macierz przyczynowa: Fakt: pada deszcz. Jeśli pada deszcz, to ulica jest mokra. Deszcz powoduje wzrost poziomu wody.",
+      "answer": "Macierz zależności zapisanych w źródle.\nWarunek [T]: pada deszcz → ulica jest mokra.\nPrzyczyna [T]: Deszcz → wzrost poziomu wody.\nWniosek z jawnej reguły [T]: ulica jest mokra.\n„Jeśli pada deszcz, to ulica jest mokra.”\n„Deszcz powoduje wzrost poziomu wody.”",
+      "status": "context_causal_matrix"
+    },
+    {
+      "text": "Macierz przyczynowa: Pada deszcz. Ulica jest mokra.",
+      "answer": "Macierz zależności zapisanych w źródle.\nNie podano jawnej zależności. Pola macierzy pozostają U; współwystępowanie zdań nie potwierdza przyczyny.",
+      "status": "context_causal_matrix"
+    },
+    {
+      "text": "Macierz przyczynowa: W piątek: A powoduje B. W sobotę: A nie powoduje B.",
+      "answer": "Macierz zależności zapisanych w źródle.\nPrzyczyna [T]: A → B. Kontekst: W piątek.\nPrzyczyna [F]: A → B. Kontekst: W sobotę.\n„W piątek: A powoduje B.”\n„W sobotę: A nie powoduje B.”",
+      "status": "context_causal_matrix"
+    },
+    {
+      "text": "Macierz przyczynowa: Fakt: A. Nieprawda: B. Jeśli A, to B. Jeśli B, to C.",
+      "answer": "Macierz zależności zapisanych w źródle.\nWarunek [T]: A → B.\nWarunek [T]: B → C.\nSprzeczność przy zdaniu „B” — stan U.\n„Jeśli A, to B.”\n„Jeśli B, to C.”",
+      "status": "context_causal_matrix"
+    },
+    {
+      "text": "Połącz informacje: Zofia daje mapę Irenie. Irena daje mapę Piotrowi.",
+      "answer": "Potwierdzone dopasowanie ról (T).\nPrzedmiot: mapa. Powiązanie ról: Zofia → Irena → Piotr.\n„Zofia daje mapę Irenie.”\n„Irena daje mapę Piotrowi.”",
+      "status": "vector_links"
+    },
+    {
+      "text": "Przeczytaj: Oskarowi książkę daje Alicja.",
+      "answer": "Przeczytałem tekst. Możesz o niego zapytać albo poprosić o skrót lub zmianę.",
+      "status": "conversation_result"
+    },
+    {
+      "text": "Komu Alicja daje książkę?",
+      "answer": "Oskar.\nAlicja daje książkę Oskarowi.\n„Oskarowi książkę daje Alicja.”",
+      "status": "conversation_result"
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "schema": "tsi.agreement/1",
+  "scope": "supplied roles; present-tense agreement and selected object government",
+  "cases": [
+    "nom",
+    "gen",
+    "dat",
+    "acc",
+    "inst",
+    "loc",
+    "voc"
+  ],
+  "valency": {
+    "dawać": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "przekazywać": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "wręczać": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "dać": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "przekazać": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "wręczyć": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "wysyłać": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "wysłać": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "oddawać": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "oddać": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "zwracać": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "zwrócić": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "pokazywać": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "pokazać": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "czytać": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "przeczytać": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "naprawiać": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "naprawić": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "kupować": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "kupić": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "lubić": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "posiadać": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "mieć": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "otwierać": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "otworzyć": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "zamykać": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "zamknąć": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "odbierać": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "odebrać": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "widzieć": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "zobaczyć": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "znać": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "spotykać": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "spotkać": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "pisać": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "napisać": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "budować": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "zbudować": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "myć": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "umyć": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "rysować": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "narysować": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "gotować": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "ugotować": {
+      "case": "acc",
+      "reflexive": false
+    },
+    "szukać": {
+      "case": "gen",
+      "reflexive": false
+    },
+    "potrzebować": {
+      "case": "gen",
+      "reflexive": false
+    },
+    "unikać": {
+      "case": "gen",
+      "reflexive": false
+    },
+    "oczekiwać": {
+      "case": "gen",
+      "reflexive": false
+    },
+    "pomagać": {
+      "case": "dat",
+      "reflexive": false
+    },
+    "pomóc": {
+      "case": "dat",
+      "reflexive": false
+    },
+    "ufać": {
+      "case": "dat",
+      "reflexive": false
+    },
+    "pracować": {
+      "case": null,
+      "reflexive": false
+    },
+    "spać": {
+      "case": null,
+      "reflexive": false
+    },
+    "płakać": {
+      "case": null,
+      "reflexive": false
+    },
+    "odpoczywać": {
+      "case": null,
+      "reflexive": false
+    },
+    "biegać": {
+      "case": null,
+      "reflexive": false
+    },
+    "spacerować": {
+      "case": null,
+      "reflexive": false
+    },
+    "interesować": {
+      "case": "inst",
+      "reflexive": true
+    }
+  },
+  "negated_case": {
+    "acc": "gen"
+  },
+  "sources": [
+    "https://morfeusz.sgjp.pl/doc/about/",
+    "https://morfeusz.sgjp.pl/doc/license/en",
+    "https://zpe.gov.pl/a/wsrod-rzeczownikow/DnlcUoa5M",
+    "https://zpe.gov.pl/a/aspekt-i-tryb-czasownika/DPyWEtI3p",
+    "https://rjp.pan.pl/zasady-pisowni-i-interpunkcji-polskiej-2/",
+    "https://rjp.pan.pl/komunikat-rady-jezyka-polskiego-przy-prezydium-pan-z-dnia-7-listopada-2025-r/"
+  ]
+}

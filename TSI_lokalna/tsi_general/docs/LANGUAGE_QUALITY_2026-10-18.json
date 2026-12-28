@@ -1,0 +1,153 @@
+[
+  {
+    "session": "arithmetic",
+    "input": "Odejmij 7 od 20.",
+    "status": "calculated",
+    "answer": "13",
+    "records": []
+  },
+  {
+    "session": "arithmetic",
+    "input": "Ile zostanie, jeżeli od dwudziestu odejmę siedem?",
+    "status": "needs_clarification",
+    "answer": "Co mam zrobić z tym tekstem? Wybierz: zadanie matematyczne, pytanie do dokumentu, zapis w pamięci, wyszukanie w pamięci albo obliczenie daty.",
+    "records": []
+  },
+  {
+    "session": "arithmetic",
+    "input": "Czy możesz odjąć 7 od 20?",
+    "status": "needs_clarification",
+    "answer": "Co mam zrobić z tym tekstem? Wybierz: zadanie matematyczne, pytanie do dokumentu, zapis w pamięci, wyszukanie w pamięci albo obliczenie daty.",
+    "records": []
+  },
+  {
+    "session": "arithmetic",
+    "input": "Dlaczego taki wynik?",
+    "status": "needs_clarification",
+    "answer": "Co mam zrobić z tym tekstem? Wybierz: zadanie matematyczne, pytanie do dokumentu, zapis w pamięci, wyszukanie w pamięci albo obliczenie daty.",
+    "records": []
+  },
+  {
+    "session": "payment",
+    "input": "Kupiono 3 produkty po 12 zł. Ile reszty?",
+    "status": "needs_clarification",
+    "answer": "Brakuje kwoty zapłaty. Ile zapłacono za zakupy?",
+    "records": []
+  },
+  {
+    "session": "payment",
+    "input": "Zapłaciłem 50 zł.",
+    "status": "needs_clarification",
+    "answer": "Co mam zrobić z tym tekstem? Wybierz: zadanie matematyczne, pytanie do dokumentu, zapis w pamięci, wyszukanie w pamięci albo obliczenie daty.",
+    "records": []
+  },
+  {
+    "session": "memory",
+    "input": "zapamiętaj: termin = 5 listopada",
+    "status": "saved",
+    "answer": "Zapisano: termin",
+    "records": []
+  },
+  {
+    "session": "memory",
+    "input": "przypomnij: termin",
+    "status": "memory_results",
+    "answer": "Znaleziono wpisów: 1",
+    "records": [
+      {
+        "id": "aadfa0187163aeabb99a66575d274e6cb615c40715af7cb5b436e3d2bb0a985c",
+        "kind": "user_note",
+        "title": "termin",
+        "body": "5 listopada",
+        "metadata": {
+          "status": "user_provided"
+        },
+        "created": "2026-10-18T08:06:12.323200+00:00"
+      }
+    ]
+  },
+  {
+    "session": "memory",
+    "input": "Kiedy mam termin?",
+    "status": "needs_clarification",
+    "answer": "Co mam zrobić z tym tekstem? Wybierz: zadanie matematyczne, pytanie do dokumentu, zapis w pamięci, wyszukanie w pamięci albo obliczenie daty.",
+    "records": []
+  },
+  {
+    "session": "science",
+    "input": "pochodna x^2",
+    "status": "calculated",
+    "answer": "2*x",
+    "records": []
+  },
+  {
+    "session": "science",
+    "input": "Wyjaśnij, skąd wzięło się 2*x.",
+    "status": "needs_clarification",
+    "answer": "Co mam zrobić z tym tekstem? Wybierz: zadanie matematyczne, pytanie do dokumentu, zapis w pamięci, wyszukanie w pamięci albo obliczenie daty.",
+    "records": []
+  },
+  {
+    "session": "science",
+    "input": "A teraz policz całkę tej funkcji.",
+    "status": "needs_clarification",
+    "answer": "Co mam zrobić z tym tekstem? Wybierz: zadanie matematyczne, pytanie do dokumentu, zapis w pamięci, wyszukanie w pamięci albo obliczenie daty.",
+    "records": []
+  },
+  {
+    "session": "facts",
+    "input": "Fakty: A=prawda; B=fałsz\nPytanie: czy A oraz B?",
+    "status": "core_result",
+    "answer": "fałsz",
+    "records": []
+  },
+  {
+    "session": "facts",
+    "input": "czy A lub B?",
+    "status": "core_result",
+    "answer": "prawda",
+    "records": []
+  },
+  {
+    "session": "facts",
+    "input": "Dlaczego?",
+    "status": "needs_clarification",
+    "answer": "Co mam zrobić z tym tekstem? Wybierz: zadanie matematyczne, pytanie do dokumentu, zapis w pamięci, wyszukanie w pamięci albo obliczenie daty.",
+    "records": []
+  },
+  {
+    "session": "graph",
+    "input": "Alice points to Bob.",
+    "status": "assertion",
+    "answer": "assertion: Alice -> Bob. Czeka na potwierdzenie źródłem.",
+    "records": []
+  },
+  {
+    "session": "graph",
+    "input": "Alice does not point to Bob.",
+    "status": "negative",
+    "answer": "negative: Alice -> Bob. Czeka na potwierdzenie źródłem.",
+    "records": []
+  },
+  {
+    "session": "general",
+    "input": "Cześć",
+    "status": "ready",
+    "answer": "Jestem TSI. Pomagam w obliczeniach, zadaniach, dokumentach, pamięci, źródłach i datach. Wybierz dział albo napisz np. „policz: 2+2”, „zapamiętaj: termin = 5 listopada” lub „przypomnij: termin”.",
+    "records": []
+  },
+  {
+    "session": "general",
+    "input": "Napisz krótkie podziękowanie za pomoc.",
+    "status": "needs_clarification",
+    "answer": "Co mam zrobić z tym tekstem? Wybierz: zadanie matematyczne, pytanie do dokumentu, zapis w pamięci, wyszukanie w pamięci albo obliczenie daty.",
+    "records": []
+  },
+  {
+    "session": "general",
+    "input": "Co umiesz?",
+    "status": "needs_clarification",
+    "answer": "Co mam zrobić z tym tekstem? Wybierz: zadanie matematyczne, pytanie do dokumentu, zapis w pamięci, wyszukanie w pamięci albo obliczenie daty.",
+    "records": []
+  }
+]

@@ -1,0 +1,234 @@
+{
+  "note": "Authored before implementation; explicit sense inventory and controlled operator grammar, not unrestricted language test. Used for development, requires separate final evaluation. Before implementation, replaced initial mechanically inflected phrases with grammatical case forms; original draft retained separately.",
+  "cases": [
+    {
+      "text": "Oblicz pole prostokąta.",
+      "expected": "area",
+      "kind": "sense"
+    },
+    {
+      "text": "Jakie jest pole elektryczne?",
+      "expected": "field_physics",
+      "kind": "sense"
+    },
+    {
+      "text": "To pole obsiano pszenicą.",
+      "expected": "field_agriculture",
+      "kind": "sense"
+    },
+    {
+      "text": "Pole kwadratu jest nieznane.",
+      "expected": "area",
+      "kind": "sense"
+    },
+    {
+      "text": "To pole magnetyczne.",
+      "expected": "field_physics",
+      "kind": "sense"
+    },
+    {
+      "text": "Pole rolne ma granice.",
+      "expected": "field_agriculture",
+      "kind": "sense"
+    },
+    {
+      "text": "Wyznacz pierwiastek równania.",
+      "expected": "root_math",
+      "kind": "sense"
+    },
+    {
+      "text": "Pierwiastek chemiczny ma atomy.",
+      "expected": "element_chemistry",
+      "kind": "sense"
+    },
+    {
+      "text": "Oblicz pierwiastek kwadratowy z 9.",
+      "expected": "root_math",
+      "kind": "sense"
+    },
+    {
+      "text": "Pierwiastek ma liczbę atomową.",
+      "expected": "element_chemistry",
+      "kind": "sense"
+    },
+    {
+      "text": "Pokaż pole.",
+      "expected": "ambiguous",
+      "kind": "sense"
+    },
+    {
+      "text": "Wyznacz pierwiastek.",
+      "expected": "ambiguous",
+      "kind": "sense"
+    },
+    {
+      "text": "Pole prostokąta. Dalej pole magnetyczne.",
+      "expected": "two_fields",
+      "kind": "sense"
+    },
+    {
+      "kind": "polarity",
+      "text": "z pokrywką",
+      "target": "top",
+      "expected": true
+    },
+    {
+      "kind": "polarity",
+      "text": "z wiekiem",
+      "target": "top",
+      "expected": true
+    },
+    {
+      "kind": "polarity",
+      "text": "z deklem",
+      "target": "top",
+      "expected": true
+    },
+    {
+      "kind": "polarity",
+      "text": "bez pokrywki",
+      "target": "top",
+      "expected": false
+    },
+    {
+      "kind": "polarity",
+      "text": "bez wieka",
+      "target": "top",
+      "expected": false
+    },
+    {
+      "kind": "polarity",
+      "text": "bez dekla",
+      "target": "top",
+      "expected": false
+    },
+    {
+      "kind": "polarity",
+      "text": "dodaj pokrywkę",
+      "target": "top",
+      "expected": true
+    },
+    {
+      "kind": "polarity",
+      "text": "dodaj wieko",
+      "target": "top",
+      "expected": true
+    },
+    {
+      "kind": "polarity",
+      "text": "dodaj dekiel",
+      "target": "top",
+      "expected": true
+    },
+    {
+      "kind": "polarity",
+      "text": "pomiń pokrywkę",
+      "target": "top",
+      "expected": false
+    },
+    {
+      "kind": "polarity",
+      "text": "pomiń wieko",
+      "target": "top",
+      "expected": false
+    },
+    {
+      "kind": "polarity",
+      "text": "pomiń dekiel",
+      "target": "top",
+      "expected": false
+    },
+    {
+      "kind": "polarity",
+      "text": "nie pomijaj pokrywki",
+      "target": "top",
+      "expected": true
+    },
+    {
+      "kind": "polarity",
+      "text": "nie pomijaj wieka",
+      "target": "top",
+      "expected": true
+    },
+    {
+      "kind": "polarity",
+      "text": "nie pomijaj dekla",
+      "target": "top",
+      "expected": true
+    },
+    {
+      "kind": "polarity",
+      "text": "nie dodawaj pokrywki",
+      "target": "top",
+      "expected": false
+    },
+    {
+      "kind": "polarity",
+      "text": "nie dodawaj wieka",
+      "target": "top",
+      "expected": false
+    },
+    {
+      "kind": "polarity",
+      "text": "nie dodawaj dekla",
+      "target": "top",
+      "expected": false
+    },
+    {
+      "kind": "polarity",
+      "text": "nie bez pokrywki",
+      "target": "top",
+      "expected": true
+    },
+    {
+      "kind": "polarity",
+      "text": "nie bez wieka",
+      "target": "top",
+      "expected": true
+    },
+    {
+      "kind": "polarity",
+      "text": "nie bez dekla",
+      "target": "top",
+      "expected": true
+    },
+    {
+      "kind": "polarity",
+      "text": "uwzględnij pokrywkę",
+      "target": "top",
+      "expected": true
+    },
+    {
+      "kind": "polarity",
+      "text": "uwzględnij wieko",
+      "target": "top",
+      "expected": true
+    },
+    {
+      "kind": "polarity",
+      "text": "uwzględnij dekiel",
+      "target": "top",
+      "expected": true
+    },
+    {
+      "text": "oblicz pole magiczne",
+      "expected": "unresolved",
+      "kind": "control"
+    },
+    {
+      "text": "pierwiastek nowego rodzaju",
+      "expected": "unresolved",
+      "kind": "control"
+    },
+    {
+      "text": "bez niewiadomki",
+      "expected": "unresolved",
+      "kind": "control"
+    },
+    {
+      "text": "nie nie dodawaj pokrywki",
+      "expected": "unresolved",
+      "kind": "control"
+    }
+  ]
+}

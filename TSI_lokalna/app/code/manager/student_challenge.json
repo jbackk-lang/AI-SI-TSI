@@ -1,0 +1,9 @@
+[
+  {"id":"new_object_purchase","model":"purchase","roles":["n","price","fee","total"],"rows":[{"label":"ilość jabłek","value":"5","unit":"szt."},{"label":"cena jednej sztuki","value":"","unit":"PLN"},{"label":"opłata dodatkowa","value":"0","unit":"PLN"},{"label":"koszt łączny","value":"60","unit":"PLN"}]},
+  {"id":"new_motion_names","model":"motion","roles":["distance","time","speed"],"rows":[{"label":"długość trasy","value":"120","unit":"km"},{"label":"czas przejazdu","value":"2","unit":"h"},{"label":"prędkość średnia","value":"","unit":"km/h"}]},
+  {"id":"new_chemistry_names","model":"concentration","roles":["amount","volume","concentration"],"rows":[{"label":"liczność substancji","value":"100","unit":"mmol"},{"label":"objętość mieszaniny","value":"500","unit":"ml"},{"label":"koncentracja molowa","value":"","unit":"mol/l"}]},
+  {"id":"new_rectangle_names","model":"rectangle","roles":["area","perimeter","a","b"],"rows":[{"label":"pole działki","value":"48","unit":"m²"},{"label":"obwód działki","value":"28","unit":"m"},{"label":"długość działki","value":"","unit":"m"},{"label":"szerokość działki","value":"6","unit":"m"}]},
+  {"id":"ambiguous_quantity","clarify":true,"rows":[{"label":"ilość","value":"2","unit":"kg"},{"label":"ilość","value":"5","unit":"kg"},{"label":"ilość","value":"","unit":"kg"}]},
+  {"id":"unknown_unit","clarify":true,"rows":[{"label":"droga","value":"100","unit":"m"},{"label":"prędkość","value":"10","unit":"msz"},{"label":"czas","value":"","unit":"s"}]},
+  {"id":"unsupported_ohm_law","model":"unsupported","rows":[{"label":"napięcie","value":"12","unit":"V"},{"label":"opór","value":"6","unit":"Ω"},{"label":"natężenie","value":"","unit":"A"}]}
+]

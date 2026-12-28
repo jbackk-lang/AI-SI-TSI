@@ -1,0 +1,179 @@
+{
+  "passed": 8,
+  "checks": [
+    {
+      "expression": "sqrt(x)",
+      "status": "ok",
+      "domain": "Interval(0, oo)",
+      "zeros": [
+        "0"
+      ],
+      "monotonic": 1,
+      "extrema": [
+        {
+          "x": "0",
+          "y": "0",
+          "plot_x": 0.0,
+          "plot_y": 0.0,
+          "kind": "minimum"
+        }
+      ],
+      "seconds": 1.1620214000577107
+    },
+    {
+      "expression": "log(x)",
+      "status": "ok",
+      "domain": "Interval.open(0, oo)",
+      "zeros": [
+        "1"
+      ],
+      "monotonic": 1,
+      "extrema": [],
+      "seconds": 0.2255834999959916
+    },
+    {
+      "expression": "sin(x)",
+      "status": "ok",
+      "domain": "Reals",
+      "zeros": [
+        "-pi",
+        "0",
+        "pi"
+      ],
+      "monotonic": 5,
+      "extrema": [
+        {
+          "x": "-3*pi/2",
+          "y": "1",
+          "plot_x": -4.71238898038469,
+          "plot_y": 1.0,
+          "kind": "maximum"
+        },
+        {
+          "x": "-pi/2",
+          "y": "-1",
+          "plot_x": -1.5707963267948966,
+          "plot_y": -1.0,
+          "kind": "minimum"
+        },
+        {
+          "x": "pi/2",
+          "y": "1",
+          "plot_x": 1.5707963267948966,
+          "plot_y": 1.0,
+          "kind": "maximum"
+        },
+        {
+          "x": "3*pi/2",
+          "y": "-1",
+          "plot_x": 4.71238898038469,
+          "plot_y": -1.0,
+          "kind": "minimum"
+        }
+      ],
+      "seconds": 0.5647477000020444
+    },
+    {
+      "expression": "cos(x)",
+      "status": "ok",
+      "domain": "Reals",
+      "zeros": [
+        "-3*pi/2",
+        "-pi/2",
+        "pi/2",
+        "3*pi/2"
+      ],
+      "monotonic": 4,
+      "extrema": [
+        {
+          "x": "-pi",
+          "y": "-1",
+          "plot_x": -3.141592653589793,
+          "plot_y": -1.0,
+          "kind": "minimum"
+        },
+        {
+          "x": "0",
+          "y": "1",
+          "plot_x": 0.0,
+          "plot_y": 1.0,
+          "kind": "maximum"
+        },
+        {
+          "x": "pi",
+          "y": "-1",
+          "plot_x": 3.141592653589793,
+          "plot_y": -1.0,
+          "kind": "minimum"
+        }
+      ],
+      "seconds": 0.34697099996265024
+    },
+    {
+      "expression": "tan(x)",
+      "status": "ok",
+      "domain": "Complement(Reals, Union(ImageSet(Lambda(_n, 2*_n*pi + pi/2), Integers), ImageSet(Lambda(_n, 2*_n*pi + 3*pi/2), Integers)))",
+      "zeros": [
+        "-pi",
+        "0",
+        "pi"
+      ],
+      "monotonic": 5,
+      "extrema": [],
+      "seconds": 6.8576757000992075
+    },
+    {
+      "expression": "exp(x)",
+      "status": "ok",
+      "domain": "Reals",
+      "zeros": [],
+      "monotonic": 1,
+      "extrema": [],
+      "seconds": 0.33587860001716763
+    },
+    {
+      "expression": "sqrt(x)-sqrt(x)+1",
+      "status": "ok",
+      "domain": "Interval(0, oo)",
+      "zeros": [],
+      "monotonic": 1,
+      "extrema": [],
+      "seconds": 0.17994860000908375
+    },
+    {
+      "expression": "sin(x)=cos(x)",
+      "status": "ok",
+      "domain": "Reals",
+      "zeros": [
+        "-3*pi/4",
+        "pi/4",
+        "5*pi/4"
+      ],
+      "monotonic": 4,
+      "extrema": [
+        {
+          "x": "-5*pi/4",
+          "y": "sqrt(2)",
+          "plot_x": -3.9269908169872414,
+          "plot_y": 1.4142135623730951,
+          "kind": "maximum"
+        },
+        {
+          "x": "-pi/4",
+          "y": "-sqrt(2)",
+          "plot_x": -0.7853981633974483,
+          "plot_y": -1.4142135623730951,
+          "kind": "minimum"
+        },
+        {
+          "x": "3*pi/4",
+          "y": "sqrt(2)",
+          "plot_x": 2.356194490192345,
+          "plot_y": 1.4142135623730951,
+          "kind": "maximum"
+        }
+      ],
+      "seconds": 1.8047537000384182
+    }
+  ]
+}

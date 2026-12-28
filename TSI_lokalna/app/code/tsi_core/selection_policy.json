@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "scope": "Checkpoint comparison/selection; does not alter inference or claim mathematical law of learning",
+  "objective": "maximize measured semantic gains, then answer gains, subject to regression budgets; show Pareto tradeoffs",
+  "harm_weights": {
+    "semantic_regression": 1,
+    "answer_regression": 1
+  },
+  "epsilon": 0,
+  "protected_groups": [
+    "known_form",
+    "valid_same"
+  ],
+  "protected_semantic_budget": 0,
+  "notes": [
+    "Zero regression budget is conservative initial policy while user has not specified numerical tolerance.",
+    "Memory and logic remain frozen hard constraints.",
+    "No automatic activation from a diagnostic report; require independent validation and backup.",
+    "All chance-correct answer losses remain explicit.",
+    "Weights can be reviewed; protected losses cannot be traded for aggregate gains."
+  ]
+}

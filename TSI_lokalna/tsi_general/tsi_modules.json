@@ -1,0 +1,5 @@
+{
+  "math_manager": "../app/code/manager",
+  "signal_root": ".",
+  "muz_root": "../muz_module"
+}

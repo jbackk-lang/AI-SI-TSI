@@ -1,0 +1,39 @@
+{
+  "before_seconds": 5.5270857000141405,
+  "after": [
+    {
+      "expression": "x² − 64",
+      "seconds": 2.539312799985055,
+      "solutions": [
+        "-8",
+        "8"
+      ],
+      "points": 400
+    },
+    {
+      "expression": "x² − 9",
+      "seconds": 0.011110899969935417,
+      "solutions": [
+        "-3",
+        "3"
+      ],
+      "points": 0
+    },
+    {
+      "expression": "x² + 1",
+      "seconds": 0.007897200004663318,
+      "solutions": [],
+      "points": 400
+    },
+    {
+      "expression": "x² − 81",
+      "seconds": 0.018008299986831844,
+      "solutions": [
+        "-9",
+        "9"
+      ],
+      "points": 400
+    }
+  ],
+  "first_speedup": 2.176606875705376
+}

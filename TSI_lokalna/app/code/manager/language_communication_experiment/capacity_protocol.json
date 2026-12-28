@@ -1,0 +1,13 @@
+{
+  "schema": "tsi.capacity_protocol/1",
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "baseline_hidden": 80,
+  "larger_hidden": 192,
+  "only_architecture_change": "Recurrent hidden width and dependent linear dimensions; same 32-dimensional token embedding, data, optimizer, learning rate, stopping rule and test split.",
+  "dataset_sha256": "b51372115b3503e9e05cfdbc4f663ca7046147a6c33606bceb82c2ca88e105af",
+  "scope": "Repeated known synthetic tests for paired comparison, not a new independent language assessment. Replay has extra old examples, compute is not matched."
+}

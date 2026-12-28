@@ -1,0 +1,5 @@
+{
+  "math_manager": "code/manager",
+  "signal_root": "code/tsi_universal",
+  "muz_root": "../muz_module"
+}

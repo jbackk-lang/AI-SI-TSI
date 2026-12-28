@@ -1,0 +1,27 @@
+{
+  "results": {
+    "train": {
+      "n": 240,
+      "correct": 240,
+      "neural_correct": 240,
+      "failures": [],
+      "audit_fallbacks": 0
+    },
+    "dev": {
+      "n": 48,
+      "correct": 48,
+      "neural_correct": 48,
+      "failures": [],
+      "audit_fallbacks": 0
+    },
+    "test": {
+      "n": 96,
+      "correct": 96,
+      "neural_correct": 96,
+      "failures": [],
+      "audit_fallbacks": 0
+    }
+  },
+  "weights_changed": false,
+  "reader": "grammar + component truth-table solver; existing trained matrix transformer compared against audited states"
+}
