@@ -60,6 +60,13 @@ jobs:
               "No source files here are automatically deployed or used for training.\n",
               encoding="utf-8")
           PY
+      - name: Run isolated recovered shared-core regression tests
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PYTHONPATH="$PWD/recovered/tsi14_source_snapshot/TSI"
+          python -m unittest discover -s recovered/tsi14_source_snapshot/TSI/training/workflow-2026-10-20/tests -p "test_*.py" -v
+
       - name: Compare recovered source with current repository
         shell: bash
         run: |
