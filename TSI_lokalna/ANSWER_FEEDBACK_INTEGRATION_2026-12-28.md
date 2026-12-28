@@ -1,0 +1,62 @@
+# Integracja pamięci korekt odpowiedzi TSI 1.4 — 2026-12-28
+
+Branch: `import/tsi-lokalna-2026-12-28`
+
+## Co zostało dobudowane
+
+Dodano brakujący, jawny cykl korekty odpowiedzi, wykorzystujący istniejący magazyn SQLite, wersjonowaną `ContextMemory`, istniejący serwer lokalny i interfejs rozmowy.
+
+### Przepływ
+
+1. Po odpowiedzi TSI `ContextMemory.response()` zapisuje ją jako wersjonowany rekord i zwraca referencję `{id, revision}`.
+2. Interfejs rozmowy pokazuje przy odpowiedzi opcję „Popraw odpowiedź i zapamiętaj”.
+3. Użytkownik wpisuje poprawioną wersję i świadomie zapisuje ją przez `POST /api/feedback`.
+4. `AnswerFeedbackMemory` sprawdza, czy referencja należy do bieżącej sesji i wskazuje istniejącą odpowiedź. Nie przyjmuje dowolnego, spreparowanego identyfikatora.
+5. Poprawka zostaje zapisana w tej samej bazie SQLite, ale w osobnej tabeli `answer_feedback`, pod profilem pamięci użytkownika.
+6. Przy kolejnym pytaniu w trybie `auto` TSI sprawdza dokładne, znormalizowane brzmienie pytania. Jeśli istnieje jedna zgodna poprawka, zwraca ją przed zwykłym routingiem.
+7. Jeśli dla identycznego pytania zapisano różne poprawki, TSI nie wybiera arbitralnie. Pokazuje wersje i pozwala użytkownikowi jawnie wybrać tę, która ma pozostać aktywna.
+
+## Granice i zabezpieczenia
+
+- Dopasowanie jest celowo ścisłe: normalizacja Unicode, wielkości liter, białych znaków i końcowej interpunkcji. Nie ma niepewnego dopasowania semantycznego.
+- Poprawka jest oznaczona jako `user_provided_correction`, a nie jako zweryfikowany fakt.
+- Pamięć jest izolowana profilem; nie miesza korekt między profilami.
+- Referencja odpowiedzi jest sprawdzana względem aktywnego rekordu `tool_result` w tej samej sesji.
+- Konflikt wymaga jawnego rozstrzygnięcia.
+- Nie zmieniono wag, checkpointów ani konfiguracji treningu.
+- Nie uruchomiono automatycznego treningu. To pamięć korekt i ich ponowne wykorzystanie, nie trening modelu.
+- Odpowiedzi z żądaniem samoweryfikacji nie otrzymują formularza korekty.
+
+## Zmienione i dodane pliki
+
+- `tsi_general/answer_feedback.py` — trwały magazyn korekt, dopasowanie dokładnego pytania, obsługa konfliktów i rozstrzyganie.
+- `tsi_general/context_memory.py` — zwracanie referencji wersji zapisanej odpowiedzi.
+- `tsi_general/assistant.py` — odczyt zatwierdzonej korekty przed zwykłym routingiem.
+- `tsi_general/server.py` — endpoint `/api/feedback`, kontrola pochodzenia referencji i fallback rejestracji odpowiedzi dla ścieżek wcześniejszego powrotu.
+- `tsi_general/web/index.html` — formularz poprawki przy odpowiedzi oraz wybór przy konflikcie.
+- `tsi_general/tests/test_answer_feedback.py` — testy izolacji profili, ścisłego dopasowania, konfliktów, rozstrzygnięcia i walidacji referencji.
+- `.github/workflows/tsi-answer-feedback.yml` — izolowany workflow testowy dla tej funkcji.
+
+## Weryfikacja
+
+- Składnia nowego modułu `answer_feedback.py`: sprawdzona przez parser AST.
+- Izolowany test zachowania magazynu SQLite: 4 asercje przeszły (zapis i odczyt poprawki, izolacja profilu, wykrycie konfliktu, jawne rozstrzygnięcie).
+- Pełny zestaw testów repozytorium: nieuruchomiony w lokalnym runtime.
+- GitHub Actions: sprawdzono uruchomienia powiązane z commitem dodającym workflow; API nie zwróciło żadnego runu. Nie oznaczam więc testów CI jako zaliczonych.
+- Pełny test end-to-end uruchomionej aplikacji na Windows: nadal wymagany.
+
+## Następny etap
+
+1. Uruchomić izolowany test unittest w środowisku repozytorium i sprawdzić wynik GitHub Actions.
+2. Przeprowadzić test HTTP na lokalnym pakiecie: odpowiedź → zapis poprawki → nowa rozmowa w tym samym profilu → ponowne identyczne pytanie → odczyt poprawki.
+3. Dodać test, że pytanie podobne, ale nieidentyczne, nie dostaje starej korekty.
+4. Dopiero po stabilnym cyklu ocenić osobny mechanizm uczenia readoutu na izolowanej kopii i zbiorze hold-out.
+
+## Status
+
+- Kod korekty i pamięci: dodany do gałęzi importowej.
+- UI i API: podłączone statycznie w kodzie.
+- Weryfikacja logiki magazynu: ograniczony test izolowany przeszedł.
+- Test end-to-end: nie wykonany.
+- Wagi / checkpointy: bez zmian.
+- Merge do `main`: nie wykonano.
