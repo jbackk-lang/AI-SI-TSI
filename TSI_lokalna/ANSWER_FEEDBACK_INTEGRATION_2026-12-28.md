@@ -59,3 +59,16 @@ Dodano brakujący, jawny cykl korekty odpowiedzi, wykorzystujący istniejący ma
 - Test end-to-end HTTP na uruchomionej aplikacji Windows: nie wykonany.
 - Wagi / checkpointy: bez zmian.
 - Merge do `main`: nie wykonano.
+
+
+## Aktualizacja: trwałość i bezpieczny eksport — 2026-12-28
+
+- Dodano test trwałości korekty po ponownym utworzeniu `Store` i resecie sesji. Łącznie obieg korekt ma 8 testów.
+- Dodano `feedback_training_export.py`: eksport JSONL wymaga jawnego `confirm_user_approved_data=True`, zapisuje pochodzenie korekty, nie eksportuje profilu ani sesji, nie nadpisuje istniejącego pliku i zawsze oznacza `training_eligible: false`.
+- Eksport jest wyłącznie materiałem do ręcznego przeglądu. Nie jest wejściem dla `train_memory_rehearsal_v2.py` i nie uruchamia treningu.
+- Pierwszy test eksportu wykrył błąd zapisu znaku nowej linii (`newline="\\\\n"`). Poprawiono go w commicie `b6eef3492dff2bee6b2bc5d7a0fcbe2afe631d21`.
+- GitHub Actions run `52380429112` wykonał wszystkie 11 testów: **11/11 OK** (8 testów pamięci/korekt + 3 testy eksportu).
+- Nie uruchomiono treningu, nie zmieniono wag ani aktywnych checkpointów.
+- Nadal wymagane: test na rzeczywistym pakiecie Windows oraz pełny test end-to-end po restarcie aplikacji.
+
+Link do przebiegu: https://github.com/jbackk-lang/AI-SI-TSI/actions/runs/52380429112
