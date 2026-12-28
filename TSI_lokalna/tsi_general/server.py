@@ -104,11 +104,7 @@ def make_server(port=8791,root=ROOT,cookie_prefix='tsi',shutdown_grace=10):
       result=app.incubator().manage(self.memory_profile_id,data,session=session)
      elif self.path=='/api/feedback':
       from answer_feedback import AnswerFeedbackMemory
-      feedback=AnswerFeedbackMemory(app.store)
-      if data.get('action')=='resolve':
-       result=feedback.resolve(self.memory_profile_id,data.get('id'))
-      else:
-       result=feedback.save(session,self.memory_profile_id,data.get('response_ref'),data.get('correction',''),data.get('note',''))
+      result=AnswerFeedbackMemory(app.store).save(session,self.memory_profile_id,data.get('response_ref'),data.get('correction',''),data.get('note',''))
      elif self.path=='/api/material':
       from document_material import manage
       result=manage(app,data,session)
