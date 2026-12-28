@@ -130,9 +130,8 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          rm recovered/tsi14_source_export.zip
-          git add recovered/tsi14_source_snapshot
-          git add -u recovered/tsi14_source_export.zip
+          rm -f recovered/tsi14_source_export.zip
+          git add -f recovered/tsi14_source_snapshot recovered/TSI14_REPO_COMPARISON.md
           git commit -m "Extract and verify recovered TSI 1.4 source snapshot"
           git push origin HEAD:recovery/tsi14-source-snapshot-2026-12-28
 
