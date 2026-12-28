@@ -60,6 +60,9 @@ class ContextMemory:
         selected={k:result[k] for k in ('answer','status','state','validation','language_validation','meaning_validation','sentence','span','citation','material_sources','self_validation','understanding','execution_record','response_original','planning','workflow') if k in result}
         identifier='response-'+uuid.uuid4().hex
         self.put(identifier,'audit_response' if result.get('self_validation_request') else 'tool_result',{'request':text,'response':selected,'authority':'derived_result','origin':'TSI','source_refs':result.get('material_sources') or result.get('understanding',{}).get('source_refs',[])})
+        with closing(self.store.connect()) as c:
+            row=c.execute('SELECT revision FROM context_evidence WHERE session=? AND id=? AND active=1 ORDER BY revision DESC LIMIT 1',(self.session,identifier)).fetchone()
+        return {'id':identifier,'revision':row[0] if row else 1}
     def latest_response(self):
         with closing(self.store.connect()) as c:
             row=c.execute('SELECT id,revision,kind,payload,created FROM context_evidence WHERE session=? AND active=1 AND kind=? ORDER BY rowid DESC LIMIT 1',(self.session,'tool_result')).fetchone()
