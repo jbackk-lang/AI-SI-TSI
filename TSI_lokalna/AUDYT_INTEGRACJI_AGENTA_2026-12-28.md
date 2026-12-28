@@ -77,3 +77,18 @@ Najpierw dokończyć brakujący cykl korekty odpowiedzi, bez modyfikowania wag:
 - Test runtime w tej sesji: nie wykonany.
 - Trening / zmiana wag: nie wykonane.
 - Merge do `main`: nie wykonano.
+
+
+## Aktualizacja po wdrożeniu obiegu korekty — 2026-12-28
+
+Brakujący obieg korekty został następnie dobudowany na tej gałęzi:
+- interfejs pozwala poprawić odpowiedź i jawnie zapisać korektę;
+- serwer wiąże korektę z konkretną, aktywną odpowiedzią i profilem pamięci;
+- `Assistant.handle` odczytuje korektę przed zwykłym routingiem, ale wyłącznie dla dokładnie tego samego znormalizowanego pytania;
+- najnowsza jawnie zapisana korekta zastępuje wcześniejszą przy odczycie;
+- poprawka pozostaje oznaczona jako twierdzenie użytkownika, nie jako niezależnie zweryfikowany fakt;
+- wagi i checkpointy pozostają bez zmian.
+
+Testy GitHub Actions: 6/6 zaliczone (push `52378488815`, PR `52378511041`). Test end-to-end uruchomionej aplikacji Windows nadal jest wymagany.
+
+Szczegóły: [ANSWER_FEEDBACK_INTEGRATION_2026-12-28.md](ANSWER_FEEDBACK_INTEGRATION_2026-12-28.md).
