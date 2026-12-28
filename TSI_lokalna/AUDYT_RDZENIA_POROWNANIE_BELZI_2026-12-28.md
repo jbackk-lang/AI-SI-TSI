@@ -14,10 +14,11 @@ Status: audyt wstępny; bez modyfikacji kodu aplikacji, bez uruchamiania trening
 - `tsi_native/learning_controller.py` wykonuje transakcyjne przyjęcie lub rollback aktualizacji parametrów modułu oraz stanu optymalizatora i RNG. Jest to mechanizm treningowy, nie dowód, że trening uruchamia się w zwykłej rozmowie.
 - `tsi_native/dialogue_readout.py` definiuje trenowalny odczyt dialogowy, ale funkcje `hidden` i `answer` są oznaczone `torch.inference_mode()`; reprezentacja wspólnego rdzenia jest zamrożona w tej ścieżce.
 
-## 2. Krytyczny problem przenośności konfiguracji
+## 2. Przenośność konfiguracji — mechanizm już istnieje
 
-W `tsi_general/config.json` pola `engine`, `grounded_sentence.python`, `grounded_sentence.worker` i `grounded_sentence.manifest` zawierają bezwzględne ścieżki z konkretnego komputera Windows (m.in. katalog `C:\\Users\\jback\\Documents\\Codex\\...`).
-To oznacza, że sam import repozytorium nie jest samodzielnie uruchamialną paczką. Start wymaga przepisania tych ścieżek albo użycia bootstrapu, który robi to poprawnie. Nie zmieniono konfiguracji, ponieważ przed poprawką trzeba ustalić kanoniczne ścieżki względne i zachować zgodność SHA aktywnego rdzenia.
+`tsi_general/config.json` zawiera bezwzględne ścieżki Windows dla `engine`, Pythona i workerów. Jednak import zawiera również `bootstrap.py` oraz `PORTABLE_PATHS.json`: bootstrap przepisuje wskazane pola na ścieżki pakietowe, a następnie uruchamia launcher. W szczególności mapuje silnik na `app`, interpreter na `python/python.exe`, worker i manifest na `tsi_native`. Dlatego same bezwzględne ścieżki w zapisanym configu **nie są dowodem blokady przenośności**, o ile użytkownik uruchamia paczkę przez właściwy bootstrap.
+
+Pozostaje do dynamicznego sprawdzenia, czy wszystkie wpisy `PORTABLE_PATHS.json` wskazują istniejące pliki i czy pełny start po przeniesieniu katalogu działa. W `active_system.json` pozostają też historyczne ścieżki absolutne w polach raportów/backupów; należy sprawdzić, czy runtime ich nie wymaga.
 
 Konfiguracja deklaruje `automatic_training: false`, natomiast `memory_incubator.enabled: true`. Zatem włączona pamięć nie oznacza automatycznej aktualizacji wag.
 
@@ -52,6 +53,6 @@ Największe luki do rozstrzygnięcia:
 
 ## 6. Werdykt wstępny
 
-TSI 1.4 nie jest pustym szkieletem: ma rozbudowane, rzeczywiste moduły aplikacyjne i mechanizmy kontroli. Nie jest jednak jeszcze udowodnionym, zintegrowanym agentem poziomu 3. Najbardziej konkretnym blokującym problemem widocznym bez uruchamiania jest konfiguracja oparta na bezwzględnych ścieżkach lokalnego komputera; najważniejszą luką funkcjonalną jest brak dowodu, że trening i trwała poprawa odpowiedzi są częścią normalnego cyklu rozmowy.
+TSI 1.4 nie jest pustym szkieletem: ma rozbudowane, rzeczywiste moduły aplikacyjne i mechanizmy kontroli. Nie jest jednak jeszcze udowodnionym, zintegrowanym agentem poziomu 3. Najważniejszą luką funkcjonalną pozostaje brak dowodu, że trening i trwała poprawa odpowiedzi są częścią normalnego cyklu rozmowy. Przenośność ma już zaprojektowany bootstrap, ale wymaga testu po relokacji.
 
 Ten raport nie oznacza, że testy opisane w nim zostały teraz wykonane dynamicznie. Wszystkie wnioski statyczne wynikają z odczytanych plików i wskazanych raportów Belzi.
