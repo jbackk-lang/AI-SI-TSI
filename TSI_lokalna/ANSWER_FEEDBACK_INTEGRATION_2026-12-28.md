@@ -40,10 +40,10 @@ Dodano brakujący, jawny cykl korekty odpowiedzi, wykorzystujący istniejący ma
 ## Weryfikacja
 
 - Składnia nowego modułu `answer_feedback.py`: sprawdzona przez parser AST.
-- Izolowany test zachowania magazynu SQLite: 4 asercje przeszły (zapis i odczyt poprawki, izolacja profilu, wykrycie konfliktu, jawne rozstrzygnięcie).
-- Pełny zestaw testów repozytorium: nieuruchomiony w lokalnym runtime.
-- GitHub Actions: sprawdzono uruchomienia powiązane z commitem dodającym workflow; API nie zwróciło żadnego runu. Nie oznaczam więc testów CI jako zaliczonych.
-- Pełny test end-to-end uruchomionej aplikacji na Windows: nadal wymagany.
+- GitHub Actions: **6/6 testów przechodzi** (push run `52378488815`, PR run `52378511041`).
+- Test obejmuje również faktyczne wywołanie `Assistant.handle`, które zwraca zapisaną korektę przed zwykłym routingiem.
+- Testy obejmują izolację profili, dokładność dopasowania, wybór najnowszej jawnej korekty, walidację referencji i brak dopasowania dla podobnego, ale innego pytania.
+- Pełny zestaw testów repozytorium i test uruchomionej aplikacji Windows nie były jeszcze wykonywane.
 
 ## Następny etap
 
