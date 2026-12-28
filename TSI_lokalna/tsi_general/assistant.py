@@ -60,14 +60,9 @@ class Assistant:
   if not isinstance(text,str) or len(text)>12000:raise ValueError('Wpisz do 12 000 znaków.')
   response_language=data.get('response_language')
   if response_language is not None and response_language not in ('pl','en'):raise ValueError('Response language must be pl or en.')
-  if data.get('mode','auto')=='auto' and text.strip():
+  if data.get('mode','auto')=='auto' and text.strip() and not data.get('use_material') and not data.get('files') and not data.get('paths'):
    from answer_feedback import AnswerFeedbackMemory
    correction=AnswerFeedbackMemory(self.store).lookup(data['_memory_profile'],text)
-   if correction and correction.get('state')=='conflict':
-    answer='There are conflicting saved corrections for this exact question. Choose one of the versions shown below.' if response_language=='en' else 'Mam kilka różnych poprawek do tego samego pytania. Nie wybiorę jednej bez Twojego rozstrzygnięcia. Wybierz jedną z proponowanych wersji poniżej.'
-    result={'status':'needs_clarification','answer':answer,'correction_memory':correction,'answer_language':response_language or 'pl'}
-    self.store.log(session,{'mode':'auto','text':text},result)
-    return result
    if correction and correction.get('state')=='approved_by_user':
     result={'status':'user_corrected_answer','answer':correction['answer'],'answer_language':response_language or 'pl','correction_memory':{k:v for k,v in correction.items() if k!='answer'},'weights_changed':False}
     self.store.log(session,{'mode':'auto','text':text},result)
