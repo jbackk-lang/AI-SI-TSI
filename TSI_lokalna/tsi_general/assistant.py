@@ -64,7 +64,7 @@ class Assistant:
    from answer_feedback import AnswerFeedbackMemory
    correction=AnswerFeedbackMemory(self.store).lookup(data['_memory_profile'],text)
    if correction and correction.get('state')=='conflict':
-    result={'status':'needs_clarification','answer':'Mam kilka różnych poprawek do tego samego pytania. Nie wybiorę jednej bez Twojego rozstrzygnięcia. Otwórz pamięć poprawek i rozstrzygnij konflikt.','correction_memory':correction,'answer_language':response_language or 'pl'}
+    result={'status':'needs_clarification','answer':'Mam kilka różnych poprawek do tego samego pytania. Nie wybiorę jednej bez Twojego rozstrzygnięcia. Wybierz jedną z proponowanych wersji poniżej.','correction_memory':correction,'answer_language':response_language or 'pl'}
     self.store.log(session,{'mode':'auto','text':text},result)
     return result
    if correction and correction.get('state')=='approved_by_user':
