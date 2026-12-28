@@ -5,7 +5,7 @@ from store import Store
 
 ROOT=Path(__file__).parent
 class Assistant:
- RUNTIME_REVISION="2026-11-04-polish-plan-22"
+ RUNTIME_REVISION="2026-12-28-answer-feedback-23"
  def __init__(self,root=ROOT):
   self.root=Path(root);self.config=json.loads((self.root/'config.json').read_text(encoding='utf-8'));self.engine=(self.root/self.config['engine']).resolve()
   active=json.loads((self.engine/'code/tsi_core/active_system.json').read_text(encoding='utf-8'))
