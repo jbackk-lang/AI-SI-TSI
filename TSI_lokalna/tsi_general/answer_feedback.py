@@ -112,12 +112,12 @@ class AnswerFeedbackMemory:
         if not key:
             return None
         with closing(self.store.connect()) as db:
-            rows = db.execute(
-                "SELECT id,question,corrected_answer,created,note FROM answer_feedback "
-                "WHERE profile=? AND question_key=? AND state='approved_by_user' ORDER BY created",
-                (profile, key)
+            candidates = db.execute(
+                "SELECT id,question,corrected_answer,created,note,state,question_key FROM answer_feedback "
+                "WHERE profile=? ORDER BY created",
+                (profile,)
             ).fetchall()
-            print("DEBUG LOOKUP", repr(profile), repr(key), rows)
+        rows = [row[:5] for row in candidates if row[5] == "approved_by_user" and row[6] == key]
         if not rows:
             return None
         answers = {row[2] for row in rows}
