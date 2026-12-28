@@ -60,6 +60,17 @@ class Assistant:
   if not isinstance(text,str) or len(text)>12000:raise ValueError('Wpisz do 12 000 znaków.')
   response_language=data.get('response_language')
   if response_language is not None and response_language not in ('pl','en'):raise ValueError('Response language must be pl or en.')
+  if data.get('mode','auto')=='auto' and text.strip():
+   from answer_feedback import AnswerFeedbackMemory
+   correction=AnswerFeedbackMemory(self.store).lookup(data['_memory_profile'],text)
+   if correction and correction.get('state')=='conflict':
+    result={'status':'needs_clarification','answer':'Mam kilka różnych poprawek do tego samego pytania. Nie wybiorę jednej bez Twojego rozstrzygnięcia. Otwórz pamięć poprawek i rozstrzygnij konflikt.','correction_memory':correction,'answer_language':response_language or 'pl'}
+    self.store.log(session,{'mode':'auto','text':text},result)
+    return result
+   if correction and correction.get('state')=='approved_by_user':
+    result={'status':'user_corrected_answer','answer':correction['answer'],'answer_language':response_language or 'pl','correction_memory':{k:v for k,v in correction.items() if k!='answer'},'weights_changed':False}
+    self.store.log(session,{'mode':'auto','text':text},result)
+    return result
   from geometry_dialogue import AREA_STATE, STATE as geometry_key, reply as geometry_reply
   from event_plan_dialogue import KEY as event_key, reply as event_reply
   from dialogue_service import is_reset
@@ -276,7 +287,7 @@ class Assistant:
    import hashlib
    meta=(result.get('sources') or [{}])[0];body=result.get('answer','')
    registry.add_source({'name':meta.get('url','Źródło internetowe'),'reader':'web_source','origin':meta.get('url'),'authority':'unverified_web_material','sha256':meta.get('sha256') or hashlib.sha256(body.encode()).hexdigest(),'paragraphs':[[meta.get('url','Źródło'),body]],'checked_at':meta.get('checked_at')},'web_source')
-  registry.response(text,result)
+  result['feedback_ref']=registry.response(text,result)
   result['context_summary']={'sources':len(registry.sources()),'versioned':True}
   result.setdefault('response_timing',{})['application_ms']=round((time.perf_counter()-started)*1000,3)
   self.store.log(session,{k:v for k,v in data.items() if k!='files' and not k.startswith('_')},result)
