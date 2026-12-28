@@ -1,0 +1,31 @@
+name: TSI answer feedback tests
+
+on:
+  push:
+    branches:
+      - "import/**"
+    paths:
+      - "TSI_lokalna/tsi_general/answer_feedback.py"
+      - "TSI_lokalna/tsi_general/context_memory.py"
+      - "TSI_lokalna/tsi_general/store.py"
+      - "TSI_lokalna/tsi_general/tests/test_answer_feedback.py"
+      - ".github/workflows/tsi-answer-feedback.yml"
+  pull_request:
+    paths:
+      - "TSI_lokalna/tsi_general/answer_feedback.py"
+      - "TSI_lokalna/tsi_general/context_memory.py"
+      - "TSI_lokalna/tsi_general/store.py"
+      - "TSI_lokalna/tsi_general/tests/test_answer_feedback.py"
+      - ".github/workflows/tsi-answer-feedback.yml"
+
+jobs:
+  answer-feedback:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run isolated feedback-memory tests
+        working-directory: TSI_lokalna/tsi_general
+        run: python -m unittest discover -s tests -p "test_answer_feedback.py" -v
