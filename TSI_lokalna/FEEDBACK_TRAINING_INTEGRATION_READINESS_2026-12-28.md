@@ -71,7 +71,7 @@ Przywrócono dwie kopie w branchu importowym:
 
 Oryginalny moduł bazuje na istniejącym `definition_matrix_dual.py` i zachowuje obsługę formatów checkpointów, w tym `tsi_rehearsed_joint_v1`. Nie zastępowano go nową implementacją ani uproszczonym stubem.
 
-Pierwszy CI sprawdził poprawność składni, dokładny SHA-256 oryginalnego `joint_core.py`, zgodność obu kopii i obecność zależności: **success** (run 52382078234). Drugi przebieg rozszerza kontrolę o zgodność SHA-256 istniejących `dialogue_readout.py` i `learning_controller.py` z manifestem źródłowego archiwum; w chwili zapisu raportu jest w toku (run 52382228936).
+Pierwszy CI sprawdził poprawność składni, dokładny SHA-256 oryginalnego `joint_core.py`, zgodność obu kopii i obecność zależności: **success** (run 52382078234). Drugi przebieg rozszerzył kontrolę o zgodność SHA-256 istniejących `dialogue_readout.py` i `learning_controller.py` z manifestem źródłowego archiwum. **Run 52382228936 zakończył się success** — trzy oryginalne moduły (`joint_core.py`, `dialogue_readout.py`, `learning_controller.py`) mają dokładnie te SHA-256, które zapisano w manifeście archiwum; obie kopie `joint_core.py` są identyczne.
 
 Ważne ograniczenie: przywrócenie modułu i test statyczny nie oznaczają jeszcze dynamicznego uruchomienia treningu. Nie uruchomiono rehearsal, nie zmieniono wag ani aktywnych checkpointów. Nadal trzeba zbudować odrębny trening na schemacie `tsi.verified-feedback-example/1`, z niezależnym hold-out, porównaniem baseline/candidate i pełnym rollbackiem stanu losowego.
 
