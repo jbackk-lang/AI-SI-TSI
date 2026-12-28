@@ -62,7 +62,7 @@ class AnswerFeedbackTests(unittest.TestCase):
         assistant.store = self.store
         result = assistant.handle(
             {"mode": "auto", "text": "Kiedy urodziła się Ada Lovelace?"},
-            self.session,
+            self.session + "-new-conversation",
             memory_profile=self.profile
         )
         self.assertEqual(result["status"], "user_corrected_answer")
