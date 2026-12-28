@@ -67,6 +67,25 @@ jobs:
           export PYTHONPATH="$PWD/recovered/tsi14_source_snapshot/TSI"
           python -m unittest discover -s recovered/tsi14_source_snapshot/TSI/training/workflow-2026-10-20/tests -p "test_*.py" -v
 
+      - name: Test restored core in both application package roots
+        shell: bash
+        run: |
+          set -euo pipefail
+          TESTS="recovered/tsi14_source_snapshot/TSI/training/workflow-2026-10-20/tests"
+          for APP_ROOT in TSI_lokalna/app TSI_lokalna/tsi_general; do
+            echo "=== TEST PACKAGE ROOT: $APP_ROOT ==="
+            PYTHONPATH="$PWD/$APP_ROOT" python - <<'PY'
+          from tsi_shared import MatrixCore
+          core = MatrixCore()
+          caps = core.capabilities()
+          assert caps["version"] == "0.6.0"
+          assert "math.linear" in caps["tasks"]
+          assert "math.goal" in caps["tasks"]
+          print("MATRIX_CORE_IMPORT_OK", caps["version"], sorted(caps["available"]))
+          PY
+            PYTHONPATH="$PWD/$APP_ROOT" python -m unittest discover -s "$TESTS" -p "test_*.py" -v
+          done
+
       - name: Compare recovered source with current repository
         shell: bash
         run: |
