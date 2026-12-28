@@ -59,7 +59,7 @@ def make_server(port=8791,root=ROOT,cookie_prefix='tsi',shutdown_grace=10):
   def do_POST(self):
    if not self.host_ok() or self.headers.get('Origin') not in (f'http://127.0.0.1:{self.server.server_port}',f'http://localhost:{self.server.server_port}'):
     self.send(403,{'error':'Otwórz panel lokalnie.'});return
-   if self.path not in ('/api/chronoproces/inspect','/api/message','/api/upload','/api/stop','/api/new-conversation','/api/material','/api/incubator','/api/lexicon','/api/teacher','/api/client'):self.send(404,{'error':'Nie znaleziono.'});return
+   if self.path not in ('/api/chronoproces/inspect','/api/message','/api/upload','/api/stop','/api/new-conversation','/api/material','/api/incubator','/api/lexicon','/api/teacher','/api/client','/api/feedback'):self.send(404,{'error':'Nie znaleziono.'});return
    if self.headers.get_content_type()!='application/json':self.send(415,{'error':'Podaj JSON.'});return
    try:
     started=time.perf_counter()
@@ -102,10 +102,16 @@ def make_server(port=8791,root=ROOT,cookie_prefix='tsi',shutdown_grace=10):
       result=app.lexicon().manage(self.memory_profile_id,data)
      elif self.path=='/api/incubator':
       result=app.incubator().manage(self.memory_profile_id,data,session=session)
+     elif self.path=='/api/feedback':
+      from answer_feedback import AnswerFeedbackMemory
+      result=AnswerFeedbackMemory(app.store).save(session,self.memory_profile_id,data.get('response_ref'),data.get('correction',''),data.get('note',''))
      elif self.path=='/api/material':
       from document_material import manage
       result=manage(app,data,session)
      else:result=app.upload(data.get('files')) if self.path=='/api/upload' else app.handle(data,session,memory_profile=self.memory_profile_id)
+    if self.path=='/api/message' and isinstance(result,dict) and not result.get('feedback_ref'):
+     from context_memory import memory
+     result['feedback_ref']=memory(app,session).response(data.get('text',''),result)
     if self.path in ('/api/message','/api/teacher'):
      if result.get('answer_path')=='explicit_courtesy_rules' or result.get('status')=='approved_local_knowledge':activity(session,'local')
      app._teacher_service.progress=None
