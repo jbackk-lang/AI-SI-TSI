@@ -113,7 +113,7 @@ def make_server(port=8791,root=ROOT,cookie_prefix='tsi',shutdown_grace=10):
       from document_material import manage
       result=manage(app,data,session)
      else:result=app.upload(data.get('files')) if self.path=='/api/upload' else app.handle(data,session,memory_profile=self.memory_profile_id)
-    if self.path=='/api/message' and isinstance(result,dict) and not result.get('feedback_ref') and not result.get('self_validation_request'):
+    if self.path=='/api/message' and isinstance(result,dict) and not result.get('feedback_ref') and not result.get('self_validation_request') and result.get('correction_memory',{}).get('state')!='conflict':
      from context_memory import memory
      result['feedback_ref']=memory(app,session).response(data.get('text',''),result)
     if self.path in ('/api/message','/api/teacher'):
