@@ -1,0 +1,54 @@
+name: Recover original joint core from Belzi handoff archive
+
+on:
+  push:
+    branches:
+      - import/tsi-lokalna-2026-12-28
+    paths:
+      - ".github/workflows/recover-belzi-joint-core.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  inspect-archive:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download Belzi handoff archive
+        run: |
+          set -euo pipefail
+          mkdir -p recovery/archive recovery/extracted
+          curl -fL --retry 3 \
+            "https://raw.githubusercontent.com/jbackk-lang/Belzi/main/docs/tsi_h512_audit/TSI_HANDOFF_CANONICAL/sources/tsi_h512_audit/TSI_H512_przekazanie_treningu_176.zip" \
+            -o recovery/archive/handoff.zip
+          unzip -q recovery/archive/handoff.zip -d recovery/extracted
+      - name: Locate original core and its dependencies
+        run: |
+          set -euo pipefail
+          {
+            echo "Archive contents: "
+            unzip -Z1 recovery/archive/handoff.zip | sed -n '1,500p'
+            echo
+            echo "joint_core candidates:"
+            find recovery/extracted -type f -iname 'joint_core.py' -print
+            echo
+            echo "DefinitionMatrixDual declarations:"
+            grep -RIl --include='*.py' 'class DefinitionMatrixDual' recovery/extracted || true
+            echo
+            echo "JointCoreTSI / restore_joint declarations:"
+            grep -RIl --include='*.py' -E 'class JointCoreTSI|def restore_joint' recovery/extracted || true
+          } > recovery/manifest.txt
+          mkdir -p recovery/candidates
+          find recovery/extracted -type f \( -iname 'joint_core.py' -o -iname '*definition*matrix*.py' \) -exec cp --parents {} recovery/candidates/ \;
+          cat recovery/manifest.txt
+      - name: Upload inspection artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: belzi-joint-core-recovery-inspection
+          path: |
+            recovery/manifest.txt
+            recovery/candidates/
+            recovery/archive/handoff.zip
+          if-no-files-found: error
+          retention-days: 7
