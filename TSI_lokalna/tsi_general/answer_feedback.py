@@ -117,6 +117,7 @@ class AnswerFeedbackMemory:
                 "WHERE profile=? ORDER BY created",
                 (profile,)
             ).fetchall()
+        print("DEBUG CANDIDATES", repr(profile), repr(key), candidates)
         rows = [row[:5] for row in candidates if row[5] == "approved_by_user" and row[6] == key]
         if not rows:
             return None
