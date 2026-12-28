@@ -98,8 +98,12 @@ class AnswerFeedbackMemory:
             if not row:
                 raise ValueError("Nie znaleziono zatwierdzonej poprawki dla tego profilu.")
             db.execute(
-                "UPDATE answer_feedback SET state='superseded' WHERE profile=? AND question_key=? AND state='approved_by_user' AND id<>?",
-                (profile, row[0], feedback_id)
+                "UPDATE answer_feedback SET state='superseded' WHERE profile=? AND question_key=? AND state='approved_by_user'",
+                (profile, row[0])
+            )
+            db.execute(
+                "UPDATE answer_feedback SET state='approved_by_user' WHERE id=? AND profile=?",
+                (feedback_id, profile)
             )
         return {"status": "resolved", "selected_id": feedback_id, "weights_changed": False}
 
