@@ -16,7 +16,7 @@ Stan: 2026-12-28. Branch: `recovery/tsi14-source-snapshot-2026-12-28`.
 - 37 testów wspólnego modułu matrycowego przeszło w `TSI_lokalna/app`.
 - Te same 37 testów przeszły w `TSI_lokalna/tsi_general`.
 - Testy wykonano bez treningu i bez wczytywania checkpointów.
-- Porównanie nazw i SHA-256: 157 odzyskanych modułów ma dokładne odpowiedniki w istniejącym repozytorium, 381 ma kandydatów o tej samej nazwie, lecz inną treść, a 55 nie ma odpowiednika o tej samej nazwie. To klasyfikacja wstępna; podobna nazwa nie oznacza zgodności funkcjonalnej.
+- Porównanie nazw i SHA-256: 295 odzyskanych modułów ma dokładne odpowiedniki w istniejącym repozytorium, 243 ma kandydatów o tej samej nazwie, lecz inną treść, a 55 nie ma odpowiednika o tej samej nazwie. Porównanie opiera się na identyfikatorach Git blob, więc nie myli różnic końców linii z różnicami treści. To klasyfikacja wstępna; podobna nazwa nie oznacza zgodności funkcjonalnej.
 
 ## Przywrócony brakujący moduł
 
@@ -31,9 +31,9 @@ W obu `local_tools.py` dodano warunek rejestracji adaptera sygnałowego: musi is
 
 ## Ważne rozróżnienie wersji
 
-- `TSI/artifacts/truth_readout/code/joint_core.py` jest inną wersją niż obecny `TSI_lokalna/tsi_native/joint_core.py`. Nie zastąpiono nim bieżącego modułu.
-- Obecny `joint_core.py` ma dokładne odpowiedniki w `training/solver-logic-students-2026-10-21` oraz `training/web_learning_loop`.
-- Wersje z `joint-rehearsal` i `truth_readout` pozostają osobnymi wariantami eksperymentalnymi, wymagającymi osobnej analizy checkpointów i zależności.
+- `TSI/artifacts/truth_readout/code/joint_core.py` jest bajtowo identyczny z obecnym `TSI_lokalna/tsi_native/joint_core.py`.
+- Obecny `joint_core.py` ma też dokładne odpowiedniki w `training/solver-logic-students-2026-10-21` oraz `training/web_learning_loop`.
+- Wersje z `training/joint-core-2026-10-21` i `training/joint-rehearsal-2026-10-21` różnią się od bieżącego modułu; pozostają osobnymi wariantami wymagającymi analizy checkpointów i zależności.
 
 ## Wyniki treningów — nie są zgodą na wdrożenie
 
