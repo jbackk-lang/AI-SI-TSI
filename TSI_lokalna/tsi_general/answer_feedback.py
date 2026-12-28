@@ -117,6 +117,7 @@ class AnswerFeedbackMemory:
                 "WHERE profile=? AND question_key=? AND state='approved_by_user' ORDER BY created",
                 (profile, key)
             ).fetchall()
+            print("DEBUG LOOKUP", repr(profile), repr(key), rows)
         if not rows:
             return None
         answers = {row[2] for row in rows}
