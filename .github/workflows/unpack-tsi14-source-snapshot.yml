@@ -65,3 +65,5 @@ jobs:
           git add -u recovered/tsi14_source_export.zip
           git commit -m "Extract and verify recovered TSI 1.4 source snapshot"
           git push origin HEAD:recovery/tsi14-source-snapshot-2026-12-28
+
+# Trigger verification after refreshing the corrected source archive.
