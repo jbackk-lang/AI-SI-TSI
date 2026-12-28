@@ -5,6 +5,7 @@ from pathlib import Path
 from store import Store
 from context_memory import memory
 from answer_feedback import AnswerFeedbackMemory
+from assistant import Assistant
 
 
 class AnswerFeedbackTests(unittest.TestCase):
@@ -53,6 +54,21 @@ class AnswerFeedbackTests(unittest.TestCase):
             self.feedback.save(self.session, self.profile,
                                {"id": "response-" + "0" * 32, "revision": 1},
                                "Poprawka.")
+
+    def test_assistant_reuses_saved_correction_before_normal_routing(self):
+        self.feedback.save(self.session, self.profile,
+                           {"id": self.ref["id"], "revision": self.ref["revision"]},
+                           "Urodziła się 10 grudnia 1815 roku.")
+        assistant = Assistant.__new__(Assistant)
+        assistant.store = self.store
+        result = assistant.handle(
+            {"mode": "auto", "text": "Kiedy urodziła się Ada Lovelace?"},
+            self.session,
+            memory_profile=self.profile
+        )
+        self.assertEqual(result["status"], "user_corrected_answer")
+        self.assertEqual(result["answer"], "Urodziła się 10 grudnia 1815 roku.")
+        self.assertFalse(result["correction_memory"]["verified_as_fact"])
 
     def test_conflict_can_be_resolved_explicitly(self):
         ref = {"id": self.ref["id"], "revision": self.ref["revision"]}
