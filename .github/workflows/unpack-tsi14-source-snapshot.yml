@@ -162,3 +162,5 @@ jobs:
           git push origin HEAD:recovery/tsi14-source-snapshot-2026-12-28
 
 # Trigger verification after refreshing the corrected source archive.
+
+# Re-run integration tests after guarding unavailable signal adapter metadata.
