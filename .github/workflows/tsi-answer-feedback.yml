@@ -16,6 +16,9 @@ on:
   pull_request:
     paths:
       - "TSI_lokalna/tsi_general/answer_feedback.py"
+      - "TSI_lokalna/tsi_general/web/index.html"
+      - "TSI_lokalna/tsi_general/server.py"
+      - "TSI_lokalna/tsi_general/assistant.py"
       - "TSI_lokalna/tsi_general/context_memory.py"
       - "TSI_lokalna/tsi_general/store.py"
       - "TSI_lokalna/tsi_general/tests/test_answer_feedback.py"
