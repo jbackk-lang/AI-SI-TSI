@@ -123,5 +123,40 @@ class AnswerFeedbackTests(unittest.TestCase):
         self.assertTrue(result["supersedes_previous"])
 
 
+    def test_correction_survives_store_recreation_and_session_reset(self):
+        database_path = Path(self.temp.name) / "persistent" / "memory.sqlite"
+        first_store = Store(database_path)
+        first_session = "session-before-restart"
+        first_registry = memory(type("App", (), {"store": first_store})(), first_session)
+        response_ref = first_registry.response(
+            "Ile wynosi 6 razy 7?",
+            {"answer": "41", "status": "ready"}
+        )
+        first_feedback = AnswerFeedbackMemory(first_store)
+        first_feedback.save(first_session, self.profile, response_ref, "42")
+
+        # Reopen the same SQLite file through a new Store, as after restart.
+        restarted_store = Store(database_path)
+        restarted_feedback = AnswerFeedbackMemory(restarted_store)
+        recalled = restarted_feedback.lookup(self.profile, "Ile wynosi 6 razy 7?")
+        self.assertIsNotNone(recalled)
+        self.assertEqual(recalled["answer"], "42")
+        self.assertFalse(recalled["verified_as_fact"])
+
+        # A new conversation has no old response, but retains profile feedback.
+        new_registry = memory(
+            type("App", (), {"store": restarted_store})(),
+            "session-after-reset"
+        )
+        self.assertIsNone(new_registry.latest_response())
+        self.assertEqual(
+            restarted_feedback.lookup(self.profile, "Ile wynosi 6 razy 7?")["answer"],
+            "42"
+        )
+        self.assertIsNone(
+            restarted_feedback.lookup("different-profile", "Ile wynosi 6 razy 7?")
+        )
+
+
 if __name__ == "__main__":
     unittest.main()
