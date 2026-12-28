@@ -18,7 +18,7 @@ OUTPUT_SCHEMA = "tsi.verified-feedback-example/1"
 
 def normalize_prompt(value):
     value = unicodedata.normalize("NFKC", value).casefold()
-    value = re.sub(r"[^\\w]+", " ", value, flags=re.UNICODE)
+    value = re.sub(r"[^\w]+", " ", value, flags=re.UNICODE)
     return " ".join(value.split())
 
 
