@@ -53,3 +53,26 @@ Bezpieczna kolejność dalszych prac:
 6. wdrożenie checkpointu pozostawić osobnej, jawnej decyzji.
 
 **Status końcowy:** bramka korekt i danych — przetestowana; integracja z treningiem — zablokowana do czasu odzyskania właściwego `joint_core` i przygotowania niezależnego protokołu hold-out.
+
+
+## Aktualizacja: odzyskanie oryginalnego joint_core — 2026-12-28
+
+Odnaleziono właściwe źródło w repozytorium Belzi, w archiwum:
+
+`docs/tsi_h512_audit/TSI_HANDOFF_CANONICAL/sources/tsi_h512_audit/TSI_1_4_punkty_wejscia_i_moduly_treningowe.zip`
+
+Archiwum zawierało identyczne kopie `joint_core.py` dla TSI i MUZ oraz dla `app/tsi_shared/dual_task_runtime`. Oryginalny SHA-256 modułu to:
+
+`90f6913be1ac2fbe98796831cefb5912e5f4f2ac569757c801a159c90de8f18d`
+
+Przywrócono dwie kopie w branchu importowym:
+- `TSI_lokalna/tsi_native/joint_core.py` — ścieżka używana przez `train_memory_rehearsal_v2.py`, który wykonuje `from joint_core import restore_joint`;
+- `TSI_lokalna/app/tsi_shared/dual_task_runtime/joint_core.py` — oryginalna kopia dla runtime aplikacji.
+
+Oryginalny moduł bazuje na istniejącym `definition_matrix_dual.py` i zachowuje obsługę formatów checkpointów, w tym `tsi_rehearsed_joint_v1`. Nie zastępowano go nową implementacją ani uproszczonym stubem.
+
+Pierwszy CI sprawdził poprawność składni, dokładny SHA-256 oryginalnego `joint_core.py`, zgodność obu kopii i obecność zależności: **success** (run 52382078234). Drugi przebieg rozszerza kontrolę o zgodność SHA-256 istniejących `dialogue_readout.py` i `learning_controller.py` z manifestem źródłowego archiwum; w chwili zapisu raportu jest w toku (run 52382228936).
+
+Ważne ograniczenie: przywrócenie modułu i test statyczny nie oznaczają jeszcze dynamicznego uruchomienia treningu. Nie uruchomiono rehearsal, nie zmieniono wag ani aktywnych checkpointów. Nadal trzeba zbudować odrębny trening na schemacie `tsi.verified-feedback-example/1`, z niezależnym hold-out, porównaniem baseline/candidate i pełnym rollbackiem stanu losowego.
+
+Tymczasowy workflow inspekcji archiwum został usunięty z repozytorium Belzi po pobraniu artefaktu; repozytorium nie zostało zaśmiecone narzędziem pomocniczym.
