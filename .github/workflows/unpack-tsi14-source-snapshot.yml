@@ -54,6 +54,70 @@ jobs:
               "No source files here are automatically deployed or used for training.\n",
               encoding="utf-8")
           PY
+      - name: Compare recovered source with current repository
+        shell: bash
+        run: |
+          python - <<'PY'
+          import ast, collections, hashlib, pathlib
+          repo = pathlib.Path(".")
+          snap = repo / "recovered/tsi14_source_snapshot"
+          source_root = snap / "TSI"
+          existing = collections.defaultdict(list)
+          for p in repo.rglob("*.py"):
+              if snap in p.parents or ".git" in p.parts or ".venv" in p.parts:
+                  continue
+              existing[p.name].append(p)
+          rows = []
+          exact = []
+          divergent = []
+          missing = []
+          focus_names = {"joint_core.py","dialogue_readout.py","learning_controller.py","memory_incubator.py","memory_incubator_service.py","dialogue_service.py","core.py","evidence.py","goal_tools.py","workflow.py","workflow_checks.py","self_correct_probe.py","adaptive_conversation_context.py"}
+          for src in source_root.rglob("*.py"):
+              digest = hashlib.sha256(src.read_bytes()).hexdigest()
+              matches = existing.get(src.name, [])
+              same = [p for p in matches if hashlib.sha256(p.read_bytes()).hexdigest() == digest]
+              rel = src.relative_to(snap).as_posix()
+              if same:
+                  exact.append((rel, [p.relative_to(repo).as_posix() for p in same]))
+              elif matches:
+                  divergent.append((rel, [p.relative_to(repo).as_posix() for p in matches]))
+              else:
+                  missing.append(rel)
+              if src.name in focus_names:
+                  rows.append((rel, digest, same, matches))
+          lines = [
+              "# TSI 1.4 recovered source vs AI-SI-TSI comparison",
+              "",
+              "- This is a read-only comparison. No recovered module has been substituted into the active application.",
+              "- Comparison uses SHA-256 of source bytes and basename-based candidate matching.",
+              f"- Recovered Python files: **{len(list(source_root.rglob('*.py')))}**",
+              f"- Exact byte-identical matches in existing repository: **{len(exact)}**",
+              f"- Same basename but different content: **{len(divergent)}**",
+              f"- No same-basename candidate: **{len(missing)}**",
+              "",
+              "## Critical module candidates",
+              "",
+              "| Recovered path | Status | Existing candidates |",
+              "|---|---|---|",
+          ]
+          for rel,digest,same,matches in sorted(rows):
+              status = "EXACT" if same else ("DIFFERENT" if matches else "NEW")
+              candidates = same if same else matches
+              shown = ", ".join(p.relative_to(repo).as_posix() for p in candidates[:8]) or "—"
+              lines.append(f"| `{rel}` | **{status}** | {shown} |")
+          lines += ["", "## Exact matches", ""]
+          for rel,paths in exact[:300]:
+              lines.append(f"- `{rel}` == " + ", ".join(f"`{p}`" for p in paths[:5]))
+          lines += ["", "## Different files sharing a basename", ""]
+          for rel,paths in divergent[:300]:
+              lines.append(f"- `{rel}` <> " + ", ".join(f"`{p}`" for p in paths[:5]))
+          lines += ["", "## Recovered modules without same-basename counterpart", ""]
+          lines += [f"- `{p}`" for p in missing[:300]]
+          out = repo / "recovered/TSI14_REPO_COMPARISON.md"
+          out.write_text("\n".join(lines)+"\n", encoding="utf-8")
+          print(f"REPO_COMPARE recovered_py={len(list(source_root.rglob('*.py')))} exact={len(exact)} divergent={len(divergent)} missing={len(missing)}")
+          PY
+
       - name: Commit extracted source snapshot
         shell: bash
         run: |
