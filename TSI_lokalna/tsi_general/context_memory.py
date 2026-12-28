@@ -57,6 +57,7 @@ class ContextMemory:
             if previous is not None:identifier=previous['id']
         return self.add_source(source,'conversation_text',identifier=identifier)
     def response(self,text,result):
+        if result.get('self_validation_request'):return None
         selected={k:result[k] for k in ('answer','status','state','validation','language_validation','meaning_validation','sentence','span','citation','material_sources','self_validation','understanding','execution_record','response_original','planning','workflow') if k in result}
         identifier='response-'+uuid.uuid4().hex
         self.put(identifier,'audit_response' if result.get('self_validation_request') else 'tool_result',{'request':text,'response':selected,'authority':'derived_result','origin':'TSI','source_refs':result.get('material_sources') or result.get('understanding',{}).get('source_refs',[])})
