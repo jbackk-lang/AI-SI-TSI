@@ -54,6 +54,15 @@ class AnswerFeedbackTests(unittest.TestCase):
                                {"id": "response-" + "0" * 32, "revision": 1},
                                "Poprawka.")
 
+    def test_conflict_can_be_resolved_explicitly(self):
+        ref = {"id": self.ref["id"], "revision": self.ref["revision"]}
+        first = self.feedback.save(self.session, self.profile, ref, "Wersja A.")
+        self.feedback.save(self.session, self.profile, ref, "Wersja B.")
+        self.assertEqual(self.feedback.lookup(self.profile, "Kiedy urodziła się Ada Lovelace?")["state"], "conflict")
+        self.feedback.resolve(self.profile, first["id"])
+        result = self.feedback.lookup(self.profile, "Kiedy urodziła się Ada Lovace?")
+        self.assertEqual(result["answer"], "Wersja A.")
+
 
 if __name__ == "__main__":
     unittest.main()
