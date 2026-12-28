@@ -76,3 +76,12 @@ Pierwszy CI sprawdził poprawność składni, dokładny SHA-256 oryginalnego `jo
 Ważne ograniczenie: przywrócenie modułu i test statyczny nie oznaczają jeszcze dynamicznego uruchomienia treningu. Nie uruchomiono rehearsal, nie zmieniono wag ani aktywnych checkpointów. Nadal trzeba zbudować odrębny trening na schemacie `tsi.verified-feedback-example/1`, z niezależnym hold-out, porównaniem baseline/candidate i pełnym rollbackiem stanu losowego.
 
 Tymczasowy workflow inspekcji archiwum został usunięty z repozytorium Belzi po pobraniu artefaktu; repozytorium nie zostało zaśmiecone narzędziem pomocniczym.
+
+
+## Dodatkowa kontrola wejść treningowych
+
+Przejrzano również `train_dialogue_readout.py`. Jest lepszym wzorcem protokołu niż rehearsal v2: ma rozdzielone `train`, `dev` i `test`, wybiera checkpoint po `dev` i nie używa `test` do selekcji. Nadal nie czyta jednak schematu `tsi.verified-feedback-example/1`.
+
+Nie można jeszcze uruchomić ani tego skryptu, ani `train_memory_rehearsal_v2.py` z samego obecnego branchu: wymagane wejścia `tsi_native/joint-rehearsal-protected-v1/candidate.pt` i `tsi_native/open-dialogue-2026-10-21/curated.json` nie znajdują się pod wskazanymi ścieżkami w repozytorium. Aktywny H512 checkpoint wskazany przez `active_system.json` jest innym artefaktem; nie zakładam zgodności formatu i nie podmieniam go automatycznie.
+
+Wniosek: źródło brakującego modułu zostało odzyskane i zweryfikowane, ale nie ma jeszcze kompletu właściwego checkpointu oraz danych rehearsal, więc dynamiczny test importu/treningu musi poczekać na te dokładne wejścia. Nie wolno zastępować ich checkpointem aktywnym tylko po to, aby skrypt ruszył.
