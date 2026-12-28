@@ -14,7 +14,7 @@ Dodano brakujący, jawny cykl korekty odpowiedzi, wykorzystujący istniejący ma
 4. `AnswerFeedbackMemory` sprawdza, czy referencja należy do bieżącej sesji i wskazuje istniejącą odpowiedź. Nie przyjmuje dowolnego, spreparowanego identyfikatora.
 5. Poprawka zostaje zapisana w tej samej bazie SQLite, ale w osobnej tabeli `answer_feedback`, pod profilem pamięci użytkownika.
 6. Przy kolejnym pytaniu w trybie `auto` TSI sprawdza dokładne, znormalizowane brzmienie pytania. Jeśli istnieje jedna zgodna poprawka, zwraca ją przed zwykłym routingiem.
-7. Jeśli dla identycznego pytania zapisano różne poprawki, TSI nie wybiera arbitralnie. Pokazuje wersje i pozwala użytkownikowi jawnie wybrać tę, która ma pozostać aktywna.
+7. Jeśli użytkownik zapisze kolejną poprawkę do identycznego pytania, jest ona traktowana jako najnowsza jawna korekta i zastępuje wcześniejszą przy odczycie. Starsze wpisy pozostają w historii.
 
 ## Granice i zabezpieczenia
 
@@ -22,19 +22,19 @@ Dodano brakujący, jawny cykl korekty odpowiedzi, wykorzystujący istniejący ma
 - Poprawka jest oznaczona jako `user_provided_correction`, a nie jako zweryfikowany fakt.
 - Pamięć jest izolowana profilem; nie miesza korekt między profilami.
 - Referencja odpowiedzi jest sprawdzana względem aktywnego rekordu `tool_result` w tej samej sesji.
-- Konflikt wymaga jawnego rozstrzygnięcia.
+- Kolejna, jawnie zapisana korekta zastępuje wcześniejszą wersję; nie ma automatycznego rozstrzygania podobnych pytań.
 - Nie zmieniono wag, checkpointów ani konfiguracji treningu.
 - Nie uruchomiono automatycznego treningu. To pamięć korekt i ich ponowne wykorzystanie, nie trening modelu.
 - Odpowiedzi z żądaniem samoweryfikacji nie otrzymują formularza korekty.
 
 ## Zmienione i dodane pliki
 
-- `tsi_general/answer_feedback.py` — trwały magazyn korekt, dopasowanie dokładnego pytania, obsługa konfliktów i rozstrzyganie.
+- `tsi_general/answer_feedback.py` — trwały magazyn korekt, dopasowanie dokładnego pytania, odczyt dokładnego pytania i wybór najnowszej jawnej poprawki.
 - `tsi_general/context_memory.py` — zwracanie referencji wersji zapisanej odpowiedzi.
 - `tsi_general/assistant.py` — odczyt zatwierdzonej korekty przed zwykłym routingiem.
 - `tsi_general/server.py` — endpoint `/api/feedback`, kontrola pochodzenia referencji i fallback rejestracji odpowiedzi dla ścieżek wcześniejszego powrotu.
 - `tsi_general/web/index.html` — formularz poprawki przy odpowiedzi oraz wybór przy konflikcie.
-- `tsi_general/tests/test_answer_feedback.py` — testy izolacji profili, ścisłego dopasowania, konfliktów, rozstrzygnięcia i walidacji referencji.
+- `tsi_general/tests/test_answer_feedback.py` — testy izolacji profili, ścisłego dopasowania, najnowszej poprawki, integracji z Assistant.handle i walidacji referencji.
 - `.github/workflows/tsi-answer-feedback.yml` — izolowany workflow testowy dla tej funkcji.
 
 ## Weryfikacja
@@ -47,7 +47,7 @@ Dodano brakujący, jawny cykl korekty odpowiedzi, wykorzystujący istniejący ma
 
 ## Następny etap
 
-1. Uruchomić izolowany test unittest w środowisku repozytorium i sprawdzić wynik GitHub Actions.
+1. Potwierdzić zielony wynik izolowanego unittest w GitHub Actions.
 2. Przeprowadzić test HTTP na lokalnym pakiecie: odpowiedź → zapis poprawki → nowa rozmowa w tym samym profilu → ponowne identyczne pytanie → odczyt poprawki.
 3. Dodać test, że pytanie podobne, ale nieidentyczne, nie dostaje starej korekty.
 4. Dopiero po stabilnym cyklu ocenić osobny mechanizm uczenia readoutu na izolowanej kopii i zbiorze hold-out.
