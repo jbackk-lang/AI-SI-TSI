@@ -91,7 +91,7 @@ jobs:
           existing = collections.defaultdict(list)
           raw = subprocess.check_output(['git', 'ls-tree', '-r', 'HEAD'])
           for line in raw.splitlines():
-              meta, raw_path = line.split(b'\\t', 1)
+              meta, raw_path = line.split(bytes([9]), 1)
               mode, kind, sha = meta.decode().split()
               path = raw_path.decode()
               if kind != 'blob' or not path.endswith('.py'):
@@ -145,7 +145,7 @@ jobs:
           lines += ['', '## Recovered modules without same-basename counterpart', '']
           lines += [f'- `{p}`' for p in missing[:400]]
           out = repo / 'recovered/TSI14_REPO_COMPARISON.md'
-          out.write_text('\\n'.join(lines) + '\\n', encoding='utf-8')
+          out.write_text(chr(10).join(lines) + chr(10), encoding='utf-8')
           print(f'REPO_COMPARE recovered_py={len(source_files)} exact={len(exact)} divergent={len(divergent)} missing={len(missing)}')
           PY
       - name: Commit extracted source snapshot
