@@ -2,7 +2,6 @@
 
 These records are personal feedback, not verified facts and never change model weights.
 """
-import hashlib
 import json
 import re
 import unicodedata
