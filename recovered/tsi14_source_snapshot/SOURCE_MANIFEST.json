@@ -1,0 +1,3158 @@
+{
+  "source": "verified six-volume TSI archive",
+  "archive_test": "7z test passed",
+  "extraction": "7z extraction passed",
+  "selection": "Python, Markdown and text source/docs only; no datasets, model checkpoints, logs, databases or binaries",
+  "files": [
+    {
+      "path": "TSI/answer_resolution.py",
+      "bytes": 6636,
+      "sha256": "3a82469605ffb557a9777b69b3a605d78841fff9ed179d72fab94390859aaacd"
+    },
+    {
+      "path": "TSI/answer_roles.py",
+      "bytes": 8650,
+      "sha256": "6b9328655d334510abdbe44be988e1b5262e8211005f4d3daa539ebed47ee846"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/adaptive_conversation_context.py",
+      "bytes": 3311,
+      "sha256": "37b77d184621aa55a7ad3660b3982a83f86d7b3f64fb51c8e918a64948365c8f"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/cross_attention_decoder.py",
+      "bytes": 1963,
+      "sha256": "7de45ed0ecdc2b5b6dfd7b6c61378c74404bde2a551fc46c3181457c59ac67d6"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/definition_matrix_dual.py",
+      "bytes": 8095,
+      "sha256": "f687b771b5e66fe572fd0175b9f9ac311189270588e52d43de05f0208e6e97a9"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/direct_decoder_runtime.py",
+      "bytes": 6834,
+      "sha256": "ea7edc1a2495a21097810374370be9731b9187239e012234287e2e563cc62c9e"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/dual_core.py",
+      "bytes": 5658,
+      "sha256": "28a66a3361dd7b3f4595169b579544735e521397dfc38c4088a710c56343426c"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/fact_answer_rubric.py",
+      "bytes": 2374,
+      "sha256": "7e1f756eeb6ad4f85d87bacf9261828b53cfb4efa3d179bc46eac9e184c91a22"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/frozen_gate_reference.py",
+      "bytes": 1441,
+      "sha256": "e99feda0349c29c380dce991623804e5deb99323cf18b7a29e875968c2f34e8f"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/full_text_source.py",
+      "bytes": 10114,
+      "sha256": "a9d4590b5c1da7f59b4f97299db541392f89e73757b22e8f2217070a50e0b745"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/hybrid_memory.py",
+      "bytes": 5912,
+      "sha256": "7a25d6f81c497253b73df195d16248b0dd08a115eb7376e570087fe8a8d96333"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/integrated_logic_runtime.py",
+      "bytes": 1278,
+      "sha256": "509b0f419bf337d1e2b605135c8a3c4dad066476e166e242ca77ee49a99e3b83"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/joint_core.py",
+      "bytes": 3264,
+      "sha256": "b7b6d6aa05ba8f03c714b1b1e74be120d9ce00ee6c5a84dfdbc95e74feab9333"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/joint_source.py",
+      "bytes": 3289,
+      "sha256": "2a04475ef2482c32feb553e1f64f55db3bd1bce4adfac2098f1f7f967731a92f"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/learned_logic_kernel.py",
+      "bytes": 3732,
+      "sha256": "20415e5d8345ba3005dcdba6d263ebe5de2d73646a85e19045027c48c03673ed"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/learned_logic_reader.py",
+      "bytes": 2656,
+      "sha256": "68952daf69c2eac7e4e0c52e41c20e78dde121d908c724868abc24bbd58572fe"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/logic_frame_joint.py",
+      "bytes": 2951,
+      "sha256": "b61abb00380587c74147104410da39f96d50b360dfd568bb5e7492c46f1fa473"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/logic_operator_joint.py",
+      "bytes": 4316,
+      "sha256": "86791e6f188521b9eeaca8b439b19b7316b087953d8184eca39fa05a3e21a04c"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/logic_reference.py",
+      "bytes": 2727,
+      "sha256": "60b2beac7164a85e3172a8a4d50b397537fcd857e4c09a8beb528ea6db6f28ce"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/logic_student_joint.py",
+      "bytes": 3277,
+      "sha256": "36fc76428355f73c82610f5092a60a3038fb909fd7592747d0769ad7af9ff42d"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/logic_weight_guard.py",
+      "bytes": 1455,
+      "sha256": "9747e58af5071ff911dd0f3463f17a6cd0927d48c2835918c839106d1d320f5c"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/logical_rehearsal_cases.py",
+      "bytes": 6243,
+      "sha256": "3cf6946c02352db23fd6d0973b629fcb90c403d1c0e51ad5efdde5c32d211ff8"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/math_context_joint.py",
+      "bytes": 2048,
+      "sha256": "7fbb4d9830388e7016c7600cdfaf2750beaa0cd89f80f2b55e01359f7d369554"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/math_student_joint.py",
+      "bytes": 2536,
+      "sha256": "0a7b2558bd2a2db83db1ead4a2e723f6a39e1e3a59354b7a1563e333515dd990"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/native_generator.py",
+      "bytes": 2380,
+      "sha256": "d08054742e1be0167373569b2e373ef595258b3ab666c5fe35556edd6ca28a73"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/packed_conversation_memory.py",
+      "bytes": 2952,
+      "sha256": "0f2aa8acba9c52aab340aa80e7fc5eddacfd83293391770823a57239c2623282"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/question_matrix_dual.py",
+      "bytes": 11200,
+      "sha256": "ebaa284d16c854f16b5ded4381b1e31c56a173fc8a2901c1f1f021561d7286a5"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/reference_checked_runtime.py",
+      "bytes": 3469,
+      "sha256": "606538ea9e655bed49b75d2a527e6b8793722ddf3d99e95fc0bf2fbad8d3d1f2"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/rehearsed_joint.py",
+      "bytes": 1364,
+      "sha256": "f40f11e3781db7d5e7f5b1959e52a8afc5b28ba43f2a581a4b42341262c3800c"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/research_model_runtime.py",
+      "bytes": 3443,
+      "sha256": "132dd6cdffe4b8633fd0b5bcfd2af770f7fd648c56a856ba3f3ab6727ad736f1"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/schema_readout.py",
+      "bytes": 1970,
+      "sha256": "a8e3543dbbc958fdceac460fadc8be9aa075badb21a873bbf18f010d03cc5b76"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/sentence_boundaries.py",
+      "bytes": 1825,
+      "sha256": "da44bddb4d102d9a4223faebe2abe61d1fb9156bae022f2b7866d1b60c9e22b5"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/source_learning_joint.py",
+      "bytes": 1098,
+      "sha256": "15480cd63e5626593712325b3eeae0951effc645e0081d46531361365802b0c5"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/source_role_groups.py",
+      "bytes": 867,
+      "sha256": "5fe595496f8861580cccb6a7272af359102cd3659c1e56fc3533b87d1935744a"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/source_spans.py",
+      "bytes": 221,
+      "sha256": "81a69ae7e99e4815ba26baebf387099b4bbb2deac1753b25b88468f9e51bb5aa"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/synchronized_dual.py",
+      "bytes": 2228,
+      "sha256": "b2aa04abaf84a4aeaabc46ced1ff2a6f931fff7271abf46742122144d06acddc"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/ternary_memory_decoder.py",
+      "bytes": 1816,
+      "sha256": "6358ad48fcd52b1481e49775aa1b4169abe6f4db0de9f04d37cc9258191d4ee9"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/ternary_memory_word.py",
+      "bytes": 2221,
+      "sha256": "7b0ed030954fe3fff2a5a3f2362b8b9b18c777ff602b9cfb08ccb4b0169f840b"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/ternary_readout_decoder.py",
+      "bytes": 2315,
+      "sha256": "553ced3226e86ebded1b86c7484b75d3234d0d462c4983424378e32062b5832b"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/timdr_constrained_decoding.py",
+      "bytes": 3725,
+      "sha256": "4c080fd52475c668d7e93da4e13650d4d62a34ed9fec1bead695cb10dfc072ec"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/timdr_dynamic_context.py",
+      "bytes": 4939,
+      "sha256": "9b8f697140ca005e902e1e00735ad0739f62e6d482a755c86ddd9b892197730e"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/timdr_echo_memory.py",
+      "bytes": 2800,
+      "sha256": "3e17f661ff0b01201ed5cd071961450e7f2bbccb374f33701b999e8f71db0864"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/timdr_language.py",
+      "bytes": 16152,
+      "sha256": "b61b4f241377ab1780a6e73b4c05e0dd923ab9c0fd1ecb4fbf4bfc0c780d1216"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/tsi_shared/__init__.py",
+      "bytes": 173,
+      "sha256": "2024b4f053cb97ac6be86b78387e349d08d6b77d27197ad036931ed3924d671f"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/tsi_shared/__main__.py",
+      "bytes": 2020,
+      "sha256": "66ac9f6ff20f3618afd3bbef1592a91540b9ed43a01d58ad2881c35503eeb102"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/tsi_shared/adapters.py",
+      "bytes": 1328,
+      "sha256": "2061e3a0326ee6eeb9584ac205876886efce58a5287845646b0e46a8f4c37a38"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/tsi_shared/core.py",
+      "bytes": 10647,
+      "sha256": "13f348effa11c746f2d753de3d1bfbd8cab7758a4784b06d69efeb9839509e76"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/tsi_shared/evidence.py",
+      "bytes": 4672,
+      "sha256": "e03106feca844a4a2be3867804ea38aeac9ee407dcf729a686edc5848437f33e"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/tsi_shared/evidence_model.py",
+      "bytes": 668,
+      "sha256": "bbe233abee05b2258597a1f1dcb29b1e63d357b79a2e1afb090bb8334e3f97b5"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/tsi_shared/fused_native/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/tsi_shared/fused_native/language.py",
+      "bytes": 2132,
+      "sha256": "dfa4b5bfa7451a3510df2a23f0bb61d93739ac482fd671caa9429b80538795ab"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/tsi_shared/fused_native/network.py",
+      "bytes": 3077,
+      "sha256": "f910dfc29b272f863c99b890e2e4bec786f8855d32dc3c3759233fb9903d0ed6"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/tsi_shared/fused_native/word_attention.py",
+      "bytes": 1367,
+      "sha256": "aff6904e8a90aab8df01cf5af257813fe7b9b3ac3fae430ef9d4982b1a309a6b"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/tsi_shared/fused_native/word_context_expansion.py",
+      "bytes": 2551,
+      "sha256": "ef5c9163edb3fa3c090003e4fce0bfdff6433031dc56543b396738377157f196"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/tsi_shared/fused_native/word_language.py",
+      "bytes": 3156,
+      "sha256": "ab7ad0f9b9ca313b3e1816dee136d0f0c9d549599bbafd1a3a38d3b8f3a574b7"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/tsi_shared/fused_native/word_lexical_attention.py",
+      "bytes": 1476,
+      "sha256": "3749116032bed5eadcc4cd98adc5dfc19095ab6a2e0234cf016153337b366746"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/tsi_shared/fused_native/word_vector_geometry_core.py",
+      "bytes": 1226,
+      "sha256": "4f12e9f21d50100cb1d5efc651f1ba834543bfc38c6e9816555835e5e0d02ab2"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/tsi_shared/goal_tools.py",
+      "bytes": 5030,
+      "sha256": "5d2c4d0bd1e72fa30f4cb74d0f50e3e97af47dce44ebca6c426e925b71746ff4"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/tsi_shared/hardware.py",
+      "bytes": 3574,
+      "sha256": "2e98c5da5c6348c3a06e4660102c403f52d58608ba4d1ec4f9056dd336369835"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/tsi_shared/local_tools.py",
+      "bytes": 2882,
+      "sha256": "c7d5a5a8e1527f24c9de5c945d438581988e938dcd38e0c9bff6969e3fed1b83"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/tsi_shared/matrix_schema.py",
+      "bytes": 2306,
+      "sha256": "669901f96a23e76c57694bb3f24d3b15f0916ed21383aea7f4732dae2dce1e89"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/tsi_shared/planner.py",
+      "bytes": 14187,
+      "sha256": "64a43468e54d9c479f023af11f2b6d9ce06c05bca4c5ece5c1d312bffe79f42d"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/tsi_shared/roles.py",
+      "bytes": 2757,
+      "sha256": "ab7f5085618a27680e39bd58dfe5699b57dc7ee204417ed6757e743eff4c0f71"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/tsi_shared/tasks.py",
+      "bytes": 5417,
+      "sha256": "ee9bc1dded9846a750a560ef98b2c9a8c3fc57e2a16bcfb3af5a269133e3f892"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/tsi_shared/timdr_transformer.py",
+      "bytes": 6114,
+      "sha256": "61660f9668a5f7188fd78b47d032d1689a8c8b17f425452e05b4ea0793845055"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/tsi_shared/unified.py",
+      "bytes": 4926,
+      "sha256": "fb62296f0339b9d92f4239262d224ae52f528776a2e502031af1f00e6a7916c7"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/tsi_shared/workflow.py",
+      "bytes": 10369,
+      "sha256": "c69caeefce0214466d24c34a4c2f6ad0498e63335d5d3892991f352e5436b4ce"
+    },
+    {
+      "path": "TSI/artifacts/truth_readout/code/tsi_shared/workflow_checks.py",
+      "bytes": 1973,
+      "sha256": "cb1adf2c10ea00e3be45b4cbac4190db75ae09bc4bede81c60fdb27d014f70d7"
+    },
+    {
+      "path": "TSI/assistant.py",
+      "bytes": 32345,
+      "sha256": "ef0b6c586ffbd0c423c33264cd17ebcf2e1f1c62702b85cc7bcda5c8715f7033"
+    },
+    {
+      "path": "TSI/audit_intent.py",
+      "bytes": 1953,
+      "sha256": "109d1d6309b5d7405b7bc73bd55ba26e421da7bdb69755249c3d8097a9a4b253"
+    },
+    {
+      "path": "TSI/case_frame_parser.py",
+      "bytes": 9670,
+      "sha256": "22816a24e1bc3258f89f29c85f1aea19032acdb71cc7afb60732a169c938c7fe"
+    },
+    {
+      "path": "TSI/command_reader.py",
+      "bytes": 1201,
+      "sha256": "adb04bd28b7a9ff9fa090683195600dd1b2ccd8b79e082836564db2797a6c3c6"
+    },
+    {
+      "path": "TSI/compound_context.py",
+      "bytes": 4372,
+      "sha256": "99c8dcf8477d56fe22eddd89b912a9eaa393db046924d2ccef91d4fd8a185cae"
+    },
+    {
+      "path": "TSI/compound_math.py",
+      "bytes": 37173,
+      "sha256": "88276c41fdc2068fdb81e8cbc7503d9b79946b42940986335abdb18ca73f1014"
+    },
+    {
+      "path": "TSI/compound_sentence_matrix.py",
+      "bytes": 6184,
+      "sha256": "6b8bdbf41630cb33915478f523183cb610c8486d37099ac3b565df7914b23e28"
+    },
+    {
+      "path": "TSI/context_causal.py",
+      "bytes": 11624,
+      "sha256": "0689741828310ccd08e13bc91d441cc3844fe09b51cb332897bd6e1c9900b26c"
+    },
+    {
+      "path": "TSI/context_memory.py",
+      "bytes": 6897,
+      "sha256": "b3a769e53a096ded3873ac1ab2fd840666c76304bb7a3bab2811553860f411a2"
+    },
+    {
+      "path": "TSI/context_reader_service.py",
+      "bytes": 7262,
+      "sha256": "936cc74108db2ac3c3684c63b5430397ecd63f08c6b61ba37a1751ab071b1d51"
+    },
+    {
+      "path": "TSI/context_turns.py",
+      "bytes": 6402,
+      "sha256": "53911b8e96725f4bcaa84caae1c2086951119109644e3bc5259c010b665583fe"
+    },
+    {
+      "path": "TSI/conversation_control.py",
+      "bytes": 2183,
+      "sha256": "247111098495a05dc5baffb3fe23f9cc0f9301c1e0af8076fa1c82bdd353667a"
+    },
+    {
+      "path": "TSI/conversation_encoder.py",
+      "bytes": 2722,
+      "sha256": "7d2413ad1281a515f1f0484850a3288ccad70e0d99f26f028cfc50bc4b776008"
+    },
+    {
+      "path": "TSI/conversation_intents.py",
+      "bytes": 1835,
+      "sha256": "02d8d32f55e52284c9ea7ffce9924efaa752f9735fc3d7e25a0f7d4c0bee3422"
+    },
+    {
+      "path": "TSI/copular_clause.py",
+      "bytes": 1631,
+      "sha256": "e6ed86e3ad9bd1ef13c2bc68402d2b7df6f105e5af531c595b61d2fb63af0092"
+    },
+    {
+      "path": "TSI/courtesy.py",
+      "bytes": 2006,
+      "sha256": "92ee77ad81287a15dd78fbe9c57ce62328724cd2e2af65a983c2d7d9d8bf9881"
+    },
+    {
+      "path": "TSI/definition_facts.py",
+      "bytes": 3409,
+      "sha256": "5499f8cf4065708339eea3d8bd4b199ec2f5c195d89b97cc7b3a3dd8f830d98d"
+    },
+    {
+      "path": "TSI/dialogue_intent.py",
+      "bytes": 1136,
+      "sha256": "ebb6387aa7b64dc10f695cdf82bb1896a010312c938b77b3cbc047a9316a0550"
+    },
+    {
+      "path": "TSI/dialogue_policy.py",
+      "bytes": 3505,
+      "sha256": "70abafcba6bcbea1c124eba64b4cb78fcb9de13039d82626625431f5805318aa"
+    },
+    {
+      "path": "TSI/dialogue_service.py",
+      "bytes": 27397,
+      "sha256": "f30463195abb5077e115ccda77e8723257f0a3128b744db30b1d278e06435024"
+    },
+    {
+      "path": "TSI/dictionary_inquiry.py",
+      "bytes": 2387,
+      "sha256": "32e24411e33036e487287fdbce3cc5b8c64871df8b393ee74fa9604b3d654f07"
+    },
+    {
+      "path": "TSI/docs/licenses/morfeusz/LICENSE-MORFEUSZ-SGJP.txt",
+      "bytes": 1828,
+      "sha256": "4439e58864462a9979cc701879aada61be78d221c37463892d55fe3578623bb4"
+    },
+    {
+      "path": "TSI/document_extract.py",
+      "bytes": 3099,
+      "sha256": "c7e64ba4a7c7ee43e7335c7058f6054ec007862906b2796da4a899b4a361415e"
+    },
+    {
+      "path": "TSI/document_material.py",
+      "bytes": 5693,
+      "sha256": "f6c958288fb9971aa67dbf54fdddbaf5caccfaddb358144b5d76532754a7c8f2"
+    },
+    {
+      "path": "TSI/document_math.py",
+      "bytes": 1254,
+      "sha256": "4f99d59c3f5f15f84ea6ab6dca9c1c2718d9fe92e1fe25951878c3d0e616dd83"
+    },
+    {
+      "path": "TSI/document_worker.py",
+      "bytes": 1785,
+      "sha256": "b293ced8c954846d208af51bd2c2792815a56702054c8d862dbe949c21c4fdb1"
+    },
+    {
+      "path": "TSI/engine_worker.py",
+      "bytes": 3006,
+      "sha256": "656dd21f9575904f6cf8feb6db110267b0db2985314208e8b82a9231df7d5827"
+    },
+    {
+      "path": "TSI/english_context.py",
+      "bytes": 4534,
+      "sha256": "74799cb88e82ccf1ab06564b301b00cbd2ff081821f848c4e2335a50efe1fb1c"
+    },
+    {
+      "path": "TSI/english_lexicon.py",
+      "bytes": 2768,
+      "sha256": "38d56f00e5a628a7c3d3d79f07fb0ce59bc14b621ed03e80f9f78e9db32a4934"
+    },
+    {
+      "path": "TSI/evidence_search.py",
+      "bytes": 565,
+      "sha256": "c52d2b5bff1f38417e1f0bd45dacef615964b97cbe98114fe916a0652c34c34e"
+    },
+    {
+      "path": "TSI/gf_sentence.py",
+      "bytes": 43689,
+      "sha256": "81f8e94b0c3a6f0cfad24651dc3d7b0438ea1213a0604d3537364d2092083031"
+    },
+    {
+      "path": "TSI/grammar_matrices.py",
+      "bytes": 4231,
+      "sha256": "6ad3d3a4bde1d2c8c91152a1a0be1da185557646a052c54adf0dfe93b9962647"
+    },
+    {
+      "path": "TSI/grounded_sentence_service.py",
+      "bytes": 11365,
+      "sha256": "a320e1f170b9a04881ad793292888d94d4e256c28a766c0779939b3ccc32d9c6"
+    },
+    {
+      "path": "TSI/integrated_math/code/manager/vendor/sacremoses-0.1.1.dist-info/LICENSE",
+      "bytes": 1066,
+      "sha256": "efe03a5e303b216ad2008b100da2ac2fbe6aa3ca442f2cfb931227f996fd2ebe"
+    },
+    {
+      "path": "TSI/integrated_math/code/math_validator/LICENSE",
+      "bytes": 1070,
+      "sha256": "78819e6ccc4b357ea856d795d25aec25d7712b35c12901b83ff6aceaec41d590"
+    },
+    {
+      "path": "TSI/integrated_math/code/math_validator/LICENSE.txt",
+      "bytes": 148,
+      "sha256": "04df07fa4b324172ac6cd44f8a740ba1456e3c70d6d9c78609f3f6ae1c920dd6"
+    },
+    {
+      "path": "TSI/knowledge_service.py",
+      "bytes": 11079,
+      "sha256": "e4eb1fc1f339582ac126cafd541fe0d8c61ecfa0c7dea33eaa754fe9f051cba5"
+    },
+    {
+      "path": "TSI/language_constraints.py",
+      "bytes": 2411,
+      "sha256": "dbfc4210eff33cb55ef0f87558865839ab9c979949e55c5b1a79af3bfcd97574"
+    },
+    {
+      "path": "TSI/language_service.py",
+      "bytes": 2665,
+      "sha256": "9dec01ad73e5df462bc43a8a1de1f0ad42fb914ff6fd4281a4481835fddf1697"
+    },
+    {
+      "path": "TSI/launcher.py",
+      "bytes": 1575,
+      "sha256": "2ba06f3fd1eed7b4b8a53b37e08df6e245d04d6f1b0865d96c18e7e2ceb5b097"
+    },
+    {
+      "path": "TSI/learned_conversation.py",
+      "bytes": 5900,
+      "sha256": "9d7d4142d463aef335573163e966281992a008bcade31b1b9ca9f250216a05ea"
+    },
+    {
+      "path": "TSI/learned_logic_kernel.py",
+      "bytes": 3732,
+      "sha256": "20415e5d8345ba3005dcdba6d263ebe5de2d73646a85e19045027c48c03673ed"
+    },
+    {
+      "path": "TSI/learned_logic_reader.py",
+      "bytes": 2614,
+      "sha256": "53996e43348727b9dc3f5e2b044f2b179161d921f396273e875a8d7730fb635a"
+    },
+    {
+      "path": "TSI/learned_logic_service.py",
+      "bytes": 3417,
+      "sha256": "42844d0831ade8d71e3a9bdf617c24a65fcafdba757103f3140fa6502cfa3750"
+    },
+    {
+      "path": "TSI/lesson_reader.py",
+      "bytes": 4216,
+      "sha256": "54a62b0cb1ab78b5cebb8f95d14bc0bc7668473b0afb71cfc2462e1b850c439b"
+    },
+    {
+      "path": "TSI/lexicon_service.py",
+      "bytes": 8299,
+      "sha256": "7fc2d2a8290abbec6851897f75c4d28c45719778f08d2eca24d1611ba4543343"
+    },
+    {
+      "path": "TSI/linguistic_entity_context.py",
+      "bytes": 1488,
+      "sha256": "6b8a065cc666cbf42e63e8372d81f39a793cb94afc75ed61164d74720605c285"
+    },
+    {
+      "path": "TSI/math_request_tools.py",
+      "bytes": 9330,
+      "sha256": "ff7cd50ff755fc1148e6b130dcea8140299445970269588fa538c97f6a2465a5"
+    },
+    {
+      "path": "TSI/meaning_network.py",
+      "bytes": 3417,
+      "sha256": "fbd6ace94536fedac96503b2f6c3f4171e71fd0e2ae0f2ef6b4dd8846faf920e"
+    },
+    {
+      "path": "TSI/meaning_solver.py",
+      "bytes": 9172,
+      "sha256": "9f06af8a2779043388d63cd260a7256fbdfea52380c6ed96357dbd5803ce6a48"
+    },
+    {
+      "path": "TSI/memory_incubator.py",
+      "bytes": 22065,
+      "sha256": "1016bd7e6104c3e5fb4d32d0e8ed036695f87167834e6e1c22982d2dda2c0982"
+    },
+    {
+      "path": "TSI/memory_incubator_service.py",
+      "bytes": 17153,
+      "sha256": "4ce154bc10342ca9820dc0f6dfcce2fd452a9bac0958d75a113c2fdddacc983e"
+    },
+    {
+      "path": "TSI/muz_pdf_reader.py",
+      "bytes": 1365,
+      "sha256": "c1f9445b9c70db3dd24f5c0fb60fcbf374cc85edef50c1f8096fce6d03972af2"
+    },
+    {
+      "path": "TSI/new_word_buffer.py",
+      "bytes": 9096,
+      "sha256": "8ea0e269de3c596c28bd1291f8c81f5bccdc4a783c38fe495ed016a4a343762f"
+    },
+    {
+      "path": "TSI/number_words.py",
+      "bytes": 3391,
+      "sha256": "61ac2d582f13916d36aa1209161bb31f188454c51e99c04f900cb035ad394822"
+    },
+    {
+      "path": "TSI/offline_dictionary.py",
+      "bytes": 5431,
+      "sha256": "055e508454ed48cd69a76852049eb54f342b086f8501a52a92d057aee631daa4"
+    },
+    {
+      "path": "TSI/operand_base.py",
+      "bytes": 4434,
+      "sha256": "f8bd2698c3acb5894c04b913147b47f64aeda89b2c8a91684d7065781d0dd239"
+    },
+    {
+      "path": "TSI/operand_reader.py",
+      "bytes": 4060,
+      "sha256": "f6b9bb36c34ad6ba5331f63fa4bd2416205e703592edcb45780cf9027adfd189"
+    },
+    {
+      "path": "TSI/plan_reader.py",
+      "bytes": 3585,
+      "sha256": "2d2bb4ce8dea758412998fffa4154c3275f0ada495a815e20512f7da1a0d9faa"
+    },
+    {
+      "path": "TSI/polish_matrices.py",
+      "bytes": 6753,
+      "sha256": "0fd217ec3018f15c96470f42972f5e96e381de413419edef5cf38760bf965940"
+    },
+    {
+      "path": "TSI/problem_frames.py",
+      "bytes": 15624,
+      "sha256": "7f1573cf8b9a8b3ab4378cc7f152174854d89d3670cff54585ce9e2cfda886dc"
+    },
+    {
+      "path": "TSI/quantity_relation_matrix.py",
+      "bytes": 4067,
+      "sha256": "1badead325f0d82e5ef684b413046fbaad247cdd76f311ef76144649ffa435d4"
+    },
+    {
+      "path": "TSI/quantized_dialogue.py",
+      "bytes": 2429,
+      "sha256": "71b20ba451d2939174dc6d1cfac5a16659aa01756ad06dd64b8ee87642f4c5c5"
+    },
+    {
+      "path": "TSI/request_contract.py",
+      "bytes": 9849,
+      "sha256": "1d2274a2f2d5c4437751357edd6905547f07e2ea7f0dc81a30ae541ee2f02306"
+    },
+    {
+      "path": "TSI/request_reader.py",
+      "bytes": 5943,
+      "sha256": "f2719569ded570923533bb726e437fa22a315dcc1569385ad2d09b6876175772"
+    },
+    {
+      "path": "TSI/response_language.py",
+      "bytes": 7718,
+      "sha256": "1de7ce5916b606404cee3ec4bee6bf8066014ce32401ee8a09232a3db5e6a6d7"
+    },
+    {
+      "path": "TSI/self_validation.py",
+      "bytes": 5581,
+      "sha256": "55fcadedebb31cf9aabb20102e8d049cc2d3dfa1162baaadf4da5fd3d70b3809"
+    },
+    {
+      "path": "TSI/sentence_boundaries.py",
+      "bytes": 1787,
+      "sha256": "2f0e9de2f54b67d633b4b99092303de8e9463cd40ea7729193ec66b8fe2cf3ab"
+    },
+    {
+      "path": "TSI/sentence_composer.py",
+      "bytes": 7002,
+      "sha256": "071b48bbaa46adfd0809036fc753b7d860eed863416fb7a5c8edc79d8b568942"
+    },
+    {
+      "path": "TSI/server.py",
+      "bytes": 9898,
+      "sha256": "6aa802042abdfca77b03ded055457621deb523df52bde91ae8a10075b9363e99"
+    },
+    {
+      "path": "TSI/shared_math_intent.py",
+      "bytes": 1126,
+      "sha256": "573b461061ff3cf7e0d207225cbcbabedcd429067fa2e9845b4e1ef18ae89c1c"
+    },
+    {
+      "path": "TSI/signal_analysis.py",
+      "bytes": 14416,
+      "sha256": "00c01f37e3a9a04e42b26ae4ec860dafb791a117ca2630a90fc2aca236263bdc"
+    },
+    {
+      "path": "TSI/signal_audio.py",
+      "bytes": 7467,
+      "sha256": "62201003de5fd03de7afcbdc1c24d28c0cb6e16d835f660a72775cc395c547fb"
+    },
+    {
+      "path": "TSI/signal_field.py",
+      "bytes": 16643,
+      "sha256": "a5e83018f47ae0a6b25a7385fb53521b0e42ff1a65ebe7477f2ea94d0fb2cd87"
+    },
+    {
+      "path": "TSI/skill_head.py",
+      "bytes": 1976,
+      "sha256": "79bda869d3140c0318e4bd60dfa1272a3b109848c0e6e1deccc190be15854e2b"
+    },
+    {
+      "path": "TSI/skills_service.py",
+      "bytes": 7394,
+      "sha256": "c4d85016283bc5a148ed2cec30356280e453b729746e321f3a83551562e44b67"
+    },
+    {
+      "path": "TSI/store.py",
+      "bytes": 3496,
+      "sha256": "d40269ae446c814870d096d94e767de30668369d292e5002fe6ae249f8aa6f0e"
+    },
+    {
+      "path": "TSI/symbolic_functions.py",
+      "bytes": 6405,
+      "sha256": "d37d47b959b30607c269fcf903353b3fffee221f6bb50289c531eb12f8a7c98a"
+    },
+    {
+      "path": "TSI/timdr_constrained_decoding.py",
+      "bytes": 3656,
+      "sha256": "612d1dfe67ab01e30ffaeff7f308d854b6ac0607e78e857563fd7450ba027211"
+    },
+    {
+      "path": "TSI/timdr_dynamic_context.py",
+      "bytes": 4861,
+      "sha256": "dd6d36abc10ced1e6e7558c4ec1408de2778061abeaec0319260eaba6c4498e1"
+    },
+    {
+      "path": "TSI/timdr_language.py",
+      "bytes": 15894,
+      "sha256": "0c51046e08876bfd4b49bb480eeb6c98ec1e30bbcff0ae96c36c089b8f5f64ed"
+    },
+    {
+      "path": "TSI/timdr_language_observers.py",
+      "bytes": 2766,
+      "sha256": "98d7403f4e2e551a4d1903a08479d004cb88dbaf5f2d4ad30b50814621ecc004"
+    },
+    {
+      "path": "TSI/timdr_language_service.py",
+      "bytes": 2180,
+      "sha256": "1cc6d43c9aeb731e72ae6cbb46697d8db842f38c7782376299d4948e4e2795d6"
+    },
+    {
+      "path": "TSI/timdr_phrase_controller.py",
+      "bytes": 2150,
+      "sha256": "24cc58b4656805f2e10f934deb633be467456bc3def45e55dc22144c06ac2cc0"
+    },
+    {
+      "path": "TSI/timdr_transformer.py",
+      "bytes": 6114,
+      "sha256": "61660f9668a5f7188fd78b47d032d1689a8c8b17f425452e05b4ea0793845055"
+    },
+    {
+      "path": "TSI/time_matrix.py",
+      "bytes": 4489,
+      "sha256": "17959e71f4cae5a33e23c7d00c7e3a01be761b09f9e93ee53f0d1088ce8d3494"
+    },
+    {
+      "path": "TSI/topic_lessons.py",
+      "bytes": 4085,
+      "sha256": "7a2f30b591f15865669c6cb33eb1f45d6af75c1f3bef35a69216aeb5635e2f94"
+    },
+    {
+      "path": "TSI/training/controlled-dialogue-2026-10-22/dialogue_readout.py",
+      "bytes": 1452,
+      "sha256": "f7bb5e50aa28b747ef13d6fdaf49b8dd854fc16cf25baf0f361618cc06dbec9c"
+    },
+    {
+      "path": "TSI/training/controlled-dialogue-2026-10-22/learning_controller.py",
+      "bytes": 1711,
+      "sha256": "5e720fb3b4882f9582f037e431d4382067782795a54be5f7170b27cd92c5cbfa"
+    },
+    {
+      "path": "TSI/training/controlled-dialogue-2026-10-22/README.md",
+      "bytes": 1245,
+      "sha256": "65ce8540c021061bcf2346734b0df81b0676e959bb1020b74e95b362c7b5b9fc"
+    },
+    {
+      "path": "TSI/training/controlled-dialogue-2026-10-22/SOURCE_LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "TSI/training/controlled-dialogue-2026-10-22/SOURCE_README.md",
+      "bytes": 10168,
+      "sha256": "68483ac2fcc2f3f7779f453352363827678070ef35b6d746ccb2ca6958540fff"
+    },
+    {
+      "path": "TSI/training/controlled-dialogue-2026-10-22/train_controlled_dialogue.py",
+      "bytes": 4980,
+      "sha256": "a529bd49a9513b334d4d12ce1ad29a1a664ef1b71b398939270b2c385f9c1e20"
+    },
+    {
+      "path": "TSI/training/controlled-dialogue-2026-10-22/train_dialogue_readout.py",
+      "bytes": 4573,
+      "sha256": "27393613ef0627f3e8b0aaa93c2b686ebcd200811d2c68b8879ee39797bab2d9"
+    },
+    {
+      "path": "TSI/training/dual-core-error-correction-2026-10-21/calibrate_dual_router.py",
+      "bytes": 4140,
+      "sha256": "ce06e8e364d98300993c3b0183b4b9edc428574826ddfe8da9a82fb3b03806f2"
+    },
+    {
+      "path": "TSI/training/dual-core-error-correction-2026-10-21/continue_error_corrector.py",
+      "bytes": 4715,
+      "sha256": "1eb4494077af7b709ef45b93924c421413c99660c687fb8041244646125dd895"
+    },
+    {
+      "path": "TSI/training/dual-core-error-correction-2026-10-21/dual-core-v1/ERROR_HANDOFF.md",
+      "bytes": 1469,
+      "sha256": "1da65a628dddd638e20894f06b750ca98b6deda2046d6eb3d18c822e30ee75ed"
+    },
+    {
+      "path": "TSI/training/dual-core-error-correction-2026-10-21/dual-core-v1/WYNIKI.md",
+      "bytes": 2315,
+      "sha256": "75559cab808e8e2191b617e3b9ad4fa65806c98bf33a2ad64980899ccbe81de7"
+    },
+    {
+      "path": "TSI/training/dual-core-error-correction-2026-10-21/dual-error-correction-v1/WYNIKI.md",
+      "bytes": 1916,
+      "sha256": "8c3bce5e59c399bfa83848cde98b6861d322db79843efa895ec2045108fa5271"
+    },
+    {
+      "path": "TSI/training/dual-core-error-correction-2026-10-21/dual-error-practice-v2/STATUS.md",
+      "bytes": 1131,
+      "sha256": "67f484bd4782ee040d444cbe5f836bb7d85a38a59f6425f3ff0c2d6e36a39533"
+    },
+    {
+      "path": "TSI/training/dual-core-error-correction-2026-10-21/dual-error-practice-v3/WYNIKI.md",
+      "bytes": 2024,
+      "sha256": "c4af8788a8192adbf0466fbcca3c1da0b0a427d9e94c61b568b7344d2592cb20"
+    },
+    {
+      "path": "TSI/training/dual-core-error-correction-2026-10-21/dual-sync-v1/WYNIKI.md",
+      "bytes": 1284,
+      "sha256": "53e30c06e375e42ba8417c6c939b8f5713d09c041784f8acb239fba297f4c1b2"
+    },
+    {
+      "path": "TSI/training/dual-core-error-correction-2026-10-21/dual_core.py",
+      "bytes": 5579,
+      "sha256": "611e1c61990e6d5c3f9f85ce3cc2a4fbcce71dc2ff578c09e5481032bb84fd36"
+    },
+    {
+      "path": "TSI/training/dual-core-error-correction-2026-10-21/eval_dual_core.py",
+      "bytes": 5221,
+      "sha256": "16015fd15b8f0e0c74738cc74b7418f375101923d2abf800903e055f6a1a937a"
+    },
+    {
+      "path": "TSI/training/dual-core-error-correction-2026-10-21/full_text_source.py",
+      "bytes": 8476,
+      "sha256": "911a71fcc5c9e0ebf18a8476742cd5ebb203718b90a8fda1bb3fff9254c0b2d7"
+    },
+    {
+      "path": "TSI/training/dual-core-error-correction-2026-10-21/joint_source.py",
+      "bytes": 3229,
+      "sha256": "54514a04af70602cc28c4bb9ee9883382d5d5658ddd5ea2d601ea74f46bbbf1b"
+    },
+    {
+      "path": "TSI/training/dual-core-error-correction-2026-10-21/native_generator.py",
+      "bytes": 2241,
+      "sha256": "fdb0062b38e498cf84ba4a34a6caccfea7b5ec9977a859f50ef76061aa87cc74"
+    },
+    {
+      "path": "TSI/training/dual-core-error-correction-2026-10-21/source_spans.py",
+      "bytes": 218,
+      "sha256": "536de1fa3a44a3a6fac6928b276b28d60ceb5eec493bbdc36c23078b10cbf71a"
+    },
+    {
+      "path": "TSI/training/dual-core-error-correction-2026-10-21/test_core_synchronization.py",
+      "bytes": 3396,
+      "sha256": "f4ae9bab60f09d7f286b364a84162ff41f4f6af6552ba74ade2daae0c12233e1"
+    },
+    {
+      "path": "TSI/training/dual-core-error-correction-2026-10-21/train_dual_core.py",
+      "bytes": 7994,
+      "sha256": "53fc7eee938ba8e1d86a1f609a4bfff3c34f5896ce21d6319069a223a1a1ff1e"
+    },
+    {
+      "path": "TSI/training/dual-core-error-correction-2026-10-21/train_error_corrector.py",
+      "bytes": 8217,
+      "sha256": "22fefff3d70abb0c8a53a6741c3ecce4d3e5e052bffc19c5c7398597d25d8caf"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/check_full_text.py",
+      "bytes": 3981,
+      "sha256": "446e65a08d21437965625f1bfa1173617a5f4538cb72ea85726c7cdf2d3cfa73"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/check_memory_isolation.py",
+      "bytes": 2072,
+      "sha256": "71a87fb3b1d2389955dc8e2f75dc3b7391b30c72217f2f4b38d62ab591f176c6"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/check_response_plateau.py",
+      "bytes": 1619,
+      "sha256": "ed8f98990358f7a34a71928ef2eeec77b648fad04dded76f0566ef84814441f3"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/check_wave_order.py",
+      "bytes": 2153,
+      "sha256": "9036086685965dcf3d1738c7c6249f0fc7863ddd89410d00027abdf4fbae948a"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/eval_response_peak.py",
+      "bytes": 3490,
+      "sha256": "e4b226aaa897ab6ce2bd9770cc357b59defb32f71f18973e5d93c54c09e71683"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/eval_source_balance.py",
+      "bytes": 4633,
+      "sha256": "45562ce7cb2e05b0e0092e0405df9151c58d9baf63572a1aa2620c66f7c3d478"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/eval_unfrozen_h512_wave.py",
+      "bytes": 6207,
+      "sha256": "72d88584fe29d7d85246335b80122e94058223b07b2856298e79519f03021a78"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/eval_wave_debias.py",
+      "bytes": 3497,
+      "sha256": "d62b977edb34f7ad65b15bdc094470351eae8a3c6347c7bfc855d3c7c514faeb"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/evaluate_full_text.py",
+      "bytes": 2048,
+      "sha256": "93e55f805b377bfea05f3f8d4b0b2146de52322c8e2bfeb66d2621d7a6094137"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/finalize_unfrozen_h512.py",
+      "bytes": 2645,
+      "sha256": "046b7d652300581111e8a31f039ba72be5defa0d1f1b2e3a1fc8fd7212dbc616"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/full-text-v1/GATED_WAVE_PROBE.md",
+      "bytes": 1911,
+      "sha256": "890acc8c27ab7985f8e88ab76e6b222ec0ed08c39b1e663f47106a9645130f3a"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/full-text-v1/SHAKE_PROBE.md",
+      "bytes": 1074,
+      "sha256": "3bf27dceabeb5623bf9a5c490736a19ca38562616b91782a8dacb05f90e0a62d"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/full-text-v1/WYNIKI.md",
+      "bytes": 3885,
+      "sha256": "f7c98abc08d5115b4ebed2a7092a486f706efc689b4bb55ced1b169315d53a24"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/full_text_source.py",
+      "bytes": 8476,
+      "sha256": "911a71fcc5c9e0ebf18a8476742cd5ebb203718b90a8fda1bb3fff9254c0b2d7"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/gated_wave_probe.py",
+      "bytes": 6159,
+      "sha256": "71652c8e0c12baba92c68173970b6e9a218dcfac45ee75d236f947a5eb2c094d"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/joint_source.py",
+      "bytes": 3229,
+      "sha256": "54514a04af70602cc28c4bb9ee9883382d5d5658ddd5ea2d601ea74f46bbbf1b"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/native_generator.py",
+      "bytes": 2241,
+      "sha256": "fdb0062b38e498cf84ba4a34a6caccfea7b5ec9977a859f50ef76061aa87cc74"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/probe_23233.py",
+      "bytes": 1641,
+      "sha256": "f13b117f47df9673911f5d543f794346c2943be0a4b1739a8ec03080c3936864"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/probe_empty_impulses.py",
+      "bytes": 3367,
+      "sha256": "5d66ae212fd31882eabbe7d88d7fb90a09801ded23889754c4e77f3110202714"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/remove_s1_probe.py",
+      "bytes": 4702,
+      "sha256": "604c13521a8a7ffdeabd5b5a82e92835fa786b0d67dec2f57512e8aaddf7de28"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/report_unfrozen_h512_wave.py",
+      "bytes": 5665,
+      "sha256": "4fd7dae0e0b2e0f21c8b0073072bb6415d6251dc5494e84a3b12dc6550a29eff"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/search_pulse_sequences.py",
+      "bytes": 6083,
+      "sha256": "9016c0cc5ef0077daf8840de66d2f9780d13b208757b3afd735ca3cf6912b3cc"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/self_correct_probe.py",
+      "bytes": 2208,
+      "sha256": "571473796890580fca3c86c8223fb5d8fab6bf3322508a05244f88363f9719eb"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/shake_probe.py",
+      "bytes": 4109,
+      "sha256": "5769365921cbc94df6804f24a4492a099d225737ac56e1a1bdca614a96d18231"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/source-balance-v1/PROTOKOL.md",
+      "bytes": 1824,
+      "sha256": "595f69fcb6e9107c9112887714a18d7cbba430597d871a5a807201f8a6c19519"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/source_context.py",
+      "bytes": 2650,
+      "sha256": "298c91bccf138fd4c0588170964658d8d6f07639a44f09313d53726f1c1e031d"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/summarize_wave_learning.py",
+      "bytes": 7515,
+      "sha256": "c7c0de64b17c6682890da35d3760afd9c476e955842f1ef84d6ed9c316c409be"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/sweep_wave_response.py",
+      "bytes": 5930,
+      "sha256": "8d0f9749d5a3df266d65c0e289d39e69dd6f599d0717a8dfc94337bc3bc21561"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/trace_memory_outputs.py",
+      "bytes": 2981,
+      "sha256": "b5eb7c6b6146096b7308d1e731209ad12005c42a311069555619673c8ba58ff9"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/trace_token_writes.py",
+      "bytes": 2024,
+      "sha256": "2b875191a0a7eb1b971ddf83df7f17f8481ee95803f7ea316a89e4a6dc482b7e"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/train_full_text.py",
+      "bytes": 8136,
+      "sha256": "147b28bb943776a37896794537bfb82319d73f4e68ae6b523b6fcfdfdb36c49b"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/train_response_peak.py",
+      "bytes": 4634,
+      "sha256": "b74fda906e948c9dd2af08e8e74b6ff264ea7688c83570f9cd472e91079664b4"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/train_source_balance.py",
+      "bytes": 5625,
+      "sha256": "7a433b3ecd776ba8d7d8a762f9e9795ef188a88a458f22469667e5984e480d76"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/train_unfrozen_h512_wave.py",
+      "bytes": 7290,
+      "sha256": "927d1eb0e182bb3d7f576171d78055c17f7e74f76439a7037b15b7eed55011e5"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/train_wave_debias.py",
+      "bytes": 7685,
+      "sha256": "bceda645a3574078d11dc150015f839249662e6d897192d5ff6a99cc2077ca33"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/tsi-memory-output/check_http.py",
+      "bytes": 1451,
+      "sha256": "6e17fb3cddabe71376a5c615c27b8821763aeff21f6685f19642fe372aa021a1"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/tsi-memory-output/check_http_revisions.py",
+      "bytes": 1651,
+      "sha256": "7f115b15a26e9ba9c5cb94740d11eade0f197ff29c9a8101f82c9a46cb09f0d6"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/tsi-memory-output/check_memory.py",
+      "bytes": 3439,
+      "sha256": "4e550448d52e4cbb17ece7d5bd1cd287c8e7a6ac40b5903fd54239f61042c9df"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/tsi-memory-output/context_memory.py",
+      "bytes": 6845,
+      "sha256": "f9905f6578e3158a59b943be6c759ba94b82cb567649291460fb05c471bbd69a"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/tsi-memory-output/dialogue_service.py",
+      "bytes": 26014,
+      "sha256": "819c308fa8a4cf14db18bafa43802c6289712a0de3ed80ea11b82235e53a6aaf"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/tsi-memory-output/prepare_http_revisions.py",
+      "bytes": 568,
+      "sha256": "9cb96fc595cf7045822c023f6113a847db2311cd5f20c160b6e1cb42fded6e9f"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/unfrozen-h512-wave-resume-v1/WYNIKI.md",
+      "bytes": 4002,
+      "sha256": "f634f80e05acea6a75eb32ff0961dda6ea91f16f8308f605da44296eab697229"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/wave-232-v1/WYNIK.md",
+      "bytes": 1878,
+      "sha256": "73ce62990f7d3a00e5cf209f06955251916b268d2fa30e3aed19d276e58fd0e5"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/wave-learning-summary/WYNIKI.md",
+      "bytes": 3882,
+      "sha256": "0640e503183df7628454764bbed1e10cf2b71d663c75a6e97e84d213a5ddfd53"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/wave-response-v1/STATUS.md",
+      "bytes": 420,
+      "sha256": "f2c575cb391877e0392614f253a78078c64dfcbad58af8bb7f95358d30e7f894"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/wave_232_probe.py",
+      "bytes": 3904,
+      "sha256": "21a1868002d8d9845e637d60c2e5d205776b2a12256997e1a13675ed862ae058"
+    },
+    {
+      "path": "TSI/training/full-text-memory-2026-10-21/wave_search_balanced.py",
+      "bytes": 8942,
+      "sha256": "a6fae216f2460241754b4f44e47a83cdeffd36e863bbdd74fff64feb53019882"
+    },
+    {
+      "path": "TSI/training/joint-core-2026-10-21/code/audit_final_source_variant.py",
+      "bytes": 3754,
+      "sha256": "0249c1d5f2c390d83d3d9bf7b3df7be258e84e1ced9d9b28d99b90ef3c1ece36"
+    },
+    {
+      "path": "TSI/training/joint-core-2026-10-21/code/build_correction_curriculum.py",
+      "bytes": 3338,
+      "sha256": "2a17abefa2d4e8a4e328f3891f74ddc80b814c2da65588f1c7e7f20b38c33010"
+    },
+    {
+      "path": "TSI/training/joint-core-2026-10-21/code/calibrate_final_router.py",
+      "bytes": 5046,
+      "sha256": "d46a257680907c1e78fd6000310058036aa4be1bd5f896316fde030de1d41298"
+    },
+    {
+      "path": "TSI/training/joint-core-2026-10-21/code/calibrate_sync_source_head.py",
+      "bytes": 6889,
+      "sha256": "ec8dc353e39481079e18f5c602aac2f8eab936b5cd5757a42b096f007d730115"
+    },
+    {
+      "path": "TSI/training/joint-core-2026-10-21/code/confirm_synchronized_variant.py",
+      "bytes": 4267,
+      "sha256": "9f736ad50ee80fae913a609bf750952ee7a8e032005ceea163684260449ee772"
+    },
+    {
+      "path": "TSI/training/joint-core-2026-10-21/code/continue_error_corrector.py",
+      "bytes": 4715,
+      "sha256": "1eb4494077af7b709ef45b93924c421413c99660c687fb8041244646125dd895"
+    },
+    {
+      "path": "TSI/training/joint-core-2026-10-21/code/definition_matrix_dual.py",
+      "bytes": 7748,
+      "sha256": "55e04b40e5e20c5c65f78317ef0b3df0bc45aa978d128ee2565132e1255eb90b"
+    },
+    {
+      "path": "TSI/training/joint-core-2026-10-21/code/dual_core.py",
+      "bytes": 5579,
+      "sha256": "611e1c61990e6d5c3f9f85ce3cc2a4fbcce71dc2ff578c09e5481032bb84fd36"
+    },
+    {
+      "path": "TSI/training/joint-core-2026-10-21/code/evaluate_joint_history.py",
+      "bytes": 2446,
+      "sha256": "3ff087158214547578aa809b0b6c7adbf540694d662798e719bdbc03397b0566"
+    },
+    {
+      "path": "TSI/training/joint-core-2026-10-21/code/finish_joint_core.py",
+      "bytes": 8245,
+      "sha256": "0e1a9e6b124fb94062b73ec02d7db3b451818de84b65fd1c54e9a205495505db"
+    },
+    {
+      "path": "TSI/training/joint-core-2026-10-21/code/full_text_source.py",
+      "bytes": 8476,
+      "sha256": "911a71fcc5c9e0ebf18a8476742cd5ebb203718b90a8fda1bb3fff9254c0b2d7"
+    },
+    {
+      "path": "TSI/training/joint-core-2026-10-21/code/joint_core.py",
+      "bytes": 2015,
+      "sha256": "cc840adb202ef9eecd64b2b388060473650aaeeff82ab432fac71b0fd2328f4c"
+    },
+    {
+      "path": "TSI/training/joint-core-2026-10-21/code/joint_source.py",
+      "bytes": 3229,
+      "sha256": "54514a04af70602cc28c4bb9ee9883382d5d5658ddd5ea2d601ea74f46bbbf1b"
+    },
+    {
+      "path": "TSI/training/joint-core-2026-10-21/code/load_model.py",
+      "bytes": 750,
+      "sha256": "194353f0fcbbedb7f8d16841970b66b24dff9835ca3a3e910bce826359842fef"
+    },
+    {
+      "path": "TSI/training/joint-core-2026-10-21/code/native_generator.py",
+      "bytes": 2241,
+      "sha256": "fdb0062b38e498cf84ba4a34a6caccfea7b5ec9977a859f50ef76061aa87cc74"
+    },
+    {
+      "path": "TSI/training/joint-core-2026-10-21/code/probe_single_rollback.py",
+      "bytes": 930,
+      "sha256": "f27d84051a52981ece09312ec9461cd493f811b18132bd1b22499ffb6fb8f147"
+    },
+    {
+      "path": "TSI/training/joint-core-2026-10-21/code/question_matrix_dual.py",
+      "bytes": 9179,
+      "sha256": "d7d5fbcfdeb1f9b8b8a79b2266b56ecc1e2b0b51a931fcaf7db3859a19d67514"
+    },
+    {
+      "path": "TSI/training/joint-core-2026-10-21/code/single_definition_core.py",
+      "bytes": 1317,
+      "sha256": "ca79a13eb5e795bea59575731c431568c0de0de5735494b335052903861cddf6"
+    },
+    {
+      "path": "TSI/training/joint-core-2026-10-21/code/source_spans.py",
+      "bytes": 218,
+      "sha256": "536de1fa3a44a3a6fac6928b276b28d60ceb5eec493bbdc36c23078b10cbf71a"
+    },
+    {
+      "path": "TSI/training/joint-core-2026-10-21/code/synchronized_dual.py",
+      "bytes": 2187,
+      "sha256": "ca37f9ca5fc160ee49b82539a7829342685ed4b45e700c2ffca900091d49b1ba"
+    },
+    {
+      "path": "TSI/training/joint-core-2026-10-21/code/test_core_synchronization.py",
+      "bytes": 3396,
+      "sha256": "f4ae9bab60f09d7f286b364a84162ff41f4f6af6552ba74ade2daae0c12233e1"
+    },
+    {
+      "path": "TSI/training/joint-core-2026-10-21/code/train_definitions.py",
+      "bytes": 8991,
+      "sha256": "ed0b1387999c1061ee331fc430e42e4aee38b701832acf87228a0dbf03983840"
+    },
+    {
+      "path": "TSI/training/joint-core-2026-10-21/code/train_error_corrector.py",
+      "bytes": 8217,
+      "sha256": "22fefff3d70abb0c8a53a6741c3ecce4d3e5e052bffc19c5c7398597d25d8caf"
+    },
+    {
+      "path": "TSI/training/joint-core-2026-10-21/code/train_joint_core.py",
+      "bytes": 7079,
+      "sha256": "bcd83ed169abb7fe5d7c35519ec75de6ac288b6225236388ec56ab286fc7cb48"
+    },
+    {
+      "path": "TSI/training/joint-core-2026-10-21/code/train_pointer_matrix.py",
+      "bytes": 7201,
+      "sha256": "9c47fdf4d1323ebcbadf982ce667ecffb66996ca04446f2f7cf8aabc240a7a3c"
+    },
+    {
+      "path": "TSI/training/joint-core-2026-10-21/code/train_question_matrix.py",
+      "bytes": 6823,
+      "sha256": "b26fa186f75e8d56b8194f21185b02e402ff75e91864c1b0b646115507eca073"
+    },
+    {
+      "path": "TSI/training/joint-core-2026-10-21/code/train_source_feedback.py",
+      "bytes": 7922,
+      "sha256": "082118933615da64eccc23efe9a68128f1b5dfe620b8ec1b6d64e1b208719f89"
+    },
+    {
+      "path": "TSI/training/joint-core-2026-10-21/code/train_synchronized_dual.py",
+      "bytes": 8382,
+      "sha256": "f97488be159c8b6e7f9fe75d31791f6262461e4a6aec084dbd5a51f414bed610"
+    },
+    {
+      "path": "TSI/training/joint-core-2026-10-21/code/verify_joint_core.py",
+      "bytes": 2503,
+      "sha256": "55bcabffa144f185594ab9523395c04793df785e262ac811ed68b5e20233ae4b"
+    },
+    {
+      "path": "TSI/training/joint-core-2026-10-21/code/write_variant_report.py",
+      "bytes": 7766,
+      "sha256": "499e860d057309746c97626ec63e8054f357d59b699fdd7aa3925d4c2b1c5fce"
+    },
+    {
+      "path": "TSI/training/joint-core-2026-10-21/README.md",
+      "bytes": 2397,
+      "sha256": "b28b49e72def8031366e7a5dc3c94e992e4ce97d607e6da73891043427f3fca3"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/audit_final_source_variant.py",
+      "bytes": 3754,
+      "sha256": "0249c1d5f2c390d83d3d9bf7b3df7be258e84e1ced9d9b28d99b90ef3c1ece36"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/build_correction_curriculum.py",
+      "bytes": 3338,
+      "sha256": "2a17abefa2d4e8a4e328f3891f74ddc80b814c2da65588f1c7e7f20b38c33010"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/calibrate_final_router.py",
+      "bytes": 5046,
+      "sha256": "d46a257680907c1e78fd6000310058036aa4be1bd5f896316fde030de1d41298"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/calibrate_sync_source_head.py",
+      "bytes": 6889,
+      "sha256": "ec8dc353e39481079e18f5c602aac2f8eab936b5cd5757a42b096f007d730115"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/confirm_synchronized_variant.py",
+      "bytes": 4267,
+      "sha256": "9f736ad50ee80fae913a609bf750952ee7a8e032005ceea163684260449ee772"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/continue_error_corrector.py",
+      "bytes": 4715,
+      "sha256": "1eb4494077af7b709ef45b93924c421413c99660c687fb8041244646125dd895"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/definition_matrix_dual.py",
+      "bytes": 7983,
+      "sha256": "ac9efb0325fd18ef0d49aae02282ee8cbdde8f487bd22250d93bdc3a1e906347"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/dual_core.py",
+      "bytes": 5579,
+      "sha256": "611e1c61990e6d5c3f9f85ce3cc2a4fbcce71dc2ff578c09e5481032bb84fd36"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/evaluate_joint_history.py",
+      "bytes": 2446,
+      "sha256": "3ff087158214547578aa809b0b6c7adbf540694d662798e719bdbc03397b0566"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/evaluate_rehearsal_reference.py",
+      "bytes": 860,
+      "sha256": "99632bfe61d39ceaf7e9365f1513865b60e4955a2db001ceaf65b5cc416e8b3c"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/finish_joint_core.py",
+      "bytes": 8245,
+      "sha256": "0e1a9e6b124fb94062b73ec02d7db3b451818de84b65fd1c54e9a205495505db"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/finish_joint_rehearsal.py",
+      "bytes": 6046,
+      "sha256": "9f528402a4d85e287d07c958b814ef1ae358812807e2ce62e95ede3b82ab7188"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/full_text_source.py",
+      "bytes": 8476,
+      "sha256": "911a71fcc5c9e0ebf18a8476742cd5ebb203718b90a8fda1bb3fff9254c0b2d7"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/joint_core.py",
+      "bytes": 2173,
+      "sha256": "2db8d268525ad322dd12d020353ce34bc1e21349edf7ba6304be96a4374357c6"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/joint_source.py",
+      "bytes": 3229,
+      "sha256": "54514a04af70602cc28c4bb9ee9883382d5d5658ddd5ea2d601ea74f46bbbf1b"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/load_model.py",
+      "bytes": 750,
+      "sha256": "194353f0fcbbedb7f8d16841970b66b24dff9835ca3a3e910bce826359842fef"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/native_generator.py",
+      "bytes": 2241,
+      "sha256": "fdb0062b38e498cf84ba4a34a6caccfea7b5ec9977a859f50ef76061aa87cc74"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/probe_half_hint.py",
+      "bytes": 3715,
+      "sha256": "8e6f90cc17ca76d6667cd192aebcddef8aecf0cc98a4915297697a85c1dc4f88"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/probe_single_rollback.py",
+      "bytes": 930,
+      "sha256": "f27d84051a52981ece09312ec9461cd493f811b18132bd1b22499ffb6fb8f147"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/question_matrix_dual.py",
+      "bytes": 9179,
+      "sha256": "d7d5fbcfdeb1f9b8b8a79b2266b56ecc1e2b0b51a931fcaf7db3859a19d67514"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/rehearsed_joint.py",
+      "bytes": 1343,
+      "sha256": "61b43e71602a5d918508970d1673eccd5c7e826710637a4ff31a9928d6b72b1d"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/single_definition_core.py",
+      "bytes": 1317,
+      "sha256": "ca79a13eb5e795bea59575731c431568c0de0de5735494b335052903861cddf6"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/smoke_rehearsal_archive.py",
+      "bytes": 1289,
+      "sha256": "161789a5a7cc112880591baf61ecfa0d9a17800158c83103706937b2513f16e1"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/source_spans.py",
+      "bytes": 218,
+      "sha256": "536de1fa3a44a3a6fac6928b276b28d60ceb5eec493bbdc36c23078b10cbf71a"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/synchronized_dual.py",
+      "bytes": 2187,
+      "sha256": "ca37f9ca5fc160ee49b82539a7829342685ed4b45e700c2ffca900091d49b1ba"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/test_core_synchronization.py",
+      "bytes": 3396,
+      "sha256": "f4ae9bab60f09d7f286b364a84162ff41f4f6af6552ba74ade2daae0c12233e1"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/train_definitions.py",
+      "bytes": 8991,
+      "sha256": "ed0b1387999c1061ee331fc430e42e4aee38b701832acf87228a0dbf03983840"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/train_error_corrector.py",
+      "bytes": 8217,
+      "sha256": "22fefff3d70abb0c8a53a6741c3ecce4d3e5e052bffc19c5c7398597d25d8caf"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/train_joint_core.py",
+      "bytes": 7079,
+      "sha256": "bcd83ed169abb7fe5d7c35519ec75de6ac288b6225236388ec56ab286fc7cb48"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/train_joint_rehearsal.py",
+      "bytes": 9123,
+      "sha256": "1d9dd0ef22fda269460a0a395f1b4eb4b19e40b732c1bc362db55312601a2aa3"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/train_pointer_matrix.py",
+      "bytes": 7201,
+      "sha256": "9c47fdf4d1323ebcbadf982ce667ecffb66996ca04446f2f7cf8aabc240a7a3c"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/train_question_matrix.py",
+      "bytes": 6823,
+      "sha256": "b26fa186f75e8d56b8194f21185b02e402ff75e91864c1b0b646115507eca073"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/train_source_feedback.py",
+      "bytes": 7922,
+      "sha256": "082118933615da64eccc23efe9a68128f1b5dfe620b8ec1b6d64e1b208719f89"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/train_synchronized_dual.py",
+      "bytes": 8382,
+      "sha256": "f97488be159c8b6e7f9fe75d31791f6262461e4a6aec084dbd5a51f414bed610"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/verify_joint_core.py",
+      "bytes": 2503,
+      "sha256": "55bcabffa144f185594ab9523395c04793df785e262ac811ed68b5e20233ae4b"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/verify_rehearsal_protection.py",
+      "bytes": 3309,
+      "sha256": "d88cf5def3acb9095bf7dbc2e99c0998d3ff48b60cf45e74af4b2ff6aa70826e"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/code/write_variant_report.py",
+      "bytes": 7766,
+      "sha256": "499e860d057309746c97626ec63e8054f357d59b699fdd7aa3925d4c2b1c5fce"
+    },
+    {
+      "path": "TSI/training/joint-rehearsal-2026-10-21/README.md",
+      "bytes": 2341,
+      "sha256": "fd916a47977ffb52023a471ee80f46b596d73ed0838ad31f6fd16a416af88a8d"
+    },
+    {
+      "path": "TSI/training/open-dialogue-2026-10-21/curate_open_dialogue.py",
+      "bytes": 8775,
+      "sha256": "48d545d0916df9ba8f991e4aa4d80d57b3ee2f43812adc63f0c1e10da57ad0c0"
+    },
+    {
+      "path": "TSI/training/open-dialogue-2026-10-21/evaluate_open_dialogue.py",
+      "bytes": 2419,
+      "sha256": "b401c5d5bb092759abf27477ba8f07f8e5c7926c11330397fedd2d794432faea"
+    },
+    {
+      "path": "TSI/training/open-dialogue-2026-10-21/prepare_open_dialogue.py",
+      "bytes": 3485,
+      "sha256": "e85694bf39e364c1a841e73f185530011df707fc0a4ee7a43e728c9bcd55c33b"
+    },
+    {
+      "path": "TSI/training/open-dialogue-2026-10-21/README.md",
+      "bytes": 308,
+      "sha256": "0db64d03ba41c02869fd11d35cd3592a376eef934b12fe217182ebfff9265495"
+    },
+    {
+      "path": "TSI/training/open-dialogue-2026-10-21/RESULT.md",
+      "bytes": 1221,
+      "sha256": "f41c9d4bf5cea7d78d9618f6058cdbd1dcdc7272df084c07af0b9b515174f00b"
+    },
+    {
+      "path": "TSI/training/open-dialogue-2026-10-21/SOURCE_LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "TSI/training/open-dialogue-2026-10-21/SOURCE_README.md",
+      "bytes": 10168,
+      "sha256": "68483ac2fcc2f3f7779f453352363827678070ef35b6d746ccb2ca6958540fff"
+    },
+    {
+      "path": "TSI/training/open-dialogue-2026-10-21/train_open_dialogue.py",
+      "bytes": 5604,
+      "sha256": "078a5ded9b940328dbb187ac8549c6bc296708ca7c34e82fdf9457fa16c83730"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/audit_final_source_variant.py",
+      "bytes": 3754,
+      "sha256": "0249c1d5f2c390d83d3d9bf7b3df7be258e84e1ced9d9b28d99b90ef3c1ece36"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/build_correction_curriculum.py",
+      "bytes": 3338,
+      "sha256": "2a17abefa2d4e8a4e328f3891f74ddc80b814c2da65588f1c7e7f20b38c33010"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/calibrate_final_router.py",
+      "bytes": 5046,
+      "sha256": "d46a257680907c1e78fd6000310058036aa4be1bd5f896316fde030de1d41298"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/calibrate_sync_source_head.py",
+      "bytes": 6889,
+      "sha256": "ec8dc353e39481079e18f5c602aac2f8eab936b5cd5757a42b096f007d730115"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/confirm_synchronized_variant.py",
+      "bytes": 4267,
+      "sha256": "9f736ad50ee80fae913a609bf750952ee7a8e032005ceea163684260449ee772"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/continue_error_corrector.py",
+      "bytes": 4715,
+      "sha256": "1eb4494077af7b709ef45b93924c421413c99660c687fb8041244646125dd895"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/definition_matrix_dual.py",
+      "bytes": 7983,
+      "sha256": "ac9efb0325fd18ef0d49aae02282ee8cbdde8f487bd22250d93bdc3a1e906347"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/dual_core.py",
+      "bytes": 5579,
+      "sha256": "611e1c61990e6d5c3f9f85ce3cc2a4fbcce71dc2ff578c09e5481032bb84fd36"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/evaluate_joint_history.py",
+      "bytes": 2446,
+      "sha256": "3ff087158214547578aa809b0b6c7adbf540694d662798e719bdbc03397b0566"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/evaluate_math_fresh.py",
+      "bytes": 2736,
+      "sha256": "7949f4bc70d30963bc47becb9b7e180a52f8fff96deee9ac0f21765b71b51bb4"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/evaluate_rehearsal_reference.py",
+      "bytes": 860,
+      "sha256": "99632bfe61d39ceaf7e9365f1513865b60e4955a2db001ceaf65b5cc416e8b3c"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/finish_joint_core.py",
+      "bytes": 8245,
+      "sha256": "0e1a9e6b124fb94062b73ec02d7db3b451818de84b65fd1c54e9a205495505db"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/finish_joint_rehearsal.py",
+      "bytes": 6046,
+      "sha256": "9f528402a4d85e287d07c958b814ef1ae358812807e2ce62e95ede3b82ab7188"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/full_text_source.py",
+      "bytes": 8476,
+      "sha256": "911a71fcc5c9e0ebf18a8476742cd5ebb203718b90a8fda1bb3fff9254c0b2d7"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/joint_core.py",
+      "bytes": 3213,
+      "sha256": "90f6913be1ac2fbe98796831cefb5912e5f4f2ac569757c801a159c90de8f18d"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/joint_source.py",
+      "bytes": 3229,
+      "sha256": "54514a04af70602cc28c4bb9ee9883382d5d5658ddd5ea2d601ea74f46bbbf1b"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/load_model.py",
+      "bytes": 750,
+      "sha256": "194353f0fcbbedb7f8d16841970b66b24dff9835ca3a3e910bce826359842fef"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/logic_frame_joint.py",
+      "bytes": 2903,
+      "sha256": "309f287183681770a2c7d3ec324c48a582976171364d79c463785313fcb0b3a8"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/logic_operator_joint.py",
+      "bytes": 4242,
+      "sha256": "6c2523da1c6aa5e534a0533573a9a00aa7e462810ed5e5b2a9552edac822e395"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/logic_student_joint.py",
+      "bytes": 3224,
+      "sha256": "bf58af680b5f21c3cc640a4265166db9eea6a1b9276ea81f9b6dac89c38a30f1"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/math_context_joint.py",
+      "bytes": 2015,
+      "sha256": "20b8741f049716811a657714ce7bf20e0fc8bb4425fd5c9a45353eed25a92269"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/math_student_joint.py",
+      "bytes": 2497,
+      "sha256": "b29039c28eb0a04c121c5a71d2c036dfe92cd47b0534e4aaf86d40ea1090a63d"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/native_generator.py",
+      "bytes": 2241,
+      "sha256": "fdb0062b38e498cf84ba4a34a6caccfea7b5ec9977a859f50ef76061aa87cc74"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/package_solver_students.py",
+      "bytes": 6136,
+      "sha256": "d5cb75f129feb875a7693e024cc07f35e44bf82e323120564dc6b85163f52f14"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/probe_half_hint.py",
+      "bytes": 3715,
+      "sha256": "8e6f90cc17ca76d6667cd192aebcddef8aecf0cc98a4915297697a85c1dc4f88"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/probe_single_rollback.py",
+      "bytes": 930,
+      "sha256": "f27d84051a52981ece09312ec9461cd493f811b18132bd1b22499ffb6fb8f147"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/question_matrix_dual.py",
+      "bytes": 9295,
+      "sha256": "1bed17712e74ae166a0c83f5684a0916b296bd45b1df6c5c212e611b7411704d"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/rehearsed_joint.py",
+      "bytes": 1343,
+      "sha256": "61b43e71602a5d918508970d1673eccd5c7e826710637a4ff31a9928d6b72b1d"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/single_definition_core.py",
+      "bytes": 1317,
+      "sha256": "ca79a13eb5e795bea59575731c431568c0de0de5735494b335052903861cddf6"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/smoke_rehearsal_archive.py",
+      "bytes": 1289,
+      "sha256": "161789a5a7cc112880591baf61ecfa0d9a17800158c83103706937b2513f16e1"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/source_learning_joint.py",
+      "bytes": 1078,
+      "sha256": "2a3902302888be43a92553fffdad4c4ff685b8da0b96295ad64b17ec8c894307"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/source_spans.py",
+      "bytes": 218,
+      "sha256": "536de1fa3a44a3a6fac6928b276b28d60ceb5eec493bbdc36c23078b10cbf71a"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/synchronized_dual.py",
+      "bytes": 2187,
+      "sha256": "ca37f9ca5fc160ee49b82539a7829342685ed4b45e700c2ffca900091d49b1ba"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/test_core_synchronization.py",
+      "bytes": 3396,
+      "sha256": "f4ae9bab60f09d7f286b364a84162ff41f4f6af6552ba74ade2daae0c12233e1"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/train_definitions.py",
+      "bytes": 8991,
+      "sha256": "ed0b1387999c1061ee331fc430e42e4aee38b701832acf87228a0dbf03983840"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/train_error_corrector.py",
+      "bytes": 8217,
+      "sha256": "22fefff3d70abb0c8a53a6741c3ecce4d3e5e052bffc19c5c7398597d25d8caf"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/train_joint_core.py",
+      "bytes": 7079,
+      "sha256": "bcd83ed169abb7fe5d7c35519ec75de6ac288b6225236388ec56ab286fc7cb48"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/train_joint_rehearsal.py",
+      "bytes": 9123,
+      "sha256": "1d9dd0ef22fda269460a0a395f1b4eb4b19e40b732c1bc362db55312601a2aa3"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/train_logic_frame.py",
+      "bytes": 5510,
+      "sha256": "5481a28e182adbc63357594565aa1d81c7bd0e74b7d5a00fc3ef060a130b105e"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/train_logic_frame_v3.py",
+      "bytes": 5534,
+      "sha256": "4ecaab00020db0d8d0eb6b7eaa713a82b6243e78b694142b8b743239b15e65ac"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/train_logic_operator.py",
+      "bytes": 4090,
+      "sha256": "94839d8bbe9e0dcc942cd95f267c16b276d955e9ac72707f2e98e1e515bfc8db"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/train_logic_student.py",
+      "bytes": 6517,
+      "sha256": "0c5ed6623f33056543b831fe333a2cf7ca9694d716ac7fc405faacd2540fabd7"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/train_math_context.py",
+      "bytes": 6775,
+      "sha256": "614df96502b8be5b1ba4c98536b63c4c7fcaea9281f9b077ff9f79ee55228c8c"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/train_math_student.py",
+      "bytes": 7498,
+      "sha256": "b3264c4bcd413c02762b16b6592c68ffda9d48bd8f3de4782131e061dc369671"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/train_pointer_matrix.py",
+      "bytes": 7201,
+      "sha256": "9c47fdf4d1323ebcbadf982ce667ecffb66996ca04446f2f7cf8aabc240a7a3c"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/train_question_matrix.py",
+      "bytes": 6823,
+      "sha256": "b26fa186f75e8d56b8194f21185b02e402ff75e91864c1b0b646115507eca073"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/train_source_feedback.py",
+      "bytes": 7922,
+      "sha256": "082118933615da64eccc23efe9a68128f1b5dfe620b8ec1b6d64e1b208719f89"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/train_source_learning.py",
+      "bytes": 9487,
+      "sha256": "b31de1eb6662d081753fc9c3e8b57e73eadad64d477d4a4f012821f40ebb38cf"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/train_synchronized_dual.py",
+      "bytes": 8382,
+      "sha256": "f97488be159c8b6e7f9fe75d31791f6262461e4a6aec084dbd5a51f414bed610"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/verify_joint_core.py",
+      "bytes": 2503,
+      "sha256": "55bcabffa144f185594ab9523395c04793df785e262ac811ed68b5e20233ae4b"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/verify_rehearsal_protection.py",
+      "bytes": 3309,
+      "sha256": "d88cf5def3acb9095bf7dbc2e99c0998d3ff48b60cf45e74af4b2ff6aa70826e"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/code/write_variant_report.py",
+      "bytes": 7766,
+      "sha256": "499e860d057309746c97626ec63e8054f357d59b699fdd7aa3925d4c2b1c5fce"
+    },
+    {
+      "path": "TSI/training/solver-logic-students-2026-10-21/README.md",
+      "bytes": 2944,
+      "sha256": "ea1e636e608f4a08f4ff36f12af228a8f0e24e225244c7e08c3792606c34c684"
+    },
+    {
+      "path": "TSI/training/synchronized-core-2026-10-21/code/audit_final_source_variant.py",
+      "bytes": 3754,
+      "sha256": "0249c1d5f2c390d83d3d9bf7b3df7be258e84e1ced9d9b28d99b90ef3c1ece36"
+    },
+    {
+      "path": "TSI/training/synchronized-core-2026-10-21/code/build_correction_curriculum.py",
+      "bytes": 3338,
+      "sha256": "2a17abefa2d4e8a4e328f3891f74ddc80b814c2da65588f1c7e7f20b38c33010"
+    },
+    {
+      "path": "TSI/training/synchronized-core-2026-10-21/code/calibrate_final_router.py",
+      "bytes": 5046,
+      "sha256": "d46a257680907c1e78fd6000310058036aa4be1bd5f896316fde030de1d41298"
+    },
+    {
+      "path": "TSI/training/synchronized-core-2026-10-21/code/calibrate_sync_source_head.py",
+      "bytes": 6889,
+      "sha256": "ec8dc353e39481079e18f5c602aac2f8eab936b5cd5757a42b096f007d730115"
+    },
+    {
+      "path": "TSI/training/synchronized-core-2026-10-21/code/confirm_synchronized_variant.py",
+      "bytes": 4267,
+      "sha256": "9f736ad50ee80fae913a609bf750952ee7a8e032005ceea163684260449ee772"
+    },
+    {
+      "path": "TSI/training/synchronized-core-2026-10-21/code/continue_error_corrector.py",
+      "bytes": 4715,
+      "sha256": "1eb4494077af7b709ef45b93924c421413c99660c687fb8041244646125dd895"
+    },
+    {
+      "path": "TSI/training/synchronized-core-2026-10-21/code/dual_core.py",
+      "bytes": 5579,
+      "sha256": "611e1c61990e6d5c3f9f85ce3cc2a4fbcce71dc2ff578c09e5481032bb84fd36"
+    },
+    {
+      "path": "TSI/training/synchronized-core-2026-10-21/code/full_text_source.py",
+      "bytes": 8476,
+      "sha256": "911a71fcc5c9e0ebf18a8476742cd5ebb203718b90a8fda1bb3fff9254c0b2d7"
+    },
+    {
+      "path": "TSI/training/synchronized-core-2026-10-21/code/joint_source.py",
+      "bytes": 3229,
+      "sha256": "54514a04af70602cc28c4bb9ee9883382d5d5658ddd5ea2d601ea74f46bbbf1b"
+    },
+    {
+      "path": "TSI/training/synchronized-core-2026-10-21/code/load_model.py",
+      "bytes": 746,
+      "sha256": "d36af86b237dddd2b2b56c172d8f035492dd50f265fb5f675a2e35eefbad869e"
+    },
+    {
+      "path": "TSI/training/synchronized-core-2026-10-21/code/native_generator.py",
+      "bytes": 2241,
+      "sha256": "fdb0062b38e498cf84ba4a34a6caccfea7b5ec9977a859f50ef76061aa87cc74"
+    },
+    {
+      "path": "TSI/training/synchronized-core-2026-10-21/code/question_matrix_dual.py",
+      "bytes": 8736,
+      "sha256": "1979a9020a0c8ad5ab44442e1850ee5e7457e5187b38678e92e01b2dd0ac4932"
+    },
+    {
+      "path": "TSI/training/synchronized-core-2026-10-21/code/source_spans.py",
+      "bytes": 218,
+      "sha256": "536de1fa3a44a3a6fac6928b276b28d60ceb5eec493bbdc36c23078b10cbf71a"
+    },
+    {
+      "path": "TSI/training/synchronized-core-2026-10-21/code/synchronized_dual.py",
+      "bytes": 1978,
+      "sha256": "f22324251381827afef23016400b4465a50a495604a7bdca24f559d94e0ee5e4"
+    },
+    {
+      "path": "TSI/training/synchronized-core-2026-10-21/code/test_core_synchronization.py",
+      "bytes": 3396,
+      "sha256": "f4ae9bab60f09d7f286b364a84162ff41f4f6af6552ba74ade2daae0c12233e1"
+    },
+    {
+      "path": "TSI/training/synchronized-core-2026-10-21/code/train_error_corrector.py",
+      "bytes": 8217,
+      "sha256": "22fefff3d70abb0c8a53a6741c3ecce4d3e5e052bffc19c5c7398597d25d8caf"
+    },
+    {
+      "path": "TSI/training/synchronized-core-2026-10-21/code/train_pointer_matrix.py",
+      "bytes": 7201,
+      "sha256": "9c47fdf4d1323ebcbadf982ce667ecffb66996ca04446f2f7cf8aabc240a7a3c"
+    },
+    {
+      "path": "TSI/training/synchronized-core-2026-10-21/code/train_question_matrix.py",
+      "bytes": 6823,
+      "sha256": "b26fa186f75e8d56b8194f21185b02e402ff75e91864c1b0b646115507eca073"
+    },
+    {
+      "path": "TSI/training/synchronized-core-2026-10-21/code/train_source_feedback.py",
+      "bytes": 7922,
+      "sha256": "082118933615da64eccc23efe9a68128f1b5dfe620b8ec1b6d64e1b208719f89"
+    },
+    {
+      "path": "TSI/training/synchronized-core-2026-10-21/code/train_synchronized_dual.py",
+      "bytes": 8382,
+      "sha256": "f97488be159c8b6e7f9fe75d31791f6262461e4a6aec084dbd5a51f414bed610"
+    },
+    {
+      "path": "TSI/training/synchronized-core-2026-10-21/code/write_variant_report.py",
+      "bytes": 7766,
+      "sha256": "499e860d057309746c97626ec63e8054f357d59b699fdd7aa3925d4c2b1c5fce"
+    },
+    {
+      "path": "TSI/training/synchronized-core-2026-10-21/history/dual-question-matrix-v1/STATUS.md",
+      "bytes": 413,
+      "sha256": "e1abea8d9430335877f2f50ecc524bdb12a672728e3e767d9524787e6dd0f265"
+    },
+    {
+      "path": "TSI/training/synchronized-core-2026-10-21/history/dual-routed-confirmation-v1/README.md",
+      "bytes": 6645,
+      "sha256": "5ced2d787edd19a790133714b356bdcedfade3ae57e5b4f4a916062605e5acf9"
+    },
+    {
+      "path": "TSI/training/synchronized-core-2026-10-21/history/dual-sync-v1/WYNIKI.md",
+      "bytes": 1284,
+      "sha256": "53e30c06e375e42ba8417c6c939b8f5713d09c041784f8acb239fba297f4c1b2"
+    },
+    {
+      "path": "TSI/training/synchronized-core-2026-10-21/README.md",
+      "bytes": 6645,
+      "sha256": "5ced2d787edd19a790133714b356bdcedfade3ae57e5b4f4a916062605e5acf9"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/add_cache_checks.py",
+      "bytes": 617,
+      "sha256": "55c7beb3bd3575dceb2ed017ce04621016f003eca4b189b10338cfc76d83333d"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/add_dictionary_help.py",
+      "bytes": 839,
+      "sha256": "bf46ea98bc7552552b0398fbdc412c271694aa5f2a80e889125203f2688376df"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/aligned_source.py",
+      "bytes": 2625,
+      "sha256": "3bb0d2369d1adb96e5c8d6e194ec90fa696e83116706185f3f5c25fd71286137"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/archive_controlled_dialogue.py",
+      "bytes": 2399,
+      "sha256": "999efc66e395e6dfad1c45134c64b27faaa11ff410171babc3001e6af30ad4e5"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/archive_open_dialogue.py",
+      "bytes": 1087,
+      "sha256": "3a8be88c71e617f883cfec2d7c327db8b0037dbef4807dfd8d16ff3ed59f4943"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/assess_open_dialogue.py",
+      "bytes": 2388,
+      "sha256": "a69b1944b77e11f4c9b646f161b42c99ac5822373ef458db2f91a5ad88d01e06"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/audit_bridge_scale.py",
+      "bytes": 1595,
+      "sha256": "cb0c1b73714faf46126ba26ead1f8c2bea6e92558c48de8e09a2f31d57c3e36e"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/audit_final_source_variant.py",
+      "bytes": 3754,
+      "sha256": "0249c1d5f2c390d83d3d9bf7b3df7be258e84e1ced9d9b28d99b90ef3c1ece36"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/audit_fresh.py",
+      "bytes": 594,
+      "sha256": "aa64a76e1e9234d50977a8c5361379b6c7f451e9c15332f4fb06f01ff0c30e0a"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/audit_short_answers.py",
+      "bytes": 1060,
+      "sha256": "7f34c54a482a162ec0498e60b1a56f5ca9a1d52f1a2669a3ae283fb7307fea6a"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/backups/cache-fix-20261023-002805/full_text_source.py",
+      "bytes": 8476,
+      "sha256": "911a71fcc5c9e0ebf18a8476742cd5ebb203718b90a8fda1bb3fff9254c0b2d7"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/backups/reader-input-support-20261023-005504/question_matrix_dual.py",
+      "bytes": 9295,
+      "sha256": "1bed17712e74ae166a0c83f5684a0916b296bd45b1df6c5c212e611b7411704d"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/build_correction_curriculum.py",
+      "bytes": 3338,
+      "sha256": "2a17abefa2d4e8a4e328f3891f74ddc80b814c2da65588f1c7e7f20b38c33010"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/build_data.py",
+      "bytes": 5786,
+      "sha256": "e22e416953cdfaf4faaf60c066caa9e0bc492ebc9038c6422960c41598c87465"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/build_fresh_test.py",
+      "bytes": 2618,
+      "sha256": "67e012fff2b560e098ea2f1b6d0e2dad48d16ddacdd16fb03eb2f68b35543732"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/build_full_text_test.py",
+      "bytes": 2730,
+      "sha256": "3d9bc8757e78d1b124b2a4d9a1386e90168c124f6c0b51191463d1de68334cc1"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/build_offline_dictionary.py",
+      "bytes": 4055,
+      "sha256": "5050ffb3013219d9c8454307655d865680d2964e9987e4a075685630e4e511a2"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/bundle_load.py",
+      "bytes": 746,
+      "sha256": "d36af86b237dddd2b2b56c172d8f035492dd50f265fb5f675a2e35eefbad869e"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/calibrate_dual_router.py",
+      "bytes": 4140,
+      "sha256": "ce06e8e364d98300993c3b0183b4b9edc428574826ddfe8da9a82fb3b03806f2"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/calibrate_final_router.py",
+      "bytes": 5046,
+      "sha256": "d46a257680907c1e78fd6000310058036aa4be1bd5f896316fde030de1d41298"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/calibrate_sync_source_head.py",
+      "bytes": 6889,
+      "sha256": "ec8dc353e39481079e18f5c602aac2f8eab936b5cd5757a42b096f007d730115"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/check_definition_facts.py",
+      "bytes": 1893,
+      "sha256": "65d24532875ee9f30a269e448924be8a19f91b7eb0e087198a7f368ecb0f0730"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/check_full_text.py",
+      "bytes": 3981,
+      "sha256": "446e65a08d21437965625f1bfa1173617a5f4538cb72ea85726c7cdf2d3cfa73"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/check_joint_packing.py",
+      "bytes": 1200,
+      "sha256": "d237dfccfb87d905b34d61bfccbaacef18a236e0469f80af97ae92c660fa0796"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/check_knowledge_panel.py",
+      "bytes": 3106,
+      "sha256": "68fd590ebc882da302753ac508bcda4ed690cc5e8da59e8fbc34fff0dc03bbae"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/check_knowledge_reader.py",
+      "bytes": 1996,
+      "sha256": "61e76da24f90e19a93ac20bd7b0ac734df60312d1cb49fc7e0b0f5d324c8cf06"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/check_knowledge_reader_v4.py",
+      "bytes": 2047,
+      "sha256": "4ac5e17cad885f0b35f818f7c24345d05a225a72c8b24cd92b2e4fe1adfb228d"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/check_logic_panel.py",
+      "bytes": 1970,
+      "sha256": "5f0330506e390ca98dd6d91a2ec7fa0684269729220c32ab90a3dcbd7e2ebb66"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/check_memory_isolation.py",
+      "bytes": 2072,
+      "sha256": "71a87fb3b1d2389955dc8e2f75dc3b7391b30c72217f2f4b38d62ab591f176c6"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/check_readme_links.py",
+      "bytes": 378,
+      "sha256": "cbdb71182cca5efb18392dbae6f152984a9dde7556235e5ae000c2f9a748415f"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/check_response_plateau.py",
+      "bytes": 1619,
+      "sha256": "ed8f98990358f7a34a71928ef2eeec77b648fad04dded76f0566ef84814441f3"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/check_source_context.py",
+      "bytes": 1712,
+      "sha256": "76b37cdd84e39b51ee1ab8a7c6809ed6b0472aee6d632c54f92d2ce7e6eccbdd"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/check_wave_order.py",
+      "bytes": 2153,
+      "sha256": "9036086685965dcf3d1738c7c6249f0fc7863ddd89410d00027abdf4fbae948a"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/compare_docs.py",
+      "bytes": 417,
+      "sha256": "699d7a29b39260058b745dfb2c3a9936a62f80bef326aa092b170589c7173909"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/confirm_synchronized_variant.py",
+      "bytes": 4267,
+      "sha256": "9f736ad50ee80fae913a609bf750952ee7a8e032005ceea163684260449ee772"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/continue_error_corrector.py",
+      "bytes": 4715,
+      "sha256": "1eb4494077af7b709ef45b93924c421413c99660c687fb8041244646125dd895"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/copy_head.py",
+      "bytes": 1029,
+      "sha256": "999c3fb8ce495d8108e5e9d19cf49e98c999793c0e6d599f40c02f44fc625030"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/copy_head_shift.py",
+      "bytes": 1077,
+      "sha256": "2d6e39cc91c8e93a82e05e7387b017a2dd6b93c3a3f1c9d3ee2de97bdf4f5eb2"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/curate_open_dialogue.py",
+      "bytes": 8775,
+      "sha256": "48d545d0916df9ba8f991e4aa4d80d57b3ee2f43812adc63f0c1e10da57ad0c0"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/definition_facts.py",
+      "bytes": 3409,
+      "sha256": "5499f8cf4065708339eea3d8bd4b199ec2f5c195d89b97cc7b3a3dd8f830d98d"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/definition_matrix_dual.py",
+      "bytes": 7983,
+      "sha256": "ac9efb0325fd18ef0d49aae02282ee8cbdde8f487bd22250d93bdc3a1e906347"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/deploy_logic_panel.py",
+      "bytes": 2174,
+      "sha256": "fe9dffb405139d9dfaed7f5a426ba581417f3711d9b701f5b417281ad0ef84b9"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/deploy_training.py",
+      "bytes": 336,
+      "sha256": "937e60bedf497f1aca9cfcb18d4bb9ea957306104744578aa8672997c9dbbae5"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/diagnose_exposure.py",
+      "bytes": 2777,
+      "sha256": "4602b4f048eee97ba6719730180c7eb6e28428f4bc709041f6190e41e52d5404"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/dialogue_readout.py",
+      "bytes": 1452,
+      "sha256": "f7bb5e50aa28b747ef13d6fdaf49b8dd854fc16cf25baf0f361618cc06dbec9c"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/dual_core.py",
+      "bytes": 5579,
+      "sha256": "611e1c61990e6d5c3f9f85ce3cc2a4fbcce71dc2ff578c09e5481032bb84fd36"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/eval_dual_core.py",
+      "bytes": 5221,
+      "sha256": "16015fd15b8f0e0c74738cc74b7418f375101923d2abf800903e055f6a1a937a"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/eval_response_peak.py",
+      "bytes": 3490,
+      "sha256": "e4b226aaa897ab6ce2bd9770cc357b59defb32f71f18973e5d93c54c09e71683"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/eval_source_balance.py",
+      "bytes": 4633,
+      "sha256": "45562ce7cb2e05b0e0092e0405df9151c58d9baf63572a1aa2620c66f7c3d478"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/eval_unfrozen_h512_wave.py",
+      "bytes": 6207,
+      "sha256": "72d88584fe29d7d85246335b80122e94058223b07b2856298e79519f03021a78"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/eval_wave_debias.py",
+      "bytes": 3497,
+      "sha256": "d62b977edb34f7ad65b15bdc094470351eae8a3c6347c7bfc855d3c7c514faeb"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/evaluate_full_baseline.py",
+      "bytes": 2026,
+      "sha256": "66bda7f08c86793f26a9421b44ee366364eac67fd7d56c6b2d7168b9772e0178"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/evaluate_full_text.py",
+      "bytes": 2048,
+      "sha256": "93e55f805b377bfea05f3f8d4b0b2146de52322c8e2bfeb66d2621d7a6094137"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/evaluate_joint_fresh.py",
+      "bytes": 1972,
+      "sha256": "10363e62f5b66fbbf2c8f3e35220b3c1929a6d47e9ccd266664bbca91b1c0275"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/evaluate_joint_history.py",
+      "bytes": 2446,
+      "sha256": "3ff087158214547578aa809b0b6c7adbf540694d662798e719bdbc03397b0566"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/evaluate_math_fresh.py",
+      "bytes": 2736,
+      "sha256": "7949f4bc70d30963bc47becb9b7e180a52f8fff96deee9ac0f21765b71b51bb4"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/evaluate_open_dialogue.py",
+      "bytes": 2419,
+      "sha256": "b401c5d5bb092759abf27477ba8f07f8e5c7926c11330397fedd2d794432faea"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/evaluate_rehearsal_reference.py",
+      "bytes": 860,
+      "sha256": "99632bfe61d39ceaf7e9365f1513865b60e4955a2db001ceaf65b5cc416e8b3c"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/finalize_full_text.py",
+      "bytes": 5956,
+      "sha256": "f9e4b8e1a4799ad4964041cf77e7af5bb23e51095e3faa516f51869f0a33139a"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/finalize_unfrozen_h512.py",
+      "bytes": 2645,
+      "sha256": "046b7d652300581111e8a31f039ba72be5defa0d1f1b2e3a1fc8fd7212dbc616"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/finish_joint_core.py",
+      "bytes": 8245,
+      "sha256": "0e1a9e6b124fb94062b73ec02d7db3b451818de84b65fd1c54e9a205495505db"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/finish_joint_rehearsal.py",
+      "bytes": 6046,
+      "sha256": "9f528402a4d85e287d07c958b814ef1ae358812807e2ce62e95ede3b82ab7188"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/fix_manifest_bytes.py",
+      "bytes": 238,
+      "sha256": "6cdf72c0d4366dff58b003c16fd90afb5b5e3a0b9183cbb57924b0c9d16875bd"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/full_text_source.py",
+      "bytes": 9174,
+      "sha256": "2b00175c65eada561b48e2e8414107a911589ec5bcc77cb6faf264c5697638c2"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/gated_wave_probe.py",
+      "bytes": 6159,
+      "sha256": "71652c8e0c12baba92c68173970b6e9a218dcfac45ee75d236f947a5eb2c094d"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/joint_core.py",
+      "bytes": 3213,
+      "sha256": "90f6913be1ac2fbe98796831cefb5912e5f4f2ac569757c801a159c90de8f18d"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/joint_source.py",
+      "bytes": 3229,
+      "sha256": "54514a04af70602cc28c4bb9ee9883382d5d5658ddd5ea2d601ea74f46bbbf1b"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/knowledge_service.py",
+      "bytes": 13993,
+      "sha256": "4c49cb0e459514fa70b0c196addd66293c82a001e15ef10763ec040e80749757"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/learned_logic_service.py",
+      "bytes": 3179,
+      "sha256": "d6c74f8281ccb854452850ce43744c82a5dcccf889c48fa38f981d9a20d5ed35"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/learning_controller.py",
+      "bytes": 1711,
+      "sha256": "5e720fb3b4882f9582f037e431d4382067782795a54be5f7170b27cd92c5cbfa"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/learning_versions.py",
+      "bytes": 3950,
+      "sha256": "ecd68f5f7b99d4fd315db196c8dbf661667aecdf72d87a8a4b86dd56e902fa78"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/LICENSE_OpenAssistant.txt",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/logic_frame_joint.py",
+      "bytes": 2903,
+      "sha256": "309f287183681770a2c7d3ec324c48a582976171364d79c463785313fcb0b3a8"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/logic_operator_joint.py",
+      "bytes": 4242,
+      "sha256": "6c2523da1c6aa5e534a0533573a9a00aa7e462810ed5e5b2a9552edac822e395"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/logic_student_joint.py",
+      "bytes": 3224,
+      "sha256": "bf58af680b5f21c3cc640a4265166db9eea6a1b9276ea81f9b6dac89c38a30f1"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/make_knowledge_v5.py",
+      "bytes": 562,
+      "sha256": "a98ec27d4e096b4b617ff15cf3e23ce3efa97a043ca7fbc4701ca43273f7b6a4"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/make_knowledge_v6.py",
+      "bytes": 1585,
+      "sha256": "474bd7b1efaba8237144f34dcbce4a4900364d9c43f2413a69a954eb9126f3dd"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/math_context_joint.py",
+      "bytes": 2015,
+      "sha256": "20b8741f049716811a657714ce7bf20e0fc8bb4425fd5c9a45353eed25a92269"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/math_student_joint.py",
+      "bytes": 2497,
+      "sha256": "b29039c28eb0a04c121c5a71d2c036dfe92cd47b0534e4aaf86d40ea1090a63d"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/memory_guard.py",
+      "bytes": 581,
+      "sha256": "bf9d9ae96cd1e7b7f1a95dcaeae6d2e846c710eb1257754dfe9438abed9e0cea"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/native_generator.py",
+      "bytes": 2241,
+      "sha256": "fdb0062b38e498cf84ba4a34a6caccfea7b5ec9977a859f50ef76061aa87cc74"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/note_run.py",
+      "bytes": 2042,
+      "sha256": "bb3f685d5688865f2398c521f2888b1f962a4eb1fe20768a2593fa5f2e1cea6d"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/offline_dictionary.py",
+      "bytes": 4060,
+      "sha256": "4215173aadd6dda4ac7163b1ab8baf094d5d38a1adafe83d349018e98060f010"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/package_full_text.py",
+      "bytes": 1956,
+      "sha256": "d22c9e3ccdb175511e4130b97c24784264fedf7f3a4ed388a34c44fb7cb506ab"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/package_solver_students.py",
+      "bytes": 6136,
+      "sha256": "d5cb75f129feb875a7693e024cc07f35e44bf82e323120564dc6b85163f52f14"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/package_web_learning.py",
+      "bytes": 4300,
+      "sha256": "dcc9090ed615f95bad442aefbebb5c16cc67112253901d7527e5fa8cafb50735"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/prepare_balanced_wave.py",
+      "bytes": 2051,
+      "sha256": "01586617fbabbc9ece469845dad18be5bc8842e02ffe5e87836407c019183c9e"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/prepare_copy_v4.py",
+      "bytes": 1276,
+      "sha256": "c7268c24e63c1fc89c5a00e607408c13162ec60a9e20b7f7052593d61955d315"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/prepare_full_baseline.py",
+      "bytes": 321,
+      "sha256": "fb2dbf87b82e0003083bdc55c2fdec2a17d8589dc5705d10476f077e7694ad0c"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/prepare_full_eval.py",
+      "bytes": 528,
+      "sha256": "0cc2f1fd46019ab0e9c8ca5ea7557abb463f57cbc5907096131cf92b5409fdba"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/prepare_full_test.py",
+      "bytes": 996,
+      "sha256": "6b5cac4890f9ec730c0c88d95580926020c5e9dd94c4dc95b0aa374bb4bebb79"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/prepare_full_text.py",
+      "bytes": 2018,
+      "sha256": "88c619a080f25471544121a123812e39247fbff7afa0e70c48e94e549a220417"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/prepare_open_dialogue.py",
+      "bytes": 3485,
+      "sha256": "e85694bf39e364c1a841e73f185530011df707fc0a4ee7a43e728c9bcd55c33b"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/prepare_public_docs.py",
+      "bytes": 4272,
+      "sha256": "2ddf8d475e20ad59f18d8729389643881983e91a0d8e3e3908cde5196ccee834"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/prepare_shift.py",
+      "bytes": 810,
+      "sha256": "8609cc8ba992c1901a632c6d2cefbabfb5556d34c64d3a2c21dcbcf4e07e78df"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/probe_23233.py",
+      "bytes": 1641,
+      "sha256": "f13b117f47df9673911f5d543f794346c2943be0a4b1739a8ec03080c3936864"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/probe_dialogue_readout.py",
+      "bytes": 1407,
+      "sha256": "a79f13edbe1a0cf3be4dcd0d0c91699a7c589a539d47b3e38e95fd16e88d129c"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/probe_empty_impulses.py",
+      "bytes": 3367,
+      "sha256": "5d66ae212fd31882eabbe7d88d7fb90a09801ded23889754c4e77f3110202714"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/probe_half_hint.py",
+      "bytes": 3715,
+      "sha256": "8e6f90cc17ca76d6667cd192aebcddef8aecf0cc98a4915297697a85c1dc4f88"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/probe_single_rollback.py",
+      "bytes": 930,
+      "sha256": "f27d84051a52981ece09312ec9461cd493f811b18132bd1b22499ffb6fb8f147"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/question_matrix_dual.py",
+      "bytes": 11200,
+      "sha256": "ebaa284d16c854f16b5ded4381b1e31c56a173fc8a2901c1f1f021561d7286a5"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/README.md",
+      "bytes": 2710,
+      "sha256": "07672caf1d7cf0d4c1850fd778a3d796c1a90bc901507b917a675e6e8b8e9f76"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/record_copy_v4.py",
+      "bytes": 1009,
+      "sha256": "b2c4b0ceb74de49358ae1cc14bbaa308166ece189676d1821bb687c850796a3b"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/record_diagnostic.py",
+      "bytes": 985,
+      "sha256": "93c63b40e673f58a5231ac6adb84f22d069eb4c76c03a4e5f74d015068f05dc7"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/record_full_stop.py",
+      "bytes": 886,
+      "sha256": "2ccf55de052013c8cbd9465a18e5f8f0059599476cbeb515a8448c748ac177f9"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/record_gated_wave.py",
+      "bytes": 2118,
+      "sha256": "59bd03ba63496b5125f433e50640941619cd2b4ccbdcc3e1fc4e30319eebf06b"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/record_joint.py",
+      "bytes": 3783,
+      "sha256": "7d6ef5d5045f3913138fa2bf80cef4a48ba219dd8d9cbff4649ab342efad05ef"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/record_shake.py",
+      "bytes": 1277,
+      "sha256": "01b55c11a40cceefa3322ef4897c3018ada9ef446931e7a1220b81206a0a0714"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/rehearsed_joint.py",
+      "bytes": 1343,
+      "sha256": "61b43e71602a5d918508970d1673eccd5c7e826710637a4ff31a9928d6b72b1d"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/remove_duplicate_definition.py",
+      "bytes": 492,
+      "sha256": "bf8ff1a4f47ccbbf332b4b127fc54fcb5441ea1e5493cc4ce01de772b15a97d3"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/remove_s1_probe.py",
+      "bytes": 4702,
+      "sha256": "604c13521a8a7ffdeabd5b5a82e92835fa786b0d67dec2f57512e8aaddf7de28"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/report_unfrozen_h512_wave.py",
+      "bytes": 5665,
+      "sha256": "4fd7dae0e0b2e0f21c8b0073072bb6415d6251dc5494e84a3b12dc6550a29eff"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/repro_active_memory.py",
+      "bytes": 920,
+      "sha256": "826feb7706d7d9a3b63c6365bf04411ca147d17988c08f054a50a606563e8af9"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/restart_logic_panel.py",
+      "bytes": 2803,
+      "sha256": "68559912884f4b7106b8bfe0abaad8d37fdf7e544a11b0b4fc8e5477b3a8b9e8"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/sample_copy.py",
+      "bytes": 1698,
+      "sha256": "dba811a7cc051e59203b20807a7b3901649bf0ad857db7e7af5e7106969560d3"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/sample_copy_v3.py",
+      "bytes": 1709,
+      "sha256": "3c1cad7a16bbc5a708b5885746b73cd76e1ee764dc63d9b9b30afb1cbb8ac66c"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/sample_dev.py",
+      "bytes": 1210,
+      "sha256": "a34139c1c38c96d5852c59b86df6ec6d59d85dc73b7e7fc167ac2d08c8f79d99"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/search_pulse_sequences.py",
+      "bytes": 6083,
+      "sha256": "9016c0cc5ef0077daf8840de66d2f9780d13b208757b3afd735ca3cf6912b3cc"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/self_correct_probe.py",
+      "bytes": 2208,
+      "sha256": "571473796890580fca3c86c8223fb5d8fab6bf3322508a05244f88363f9719eb"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/set_real_budget.py",
+      "bytes": 242,
+      "sha256": "73ab1fbc95f4cefe53d3f145e404507f773dd4f284cec60640c798d1bdbe28e8"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/shake_probe.py",
+      "bytes": 4109,
+      "sha256": "5769365921cbc94df6804f24a4492a099d225737ac56e1a1bdca614a96d18231"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/single_definition_core.py",
+      "bytes": 1317,
+      "sha256": "ca79a13eb5e795bea59575731c431568c0de0de5735494b335052903861cddf6"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/smoke_rehearsal_archive.py",
+      "bytes": 1289,
+      "sha256": "161789a5a7cc112880591baf61ecfa0d9a17800158c83103706937b2513f16e1"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/snapshots/before-retry-ledger-20261022-202726/source_curriculum.py",
+      "bytes": 1381,
+      "sha256": "1732ce00500cff87f5343cce51e28596c66c12c0095b0786b388c7249ee7e4e3"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/snapshots/before-retry-ledger-20261022-202726/web_learning_loop.py",
+      "bytes": 16179,
+      "sha256": "42e019afeaecb42c93718672edae610921a91a7a7bcb8841e54f2a497c5d2dd1"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/snapshots/before-source-curriculum-v2-20261022-202157/web_learning_loop.py",
+      "bytes": 15028,
+      "sha256": "e61b864382c86de173c4ea142892188fd047a8d5e806a47aa42398c5ca1c3ead"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/snapshots/source-quality-20261022-192518/web_learning_loop.py",
+      "bytes": 14240,
+      "sha256": "d845269189aace1a8e68c28f5f962058543ce030e7b3a7de9354ca1796f18c8a"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/snapshots/strict-memory-20261022-195509/web_learning_loop.py",
+      "bytes": 14948,
+      "sha256": "710ba5f47b6b61fed87d5d8103eb2bbea815de96b4b94f730bf5ccbf44e8612c"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/source_context.py",
+      "bytes": 2650,
+      "sha256": "298c91bccf138fd4c0588170964658d8d6f07639a44f09313d53726f1c1e031d"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/source_curriculum.py",
+      "bytes": 1417,
+      "sha256": "8acc3de4190b5bd4b448ebfff738e13208543eb92e695cf6dd9ce48ba4954b32"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/source_learning_joint.py",
+      "bytes": 1078,
+      "sha256": "2a3902302888be43a92553fffdad4c4ff685b8da0b96295ad64b17ec8c894307"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/source_quality.py",
+      "bytes": 1580,
+      "sha256": "fc368f4180e9468881d5498c71bf655dbab8342ce57c6b2202ee32b6614ec003"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/source_spans.py",
+      "bytes": 218,
+      "sha256": "536de1fa3a44a3a6fac6928b276b28d60ceb5eec493bbdc36c23078b10cbf71a"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/stage_knowledge.py",
+      "bytes": 2306,
+      "sha256": "a3e800dbbe104341e4ddd6b5b0aee8a352b8846801c57517c678114d31a8628d"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/stage_knowledge_memory.py",
+      "bytes": 477,
+      "sha256": "8247cff7244f95fb1573c376222640fd091bff08440ced6d6430f88f1bfb8e27"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/stage_offline_integration.py",
+      "bytes": 1198,
+      "sha256": "73bea135559f1a220b65783af00916571422ab80b78bbe115da2a2a89a68a7ad"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/summarize_copy_v4.py",
+      "bytes": 586,
+      "sha256": "89a57b6020bd9a31440efb08d1255f7ca0984dd8ce5c460cdf59a3097bbe9ff2"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/summarize_joint.py",
+      "bytes": 632,
+      "sha256": "e8e7d90d8c4e35dedceb96fa9bf81a1dc2a9d7530a0b6fadbf033668afd9b72d"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/summarize_wave_learning.py",
+      "bytes": 7515,
+      "sha256": "c7c0de64b17c6682890da35d3760afd9c476e955842f1ef84d6ed9c316c409be"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/sweep_wave_response.py",
+      "bytes": 5930,
+      "sha256": "8d0f9749d5a3df266d65c0e289d39e69dd6f599d0717a8dfc94337bc3bc21561"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/synchronized_dual.py",
+      "bytes": 2187,
+      "sha256": "ca37f9ca5fc160ee49b82539a7829342685ed4b45e700c2ffca900091d49b1ba"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/talk_to_tsi.py",
+      "bytes": 1107,
+      "sha256": "c3dd8a0f5e25e937eb8b83cf28c790409257dac8ff2dae4e4e5620689ab6c38f"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/test_core_synchronization.py",
+      "bytes": 3396,
+      "sha256": "f4ae9bab60f09d7f286b364a84162ff41f4f6af6552ba74ade2daae0c12233e1"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/trace_memory_outputs.py",
+      "bytes": 2981,
+      "sha256": "b5eb7c6b6146096b7308d1e731209ad12005c42a311069555619673c8ba58ff9"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/trace_token_writes.py",
+      "bytes": 2024,
+      "sha256": "2b875191a0a7eb1b971ddf83df7f17f8481ee95803f7ea316a89e4a6dc482b7e"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train.py",
+      "bytes": 6566,
+      "sha256": "7bfcf125e7d7f9e5094a792e1bb62da9f764bd71ca33ffe4b5847a40adc52759"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_association_questions.py",
+      "bytes": 3835,
+      "sha256": "564eb70d22843375b61e1a6616fa363291552a2515e57851556d64678407e938"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_controlled_dialogue.py",
+      "bytes": 4980,
+      "sha256": "a529bd49a9513b334d4d12ce1ad29a1a664ef1b71b398939270b2c385f9c1e20"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_copy.py",
+      "bytes": 4818,
+      "sha256": "a5220880ae6caf621948c3cdb722eb00d741b4af1c324452e2854f08f91aafcb"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_copy_shift.py",
+      "bytes": 4958,
+      "sha256": "56b58775cdb96dd5882cd3f4462ed9594e60bcd1d6189b2699857523b01db936"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_definition_questions.py",
+      "bytes": 4319,
+      "sha256": "2be19ce2e18b037727afbb65fe4649d607681d55d90ad0e2109e63e251960f82"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_definitions.py",
+      "bytes": 8991,
+      "sha256": "ed0b1387999c1061ee331fc430e42e4aee38b701832acf87228a0dbf03983840"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_dialogue_curriculum.py",
+      "bytes": 6507,
+      "sha256": "ca37d126d25ca98a68cf2f1ded45408eba8f2f0dfbb258d4b3eaecda7bf42287"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_dialogue_readout.py",
+      "bytes": 4573,
+      "sha256": "27393613ef0627f3e8b0aaa93c2b686ebcd200811d2c68b8879ee39797bab2d9"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_dual_core.py",
+      "bytes": 7994,
+      "sha256": "53fc7eee938ba8e1d86a1f609a4bfff3c34f5896ce21d6319069a223a1a1ff1e"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_error_corrector.py",
+      "bytes": 8217,
+      "sha256": "22fefff3d70abb0c8a53a6741c3ecce4d3e5e052bffc19c5c7398597d25d8caf"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_full_text.py",
+      "bytes": 8136,
+      "sha256": "147b28bb943776a37896794537bfb82319d73f4e68ae6b523b6fcfdfdb36c49b"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_joint.py",
+      "bytes": 6868,
+      "sha256": "840aef4b980747b20281f49a446a22e9430440c89e2742b05506b4e53a9f5827"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_joint_core.py",
+      "bytes": 7079,
+      "sha256": "bcd83ed169abb7fe5d7c35519ec75de6ac288b6225236388ec56ab286fc7cb48"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_joint_rehearsal.py",
+      "bytes": 9123,
+      "sha256": "1d9dd0ef22fda269460a0a395f1b4eb4b19e40b732c1bc362db55312601a2aa3"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_knowledge_intent.py",
+      "bytes": 5771,
+      "sha256": "4065d86bf63610a345339212cbbd0fe959cbac6908ddf710136760d814fdb9a2"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_knowledge_intent_v3.py",
+      "bytes": 5765,
+      "sha256": "f1749b65aa424945c27bd7191bae135baea967b1c8f05ca1189b1f56a3eb0a67"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_knowledge_intent_v4.py",
+      "bytes": 6083,
+      "sha256": "15ff9d1d19dfef3aca9fd53375d93c8644345d3fa6050e4b02626dc183cc5b78"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_knowledge_intent_v5.py",
+      "bytes": 6344,
+      "sha256": "6d17272d1d9b8cd54720a56bb03a1b2868651a074cbeb6264c6135bfb4159cf5"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_knowledge_intent_v6.py",
+      "bytes": 7467,
+      "sha256": "a7b311f44833e848de4563f6d0082b55518729e2a1eaeaa88b88413276070b8e"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_logic_frame.py",
+      "bytes": 5510,
+      "sha256": "5481a28e182adbc63357594565aa1d81c7bd0e74b7d5a00fc3ef060a130b105e"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_logic_frame_v3.py",
+      "bytes": 5534,
+      "sha256": "4ecaab00020db0d8d0eb6b7eaa713a82b6243e78b694142b8b743239b15e65ac"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_logic_operator.py",
+      "bytes": 4090,
+      "sha256": "94839d8bbe9e0dcc942cd95f267c16b276d955e9ac72707f2e98e1e515bfc8db"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_logic_student.py",
+      "bytes": 6517,
+      "sha256": "0c5ed6623f33056543b831fe333a2cf7ca9694d716ac7fc405faacd2540fabd7"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_math_context.py",
+      "bytes": 6775,
+      "sha256": "614df96502b8be5b1ba4c98536b63c4c7fcaea9281f9b077ff9f79ee55228c8c"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_math_student.py",
+      "bytes": 7498,
+      "sha256": "b3264c4bcd413c02762b16b6592c68ffda9d48bd8f3de4782131e061dc369671"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_open_dialogue.py",
+      "bytes": 5604,
+      "sha256": "078a5ded9b940328dbb187ac8549c6bc296708ca7c34e82fdf9457fa16c83730"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_pointer_matrix.py",
+      "bytes": 7201,
+      "sha256": "9c47fdf4d1323ebcbadf982ce667ecffb66996ca04446f2f7cf8aabc240a7a3c"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_question_matrix.py",
+      "bytes": 6823,
+      "sha256": "b26fa186f75e8d56b8194f21185b02e402ff75e91864c1b0b646115507eca073"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_repair_curriculum.py",
+      "bytes": 7818,
+      "sha256": "f8d37b5d768553860d2257cef3e0688f08336401bc62f145326b5df0900d219e"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_response_peak.py",
+      "bytes": 4634,
+      "sha256": "b74fda906e948c9dd2af08e8e74b6ff264ea7688c83570f9cd472e91079664b4"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_source_alignment.py",
+      "bytes": 7606,
+      "sha256": "87f9e83d33336e91cf8edb7e20a314062be8591c09b6f82635f20192a99d484b"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_source_balance.py",
+      "bytes": 5625,
+      "sha256": "7a433b3ecd776ba8d7d8a762f9e9795ef188a88a458f22469667e5984e480d76"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_source_feedback.py",
+      "bytes": 7922,
+      "sha256": "082118933615da64eccc23efe9a68128f1b5dfe620b8ec1b6d64e1b208719f89"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_source_learning.py",
+      "bytes": 9487,
+      "sha256": "b31de1eb6662d081753fc9c3e8b57e73eadad64d477d4a4f012821f40ebb38cf"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_synchronized_dual.py",
+      "bytes": 8382,
+      "sha256": "f97488be159c8b6e7f9fe75d31791f6262461e4a6aec084dbd5a51f414bed610"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_unfrozen_h512_wave.py",
+      "bytes": 7290,
+      "sha256": "927d1eb0e182bb3d7f576171d78055c17f7e74f76439a7037b15b7eed55011e5"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/train_wave_debias.py",
+      "bytes": 7685,
+      "sha256": "bceda645a3574078d11dc150015f839249662e6d897192d5ff6a99cc2077ca33"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/unlock_probe.py",
+      "bytes": 4193,
+      "sha256": "5d9549667b60bde6c4295930c284770c63aabab7018a44a12bebee90510c1f6c"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/use_full_package.py",
+      "bytes": 208,
+      "sha256": "a8ec4bb4eaf79e8653233631b9dbd081539f8240ec159f36dd060f99cd359400"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/verify_joint_core.py",
+      "bytes": 2503,
+      "sha256": "55bcabffa144f185594ab9523395c04793df785e262ac811ed68b5e20233ae4b"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/verify_rehearsal_protection.py",
+      "bytes": 3309,
+      "sha256": "d88cf5def3acb9095bf7dbc2e99c0998d3ff48b60cf45e74af4b2ff6aa70826e"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/watch_curriculum_memory.py",
+      "bytes": 1947,
+      "sha256": "76d658e7dda61d7447a1a7c96d4e85f2fabe52f3952dc2c34b76684e5ac1076f"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/wave_232_probe.py",
+      "bytes": 3904,
+      "sha256": "21a1868002d8d9845e637d60c2e5d205776b2a12256997e1a13675ed862ae058"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/wave_search.py",
+      "bytes": 8057,
+      "sha256": "7730a7ca2fc0a2044ae9c40ed3cc69bd7fb4b368bd9711fed7ca13181f5dff34"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/wave_search_balanced.py",
+      "bytes": 8942,
+      "sha256": "a6fae216f2460241754b4f44e47a83cdeffd36e863bbdd74fff64feb53019882"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/web_learning_loop.py",
+      "bytes": 16338,
+      "sha256": "9b61b0471439f7cc7f332585f488acfaaae2439dccc77382d4e2df7eefbd0dcc"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/web_learning_panel.py",
+      "bytes": 9305,
+      "sha256": "aa537c1ba8a3b388c42c424db968de9e91ebf24e541273a191b2e4f9313e5268"
+    },
+    {
+      "path": "TSI/training/web_learning_loop/write_variant_report.py",
+      "bytes": 7766,
+      "sha256": "499e860d057309746c97626ec63e8054f357d59b699fdd7aa3925d4c2b1c5fce"
+    },
+    {
+      "path": "TSI/training/workflow-2026-10-20/autonomy_check.py",
+      "bytes": 4817,
+      "sha256": "6d8c98e9d3051c787101a708268612fcda482d9dbbaafc39f0d23474fe81d8b9"
+    },
+    {
+      "path": "TSI/training/workflow-2026-10-20/check_evidence.py",
+      "bytes": 1935,
+      "sha256": "4334c05d906e0195c9f6779ccbcdbf912a0eb53c62a4c5cd317fcbd6306ba4f4"
+    },
+    {
+      "path": "TSI/training/workflow-2026-10-20/check_internal_workflow.py",
+      "bytes": 2256,
+      "sha256": "b325023be82287e1b22220159d6cbbbb21494769969a2daa07d3024e03ce6434"
+    },
+    {
+      "path": "TSI/training/workflow-2026-10-20/integration_check.py",
+      "bytes": 2482,
+      "sha256": "7ef7a5c393b8472f8966da44ae35f21986ac3f0e7392148111e63dc26665b27e"
+    },
+    {
+      "path": "TSI/training/workflow-2026-10-20/multistep_check.py",
+      "bytes": 4996,
+      "sha256": "5eb959de34682200e976dacd1c1e7c21e25bfc34971951cafa62c314a4e68c37"
+    },
+    {
+      "path": "TSI/training/workflow-2026-10-20/README.md",
+      "bytes": 8997,
+      "sha256": "cecd12e4139309b0186c46cd30ea7ee267ea44264a0d845550e2117faceb4f56"
+    },
+    {
+      "path": "TSI/training/workflow-2026-10-20/system-before-workflow.py",
+      "bytes": 20259,
+      "sha256": "418d9c20c9dce5220b0e80a56718df6068c6b2dd6972289f7cc5aab8a081fc7c"
+    },
+    {
+      "path": "TSI/training/workflow-2026-10-20/system-with-workflow.py",
+      "bytes": 21076,
+      "sha256": "68307a72551efe896e2f54336883410b72bdf06f392af2cd4968bd5e5a5daf93"
+    },
+    {
+      "path": "TSI/training/workflow-2026-10-20/tests/test_core.py",
+      "bytes": 4659,
+      "sha256": "1801d55bc4819495d064b0e9fa960d72855bf2be78aad143319a8e8f9cbed4b5"
+    },
+    {
+      "path": "TSI/training/workflow-2026-10-20/tests/test_workflow.py",
+      "bytes": 6642,
+      "sha256": "dbce7be140d6ca1af0689e4140ca25869efcc2ede65628ff097d657332c3c926"
+    },
+    {
+      "path": "TSI/training/workflow-2026-10-20/tsi_shared/__init__.py",
+      "bytes": 173,
+      "sha256": "342af8ee89860886429485363706e830054b1e4dc85adec3cde0bf6900d2146e"
+    },
+    {
+      "path": "TSI/training/workflow-2026-10-20/tsi_shared/__main__.py",
+      "bytes": 1442,
+      "sha256": "84fa17e07dfc300f12ca069bf976f5b01522238c95f7f6812ae3aa49856ed8a3"
+    },
+    {
+      "path": "TSI/training/workflow-2026-10-20/tsi_shared/adapters.py",
+      "bytes": 1328,
+      "sha256": "2061e3a0326ee6eeb9584ac205876886efce58a5287845646b0e46a8f4c37a38"
+    },
+    {
+      "path": "TSI/training/workflow-2026-10-20/tsi_shared/core.py",
+      "bytes": 8736,
+      "sha256": "4c96126723f0390df45ca6daa6a32a021b226aed5741dd3b40f6396fc7484164"
+    },
+    {
+      "path": "TSI/training/workflow-2026-10-20/tsi_shared/evidence.py",
+      "bytes": 3581,
+      "sha256": "724c868d69fc0b3237fcc4639b9ae1ceaae0bf179150c13557bafabd51280d6b"
+    },
+    {
+      "path": "TSI/training/workflow-2026-10-20/tsi_shared/evidence_model.py",
+      "bytes": 478,
+      "sha256": "3138a1ea2a3a02bd14213a7909463fd621ba82f07f9ca19d8e32af91fbc9da9e"
+    },
+    {
+      "path": "TSI/training/workflow-2026-10-20/tsi_shared/roles.py",
+      "bytes": 2757,
+      "sha256": "ab7f5085618a27680e39bd58dfe5699b57dc7ee204417ed6757e743eff4c0f71"
+    },
+    {
+      "path": "TSI/training/workflow-2026-10-20/tsi_shared/timdr_transformer.py",
+      "bytes": 6114,
+      "sha256": "61660f9668a5f7188fd78b47d032d1689a8c8b17f425452e05b4ea0793845055"
+    },
+    {
+      "path": "TSI/training/workflow-2026-10-20/tsi_shared/workflow.py",
+      "bytes": 10369,
+      "sha256": "c69caeefce0214466d24c34a4c2f6ad0498e63335d5d3892991f352e5436b4ce"
+    },
+    {
+      "path": "TSI/training/workflow-2026-10-20/tsi_shared/workflow_checks.py",
+      "bytes": 1815,
+      "sha256": "88b824063044975ce6843731f25966fea75eac9e8ad701b5ef0b05987b10dd31"
+    },
+    {
+      "path": "TSI/training/workflow-2026-10-20/WORKFLOW_REPORT.md",
+      "bytes": 4059,
+      "sha256": "e35e69e2eed5fffae060bbad335190410575d7696b4ae49164c8bbd638948e58"
+    },
+    {
+      "path": "TSI/truth_readout_service.py",
+      "bytes": 4403,
+      "sha256": "fdacc71aa5ed1968226c04f03ca0910b2dd08d418b2e91f6e4204143d1f93b0a"
+    },
+    {
+      "path": "TSI/truth_readout_toggle.py",
+      "bytes": 691,
+      "sha256": "a51c91b7e0d320feacc0d9462266893d0bba0c79b628409aeb0ced3fa7edeb7f"
+    },
+    {
+      "path": "TSI/tsi_modules.json",
+      "bytes": 400,
+      "sha256": "0674f1d8f4a53e87a9d2399093ccbf4681ba2f31a44549978857e4d57440cb91"
+    },
+    {
+      "path": "TSI/tsi_shared/__init__.py",
+      "bytes": 173,
+      "sha256": "2024b4f053cb97ac6be86b78387e349d08d6b77d27197ad036931ed3924d671f"
+    },
+    {
+      "path": "TSI/tsi_shared/__main__.py",
+      "bytes": 2020,
+      "sha256": "66ac9f6ff20f3618afd3bbef1592a91540b9ed43a01d58ad2881c35503eeb102"
+    },
+    {
+      "path": "TSI/tsi_shared/adapters.py",
+      "bytes": 1328,
+      "sha256": "2061e3a0326ee6eeb9584ac205876886efce58a5287845646b0e46a8f4c37a38"
+    },
+    {
+      "path": "TSI/tsi_shared/core.py",
+      "bytes": 10647,
+      "sha256": "13f348effa11c746f2d753de3d1bfbd8cab7758a4784b06d69efeb9839509e76"
+    },
+    {
+      "path": "TSI/tsi_shared/evidence.py",
+      "bytes": 4672,
+      "sha256": "e03106feca844a4a2be3867804ea38aeac9ee407dcf729a686edc5848437f33e"
+    },
+    {
+      "path": "TSI/tsi_shared/evidence_model.py",
+      "bytes": 668,
+      "sha256": "bbe233abee05b2258597a1f1dcb29b1e63d357b79a2e1afb090bb8334e3f97b5"
+    },
+    {
+      "path": "TSI/tsi_shared/fused_native/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "TSI/tsi_shared/fused_native/language.py",
+      "bytes": 2132,
+      "sha256": "dfa4b5bfa7451a3510df2a23f0bb61d93739ac482fd671caa9429b80538795ab"
+    },
+    {
+      "path": "TSI/tsi_shared/fused_native/network.py",
+      "bytes": 3077,
+      "sha256": "f910dfc29b272f863c99b890e2e4bec786f8855d32dc3c3759233fb9903d0ed6"
+    },
+    {
+      "path": "TSI/tsi_shared/fused_native/word_attention.py",
+      "bytes": 1367,
+      "sha256": "aff6904e8a90aab8df01cf5af257813fe7b9b3ac3fae430ef9d4982b1a309a6b"
+    },
+    {
+      "path": "TSI/tsi_shared/fused_native/word_context_expansion.py",
+      "bytes": 2551,
+      "sha256": "ef5c9163edb3fa3c090003e4fce0bfdff6433031dc56543b396738377157f196"
+    },
+    {
+      "path": "TSI/tsi_shared/fused_native/word_language.py",
+      "bytes": 3156,
+      "sha256": "ab7ad0f9b9ca313b3e1816dee136d0f0c9d549599bbafd1a3a38d3b8f3a574b7"
+    },
+    {
+      "path": "TSI/tsi_shared/fused_native/word_lexical_attention.py",
+      "bytes": 1476,
+      "sha256": "3749116032bed5eadcc4cd98adc5dfc19095ab6a2e0234cf016153337b366746"
+    },
+    {
+      "path": "TSI/tsi_shared/fused_native/word_vector_geometry_core.py",
+      "bytes": 1226,
+      "sha256": "4f12e9f21d50100cb1d5efc651f1ba834543bfc38c6e9816555835e5e0d02ab2"
+    },
+    {
+      "path": "TSI/tsi_shared/goal_tools.py",
+      "bytes": 5030,
+      "sha256": "5d2c4d0bd1e72fa30f4cb74d0f50e3e97af47dce44ebca6c426e925b71746ff4"
+    },
+    {
+      "path": "TSI/tsi_shared/hardware.py",
+      "bytes": 3574,
+      "sha256": "2e98c5da5c6348c3a06e4660102c403f52d58608ba4d1ec4f9056dd336369835"
+    },
+    {
+      "path": "TSI/tsi_shared/local_tools.py",
+      "bytes": 2882,
+      "sha256": "c7d5a5a8e1527f24c9de5c945d438581988e938dcd38e0c9bff6969e3fed1b83"
+    },
+    {
+      "path": "TSI/tsi_shared/matrix_schema.py",
+      "bytes": 2306,
+      "sha256": "669901f96a23e76c57694bb3f24d3b15f0916ed21383aea7f4732dae2dce1e89"
+    },
+    {
+      "path": "TSI/tsi_shared/pending_task.py",
+      "bytes": 4235,
+      "sha256": "9c97166bd9ef9f92c5b64279d8190cb5be2264e5d5d6fd3d1a5b68fff63fdc31"
+    },
+    {
+      "path": "TSI/tsi_shared/planner.py",
+      "bytes": 15319,
+      "sha256": "ba083c7cb6ae34472b6f6967107795b24f9d1f8dfb8efdf60225b3523e32b2c3"
+    },
+    {
+      "path": "TSI/tsi_shared/request_math.py",
+      "bytes": 2926,
+      "sha256": "0bda9e260fa89e39f029cf18267584f303da814a2e127677f07bf2876ec0b1f4"
+    },
+    {
+      "path": "TSI/tsi_shared/roles.py",
+      "bytes": 2757,
+      "sha256": "ab7f5085618a27680e39bd58dfe5699b57dc7ee204417ed6757e743eff4c0f71"
+    },
+    {
+      "path": "TSI/tsi_shared/tasks.py",
+      "bytes": 6661,
+      "sha256": "05780412f1a2464b5a24d8787d47f3ea4fcb36e44daf8f31cc160d3ccaef6c3c"
+    },
+    {
+      "path": "TSI/tsi_shared/timdr_transformer.py",
+      "bytes": 6114,
+      "sha256": "61660f9668a5f7188fd78b47d032d1689a8c8b17f425452e05b4ea0793845055"
+    },
+    {
+      "path": "TSI/tsi_shared/unified.py",
+      "bytes": 4926,
+      "sha256": "fb62296f0339b9d92f4239262d224ae52f528776a2e502031af1f00e6a7916c7"
+    },
+    {
+      "path": "TSI/tsi_shared/workflow.py",
+      "bytes": 10369,
+      "sha256": "c69caeefce0214466d24c34a4c2f6ad0498e63335d5d3892991f352e5436b4ce"
+    },
+    {
+      "path": "TSI/tsi_shared/workflow_checks.py",
+      "bytes": 1973,
+      "sha256": "cb1adf2c10ea00e3be45b4cbac4190db75ae09bc4bede81c60fdb27d014f70d7"
+    },
+    {
+      "path": "TSI/understanding.py",
+      "bytes": 3157,
+      "sha256": "1213fd6b40def2f433721c3109d220052322efcb6c9b02f2cf009cb452bfcdfd"
+    },
+    {
+      "path": "TSI/vector_language.py",
+      "bytes": 7828,
+      "sha256": "96828d42f978842c93fc1f123507e8066f582a64f7aea554812244dcbf2bd382"
+    },
+    {
+      "path": "TSI/working_conversation.py",
+      "bytes": 9368,
+      "sha256": "3103bc10a5b9fd32108bc4239c735e01ec0f7d7251edaafedb1670e2f2b16dd0"
+    },
+    {
+      "path": "TSI/writing_rules.py",
+      "bytes": 2440,
+      "sha256": "2b95a67cfdb39db9f5973b2b9ebd5c97a58cdff774bb110f6314ff9bfa70ba22"
+    }
+  ]
+}

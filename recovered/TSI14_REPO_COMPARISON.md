@@ -1,0 +1,645 @@
+# TSI 1.4 recovered source vs AI-SI-TSI comparison
+
+- Read-only comparison. No experimental recovered module has been substituted into the active application.
+- Comparison uses Git blob IDs and basename candidate matching; exact means byte-identical Git objects.
+- Recovered Python files: **593**
+- Exact byte-identical matches in existing repository: **295**
+- Same basename but different content: **243**
+- No same-basename candidate: **55**
+
+## Critical module candidates
+
+| Recovered path | Status | Existing candidates |
+|---|---|---|
+| `TSI/artifacts/truth_readout/code/adaptive_conversation_context.py` | **EXACT** | TSI_lokalna/tsi_native/adaptive_conversation_context.py |
+| `TSI/artifacts/truth_readout/code/joint_core.py` | **EXACT** | TSI_lokalna/app/tsi_shared/dual_task_runtime/joint_core.py, TSI_lokalna/tsi_native/joint_core.py |
+| `TSI/artifacts/truth_readout/code/tsi_shared/core.py` | **EXACT** | TSI_lokalna/app/tsi_shared/core.py, TSI_lokalna/tsi_general/tsi_shared/core.py |
+| `TSI/artifacts/truth_readout/code/tsi_shared/evidence.py` | **EXACT** | TSI_lokalna/tsi_general/tsi_shared/evidence.py |
+| `TSI/artifacts/truth_readout/code/tsi_shared/goal_tools.py` | **EXACT** | TSI_lokalna/app/tsi_shared/goal_tools.py, TSI_lokalna/tsi_general/tsi_shared/goal_tools.py |
+| `TSI/artifacts/truth_readout/code/tsi_shared/workflow.py` | **EXACT** | TSI_lokalna/app/tsi_shared/workflow.py, TSI_lokalna/tsi_general/tsi_shared/workflow.py |
+| `TSI/artifacts/truth_readout/code/tsi_shared/workflow_checks.py` | **EXACT** | TSI_lokalna/app/tsi_shared/workflow_checks.py, TSI_lokalna/tsi_general/tsi_shared/workflow_checks.py |
+| `TSI/dialogue_service.py` | **EXACT** | TSI_lokalna/tsi_general/dialogue_service.py |
+| `TSI/memory_incubator.py` | **EXACT** | TSI_lokalna/tsi_general/memory_incubator.py, TSI_lokalna/tsi_native/memory_incubator.py |
+| `TSI/memory_incubator_service.py` | **EXACT** | TSI_lokalna/tsi_general/memory_incubator_service.py, TSI_lokalna/tsi_native/memory_incubator_service.py |
+| `TSI/training/controlled-dialogue-2026-10-22/dialogue_readout.py` | **EXACT** | TSI_lokalna/tsi_native/dialogue_readout.py |
+| `TSI/training/controlled-dialogue-2026-10-22/learning_controller.py` | **EXACT** | TSI_lokalna/tsi_native/learning_controller.py |
+| `TSI/training/full-text-memory-2026-10-21/self_correct_probe.py` | **DIFFERENT** | TSI_lokalna/tsi_native/self_correct_probe.py |
+| `TSI/training/full-text-memory-2026-10-21/tsi-memory-output/dialogue_service.py` | **DIFFERENT** | TSI_lokalna/app/code/tsi_universal/dialogue_service.py, TSI_lokalna/tsi_general/dialogue_service.py |
+| `TSI/training/joint-core-2026-10-21/code/joint_core.py` | **DIFFERENT** | TSI_lokalna/app/tsi_shared/dual_task_runtime/joint_core.py, TSI_lokalna/tsi_native/joint_core.py |
+| `TSI/training/joint-rehearsal-2026-10-21/code/joint_core.py` | **DIFFERENT** | TSI_lokalna/app/tsi_shared/dual_task_runtime/joint_core.py, TSI_lokalna/tsi_native/joint_core.py |
+| `TSI/training/solver-logic-students-2026-10-21/code/joint_core.py` | **EXACT** | TSI_lokalna/app/tsi_shared/dual_task_runtime/joint_core.py, TSI_lokalna/tsi_native/joint_core.py |
+| `TSI/training/web_learning_loop/dialogue_readout.py` | **EXACT** | TSI_lokalna/tsi_native/dialogue_readout.py |
+| `TSI/training/web_learning_loop/joint_core.py` | **EXACT** | TSI_lokalna/app/tsi_shared/dual_task_runtime/joint_core.py, TSI_lokalna/tsi_native/joint_core.py |
+| `TSI/training/web_learning_loop/learning_controller.py` | **EXACT** | TSI_lokalna/tsi_native/learning_controller.py |
+| `TSI/training/web_learning_loop/self_correct_probe.py` | **DIFFERENT** | TSI_lokalna/tsi_native/self_correct_probe.py |
+| `TSI/training/workflow-2026-10-20/tsi_shared/core.py` | **DIFFERENT** | TSI_lokalna/app/tsi_shared/core.py, TSI_lokalna/tsi_general/tsi_shared/core.py |
+| `TSI/training/workflow-2026-10-20/tsi_shared/evidence.py` | **DIFFERENT** | TSI_lokalna/app/tsi_shared/evidence.py, TSI_lokalna/tsi_general/tsi_shared/evidence.py |
+| `TSI/training/workflow-2026-10-20/tsi_shared/workflow.py` | **EXACT** | TSI_lokalna/app/tsi_shared/workflow.py, TSI_lokalna/tsi_general/tsi_shared/workflow.py |
+| `TSI/training/workflow-2026-10-20/tsi_shared/workflow_checks.py` | **DIFFERENT** | TSI_lokalna/app/tsi_shared/workflow_checks.py, TSI_lokalna/tsi_general/tsi_shared/workflow_checks.py |
+| `TSI/tsi_shared/core.py` | **EXACT** | TSI_lokalna/app/tsi_shared/core.py, TSI_lokalna/tsi_general/tsi_shared/core.py |
+| `TSI/tsi_shared/evidence.py` | **EXACT** | TSI_lokalna/tsi_general/tsi_shared/evidence.py |
+| `TSI/tsi_shared/goal_tools.py` | **EXACT** | TSI_lokalna/app/tsi_shared/goal_tools.py, TSI_lokalna/tsi_general/tsi_shared/goal_tools.py |
+| `TSI/tsi_shared/workflow.py` | **EXACT** | TSI_lokalna/app/tsi_shared/workflow.py, TSI_lokalna/tsi_general/tsi_shared/workflow.py |
+| `TSI/tsi_shared/workflow_checks.py` | **EXACT** | TSI_lokalna/app/tsi_shared/workflow_checks.py, TSI_lokalna/tsi_general/tsi_shared/workflow_checks.py |
+
+## Exact matches
+
+- `TSI/artifacts/truth_readout/code/adaptive_conversation_context.py` == `TSI_lokalna/tsi_native/adaptive_conversation_context.py`
+- `TSI/artifacts/truth_readout/code/cross_attention_decoder.py` == `TSI_lokalna/tsi_native/cross_attention_decoder.py`
+- `TSI/artifacts/truth_readout/code/definition_matrix_dual.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/definition_matrix_dual.py`
+- `TSI/artifacts/truth_readout/code/frozen_gate_reference.py` == `TSI_lokalna/tsi_native/frozen_gate_reference.py`
+- `TSI/artifacts/truth_readout/code/full_text_source.py` == `TSI_lokalna/tsi_native/full_text_source.py`
+- `TSI/artifacts/truth_readout/code/hybrid_memory.py` == `TSI_lokalna/tsi_native/hybrid_memory.py`
+- `TSI/artifacts/truth_readout/code/integrated_logic_runtime.py` == `TSI_lokalna/tsi_native/integrated_logic_runtime.py`
+- `TSI/artifacts/truth_readout/code/joint_core.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/joint_core.py`, `TSI_lokalna/tsi_native/joint_core.py`
+- `TSI/artifacts/truth_readout/code/joint_source.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/joint_source.py`, `TSI_lokalna/tsi_general/tsi_full_text/joint_source.py`, `TSI_lokalna/tsi_native/joint_source.py`
+- `TSI/artifacts/truth_readout/code/learned_logic_kernel.py` == `TSI_lokalna/tsi_general/learned_logic_kernel.py`, `TSI_lokalna/tsi_native/learned_logic_kernel.py`
+- `TSI/artifacts/truth_readout/code/learned_logic_reader.py` == `TSI_lokalna/tsi_general/learned_logic_reader.py`, `TSI_lokalna/tsi_native/learned_logic_reader.py`
+- `TSI/artifacts/truth_readout/code/logic_frame_joint.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/logic_frame_joint.py`, `TSI_lokalna/tsi_native/logic_frame_joint.py`
+- `TSI/artifacts/truth_readout/code/logic_operator_joint.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/logic_operator_joint.py`, `TSI_lokalna/tsi_native/logic_operator_joint.py`
+- `TSI/artifacts/truth_readout/code/logic_reference.py` == `TSI_lokalna/tsi_native/logic_reference.py`
+- `TSI/artifacts/truth_readout/code/logic_student_joint.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/logic_student_joint.py`, `TSI_lokalna/tsi_native/logic_student_joint.py`
+- `TSI/artifacts/truth_readout/code/logic_weight_guard.py` == `TSI_lokalna/tsi_native/logic_weight_guard.py`
+- `TSI/artifacts/truth_readout/code/logical_rehearsal_cases.py` == `TSI_lokalna/tsi_native/logical_rehearsal_cases.py`
+- `TSI/artifacts/truth_readout/code/math_context_joint.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/math_context_joint.py`, `TSI_lokalna/tsi_native/math_context_joint.py`
+- `TSI/artifacts/truth_readout/code/math_student_joint.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/math_student_joint.py`, `TSI_lokalna/tsi_native/math_student_joint.py`
+- `TSI/artifacts/truth_readout/code/packed_conversation_memory.py` == `TSI_lokalna/tsi_native/packed_conversation_memory.py`
+- `TSI/artifacts/truth_readout/code/question_matrix_dual.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/question_matrix_dual.py`, `TSI_lokalna/tsi_native/question_matrix_dual.py`
+- `TSI/artifacts/truth_readout/code/reference_checked_runtime.py` == `TSI_lokalna/tsi_native/reference_checked_runtime.py`
+- `TSI/artifacts/truth_readout/code/rehearsed_joint.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/rehearsed_joint.py`, `TSI_lokalna/tsi_native/rehearsed_joint.py`
+- `TSI/artifacts/truth_readout/code/schema_readout.py` == `TSI_lokalna/tsi_native/schema_readout.py`
+- `TSI/artifacts/truth_readout/code/sentence_boundaries.py` == `TSI_lokalna/tsi_general/sentence_boundaries.py`, `TSI_lokalna/tsi_native/sentence_boundaries.py`
+- `TSI/artifacts/truth_readout/code/source_learning_joint.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/source_learning_joint.py`, `TSI_lokalna/tsi_native/source_learning_joint.py`
+- `TSI/artifacts/truth_readout/code/source_role_groups.py` == `TSI_lokalna/tsi_native/source_role_groups.py`
+- `TSI/artifacts/truth_readout/code/source_spans.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/source_spans.py`, `TSI_lokalna/tsi_native/source_spans.py`
+- `TSI/artifacts/truth_readout/code/synchronized_dual.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/synchronized_dual.py`, `TSI_lokalna/tsi_native/synchronized_dual.py`
+- `TSI/artifacts/truth_readout/code/ternary_memory_decoder.py` == `TSI_lokalna/tsi_native/ternary_memory_decoder.py`
+- `TSI/artifacts/truth_readout/code/ternary_memory_word.py` == `TSI_lokalna/tsi_native/ternary_memory_word.py`
+- `TSI/artifacts/truth_readout/code/ternary_readout_decoder.py` == `TSI_lokalna/tsi_native/ternary_readout_decoder.py`
+- `TSI/artifacts/truth_readout/code/timdr_constrained_decoding.py` == `TSI_lokalna/tsi_general/timdr_constrained_decoding.py`, `TSI_lokalna/tsi_native/timdr_constrained_decoding.py`
+- `TSI/artifacts/truth_readout/code/timdr_dynamic_context.py` == `TSI_lokalna/tsi_general/timdr_dynamic_context.py`, `TSI_lokalna/tsi_native/timdr_dynamic_context.py`
+- `TSI/artifacts/truth_readout/code/timdr_echo_memory.py` == `TSI_lokalna/tsi_native/timdr_echo_memory.py`
+- `TSI/artifacts/truth_readout/code/timdr_language.py` == `TSI_lokalna/tsi_general/timdr_language.py`, `TSI_lokalna/tsi_native/timdr_language.py`
+- `TSI/artifacts/truth_readout/code/tsi_shared/__init__.py` == `TSI_lokalna/app/tsi_shared/__init__.py`, `TSI_lokalna/tsi_general/tsi_shared/__init__.py`
+- `TSI/artifacts/truth_readout/code/tsi_shared/__main__.py` == `TSI_lokalna/app/tsi_shared/__main__.py`, `TSI_lokalna/tsi_general/tsi_shared/__main__.py`
+- `TSI/artifacts/truth_readout/code/tsi_shared/adapters.py` == `TSI_lokalna/app/tsi_shared/adapters.py`, `TSI_lokalna/tsi_general/tsi_shared/adapters.py`
+- `TSI/artifacts/truth_readout/code/tsi_shared/core.py` == `TSI_lokalna/app/tsi_shared/core.py`, `TSI_lokalna/tsi_general/tsi_shared/core.py`
+- `TSI/artifacts/truth_readout/code/tsi_shared/evidence.py` == `TSI_lokalna/tsi_general/tsi_shared/evidence.py`
+- `TSI/artifacts/truth_readout/code/tsi_shared/evidence_model.py` == `TSI_lokalna/app/tsi_shared/evidence_model.py`, `TSI_lokalna/tsi_general/tsi_shared/evidence_model.py`
+- `TSI/artifacts/truth_readout/code/tsi_shared/fused_native/__init__.py` == `TSI_lokalna/app/code/math_validator/filters/__init__.py`, `TSI_lokalna/app/tsi_shared/fused_native/__init__.py`, `TSI_lokalna/muz_module/muz/_vendor/__init__.py`, `TSI_lokalna/muz_module/muz/_vendor/ai_core/__init__.py`, `TSI_lokalna/muz_module/muz/_vendor/math_formalism/__init__.py`
+- `TSI/artifacts/truth_readout/code/tsi_shared/fused_native/language.py` == `TSI_lokalna/app/code/tsi_core/language.py`, `TSI_lokalna/app/tsi_shared/fused_native/language.py`, `TSI_lokalna/tsi_general/tsi_shared/fused_native/language.py`
+- `TSI/artifacts/truth_readout/code/tsi_shared/fused_native/network.py` == `TSI_lokalna/app/code/tsi_core/network.py`, `TSI_lokalna/app/tsi_shared/fused_native/network.py`, `TSI_lokalna/tsi_general/tsi_shared/fused_native/network.py`
+- `TSI/artifacts/truth_readout/code/tsi_shared/fused_native/word_attention.py` == `TSI_lokalna/app/tsi_shared/fused_native/word_attention.py`, `TSI_lokalna/tsi_general/tsi_shared/fused_native/word_attention.py`
+- `TSI/artifacts/truth_readout/code/tsi_shared/fused_native/word_context_expansion.py` == `TSI_lokalna/app/tsi_shared/fused_native/word_context_expansion.py`, `TSI_lokalna/tsi_general/tsi_shared/fused_native/word_context_expansion.py`
+- `TSI/artifacts/truth_readout/code/tsi_shared/fused_native/word_language.py` == `TSI_lokalna/app/tsi_shared/fused_native/word_language.py`, `TSI_lokalna/tsi_general/tsi_shared/fused_native/word_language.py`
+- `TSI/artifacts/truth_readout/code/tsi_shared/fused_native/word_lexical_attention.py` == `TSI_lokalna/app/tsi_shared/fused_native/word_lexical_attention.py`, `TSI_lokalna/tsi_general/tsi_shared/fused_native/word_lexical_attention.py`
+- `TSI/artifacts/truth_readout/code/tsi_shared/goal_tools.py` == `TSI_lokalna/app/tsi_shared/goal_tools.py`, `TSI_lokalna/tsi_general/tsi_shared/goal_tools.py`
+- `TSI/artifacts/truth_readout/code/tsi_shared/hardware.py` == `TSI_lokalna/app/tsi_shared/hardware.py`, `TSI_lokalna/tsi_general/tsi_shared/hardware.py`
+- `TSI/artifacts/truth_readout/code/tsi_shared/matrix_schema.py` == `TSI_lokalna/app/tsi_shared/matrix_schema.py`, `TSI_lokalna/tsi_general/tsi_shared/matrix_schema.py`
+- `TSI/artifacts/truth_readout/code/tsi_shared/planner.py` == `TSI_lokalna/app/tsi_shared/planner.py`
+- `TSI/artifacts/truth_readout/code/tsi_shared/roles.py` == `TSI_lokalna/app/tsi_shared/roles.py`, `TSI_lokalna/tsi_general/tsi_shared/roles.py`
+- `TSI/artifacts/truth_readout/code/tsi_shared/tasks.py` == `TSI_lokalna/app/tsi_shared/tasks.py`
+- `TSI/artifacts/truth_readout/code/tsi_shared/timdr_transformer.py` == `TSI_lokalna/app/code/tsi_universal/timdr_transformer.py`, `TSI_lokalna/app/tsi_shared/timdr_transformer.py`, `TSI_lokalna/tsi_general/timdr_transformer.py`, `TSI_lokalna/tsi_general/tsi_shared/timdr_transformer.py`
+- `TSI/artifacts/truth_readout/code/tsi_shared/unified.py` == `TSI_lokalna/app/tsi_shared/unified.py`, `TSI_lokalna/tsi_general/tsi_shared/unified.py`
+- `TSI/artifacts/truth_readout/code/tsi_shared/workflow.py` == `TSI_lokalna/app/tsi_shared/workflow.py`, `TSI_lokalna/tsi_general/tsi_shared/workflow.py`
+- `TSI/artifacts/truth_readout/code/tsi_shared/workflow_checks.py` == `TSI_lokalna/app/tsi_shared/workflow_checks.py`, `TSI_lokalna/tsi_general/tsi_shared/workflow_checks.py`
+- `TSI/audit_intent.py` == `TSI_lokalna/app/code/tsi_universal/audit_intent.py`, `TSI_lokalna/tsi_general/audit_intent.py`
+- `TSI/command_reader.py` == `TSI_lokalna/app/code/tsi_universal/command_reader.py`, `TSI_lokalna/tsi_general/command_reader.py`
+- `TSI/compound_context.py` == `TSI_lokalna/app/code/tsi_universal/compound_context.py`, `TSI_lokalna/tsi_general/compound_context.py`
+- `TSI/compound_math.py` == `TSI_lokalna/tsi_general/compound_math.py`
+- `TSI/compound_sentence_matrix.py` == `TSI_lokalna/tsi_general/compound_sentence_matrix.py`, `TSI_lokalna/tsi_native/compound_sentence_matrix.py`
+- `TSI/context_causal.py` == `TSI_lokalna/app/code/tsi_universal/context_causal.py`, `TSI_lokalna/tsi_general/context_causal.py`
+- `TSI/context_reader_service.py` == `TSI_lokalna/tsi_general/context_reader_service.py`
+- `TSI/conversation_encoder.py` == `TSI_lokalna/app/code/tsi_universal/conversation_encoder.py`, `TSI_lokalna/tsi_general/conversation_encoder.py`
+- `TSI/conversation_intents.py` == `TSI_lokalna/app/code/tsi_universal/conversation_intents.py`, `TSI_lokalna/tsi_general/conversation_intents.py`
+- `TSI/copular_clause.py` == `TSI_lokalna/tsi_general/copular_clause.py`
+- `TSI/courtesy.py` == `TSI_lokalna/tsi_general/courtesy.py`, `TSI_lokalna/tsi_native/tsi_rebuild_20261028/courtesy.py`
+- `TSI/definition_facts.py` == `TSI_lokalna/tsi_general/definition_facts.py`, `TSI_lokalna/tsi_native/definition_facts.py`
+- `TSI/dialogue_policy.py` == `TSI_lokalna/app/code/tsi_universal/dialogue_policy.py`, `TSI_lokalna/tsi_general/dialogue_policy.py`
+- `TSI/dialogue_service.py` == `TSI_lokalna/tsi_general/dialogue_service.py`
+- `TSI/dictionary_inquiry.py` == `TSI_lokalna/tsi_general/dictionary_inquiry.py`, `TSI_lokalna/tsi_native/dictionary_inquiry.py`
+- `TSI/document_extract.py` == `TSI_lokalna/app/code/tsi_universal/document_extract.py`, `TSI_lokalna/tsi_general/document_extract.py`
+- `TSI/document_material.py` == `TSI_lokalna/tsi_general/document_material.py`
+- `TSI/document_math.py` == `TSI_lokalna/app/code/tsi_universal/document_math.py`, `TSI_lokalna/tsi_general/document_math.py`
+- `TSI/document_worker.py` == `TSI_lokalna/tsi_general/document_worker.py`
+- `TSI/engine_worker.py` == `TSI_lokalna/app/code/tsi_universal/engine_worker.py`
+- `TSI/english_context.py` == `TSI_lokalna/app/code/tsi_universal/english_context.py`, `TSI_lokalna/tsi_general/english_context.py`
+- `TSI/english_lexicon.py` == `TSI_lokalna/app/code/tsi_universal/english_lexicon.py`, `TSI_lokalna/tsi_general/english_lexicon.py`
+- `TSI/evidence_search.py` == `TSI_lokalna/app/code/tsi_universal/evidence_search.py`, `TSI_lokalna/tsi_general/evidence_search.py`
+- `TSI/gf_sentence.py` == `TSI_lokalna/tsi_general/gf_sentence.py`
+- `TSI/grammar_matrices.py` == `TSI_lokalna/app/code/tsi_universal/grammar_matrices.py`, `TSI_lokalna/tsi_general/grammar_matrices.py`
+- `TSI/grounded_sentence_service.py` == `TSI_lokalna/tsi_general/grounded_sentence_service.py`
+- `TSI/knowledge_service.py` == `TSI_lokalna/tsi_general/knowledge_service.py`
+- `TSI/language_constraints.py` == `TSI_lokalna/app/code/tsi_universal/language_constraints.py`, `TSI_lokalna/tsi_general/language_constraints.py`
+- `TSI/language_service.py` == `TSI_lokalna/app/code/tsi_universal/language_service.py`, `TSI_lokalna/tsi_general/language_service.py`
+- `TSI/launcher.py` == `TSI_lokalna/tsi_general/launcher.py`
+- `TSI/learned_logic_kernel.py` == `TSI_lokalna/tsi_general/learned_logic_kernel.py`, `TSI_lokalna/tsi_native/learned_logic_kernel.py`
+- `TSI/learned_logic_reader.py` == `TSI_lokalna/tsi_general/learned_logic_reader.py`, `TSI_lokalna/tsi_native/learned_logic_reader.py`
+- `TSI/learned_logic_service.py` == `TSI_lokalna/tsi_general/learned_logic_service.py`, `TSI_lokalna/tsi_native/learned_logic_service.py`
+- `TSI/lesson_reader.py` == `TSI_lokalna/tsi_general/lesson_reader.py`, `TSI_lokalna/tsi_native/lesson_reader.py`
+- `TSI/lexicon_service.py` == `TSI_lokalna/tsi_native/lexicon_service.py`
+- `TSI/linguistic_entity_context.py` == `TSI_lokalna/tsi_general/linguistic_entity_context.py`, `TSI_lokalna/tsi_native/linguistic_entity_context.py`
+- `TSI/meaning_network.py` == `TSI_lokalna/tsi_general/meaning_network.py`
+- `TSI/memory_incubator.py` == `TSI_lokalna/tsi_general/memory_incubator.py`, `TSI_lokalna/tsi_native/memory_incubator.py`
+- `TSI/memory_incubator_service.py` == `TSI_lokalna/tsi_general/memory_incubator_service.py`, `TSI_lokalna/tsi_native/memory_incubator_service.py`
+- `TSI/muz_pdf_reader.py` == `TSI_lokalna/app/code/tsi_universal/muz_pdf_reader.py`, `TSI_lokalna/tsi_general/muz_pdf_reader.py`
+- `TSI/number_words.py` == `TSI_lokalna/app/code/tsi_universal/number_words.py`, `TSI_lokalna/tsi_general/number_words.py`
+- `TSI/offline_dictionary.py` == `TSI_lokalna/tsi_general/offline_dictionary.py`
+- `TSI/operand_base.py` == `TSI_lokalna/app/code/tsi_universal/operand_base.py`, `TSI_lokalna/tsi_general/operand_base.py`
+- `TSI/operand_reader.py` == `TSI_lokalna/app/code/tsi_universal/operand_reader.py`, `TSI_lokalna/tsi_general/operand_reader.py`
+- `TSI/plan_reader.py` == `TSI_lokalna/tsi_general/plan_reader.py`
+- `TSI/polish_matrices.py` == `TSI_lokalna/app/code/tsi_universal/polish_matrices.py`, `TSI_lokalna/tsi_general/polish_matrices.py`
+- `TSI/problem_frames.py` == `TSI_lokalna/tsi_general/problem_frames.py`
+- `TSI/quantity_relation_matrix.py` == `TSI_lokalna/tsi_general/quantity_relation_matrix.py`, `TSI_lokalna/tsi_native/quantity_relation_matrix.py`
+- `TSI/quantized_dialogue.py` == `TSI_lokalna/app/code/tsi_universal/quantized_dialogue.py`, `TSI_lokalna/tsi_general/quantized_dialogue.py`
+- `TSI/request_contract.py` == `TSI_lokalna/tsi_general/request_contract.py`
+- `TSI/request_reader.py` == `TSI_lokalna/app/code/tsi_universal/request_reader.py`, `TSI_lokalna/tsi_general/request_reader.py`
+- `TSI/response_language.py` == `TSI_lokalna/tsi_general/response_language.py`
+- `TSI/self_validation.py` == `TSI_lokalna/tsi_general/self_validation.py`
+- `TSI/sentence_boundaries.py` == `TSI_lokalna/tsi_general/sentence_boundaries.py`, `TSI_lokalna/tsi_native/sentence_boundaries.py`
+- `TSI/shared_math_intent.py` == `TSI_lokalna/tsi_general/shared_math_intent.py`
+- `TSI/signal_audio.py` == `TSI_lokalna/tsi_general/signal_audio.py`
+- `TSI/skill_head.py` == `TSI_lokalna/app/code/tsi_universal/skill_head.py`, `TSI_lokalna/tsi_general/skill_head.py`
+- `TSI/skills_service.py` == `TSI_lokalna/tsi_general/skills_service.py`
+- `TSI/store.py` == `TSI_lokalna/app/code/tsi_universal/store.py`, `TSI_lokalna/tsi_general/store.py`
+- `TSI/symbolic_functions.py` == `TSI_lokalna/app/code/tsi_universal/symbolic_functions.py`, `TSI_lokalna/tsi_general/symbolic_functions.py`
+- `TSI/timdr_constrained_decoding.py` == `TSI_lokalna/tsi_general/timdr_constrained_decoding.py`, `TSI_lokalna/tsi_native/timdr_constrained_decoding.py`
+- `TSI/timdr_dynamic_context.py` == `TSI_lokalna/tsi_general/timdr_dynamic_context.py`, `TSI_lokalna/tsi_native/timdr_dynamic_context.py`
+- `TSI/timdr_language.py` == `TSI_lokalna/tsi_general/timdr_language.py`, `TSI_lokalna/tsi_native/timdr_language.py`
+- `TSI/timdr_language_observers.py` == `TSI_lokalna/tsi_general/timdr_language_observers.py`, `TSI_lokalna/tsi_native/timdr_language_observers.py`
+- `TSI/timdr_language_service.py` == `TSI_lokalna/tsi_general/timdr_language_service.py`, `TSI_lokalna/tsi_native/timdr_language_service.py`
+- `TSI/timdr_phrase_controller.py` == `TSI_lokalna/tsi_general/timdr_phrase_controller.py`, `TSI_lokalna/tsi_native/timdr_phrase_controller.py`
+- `TSI/timdr_transformer.py` == `TSI_lokalna/app/code/tsi_universal/timdr_transformer.py`, `TSI_lokalna/app/tsi_shared/timdr_transformer.py`, `TSI_lokalna/tsi_general/timdr_transformer.py`, `TSI_lokalna/tsi_general/tsi_shared/timdr_transformer.py`
+- `TSI/time_matrix.py` == `TSI_lokalna/app/code/tsi_universal/time_matrix.py`, `TSI_lokalna/tsi_general/time_matrix.py`
+- `TSI/topic_lessons.py` == `TSI_lokalna/tsi_general/topic_lessons.py`, `TSI_lokalna/tsi_native/topic_lessons.py`
+- `TSI/training/controlled-dialogue-2026-10-22/dialogue_readout.py` == `TSI_lokalna/tsi_native/dialogue_readout.py`
+- `TSI/training/controlled-dialogue-2026-10-22/learning_controller.py` == `TSI_lokalna/tsi_native/learning_controller.py`
+- `TSI/training/dual-core-error-correction-2026-10-21/joint_source.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/joint_source.py`, `TSI_lokalna/tsi_general/tsi_full_text/joint_source.py`, `TSI_lokalna/tsi_native/joint_source.py`
+- `TSI/training/dual-core-error-correction-2026-10-21/native_generator.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/native_generator.py`, `TSI_lokalna/tsi_general/tsi_full_text/native_generator.py`
+- `TSI/training/dual-core-error-correction-2026-10-21/source_spans.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/source_spans.py`, `TSI_lokalna/tsi_native/source_spans.py`
+- `TSI/training/full-text-memory-2026-10-21/check_response_plateau.py` == `TSI_lokalna/tsi_native/check_response_plateau.py`
+- `TSI/training/full-text-memory-2026-10-21/check_wave_order.py` == `TSI_lokalna/tsi_native/check_wave_order.py`
+- `TSI/training/full-text-memory-2026-10-21/finalize_unfrozen_h512.py` == `TSI_lokalna/tsi_native/finalize_unfrozen_h512.py`
+- `TSI/training/full-text-memory-2026-10-21/joint_source.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/joint_source.py`, `TSI_lokalna/tsi_general/tsi_full_text/joint_source.py`, `TSI_lokalna/tsi_native/joint_source.py`
+- `TSI/training/full-text-memory-2026-10-21/native_generator.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/native_generator.py`, `TSI_lokalna/tsi_general/tsi_full_text/native_generator.py`
+- `TSI/training/full-text-memory-2026-10-21/probe_23233.py` == `TSI_lokalna/tsi_native/probe_23233.py`
+- `TSI/training/full-text-memory-2026-10-21/report_unfrozen_h512_wave.py` == `TSI_lokalna/tsi_native/report_unfrozen_h512_wave.py`
+- `TSI/training/full-text-memory-2026-10-21/source_context.py` == `TSI_lokalna/tsi_general/tsi_full_text/source_context.py`, `TSI_lokalna/tsi_native/source_context.py`
+- `TSI/training/full-text-memory-2026-10-21/summarize_wave_learning.py` == `TSI_lokalna/tsi_native/summarize_wave_learning.py`
+- `TSI/training/full-text-memory-2026-10-21/train_response_peak.py` == `TSI_lokalna/tsi_native/train_response_peak.py`
+- `TSI/training/full-text-memory-2026-10-21/train_unfrozen_h512_wave.py` == `TSI_lokalna/tsi_native/train_unfrozen_h512_wave.py`
+- `TSI/training/joint-core-2026-10-21/code/build_correction_curriculum.py` == `TSI_lokalna/tsi_native/build_correction_curriculum.py`
+- `TSI/training/joint-core-2026-10-21/code/joint_source.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/joint_source.py`, `TSI_lokalna/tsi_general/tsi_full_text/joint_source.py`, `TSI_lokalna/tsi_native/joint_source.py`
+- `TSI/training/joint-core-2026-10-21/code/native_generator.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/native_generator.py`, `TSI_lokalna/tsi_general/tsi_full_text/native_generator.py`
+- `TSI/training/joint-core-2026-10-21/code/source_spans.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/source_spans.py`, `TSI_lokalna/tsi_native/source_spans.py`
+- `TSI/training/joint-core-2026-10-21/code/synchronized_dual.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/synchronized_dual.py`, `TSI_lokalna/tsi_native/synchronized_dual.py`
+- `TSI/training/joint-core-2026-10-21/code/write_variant_report.py` == `TSI_lokalna/tsi_native/write_variant_report.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/build_correction_curriculum.py` == `TSI_lokalna/tsi_native/build_correction_curriculum.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/definition_matrix_dual.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/definition_matrix_dual.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/joint_source.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/joint_source.py`, `TSI_lokalna/tsi_general/tsi_full_text/joint_source.py`, `TSI_lokalna/tsi_native/joint_source.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/native_generator.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/native_generator.py`, `TSI_lokalna/tsi_general/tsi_full_text/native_generator.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/rehearsed_joint.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/rehearsed_joint.py`, `TSI_lokalna/tsi_native/rehearsed_joint.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/source_spans.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/source_spans.py`, `TSI_lokalna/tsi_native/source_spans.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/synchronized_dual.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/synchronized_dual.py`, `TSI_lokalna/tsi_native/synchronized_dual.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/write_variant_report.py` == `TSI_lokalna/tsi_native/write_variant_report.py`
+- `TSI/training/open-dialogue-2026-10-21/curate_open_dialogue.py` == `TSI_lokalna/tsi_native/curate_open_dialogue.py`
+- `TSI/training/open-dialogue-2026-10-21/prepare_open_dialogue.py` == `TSI_lokalna/tsi_native/prepare_open_dialogue.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/build_correction_curriculum.py` == `TSI_lokalna/tsi_native/build_correction_curriculum.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/definition_matrix_dual.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/definition_matrix_dual.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/joint_core.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/joint_core.py`, `TSI_lokalna/tsi_native/joint_core.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/joint_source.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/joint_source.py`, `TSI_lokalna/tsi_general/tsi_full_text/joint_source.py`, `TSI_lokalna/tsi_native/joint_source.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/logic_frame_joint.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/logic_frame_joint.py`, `TSI_lokalna/tsi_native/logic_frame_joint.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/logic_operator_joint.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/logic_operator_joint.py`, `TSI_lokalna/tsi_native/logic_operator_joint.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/logic_student_joint.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/logic_student_joint.py`, `TSI_lokalna/tsi_native/logic_student_joint.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/math_context_joint.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/math_context_joint.py`, `TSI_lokalna/tsi_native/math_context_joint.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/math_student_joint.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/math_student_joint.py`, `TSI_lokalna/tsi_native/math_student_joint.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/native_generator.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/native_generator.py`, `TSI_lokalna/tsi_general/tsi_full_text/native_generator.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/rehearsed_joint.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/rehearsed_joint.py`, `TSI_lokalna/tsi_native/rehearsed_joint.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/source_learning_joint.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/source_learning_joint.py`, `TSI_lokalna/tsi_native/source_learning_joint.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/source_spans.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/source_spans.py`, `TSI_lokalna/tsi_native/source_spans.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/synchronized_dual.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/synchronized_dual.py`, `TSI_lokalna/tsi_native/synchronized_dual.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/write_variant_report.py` == `TSI_lokalna/tsi_native/write_variant_report.py`
+- `TSI/training/synchronized-core-2026-10-21/code/build_correction_curriculum.py` == `TSI_lokalna/tsi_native/build_correction_curriculum.py`
+- `TSI/training/synchronized-core-2026-10-21/code/joint_source.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/joint_source.py`, `TSI_lokalna/tsi_general/tsi_full_text/joint_source.py`, `TSI_lokalna/tsi_native/joint_source.py`
+- `TSI/training/synchronized-core-2026-10-21/code/native_generator.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/native_generator.py`, `TSI_lokalna/tsi_general/tsi_full_text/native_generator.py`
+- `TSI/training/synchronized-core-2026-10-21/code/source_spans.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/source_spans.py`, `TSI_lokalna/tsi_native/source_spans.py`
+- `TSI/training/synchronized-core-2026-10-21/code/write_variant_report.py` == `TSI_lokalna/tsi_native/write_variant_report.py`
+- `TSI/training/web_learning_loop/add_cache_checks.py` == `TSI_lokalna/tsi_native/add_cache_checks.py`
+- `TSI/training/web_learning_loop/aligned_source.py` == `TSI_lokalna/tsi_native/aligned_source.py`
+- `TSI/training/web_learning_loop/assess_open_dialogue.py` == `TSI_lokalna/tsi_native/assess_open_dialogue.py`
+- `TSI/training/web_learning_loop/audit_fresh.py` == `TSI_lokalna/tsi_native/audit_fresh.py`
+- `TSI/training/web_learning_loop/audit_short_answers.py` == `TSI_lokalna/tsi_native/audit_short_answers.py`
+- `TSI/training/web_learning_loop/build_correction_curriculum.py` == `TSI_lokalna/tsi_native/build_correction_curriculum.py`
+- `TSI/training/web_learning_loop/build_fresh_test.py` == `TSI_lokalna/tsi_native/build_fresh_test.py`
+- `TSI/training/web_learning_loop/build_full_text_test.py` == `TSI_lokalna/tsi_native/build_full_text_test.py`
+- `TSI/training/web_learning_loop/build_offline_dictionary.py` == `TSI_lokalna/tsi_native/build_offline_dictionary.py`
+- `TSI/training/web_learning_loop/bundle_load.py` == `TSI_lokalna/tsi_native/bundle_load.py`
+- `TSI/training/web_learning_loop/check_joint_packing.py` == `TSI_lokalna/tsi_native/check_joint_packing.py`
+- `TSI/training/web_learning_loop/check_readme_links.py` == `TSI_lokalna/tsi_native/check_readme_links.py`
+- `TSI/training/web_learning_loop/check_response_plateau.py` == `TSI_lokalna/tsi_native/check_response_plateau.py`
+- `TSI/training/web_learning_loop/check_source_context.py` == `TSI_lokalna/tsi_native/check_source_context.py`
+- `TSI/training/web_learning_loop/check_wave_order.py` == `TSI_lokalna/tsi_native/check_wave_order.py`
+- `TSI/training/web_learning_loop/compare_docs.py` == `TSI_lokalna/tsi_native/compare_docs.py`
+- `TSI/training/web_learning_loop/copy_head.py` == `TSI_lokalna/tsi_native/copy_head.py`
+- `TSI/training/web_learning_loop/copy_head_shift.py` == `TSI_lokalna/tsi_native/copy_head_shift.py`
+- `TSI/training/web_learning_loop/curate_open_dialogue.py` == `TSI_lokalna/tsi_native/curate_open_dialogue.py`
+- `TSI/training/web_learning_loop/definition_facts.py` == `TSI_lokalna/tsi_general/definition_facts.py`, `TSI_lokalna/tsi_native/definition_facts.py`
+- `TSI/training/web_learning_loop/definition_matrix_dual.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/definition_matrix_dual.py`
+- `TSI/training/web_learning_loop/dialogue_readout.py` == `TSI_lokalna/tsi_native/dialogue_readout.py`
+- `TSI/training/web_learning_loop/evaluate_full_baseline.py` == `TSI_lokalna/tsi_native/evaluate_full_baseline.py`
+- `TSI/training/web_learning_loop/evaluate_joint_fresh.py` == `TSI_lokalna/tsi_native/evaluate_joint_fresh.py`
+- `TSI/training/web_learning_loop/finalize_full_text.py` == `TSI_lokalna/tsi_native/finalize_full_text.py`
+- `TSI/training/web_learning_loop/finalize_unfrozen_h512.py` == `TSI_lokalna/tsi_native/finalize_unfrozen_h512.py`
+- `TSI/training/web_learning_loop/fix_manifest_bytes.py` == `TSI_lokalna/tsi_native/fix_manifest_bytes.py`
+- `TSI/training/web_learning_loop/full_text_source.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/full_text_source.py`, `TSI_lokalna/tsi_general/tsi_full_text/full_text_source.py`
+- `TSI/training/web_learning_loop/joint_core.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/joint_core.py`, `TSI_lokalna/tsi_native/joint_core.py`
+- `TSI/training/web_learning_loop/joint_source.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/joint_source.py`, `TSI_lokalna/tsi_general/tsi_full_text/joint_source.py`, `TSI_lokalna/tsi_native/joint_source.py`
+- `TSI/training/web_learning_loop/knowledge_service.py` == `TSI_lokalna/tsi_native/knowledge_service.py`
+- `TSI/training/web_learning_loop/learning_controller.py` == `TSI_lokalna/tsi_native/learning_controller.py`
+- `TSI/training/web_learning_loop/learning_versions.py` == `TSI_lokalna/tsi_native/learning_versions.py`
+- `TSI/training/web_learning_loop/logic_frame_joint.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/logic_frame_joint.py`, `TSI_lokalna/tsi_native/logic_frame_joint.py`
+- `TSI/training/web_learning_loop/logic_operator_joint.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/logic_operator_joint.py`, `TSI_lokalna/tsi_native/logic_operator_joint.py`
+- `TSI/training/web_learning_loop/logic_student_joint.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/logic_student_joint.py`, `TSI_lokalna/tsi_native/logic_student_joint.py`
+- `TSI/training/web_learning_loop/make_knowledge_v5.py` == `TSI_lokalna/tsi_native/make_knowledge_v5.py`
+- `TSI/training/web_learning_loop/make_knowledge_v6.py` == `TSI_lokalna/tsi_native/make_knowledge_v6.py`
+- `TSI/training/web_learning_loop/math_context_joint.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/math_context_joint.py`, `TSI_lokalna/tsi_native/math_context_joint.py`
+- `TSI/training/web_learning_loop/math_student_joint.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/math_student_joint.py`, `TSI_lokalna/tsi_native/math_student_joint.py`
+- `TSI/training/web_learning_loop/memory_guard.py` == `TSI_lokalna/tsi_native/memory_guard.py`
+- `TSI/training/web_learning_loop/native_generator.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/native_generator.py`, `TSI_lokalna/tsi_general/tsi_full_text/native_generator.py`
+- `TSI/training/web_learning_loop/note_run.py` == `TSI_lokalna/tsi_native/note_run.py`
+- `TSI/training/web_learning_loop/offline_dictionary.py` == `TSI_lokalna/tsi_native/offline_dictionary.py`
+- `TSI/training/web_learning_loop/package_web_learning.py` == `TSI_lokalna/tsi_native/package_web_learning.py`
+- `TSI/training/web_learning_loop/prepare_balanced_wave.py` == `TSI_lokalna/tsi_native/prepare_balanced_wave.py`
+- `TSI/training/web_learning_loop/prepare_full_baseline.py` == `TSI_lokalna/tsi_native/prepare_full_baseline.py`
+- `TSI/training/web_learning_loop/prepare_full_eval.py` == `TSI_lokalna/tsi_native/prepare_full_eval.py`
+- `TSI/training/web_learning_loop/prepare_full_test.py` == `TSI_lokalna/tsi_native/prepare_full_test.py`
+- `TSI/training/web_learning_loop/prepare_full_text.py` == `TSI_lokalna/tsi_native/prepare_full_text.py`
+- `TSI/training/web_learning_loop/prepare_open_dialogue.py` == `TSI_lokalna/tsi_native/prepare_open_dialogue.py`
+- `TSI/training/web_learning_loop/prepare_shift.py` == `TSI_lokalna/tsi_native/prepare_shift.py`
+- `TSI/training/web_learning_loop/probe_23233.py` == `TSI_lokalna/tsi_native/probe_23233.py`
+- `TSI/training/web_learning_loop/question_matrix_dual.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/question_matrix_dual.py`, `TSI_lokalna/tsi_native/question_matrix_dual.py`
+- `TSI/training/web_learning_loop/record_copy_v4.py` == `TSI_lokalna/tsi_native/record_copy_v4.py`
+- `TSI/training/web_learning_loop/record_diagnostic.py` == `TSI_lokalna/tsi_native/record_diagnostic.py`
+- `TSI/training/web_learning_loop/record_full_stop.py` == `TSI_lokalna/tsi_native/record_full_stop.py`
+- `TSI/training/web_learning_loop/record_gated_wave.py` == `TSI_lokalna/tsi_native/record_gated_wave.py`
+- `TSI/training/web_learning_loop/record_joint.py` == `TSI_lokalna/tsi_native/record_joint.py`
+- `TSI/training/web_learning_loop/record_shake.py` == `TSI_lokalna/tsi_native/record_shake.py`
+- `TSI/training/web_learning_loop/rehearsed_joint.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/rehearsed_joint.py`, `TSI_lokalna/tsi_native/rehearsed_joint.py`
+- `TSI/training/web_learning_loop/remove_duplicate_definition.py` == `TSI_lokalna/tsi_native/remove_duplicate_definition.py`
+- `TSI/training/web_learning_loop/report_unfrozen_h512_wave.py` == `TSI_lokalna/tsi_native/report_unfrozen_h512_wave.py`
+- `TSI/training/web_learning_loop/set_real_budget.py` == `TSI_lokalna/tsi_native/set_real_budget.py`
+- `TSI/training/web_learning_loop/snapshots/before-retry-ledger-20261022-202726/source_curriculum.py` == `TSI_lokalna/tsi_native/source_curriculum.py`
+- `TSI/training/web_learning_loop/snapshots/source-quality-20261022-192518/web_learning_loop.py` == `TSI_lokalna/tsi_native/web_learning_loop.py`
+- `TSI/training/web_learning_loop/source_context.py` == `TSI_lokalna/tsi_general/tsi_full_text/source_context.py`, `TSI_lokalna/tsi_native/source_context.py`
+- `TSI/training/web_learning_loop/source_learning_joint.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/source_learning_joint.py`, `TSI_lokalna/tsi_native/source_learning_joint.py`
+- `TSI/training/web_learning_loop/source_quality.py` == `TSI_lokalna/tsi_native/source_quality.py`
+- `TSI/training/web_learning_loop/source_spans.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/source_spans.py`, `TSI_lokalna/tsi_native/source_spans.py`
+- `TSI/training/web_learning_loop/summarize_copy_v4.py` == `TSI_lokalna/tsi_native/summarize_copy_v4.py`
+- `TSI/training/web_learning_loop/summarize_joint.py` == `TSI_lokalna/tsi_native/summarize_joint.py`
+- `TSI/training/web_learning_loop/summarize_wave_learning.py` == `TSI_lokalna/tsi_native/summarize_wave_learning.py`
+- `TSI/training/web_learning_loop/synchronized_dual.py` == `TSI_lokalna/app/tsi_shared/dual_task_runtime/synchronized_dual.py`, `TSI_lokalna/tsi_native/synchronized_dual.py`
+- `TSI/training/web_learning_loop/talk_to_tsi.py` == `TSI_lokalna/tsi_native/talk_to_tsi.py`
+- `TSI/training/web_learning_loop/train_response_peak.py` == `TSI_lokalna/tsi_native/train_response_peak.py`
+- `TSI/training/web_learning_loop/train_unfrozen_h512_wave.py` == `TSI_lokalna/tsi_native/train_unfrozen_h512_wave.py`
+- `TSI/training/web_learning_loop/use_full_package.py` == `TSI_lokalna/tsi_native/use_full_package.py`
+- `TSI/training/web_learning_loop/watch_curriculum_memory.py` == `TSI_lokalna/tsi_native/watch_curriculum_memory.py`
+- `TSI/training/web_learning_loop/web_learning_panel.py` == `TSI_lokalna/tsi_native/web_learning_panel.py`
+- `TSI/training/web_learning_loop/write_variant_report.py` == `TSI_lokalna/tsi_native/write_variant_report.py`
+- `TSI/training/workflow-2026-10-20/tsi_shared/adapters.py` == `TSI_lokalna/app/tsi_shared/adapters.py`, `TSI_lokalna/tsi_general/tsi_shared/adapters.py`
+- `TSI/training/workflow-2026-10-20/tsi_shared/roles.py` == `TSI_lokalna/app/tsi_shared/roles.py`, `TSI_lokalna/tsi_general/tsi_shared/roles.py`
+- `TSI/training/workflow-2026-10-20/tsi_shared/timdr_transformer.py` == `TSI_lokalna/app/code/tsi_universal/timdr_transformer.py`, `TSI_lokalna/app/tsi_shared/timdr_transformer.py`, `TSI_lokalna/tsi_general/timdr_transformer.py`, `TSI_lokalna/tsi_general/tsi_shared/timdr_transformer.py`
+- `TSI/training/workflow-2026-10-20/tsi_shared/workflow.py` == `TSI_lokalna/app/tsi_shared/workflow.py`, `TSI_lokalna/tsi_general/tsi_shared/workflow.py`
+- `TSI/truth_readout_service.py` == `TSI_lokalna/tsi_general/truth_readout_service.py`, `TSI_lokalna/tsi_native/truth_readout_service.py`
+- `TSI/truth_readout_toggle.py` == `TSI_lokalna/tsi_general/truth_readout_toggle.py`, `TSI_lokalna/tsi_native/truth_readout_toggle.py`
+- `TSI/tsi_shared/__init__.py` == `TSI_lokalna/app/tsi_shared/__init__.py`, `TSI_lokalna/tsi_general/tsi_shared/__init__.py`
+- `TSI/tsi_shared/__main__.py` == `TSI_lokalna/app/tsi_shared/__main__.py`, `TSI_lokalna/tsi_general/tsi_shared/__main__.py`
+- `TSI/tsi_shared/adapters.py` == `TSI_lokalna/app/tsi_shared/adapters.py`, `TSI_lokalna/tsi_general/tsi_shared/adapters.py`
+- `TSI/tsi_shared/core.py` == `TSI_lokalna/app/tsi_shared/core.py`, `TSI_lokalna/tsi_general/tsi_shared/core.py`
+- `TSI/tsi_shared/evidence.py` == `TSI_lokalna/tsi_general/tsi_shared/evidence.py`
+- `TSI/tsi_shared/evidence_model.py` == `TSI_lokalna/app/tsi_shared/evidence_model.py`, `TSI_lokalna/tsi_general/tsi_shared/evidence_model.py`
+- `TSI/tsi_shared/fused_native/__init__.py` == `TSI_lokalna/app/code/math_validator/filters/__init__.py`, `TSI_lokalna/app/tsi_shared/fused_native/__init__.py`, `TSI_lokalna/muz_module/muz/_vendor/__init__.py`, `TSI_lokalna/muz_module/muz/_vendor/ai_core/__init__.py`, `TSI_lokalna/muz_module/muz/_vendor/math_formalism/__init__.py`
+- `TSI/tsi_shared/fused_native/language.py` == `TSI_lokalna/app/code/tsi_core/language.py`, `TSI_lokalna/app/tsi_shared/fused_native/language.py`, `TSI_lokalna/tsi_general/tsi_shared/fused_native/language.py`
+- `TSI/tsi_shared/fused_native/network.py` == `TSI_lokalna/app/code/tsi_core/network.py`, `TSI_lokalna/app/tsi_shared/fused_native/network.py`, `TSI_lokalna/tsi_general/tsi_shared/fused_native/network.py`
+- `TSI/tsi_shared/fused_native/word_attention.py` == `TSI_lokalna/app/tsi_shared/fused_native/word_attention.py`, `TSI_lokalna/tsi_general/tsi_shared/fused_native/word_attention.py`
+- `TSI/tsi_shared/fused_native/word_context_expansion.py` == `TSI_lokalna/app/tsi_shared/fused_native/word_context_expansion.py`, `TSI_lokalna/tsi_general/tsi_shared/fused_native/word_context_expansion.py`
+- `TSI/tsi_shared/fused_native/word_language.py` == `TSI_lokalna/app/tsi_shared/fused_native/word_language.py`, `TSI_lokalna/tsi_general/tsi_shared/fused_native/word_language.py`
+- `TSI/tsi_shared/fused_native/word_lexical_attention.py` == `TSI_lokalna/app/tsi_shared/fused_native/word_lexical_attention.py`, `TSI_lokalna/tsi_general/tsi_shared/fused_native/word_lexical_attention.py`
+- `TSI/tsi_shared/goal_tools.py` == `TSI_lokalna/app/tsi_shared/goal_tools.py`, `TSI_lokalna/tsi_general/tsi_shared/goal_tools.py`
+- `TSI/tsi_shared/hardware.py` == `TSI_lokalna/app/tsi_shared/hardware.py`, `TSI_lokalna/tsi_general/tsi_shared/hardware.py`
+- `TSI/tsi_shared/matrix_schema.py` == `TSI_lokalna/app/tsi_shared/matrix_schema.py`, `TSI_lokalna/tsi_general/tsi_shared/matrix_schema.py`
+- `TSI/tsi_shared/pending_task.py` == `TSI_lokalna/tsi_general/tsi_shared/pending_task.py`
+- `TSI/tsi_shared/planner.py` == `TSI_lokalna/tsi_general/tsi_shared/planner.py`
+- `TSI/tsi_shared/request_math.py` == `TSI_lokalna/tsi_native/tsi_rebuild_20261028/request_math.py`
+- `TSI/tsi_shared/roles.py` == `TSI_lokalna/app/tsi_shared/roles.py`, `TSI_lokalna/tsi_general/tsi_shared/roles.py`
+- `TSI/tsi_shared/tasks.py` == `TSI_lokalna/tsi_general/tsi_shared/tasks.py`
+- `TSI/tsi_shared/timdr_transformer.py` == `TSI_lokalna/app/code/tsi_universal/timdr_transformer.py`, `TSI_lokalna/app/tsi_shared/timdr_transformer.py`, `TSI_lokalna/tsi_general/timdr_transformer.py`, `TSI_lokalna/tsi_general/tsi_shared/timdr_transformer.py`
+- `TSI/tsi_shared/unified.py` == `TSI_lokalna/app/tsi_shared/unified.py`, `TSI_lokalna/tsi_general/tsi_shared/unified.py`
+- `TSI/tsi_shared/workflow.py` == `TSI_lokalna/app/tsi_shared/workflow.py`, `TSI_lokalna/tsi_general/tsi_shared/workflow.py`
+- `TSI/tsi_shared/workflow_checks.py` == `TSI_lokalna/app/tsi_shared/workflow_checks.py`, `TSI_lokalna/tsi_general/tsi_shared/workflow_checks.py`
+- `TSI/vector_language.py` == `TSI_lokalna/app/code/tsi_universal/vector_language.py`, `TSI_lokalna/tsi_general/vector_language.py`
+- `TSI/working_conversation.py` == `TSI_lokalna/tsi_general/working_conversation.py`
+- `TSI/writing_rules.py` == `TSI_lokalna/app/code/tsi_universal/writing_rules.py`, `TSI_lokalna/tsi_general/writing_rules.py`
+
+## Different files sharing a basename
+
+- `TSI/answer_resolution.py` <> `TSI_lokalna/tsi_general/answer_resolution.py`
+- `TSI/artifacts/truth_readout/code/direct_decoder_runtime.py` <> `TSI_lokalna/tsi_native/direct_decoder_runtime.py`
+- `TSI/artifacts/truth_readout/code/fact_answer_rubric.py` <> `TSI_lokalna/tsi_native/fact_answer_rubric.py`
+- `TSI/artifacts/truth_readout/code/native_generator.py` <> `TSI_lokalna/app/tsi_shared/dual_task_runtime/native_generator.py`, `TSI_lokalna/tsi_general/tsi_full_text/native_generator.py`, `TSI_lokalna/tsi_native/native_generator.py`
+- `TSI/artifacts/truth_readout/code/research_model_runtime.py` <> `TSI_lokalna/tsi_native/research_model_runtime.py`
+- `TSI/artifacts/truth_readout/code/tsi_shared/local_tools.py` <> `TSI_lokalna/app/tsi_shared/local_tools.py`, `TSI_lokalna/tsi_general/tsi_shared/local_tools.py`
+- `TSI/assistant.py` <> `TSI_lokalna/app/code/tsi_universal/assistant.py`, `TSI_lokalna/tsi_general/assistant.py`
+- `TSI/case_frame_parser.py` <> `TSI_lokalna/app/code/tsi_universal/case_frame_parser.py`, `TSI_lokalna/tsi_general/case_frame_parser.py`
+- `TSI/context_memory.py` <> `TSI_lokalna/app/code/tsi_universal/context_memory.py`, `TSI_lokalna/tsi_general/context_memory.py`
+- `TSI/context_turns.py` <> `TSI_lokalna/tsi_general/context_turns.py`
+- `TSI/conversation_control.py` <> `TSI_lokalna/tsi_general/conversation_control.py`
+- `TSI/learned_conversation.py` <> `TSI_lokalna/app/code/tsi_universal/learned_conversation.py`, `TSI_lokalna/tsi_general/learned_conversation.py`
+- `TSI/math_request_tools.py` <> `TSI_lokalna/tsi_general/math_request_tools.py`
+- `TSI/meaning_solver.py` <> `TSI_lokalna/app/code/tsi_universal/meaning_solver.py`, `TSI_lokalna/tsi_general/meaning_solver.py`
+- `TSI/new_word_buffer.py` <> `TSI_lokalna/tsi_general/new_word_buffer.py`, `TSI_lokalna/tsi_native/new_word_buffer.py`
+- `TSI/sentence_composer.py` <> `TSI_lokalna/app/code/tsi_universal/sentence_composer.py`, `TSI_lokalna/tsi_general/sentence_composer.py`
+- `TSI/server.py` <> `TSI_lokalna/app/code/tsi_universal/server.py`, `TSI_lokalna/python/Lib/http/server.py`, `TSI_lokalna/python/Lib/site-packages/setuptools/tests/server.py`, `TSI_lokalna/python/Lib/xmlrpc/server.py`, `TSI_lokalna/tsi_general/server.py`
+- `TSI/signal_analysis.py` <> `TSI_lokalna/app/code/tsi_universal/signal_analysis.py`, `TSI_lokalna/tsi_general/signal_analysis.py`
+- `TSI/training/controlled-dialogue-2026-10-22/train_controlled_dialogue.py` <> `TSI_lokalna/tsi_native/train_controlled_dialogue.py`
+- `TSI/training/controlled-dialogue-2026-10-22/train_dialogue_readout.py` <> `TSI_lokalna/tsi_native/train_dialogue_readout.py`
+- `TSI/training/dual-core-error-correction-2026-10-21/calibrate_dual_router.py` <> `TSI_lokalna/tsi_native/calibrate_dual_router.py`
+- `TSI/training/dual-core-error-correction-2026-10-21/continue_error_corrector.py` <> `TSI_lokalna/tsi_native/continue_error_corrector.py`
+- `TSI/training/dual-core-error-correction-2026-10-21/full_text_source.py` <> `TSI_lokalna/app/tsi_shared/dual_task_runtime/full_text_source.py`, `TSI_lokalna/tsi_general/tsi_full_text/full_text_source.py`, `TSI_lokalna/tsi_native/full_text_source.py`
+- `TSI/training/dual-core-error-correction-2026-10-21/train_error_corrector.py` <> `TSI_lokalna/tsi_native/train_error_corrector.py`
+- `TSI/training/full-text-memory-2026-10-21/check_full_text.py` <> `TSI_lokalna/tsi_native/check_full_text.py`
+- `TSI/training/full-text-memory-2026-10-21/check_memory_isolation.py` <> `TSI_lokalna/tsi_native/check_memory_isolation.py`
+- `TSI/training/full-text-memory-2026-10-21/eval_response_peak.py` <> `TSI_lokalna/tsi_native/eval_response_peak.py`
+- `TSI/training/full-text-memory-2026-10-21/eval_source_balance.py` <> `TSI_lokalna/tsi_native/eval_source_balance.py`
+- `TSI/training/full-text-memory-2026-10-21/eval_unfrozen_h512_wave.py` <> `TSI_lokalna/tsi_native/eval_unfrozen_h512_wave.py`
+- `TSI/training/full-text-memory-2026-10-21/eval_wave_debias.py` <> `TSI_lokalna/tsi_native/eval_wave_debias.py`
+- `TSI/training/full-text-memory-2026-10-21/evaluate_full_text.py` <> `TSI_lokalna/tsi_native/evaluate_full_text.py`
+- `TSI/training/full-text-memory-2026-10-21/full_text_source.py` <> `TSI_lokalna/app/tsi_shared/dual_task_runtime/full_text_source.py`, `TSI_lokalna/tsi_general/tsi_full_text/full_text_source.py`, `TSI_lokalna/tsi_native/full_text_source.py`
+- `TSI/training/full-text-memory-2026-10-21/gated_wave_probe.py` <> `TSI_lokalna/tsi_native/gated_wave_probe.py`
+- `TSI/training/full-text-memory-2026-10-21/probe_empty_impulses.py` <> `TSI_lokalna/tsi_native/probe_empty_impulses.py`
+- `TSI/training/full-text-memory-2026-10-21/remove_s1_probe.py` <> `TSI_lokalna/tsi_native/remove_s1_probe.py`
+- `TSI/training/full-text-memory-2026-10-21/search_pulse_sequences.py` <> `TSI_lokalna/tsi_native/search_pulse_sequences.py`
+- `TSI/training/full-text-memory-2026-10-21/self_correct_probe.py` <> `TSI_lokalna/tsi_native/self_correct_probe.py`
+- `TSI/training/full-text-memory-2026-10-21/shake_probe.py` <> `TSI_lokalna/tsi_native/shake_probe.py`
+- `TSI/training/full-text-memory-2026-10-21/sweep_wave_response.py` <> `TSI_lokalna/tsi_native/sweep_wave_response.py`
+- `TSI/training/full-text-memory-2026-10-21/trace_memory_outputs.py` <> `TSI_lokalna/tsi_native/trace_memory_outputs.py`
+- `TSI/training/full-text-memory-2026-10-21/trace_token_writes.py` <> `TSI_lokalna/tsi_native/trace_token_writes.py`
+- `TSI/training/full-text-memory-2026-10-21/train_full_text.py` <> `TSI_lokalna/tsi_native/train_full_text.py`
+- `TSI/training/full-text-memory-2026-10-21/train_source_balance.py` <> `TSI_lokalna/tsi_native/train_source_balance.py`
+- `TSI/training/full-text-memory-2026-10-21/train_wave_debias.py` <> `TSI_lokalna/tsi_native/train_wave_debias.py`
+- `TSI/training/full-text-memory-2026-10-21/tsi-memory-output/context_memory.py` <> `TSI_lokalna/app/code/tsi_universal/context_memory.py`, `TSI_lokalna/tsi_general/context_memory.py`
+- `TSI/training/full-text-memory-2026-10-21/tsi-memory-output/dialogue_service.py` <> `TSI_lokalna/app/code/tsi_universal/dialogue_service.py`, `TSI_lokalna/tsi_general/dialogue_service.py`
+- `TSI/training/full-text-memory-2026-10-21/wave_232_probe.py` <> `TSI_lokalna/tsi_native/wave_232_probe.py`
+- `TSI/training/full-text-memory-2026-10-21/wave_search_balanced.py` <> `TSI_lokalna/tsi_native/wave_search_balanced.py`
+- `TSI/training/joint-core-2026-10-21/code/audit_final_source_variant.py` <> `TSI_lokalna/tsi_native/audit_final_source_variant.py`
+- `TSI/training/joint-core-2026-10-21/code/calibrate_final_router.py` <> `TSI_lokalna/tsi_native/calibrate_final_router.py`
+- `TSI/training/joint-core-2026-10-21/code/calibrate_sync_source_head.py` <> `TSI_lokalna/tsi_native/calibrate_sync_source_head.py`
+- `TSI/training/joint-core-2026-10-21/code/confirm_synchronized_variant.py` <> `TSI_lokalna/tsi_native/confirm_synchronized_variant.py`
+- `TSI/training/joint-core-2026-10-21/code/continue_error_corrector.py` <> `TSI_lokalna/tsi_native/continue_error_corrector.py`
+- `TSI/training/joint-core-2026-10-21/code/definition_matrix_dual.py` <> `TSI_lokalna/app/tsi_shared/dual_task_runtime/definition_matrix_dual.py`, `TSI_lokalna/tsi_native/definition_matrix_dual.py`
+- `TSI/training/joint-core-2026-10-21/code/evaluate_joint_history.py` <> `TSI_lokalna/tsi_native/evaluate_joint_history.py`
+- `TSI/training/joint-core-2026-10-21/code/full_text_source.py` <> `TSI_lokalna/app/tsi_shared/dual_task_runtime/full_text_source.py`, `TSI_lokalna/tsi_general/tsi_full_text/full_text_source.py`, `TSI_lokalna/tsi_native/full_text_source.py`
+- `TSI/training/joint-core-2026-10-21/code/joint_core.py` <> `TSI_lokalna/app/tsi_shared/dual_task_runtime/joint_core.py`, `TSI_lokalna/tsi_native/joint_core.py`
+- `TSI/training/joint-core-2026-10-21/code/probe_single_rollback.py` <> `TSI_lokalna/tsi_native/probe_single_rollback.py`
+- `TSI/training/joint-core-2026-10-21/code/question_matrix_dual.py` <> `TSI_lokalna/app/tsi_shared/dual_task_runtime/question_matrix_dual.py`, `TSI_lokalna/tsi_native/question_matrix_dual.py`
+- `TSI/training/joint-core-2026-10-21/code/train_definitions.py` <> `TSI_lokalna/tsi_native/train_definitions.py`
+- `TSI/training/joint-core-2026-10-21/code/train_error_corrector.py` <> `TSI_lokalna/tsi_native/train_error_corrector.py`
+- `TSI/training/joint-core-2026-10-21/code/train_pointer_matrix.py` <> `TSI_lokalna/tsi_native/train_pointer_matrix.py`
+- `TSI/training/joint-core-2026-10-21/code/train_question_matrix.py` <> `TSI_lokalna/tsi_native/train_question_matrix.py`
+- `TSI/training/joint-core-2026-10-21/code/train_source_feedback.py` <> `TSI_lokalna/tsi_native/train_source_feedback.py`
+- `TSI/training/joint-core-2026-10-21/code/train_synchronized_dual.py` <> `TSI_lokalna/tsi_native/train_synchronized_dual.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/audit_final_source_variant.py` <> `TSI_lokalna/tsi_native/audit_final_source_variant.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/calibrate_final_router.py` <> `TSI_lokalna/tsi_native/calibrate_final_router.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/calibrate_sync_source_head.py` <> `TSI_lokalna/tsi_native/calibrate_sync_source_head.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/confirm_synchronized_variant.py` <> `TSI_lokalna/tsi_native/confirm_synchronized_variant.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/continue_error_corrector.py` <> `TSI_lokalna/tsi_native/continue_error_corrector.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/evaluate_joint_history.py` <> `TSI_lokalna/tsi_native/evaluate_joint_history.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/evaluate_rehearsal_reference.py` <> `TSI_lokalna/tsi_native/evaluate_rehearsal_reference.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/finish_joint_rehearsal.py` <> `TSI_lokalna/tsi_native/finish_joint_rehearsal.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/full_text_source.py` <> `TSI_lokalna/app/tsi_shared/dual_task_runtime/full_text_source.py`, `TSI_lokalna/tsi_general/tsi_full_text/full_text_source.py`, `TSI_lokalna/tsi_native/full_text_source.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/joint_core.py` <> `TSI_lokalna/app/tsi_shared/dual_task_runtime/joint_core.py`, `TSI_lokalna/tsi_native/joint_core.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/probe_half_hint.py` <> `TSI_lokalna/tsi_native/probe_half_hint.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/probe_single_rollback.py` <> `TSI_lokalna/tsi_native/probe_single_rollback.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/question_matrix_dual.py` <> `TSI_lokalna/app/tsi_shared/dual_task_runtime/question_matrix_dual.py`, `TSI_lokalna/tsi_native/question_matrix_dual.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/smoke_rehearsal_archive.py` <> `TSI_lokalna/tsi_native/smoke_rehearsal_archive.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/train_definitions.py` <> `TSI_lokalna/tsi_native/train_definitions.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/train_error_corrector.py` <> `TSI_lokalna/tsi_native/train_error_corrector.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/train_joint_rehearsal.py` <> `TSI_lokalna/tsi_native/train_joint_rehearsal.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/train_pointer_matrix.py` <> `TSI_lokalna/tsi_native/train_pointer_matrix.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/train_question_matrix.py` <> `TSI_lokalna/tsi_native/train_question_matrix.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/train_source_feedback.py` <> `TSI_lokalna/tsi_native/train_source_feedback.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/train_synchronized_dual.py` <> `TSI_lokalna/tsi_native/train_synchronized_dual.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/verify_rehearsal_protection.py` <> `TSI_lokalna/tsi_native/verify_rehearsal_protection.py`
+- `TSI/training/open-dialogue-2026-10-21/evaluate_open_dialogue.py` <> `TSI_lokalna/tsi_native/evaluate_open_dialogue.py`
+- `TSI/training/open-dialogue-2026-10-21/train_open_dialogue.py` <> `TSI_lokalna/tsi_native/train_open_dialogue.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/audit_final_source_variant.py` <> `TSI_lokalna/tsi_native/audit_final_source_variant.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/calibrate_final_router.py` <> `TSI_lokalna/tsi_native/calibrate_final_router.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/calibrate_sync_source_head.py` <> `TSI_lokalna/tsi_native/calibrate_sync_source_head.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/confirm_synchronized_variant.py` <> `TSI_lokalna/tsi_native/confirm_synchronized_variant.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/continue_error_corrector.py` <> `TSI_lokalna/tsi_native/continue_error_corrector.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/evaluate_joint_history.py` <> `TSI_lokalna/tsi_native/evaluate_joint_history.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/evaluate_math_fresh.py` <> `TSI_lokalna/tsi_native/evaluate_math_fresh.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/evaluate_rehearsal_reference.py` <> `TSI_lokalna/tsi_native/evaluate_rehearsal_reference.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/finish_joint_rehearsal.py` <> `TSI_lokalna/tsi_native/finish_joint_rehearsal.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/full_text_source.py` <> `TSI_lokalna/app/tsi_shared/dual_task_runtime/full_text_source.py`, `TSI_lokalna/tsi_general/tsi_full_text/full_text_source.py`, `TSI_lokalna/tsi_native/full_text_source.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/package_solver_students.py` <> `TSI_lokalna/tsi_native/package_solver_students.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/probe_half_hint.py` <> `TSI_lokalna/tsi_native/probe_half_hint.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/probe_single_rollback.py` <> `TSI_lokalna/tsi_native/probe_single_rollback.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/question_matrix_dual.py` <> `TSI_lokalna/app/tsi_shared/dual_task_runtime/question_matrix_dual.py`, `TSI_lokalna/tsi_native/question_matrix_dual.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/smoke_rehearsal_archive.py` <> `TSI_lokalna/tsi_native/smoke_rehearsal_archive.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/train_definitions.py` <> `TSI_lokalna/tsi_native/train_definitions.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/train_error_corrector.py` <> `TSI_lokalna/tsi_native/train_error_corrector.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/train_joint_rehearsal.py` <> `TSI_lokalna/tsi_native/train_joint_rehearsal.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/train_logic_frame.py` <> `TSI_lokalna/tsi_native/train_logic_frame.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/train_logic_frame_v3.py` <> `TSI_lokalna/tsi_native/train_logic_frame_v3.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/train_logic_operator.py` <> `TSI_lokalna/tsi_native/train_logic_operator.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/train_logic_student.py` <> `TSI_lokalna/tsi_native/train_logic_student.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/train_math_context.py` <> `TSI_lokalna/tsi_native/train_math_context.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/train_math_student.py` <> `TSI_lokalna/tsi_native/train_math_student.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/train_pointer_matrix.py` <> `TSI_lokalna/tsi_native/train_pointer_matrix.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/train_question_matrix.py` <> `TSI_lokalna/tsi_native/train_question_matrix.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/train_source_feedback.py` <> `TSI_lokalna/tsi_native/train_source_feedback.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/train_source_learning.py` <> `TSI_lokalna/tsi_native/train_source_learning.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/train_synchronized_dual.py` <> `TSI_lokalna/tsi_native/train_synchronized_dual.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/verify_rehearsal_protection.py` <> `TSI_lokalna/tsi_native/verify_rehearsal_protection.py`
+- `TSI/training/synchronized-core-2026-10-21/code/audit_final_source_variant.py` <> `TSI_lokalna/tsi_native/audit_final_source_variant.py`
+- `TSI/training/synchronized-core-2026-10-21/code/calibrate_final_router.py` <> `TSI_lokalna/tsi_native/calibrate_final_router.py`
+- `TSI/training/synchronized-core-2026-10-21/code/calibrate_sync_source_head.py` <> `TSI_lokalna/tsi_native/calibrate_sync_source_head.py`
+- `TSI/training/synchronized-core-2026-10-21/code/confirm_synchronized_variant.py` <> `TSI_lokalna/tsi_native/confirm_synchronized_variant.py`
+- `TSI/training/synchronized-core-2026-10-21/code/continue_error_corrector.py` <> `TSI_lokalna/tsi_native/continue_error_corrector.py`
+- `TSI/training/synchronized-core-2026-10-21/code/full_text_source.py` <> `TSI_lokalna/app/tsi_shared/dual_task_runtime/full_text_source.py`, `TSI_lokalna/tsi_general/tsi_full_text/full_text_source.py`, `TSI_lokalna/tsi_native/full_text_source.py`
+- `TSI/training/synchronized-core-2026-10-21/code/question_matrix_dual.py` <> `TSI_lokalna/app/tsi_shared/dual_task_runtime/question_matrix_dual.py`, `TSI_lokalna/tsi_native/question_matrix_dual.py`
+- `TSI/training/synchronized-core-2026-10-21/code/synchronized_dual.py` <> `TSI_lokalna/app/tsi_shared/dual_task_runtime/synchronized_dual.py`, `TSI_lokalna/tsi_native/synchronized_dual.py`
+- `TSI/training/synchronized-core-2026-10-21/code/train_error_corrector.py` <> `TSI_lokalna/tsi_native/train_error_corrector.py`
+- `TSI/training/synchronized-core-2026-10-21/code/train_pointer_matrix.py` <> `TSI_lokalna/tsi_native/train_pointer_matrix.py`
+- `TSI/training/synchronized-core-2026-10-21/code/train_question_matrix.py` <> `TSI_lokalna/tsi_native/train_question_matrix.py`
+- `TSI/training/synchronized-core-2026-10-21/code/train_source_feedback.py` <> `TSI_lokalna/tsi_native/train_source_feedback.py`
+- `TSI/training/synchronized-core-2026-10-21/code/train_synchronized_dual.py` <> `TSI_lokalna/tsi_native/train_synchronized_dual.py`
+- `TSI/training/web_learning_loop/add_dictionary_help.py` <> `TSI_lokalna/tsi_native/add_dictionary_help.py`
+- `TSI/training/web_learning_loop/archive_controlled_dialogue.py` <> `TSI_lokalna/tsi_native/archive_controlled_dialogue.py`
+- `TSI/training/web_learning_loop/archive_open_dialogue.py` <> `TSI_lokalna/tsi_native/archive_open_dialogue.py`
+- `TSI/training/web_learning_loop/audit_bridge_scale.py` <> `TSI_lokalna/tsi_native/audit_bridge_scale.py`
+- `TSI/training/web_learning_loop/audit_final_source_variant.py` <> `TSI_lokalna/tsi_native/audit_final_source_variant.py`
+- `TSI/training/web_learning_loop/backups/cache-fix-20261023-002805/full_text_source.py` <> `TSI_lokalna/app/tsi_shared/dual_task_runtime/full_text_source.py`, `TSI_lokalna/tsi_general/tsi_full_text/full_text_source.py`, `TSI_lokalna/tsi_native/full_text_source.py`
+- `TSI/training/web_learning_loop/backups/reader-input-support-20261023-005504/question_matrix_dual.py` <> `TSI_lokalna/app/tsi_shared/dual_task_runtime/question_matrix_dual.py`, `TSI_lokalna/tsi_native/question_matrix_dual.py`
+- `TSI/training/web_learning_loop/build_data.py` <> `TSI_lokalna/tsi_native/build_data.py`
+- `TSI/training/web_learning_loop/calibrate_dual_router.py` <> `TSI_lokalna/tsi_native/calibrate_dual_router.py`
+- `TSI/training/web_learning_loop/calibrate_final_router.py` <> `TSI_lokalna/tsi_native/calibrate_final_router.py`
+- `TSI/training/web_learning_loop/calibrate_sync_source_head.py` <> `TSI_lokalna/tsi_native/calibrate_sync_source_head.py`
+- `TSI/training/web_learning_loop/check_definition_facts.py` <> `TSI_lokalna/tsi_native/check_definition_facts.py`
+- `TSI/training/web_learning_loop/check_full_text.py` <> `TSI_lokalna/tsi_native/check_full_text.py`
+- `TSI/training/web_learning_loop/check_knowledge_panel.py` <> `TSI_lokalna/tsi_native/check_knowledge_panel.py`
+- `TSI/training/web_learning_loop/check_knowledge_reader.py` <> `TSI_lokalna/tsi_native/check_knowledge_reader.py`
+- `TSI/training/web_learning_loop/check_knowledge_reader_v4.py` <> `TSI_lokalna/tsi_native/check_knowledge_reader_v4.py`
+- `TSI/training/web_learning_loop/check_logic_panel.py` <> `TSI_lokalna/tsi_native/check_logic_panel.py`
+- `TSI/training/web_learning_loop/check_memory_isolation.py` <> `TSI_lokalna/tsi_native/check_memory_isolation.py`
+- `TSI/training/web_learning_loop/confirm_synchronized_variant.py` <> `TSI_lokalna/tsi_native/confirm_synchronized_variant.py`
+- `TSI/training/web_learning_loop/continue_error_corrector.py` <> `TSI_lokalna/tsi_native/continue_error_corrector.py`
+- `TSI/training/web_learning_loop/deploy_logic_panel.py` <> `TSI_lokalna/tsi_native/deploy_logic_panel.py`
+- `TSI/training/web_learning_loop/deploy_training.py` <> `TSI_lokalna/tsi_native/deploy_training.py`
+- `TSI/training/web_learning_loop/diagnose_exposure.py` <> `TSI_lokalna/tsi_native/diagnose_exposure.py`
+- `TSI/training/web_learning_loop/eval_response_peak.py` <> `TSI_lokalna/tsi_native/eval_response_peak.py`
+- `TSI/training/web_learning_loop/eval_source_balance.py` <> `TSI_lokalna/tsi_native/eval_source_balance.py`
+- `TSI/training/web_learning_loop/eval_unfrozen_h512_wave.py` <> `TSI_lokalna/tsi_native/eval_unfrozen_h512_wave.py`
+- `TSI/training/web_learning_loop/eval_wave_debias.py` <> `TSI_lokalna/tsi_native/eval_wave_debias.py`
+- `TSI/training/web_learning_loop/evaluate_full_text.py` <> `TSI_lokalna/tsi_native/evaluate_full_text.py`
+- `TSI/training/web_learning_loop/evaluate_joint_history.py` <> `TSI_lokalna/tsi_native/evaluate_joint_history.py`
+- `TSI/training/web_learning_loop/evaluate_math_fresh.py` <> `TSI_lokalna/tsi_native/evaluate_math_fresh.py`
+- `TSI/training/web_learning_loop/evaluate_open_dialogue.py` <> `TSI_lokalna/tsi_native/evaluate_open_dialogue.py`
+- `TSI/training/web_learning_loop/evaluate_rehearsal_reference.py` <> `TSI_lokalna/tsi_native/evaluate_rehearsal_reference.py`
+- `TSI/training/web_learning_loop/finish_joint_rehearsal.py` <> `TSI_lokalna/tsi_native/finish_joint_rehearsal.py`
+- `TSI/training/web_learning_loop/gated_wave_probe.py` <> `TSI_lokalna/tsi_native/gated_wave_probe.py`
+- `TSI/training/web_learning_loop/learned_logic_service.py` <> `TSI_lokalna/tsi_general/learned_logic_service.py`, `TSI_lokalna/tsi_native/learned_logic_service.py`
+- `TSI/training/web_learning_loop/package_full_text.py` <> `TSI_lokalna/tsi_native/package_full_text.py`
+- `TSI/training/web_learning_loop/package_solver_students.py` <> `TSI_lokalna/tsi_native/package_solver_students.py`
+- `TSI/training/web_learning_loop/prepare_copy_v4.py` <> `TSI_lokalna/tsi_native/prepare_copy_v4.py`
+- `TSI/training/web_learning_loop/prepare_public_docs.py` <> `TSI_lokalna/tsi_native/prepare_public_docs.py`
+- `TSI/training/web_learning_loop/probe_dialogue_readout.py` <> `TSI_lokalna/tsi_native/probe_dialogue_readout.py`
+- `TSI/training/web_learning_loop/probe_empty_impulses.py` <> `TSI_lokalna/tsi_native/probe_empty_impulses.py`
+- `TSI/training/web_learning_loop/probe_half_hint.py` <> `TSI_lokalna/tsi_native/probe_half_hint.py`
+- `TSI/training/web_learning_loop/probe_single_rollback.py` <> `TSI_lokalna/tsi_native/probe_single_rollback.py`
+- `TSI/training/web_learning_loop/remove_s1_probe.py` <> `TSI_lokalna/tsi_native/remove_s1_probe.py`
+- `TSI/training/web_learning_loop/repro_active_memory.py` <> `TSI_lokalna/tsi_native/repro_active_memory.py`
+- `TSI/training/web_learning_loop/restart_logic_panel.py` <> `TSI_lokalna/tsi_native/restart_logic_panel.py`
+- `TSI/training/web_learning_loop/sample_copy.py` <> `TSI_lokalna/tsi_native/sample_copy.py`
+- `TSI/training/web_learning_loop/sample_copy_v3.py` <> `TSI_lokalna/tsi_native/sample_copy_v3.py`
+- `TSI/training/web_learning_loop/sample_dev.py` <> `TSI_lokalna/tsi_native/sample_dev.py`
+- `TSI/training/web_learning_loop/search_pulse_sequences.py` <> `TSI_lokalna/tsi_native/search_pulse_sequences.py`
+- `TSI/training/web_learning_loop/self_correct_probe.py` <> `TSI_lokalna/tsi_native/self_correct_probe.py`
+- `TSI/training/web_learning_loop/shake_probe.py` <> `TSI_lokalna/tsi_native/shake_probe.py`
+- `TSI/training/web_learning_loop/smoke_rehearsal_archive.py` <> `TSI_lokalna/tsi_native/smoke_rehearsal_archive.py`
+- `TSI/training/web_learning_loop/snapshots/before-retry-ledger-20261022-202726/web_learning_loop.py` <> `TSI_lokalna/tsi_native/web_learning_loop.py`
+- `TSI/training/web_learning_loop/snapshots/before-source-curriculum-v2-20261022-202157/web_learning_loop.py` <> `TSI_lokalna/tsi_native/web_learning_loop.py`
+- `TSI/training/web_learning_loop/snapshots/strict-memory-20261022-195509/web_learning_loop.py` <> `TSI_lokalna/tsi_native/web_learning_loop.py`
+- `TSI/training/web_learning_loop/source_curriculum.py` <> `TSI_lokalna/tsi_native/source_curriculum.py`
+- `TSI/training/web_learning_loop/stage_knowledge.py` <> `TSI_lokalna/tsi_native/stage_knowledge.py`
+- `TSI/training/web_learning_loop/stage_knowledge_memory.py` <> `TSI_lokalna/tsi_native/stage_knowledge_memory.py`
+- `TSI/training/web_learning_loop/stage_offline_integration.py` <> `TSI_lokalna/tsi_native/stage_offline_integration.py`
+- `TSI/training/web_learning_loop/sweep_wave_response.py` <> `TSI_lokalna/tsi_native/sweep_wave_response.py`
+- `TSI/training/web_learning_loop/trace_memory_outputs.py` <> `TSI_lokalna/tsi_native/trace_memory_outputs.py`
+- `TSI/training/web_learning_loop/trace_token_writes.py` <> `TSI_lokalna/tsi_native/trace_token_writes.py`
+- `TSI/training/web_learning_loop/train.py` <> `TSI_lokalna/muz_module/muz/mini_ai/train.py`, `TSI_lokalna/python/Lib/site-packages/transformers/commands/train.py`, `TSI_lokalna/tsi_native/train.py`, `TSI_lokalna/tsi_native/tsi_rebuild_20261028/train.py`
+- `TSI/training/web_learning_loop/train_association_questions.py` <> `TSI_lokalna/tsi_native/train_association_questions.py`
+- `TSI/training/web_learning_loop/train_controlled_dialogue.py` <> `TSI_lokalna/tsi_native/train_controlled_dialogue.py`
+- `TSI/training/web_learning_loop/train_copy.py` <> `TSI_lokalna/tsi_native/train_copy.py`
+- `TSI/training/web_learning_loop/train_copy_shift.py` <> `TSI_lokalna/tsi_native/train_copy_shift.py`
+- `TSI/training/web_learning_loop/train_definition_questions.py` <> `TSI_lokalna/tsi_native/train_definition_questions.py`
+- `TSI/training/web_learning_loop/train_definitions.py` <> `TSI_lokalna/tsi_native/train_definitions.py`
+- `TSI/training/web_learning_loop/train_dialogue_curriculum.py` <> `TSI_lokalna/tsi_native/train_dialogue_curriculum.py`
+- `TSI/training/web_learning_loop/train_dialogue_readout.py` <> `TSI_lokalna/tsi_native/train_dialogue_readout.py`
+- `TSI/training/web_learning_loop/train_error_corrector.py` <> `TSI_lokalna/tsi_native/train_error_corrector.py`
+- `TSI/training/web_learning_loop/train_full_text.py` <> `TSI_lokalna/tsi_native/train_full_text.py`
+- `TSI/training/web_learning_loop/train_joint.py` <> `TSI_lokalna/tsi_native/train_joint.py`
+- `TSI/training/web_learning_loop/train_joint_rehearsal.py` <> `TSI_lokalna/tsi_native/train_joint_rehearsal.py`
+- `TSI/training/web_learning_loop/train_knowledge_intent.py` <> `TSI_lokalna/tsi_native/train_knowledge_intent.py`
+- `TSI/training/web_learning_loop/train_knowledge_intent_v3.py` <> `TSI_lokalna/tsi_native/train_knowledge_intent_v3.py`
+- `TSI/training/web_learning_loop/train_knowledge_intent_v4.py` <> `TSI_lokalna/tsi_native/train_knowledge_intent_v4.py`
+- `TSI/training/web_learning_loop/train_knowledge_intent_v5.py` <> `TSI_lokalna/tsi_native/train_knowledge_intent_v5.py`
+- `TSI/training/web_learning_loop/train_knowledge_intent_v6.py` <> `TSI_lokalna/tsi_native/train_knowledge_intent_v6.py`
+- `TSI/training/web_learning_loop/train_logic_frame.py` <> `TSI_lokalna/tsi_native/train_logic_frame.py`
+- `TSI/training/web_learning_loop/train_logic_frame_v3.py` <> `TSI_lokalna/tsi_native/train_logic_frame_v3.py`
+- `TSI/training/web_learning_loop/train_logic_operator.py` <> `TSI_lokalna/tsi_native/train_logic_operator.py`
+- `TSI/training/web_learning_loop/train_logic_student.py` <> `TSI_lokalna/tsi_native/train_logic_student.py`
+- `TSI/training/web_learning_loop/train_math_context.py` <> `TSI_lokalna/tsi_native/train_math_context.py`
+- `TSI/training/web_learning_loop/train_math_student.py` <> `TSI_lokalna/tsi_native/train_math_student.py`
+- `TSI/training/web_learning_loop/train_open_dialogue.py` <> `TSI_lokalna/tsi_native/train_open_dialogue.py`
+- `TSI/training/web_learning_loop/train_pointer_matrix.py` <> `TSI_lokalna/tsi_native/train_pointer_matrix.py`
+- `TSI/training/web_learning_loop/train_question_matrix.py` <> `TSI_lokalna/tsi_native/train_question_matrix.py`
+- `TSI/training/web_learning_loop/train_repair_curriculum.py` <> `TSI_lokalna/tsi_native/train_repair_curriculum.py`
+- `TSI/training/web_learning_loop/train_source_alignment.py` <> `TSI_lokalna/tsi_native/train_source_alignment.py`
+- `TSI/training/web_learning_loop/train_source_balance.py` <> `TSI_lokalna/tsi_native/train_source_balance.py`
+- `TSI/training/web_learning_loop/train_source_feedback.py` <> `TSI_lokalna/tsi_native/train_source_feedback.py`
+- `TSI/training/web_learning_loop/train_source_learning.py` <> `TSI_lokalna/tsi_native/train_source_learning.py`
+- `TSI/training/web_learning_loop/train_synchronized_dual.py` <> `TSI_lokalna/tsi_native/train_synchronized_dual.py`
+- `TSI/training/web_learning_loop/train_wave_debias.py` <> `TSI_lokalna/tsi_native/train_wave_debias.py`
+- `TSI/training/web_learning_loop/unlock_probe.py` <> `TSI_lokalna/tsi_native/unlock_probe.py`
+- `TSI/training/web_learning_loop/verify_rehearsal_protection.py` <> `TSI_lokalna/tsi_native/verify_rehearsal_protection.py`
+- `TSI/training/web_learning_loop/wave_232_probe.py` <> `TSI_lokalna/tsi_native/wave_232_probe.py`
+- `TSI/training/web_learning_loop/wave_search.py` <> `TSI_lokalna/tsi_native/wave_search.py`
+- `TSI/training/web_learning_loop/wave_search_balanced.py` <> `TSI_lokalna/tsi_native/wave_search_balanced.py`
+- `TSI/training/web_learning_loop/web_learning_loop.py` <> `TSI_lokalna/tsi_native/web_learning_loop.py`
+- `TSI/training/workflow-2026-10-20/tsi_shared/__init__.py` <> `TSI_lokalna/app/code/math_validator/filters/__init__.py`, `TSI_lokalna/app/code/tsi_universal/modules/pypdf/__init__.py`, `TSI_lokalna/app/code/tsi_universal/modules/pypdf/_codecs/__init__.py`, `TSI_lokalna/app/code/tsi_universal/modules/pypdf/_crypt_providers/__init__.py`, `TSI_lokalna/app/code/tsi_universal/modules/pypdf/_text_extraction/__init__.py`
+- `TSI/training/workflow-2026-10-20/tsi_shared/__main__.py` <> `TSI_lokalna/app/tsi_shared/__main__.py`, `TSI_lokalna/muz_module/muz/__main__.py`, `TSI_lokalna/python/Lib/asyncio/__main__.py`, `TSI_lokalna/python/Lib/ensurepip/__main__.py`, `TSI_lokalna/python/Lib/idlelib/__main__.py`
+- `TSI/training/workflow-2026-10-20/tsi_shared/core.py` <> `TSI_lokalna/app/tsi_shared/core.py`, `TSI_lokalna/tsi_general/tsi_shared/core.py`
+- `TSI/training/workflow-2026-10-20/tsi_shared/evidence.py` <> `TSI_lokalna/app/tsi_shared/evidence.py`, `TSI_lokalna/tsi_general/tsi_shared/evidence.py`
+- `TSI/training/workflow-2026-10-20/tsi_shared/evidence_model.py` <> `TSI_lokalna/app/tsi_shared/evidence_model.py`, `TSI_lokalna/tsi_general/tsi_shared/evidence_model.py`
+- `TSI/training/workflow-2026-10-20/tsi_shared/workflow_checks.py` <> `TSI_lokalna/app/tsi_shared/workflow_checks.py`, `TSI_lokalna/tsi_general/tsi_shared/workflow_checks.py`
+- `TSI/tsi_shared/local_tools.py` <> `TSI_lokalna/app/tsi_shared/local_tools.py`, `TSI_lokalna/tsi_general/tsi_shared/local_tools.py`
+- `TSI/understanding.py` <> `TSI_lokalna/app/code/tsi_universal/understanding.py`, `TSI_lokalna/tsi_general/understanding.py`
+
+## Recovered modules without same-basename counterpart
+
+- `TSI/answer_roles.py`
+- `TSI/artifacts/truth_readout/code/dual_core.py`
+- `TSI/artifacts/truth_readout/code/tsi_shared/fused_native/word_vector_geometry_core.py`
+- `TSI/dialogue_intent.py`
+- `TSI/signal_field.py`
+- `TSI/training/dual-core-error-correction-2026-10-21/dual_core.py`
+- `TSI/training/dual-core-error-correction-2026-10-21/eval_dual_core.py`
+- `TSI/training/dual-core-error-correction-2026-10-21/test_core_synchronization.py`
+- `TSI/training/dual-core-error-correction-2026-10-21/train_dual_core.py`
+- `TSI/training/full-text-memory-2026-10-21/tsi-memory-output/check_http.py`
+- `TSI/training/full-text-memory-2026-10-21/tsi-memory-output/check_http_revisions.py`
+- `TSI/training/full-text-memory-2026-10-21/tsi-memory-output/check_memory.py`
+- `TSI/training/full-text-memory-2026-10-21/tsi-memory-output/prepare_http_revisions.py`
+- `TSI/training/joint-core-2026-10-21/code/dual_core.py`
+- `TSI/training/joint-core-2026-10-21/code/finish_joint_core.py`
+- `TSI/training/joint-core-2026-10-21/code/load_model.py`
+- `TSI/training/joint-core-2026-10-21/code/single_definition_core.py`
+- `TSI/training/joint-core-2026-10-21/code/test_core_synchronization.py`
+- `TSI/training/joint-core-2026-10-21/code/train_joint_core.py`
+- `TSI/training/joint-core-2026-10-21/code/verify_joint_core.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/dual_core.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/finish_joint_core.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/load_model.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/single_definition_core.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/test_core_synchronization.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/train_joint_core.py`
+- `TSI/training/joint-rehearsal-2026-10-21/code/verify_joint_core.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/dual_core.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/finish_joint_core.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/load_model.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/single_definition_core.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/test_core_synchronization.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/train_joint_core.py`
+- `TSI/training/solver-logic-students-2026-10-21/code/verify_joint_core.py`
+- `TSI/training/synchronized-core-2026-10-21/code/dual_core.py`
+- `TSI/training/synchronized-core-2026-10-21/code/load_model.py`
+- `TSI/training/synchronized-core-2026-10-21/code/test_core_synchronization.py`
+- `TSI/training/web_learning_loop/dual_core.py`
+- `TSI/training/web_learning_loop/eval_dual_core.py`
+- `TSI/training/web_learning_loop/finish_joint_core.py`
+- `TSI/training/web_learning_loop/single_definition_core.py`
+- `TSI/training/web_learning_loop/test_core_synchronization.py`
+- `TSI/training/web_learning_loop/train_dual_core.py`
+- `TSI/training/web_learning_loop/train_joint_core.py`
+- `TSI/training/web_learning_loop/verify_joint_core.py`
+- `TSI/training/workflow-2026-10-20/autonomy_check.py`
+- `TSI/training/workflow-2026-10-20/check_evidence.py`
+- `TSI/training/workflow-2026-10-20/check_internal_workflow.py`
+- `TSI/training/workflow-2026-10-20/integration_check.py`
+- `TSI/training/workflow-2026-10-20/multistep_check.py`
+- `TSI/training/workflow-2026-10-20/system-before-workflow.py`
+- `TSI/training/workflow-2026-10-20/system-with-workflow.py`
+- `TSI/training/workflow-2026-10-20/tests/test_core.py`
+- `TSI/training/workflow-2026-10-20/tests/test_workflow.py`
+- `TSI/tsi_shared/fused_native/word_vector_geometry_core.py`

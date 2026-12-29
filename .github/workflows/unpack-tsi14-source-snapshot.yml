@@ -1,0 +1,164 @@
+name: Unpack verified TSI 1.4 source snapshot
+
+on:
+  push:
+    branches:
+      - "recovery/tsi14-source-snapshot-2026-12-28"
+    paths:
+      - "recovered/tsi14_source_export.zip"
+      - ".github/workflows/unpack-tsi14-source-snapshot.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: recovery/tsi14-source-snapshot-2026-12-28
+      - name: Verify and extract source-only archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import ast, hashlib, json, pathlib, zipfile
+          archive = pathlib.Path("recovered/tsi14_source_export.zip")
+          root = pathlib.Path("recovered/tsi14_source_snapshot")
+          verify_hashes = archive.is_file()
+          if verify_hashes:
+              with zipfile.ZipFile(archive) as z:
+                  bad = z.testzip()
+                  if bad: raise SystemExit(f"ZIP CRC failure: {bad}")
+                  z.extractall(root)
+          elif root.is_dir():
+              print("Using previously extracted snapshot; Git checkout may normalize line endings, so original hashes are not re-applied.")
+          else:
+              raise SystemExit("Neither source ZIP nor extracted snapshot is present.")
+          manifest_path = root / "SOURCE_MANIFEST.json"
+          manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+          checked = 0
+          py = 0
+          for item in manifest["files"]:
+              p = root / item["path"]
+              if not p.is_file(): raise SystemExit(f"Missing exported source: {item['path']}")
+              data = p.read_bytes()
+              if verify_hashes and len(data) != item["bytes"]: raise SystemExit(f"Size mismatch: {item['path']}")
+              if verify_hashes and hashlib.sha256(data).hexdigest() != item["sha256"]: raise SystemExit(f"SHA256 mismatch: {item['path']}")
+              if p.suffix == ".py":
+                  ast.parse(data.decode("utf-8", errors="replace"), filename=str(p))
+                  py += 1
+              checked += 1
+          print(f"EXPORTED_FILES_VERIFIED={checked} PYTHON_SYNTAX_OK={py}")
+          (root / "README.md").write_text(
+              "# TSI 1.4 recovered source snapshot\n\n"
+              "This directory preserves source and documentation files selected from the six-volume archive after ZIP integrity verification. "
+              "It intentionally excludes model checkpoints, datasets, user/runtime databases, logs and binary dependencies. "
+              "The original archive remains preserved separately in the recovery repository. "
+              "No source files here are automatically deployed or used for training.\n",
+              encoding="utf-8")
+          PY
+      - name: Test restored core in both application package roots
+        shell: bash
+        run: |
+          set -euo pipefail
+          TESTS="recovered/tsi14_source_snapshot/TSI/training/workflow-2026-10-20/tests"
+          for APP_ROOT in TSI_lokalna/app TSI_lokalna/tsi_general; do
+            echo "=== TEST PACKAGE ROOT: $APP_ROOT ==="
+            PYTHONPATH="$PWD/$APP_ROOT" python - <<'PY'
+          from tsi_shared import MatrixCore
+          core = MatrixCore()
+          caps = core.capabilities()
+          assert caps["version"] == "0.6.0"
+          assert "math.linear" in caps["tasks"]
+          assert "math.goal" in caps["tasks"]
+          print("MATRIX_CORE_IMPORT_OK", caps["version"], sorted(caps["available"]))
+          PY
+            PYTHONPATH="$PWD/$APP_ROOT" python -m unittest discover -s "$TESTS" -p "test_*.py" -v
+          done
+
+      - name: Compare recovered source with current repository
+        shell: bash
+        run: |
+          python - <<'PY'
+          import collections, pathlib, subprocess
+          repo = pathlib.Path('.')
+          snap = repo / 'recovered/tsi14_source_snapshot'
+          source_root = snap / 'TSI'
+          blob_by_path = {}
+          existing = collections.defaultdict(list)
+          raw = subprocess.check_output(['git', 'ls-tree', '-r', 'HEAD'])
+          for line in raw.splitlines():
+              meta, raw_path = line.split(bytes([9]), 1)
+              mode, kind, sha = meta.decode().split()
+              path = raw_path.decode()
+              if kind != 'blob' or not path.endswith('.py'):
+                  continue
+              blob_by_path[path] = sha
+              if path.startswith('recovered/tsi14_source_snapshot/') or '/.venv/' in path or path.startswith('.git/'):
+                  continue
+              existing[pathlib.PurePosixPath(path).name].append((path, sha))
+          source_files = sorted(source_root.rglob('*.py'))
+          exact, divergent, missing, critical = [], [], [], []
+          focus = {'joint_core.py','dialogue_readout.py','learning_controller.py','memory_incubator.py','memory_incubator_service.py','dialogue_service.py','core.py','evidence.py','goal_tools.py','workflow.py','workflow_checks.py','self_correct_probe.py','adaptive_conversation_context.py'}
+          for src in source_files:
+              rel = src.relative_to(snap).as_posix()
+              git_path = 'recovered/tsi14_source_snapshot/' + rel
+              digest = blob_by_path.get(git_path)
+              if not digest:
+                  raise SystemExit('Missing Git blob for snapshot source: ' + git_path)
+              matches = existing.get(src.name, [])
+              same = [(p, h) for p, h in matches if h == digest]
+              if same:
+                  exact.append((rel, [p for p, _ in same]))
+              elif matches:
+                  divergent.append((rel, [p for p, _ in matches]))
+              else:
+                  missing.append(rel)
+              if src.name in focus:
+                  status = 'EXACT' if same else ('DIFFERENT' if matches else 'NEW')
+                  candidates = same if same else matches
+                  critical.append((rel, status, [p for p, _ in candidates]))
+          lines = [
+              '# TSI 1.4 recovered source vs AI-SI-TSI comparison',
+              '',
+              '- Read-only comparison. No experimental recovered module has been substituted into the active application.',
+              '- Comparison uses Git blob IDs and basename candidate matching; exact means byte-identical Git objects.',
+              f'- Recovered Python files: **{len(source_files)}**',
+              f'- Exact byte-identical matches in existing repository: **{len(exact)}**',
+              f'- Same basename but different content: **{len(divergent)}**',
+              f'- No same-basename candidate: **{len(missing)}**',
+              '', '## Critical module candidates', '',
+              '| Recovered path | Status | Existing candidates |', '|---|---|---|'
+          ]
+          for rel, status, candidates in sorted(critical):
+              shown = ', '.join(candidates[:8]) or '—'
+              lines.append(f'| `{rel}` | **{status}** | {shown} |')
+          lines += ['', '## Exact matches', '']
+          for rel, paths in exact[:400]:
+              lines.append(f'- `{rel}` == ' + ', '.join(f'`{p}`' for p in paths[:5]))
+          lines += ['', '## Different files sharing a basename', '']
+          for rel, paths in divergent[:400]:
+              lines.append(f'- `{rel}` <> ' + ', '.join(f'`{p}`' for p in paths[:5]))
+          lines += ['', '## Recovered modules without same-basename counterpart', '']
+          lines += [f'- `{p}`' for p in missing[:400]]
+          out = repo / 'recovered/TSI14_REPO_COMPARISON.md'
+          out.write_text(chr(10).join(lines) + chr(10), encoding='utf-8')
+          print(f'REPO_COMPARE recovered_py={len(source_files)} exact={len(exact)} divergent={len(divergent)} missing={len(missing)}')
+          PY
+      - name: Commit extracted source snapshot
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          rm -f recovered/tsi14_source_export.zip
+          git add -f recovered/tsi14_source_snapshot recovered/TSI14_REPO_COMPARISON.md
+          git commit -m "Extract and verify recovered TSI 1.4 source snapshot"
+          git push origin HEAD:recovery/tsi14-source-snapshot-2026-12-28
+
+# Trigger verification after refreshing the corrected source archive.
+
+# Re-run integration tests after guarding unavailable signal adapter metadata.

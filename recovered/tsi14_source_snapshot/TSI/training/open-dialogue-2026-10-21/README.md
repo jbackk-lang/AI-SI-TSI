@@ -1,0 +1,1 @@
+Trening własnego generatora TSI na oczyszczonych rozmowach. Wagi obu generatorów zmienione; model produkcyjny pozostaje niezmieniony. Licencja zewnętrznych rozmów: SOURCE_LICENSE. Pełne dane, kontrola jakości i raporty obok. Ocena swobodnej rozmowy wymaga czytania wypowiedzi, a nie tylko spadku NLL.

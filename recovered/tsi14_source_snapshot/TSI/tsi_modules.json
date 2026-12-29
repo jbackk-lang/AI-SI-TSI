@@ -1,0 +1,9 @@
+{
+  "math_manager": "integrated_math/code/manager",
+  "signal_root": ".",
+  "timdr_state_root": "../../universal-state-analyzer",
+  "timdr_character": "../../GIA-TIMDR/core/signal_character.py",
+  "timdr_chronoprocess": "../../TIMDR-Time-Formalism/timdr_time/__init__.py",
+  "timdr_bearing_features": "../../TIMDR-Industrial-Predict/bearing_health_trend.py",
+  "muz_root": "../../TSI-MUZ"
+}
