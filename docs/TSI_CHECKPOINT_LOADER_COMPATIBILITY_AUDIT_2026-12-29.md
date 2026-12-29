@@ -48,6 +48,22 @@ Skrypt treningowy zamraża parametry bazowego modelu joint-rehearsal, tworzy `Di
 
 Wniosek: brak dedykowanego, zweryfikowanego loadera oznacza blokadę wdrożenia. Przed ewentualnym odtworzeniem należy sprawdzić hash źródłowego checkpointu, odtworzyć bazę z dokładnie tego pliku, zbudować readout z zapisanych wymiarów i wykonać `load_state_dict(strict=True)`. Nie należy zgadywać bazowego pliku na podstawie podobnego formatu lub kształtów tensorów.
 
+## Powiązania potwierdzone hashami źródłowymi
+
+Pełny JSON metadanych z Belzi pozwala potwierdzić dwa konkretne połączenia:
+
+- `training/controlled-dialogue-2026-10-22/causal-readout-v1/candidate.pt` oraz `controlled-readout-v2/candidate.pt` zapisują `source_checkpoint_sha256 = f338994f474d19113f19ca9a8027e50ff2e20240aa83d3b9546cb0042b465b66`.
+- `artifacts/truth_readout/candidate.pt` zapisuje ten sam `source_checkpoint_sha256` i `parent_encoder_sha256`.
+- Hash ten jest równy SHA-256 `training/joint-rehearsal-2026-10-21/artifacts/model.pt` (format `tsi_rehearsed_joint_v1`, step 400).
+
+To jest mocne, bezpośrednie powiązanie provenance: oba causal readouty i truth-readout wskazują dokładnie na checkpoint joint-rehearsal step 400, a nie tylko na zgodne wymiary tensorów. Nadal nie dowodzi to jakości ani generalizacji tych rozszerzeń.
+
+Dodatkowe ostrzeżenia:
+
+- `training/full-text-memory-2026-10-21/full-text-v1/candidate.pt` nie ma w audycie pola `format`, mimo że zawiera 173 tensory. Nie przypisujemy mu automatycznie loadera `tsi_full_text_h512_v1`; wymaga osobnego sprawdzenia struktury i metadanych.
+- `training/open-dialogue-2026-10-21/run-v2/best.pt` i `candidate.pt` mają format `tsi_rehearsed_joint_v1`, ale różne SHA-256. Oba mają 375 tensorów; wspólny format i liczba tensorów nie czynią ich tym samym modelem ani nie rozstrzygają oceny eksperymentu.
+- `training/joint-core-2026-10-21/artifacts/joint.pt` jest bajtowo identyczny z `training/joint-rehearsal-2026-10-21/artifacts/rollback.pt` (ten sam SHA-256 `6360f8a9…`). Nie liczyć ich jako niezależnych wariantów.
+
 ## Decyzje bezpieczeństwa
 
 - Żaden checkpoint nie został uruchomiony ani załadowany w tym audycie.
