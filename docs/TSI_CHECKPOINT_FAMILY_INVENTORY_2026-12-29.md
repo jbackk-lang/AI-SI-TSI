@@ -39,7 +39,7 @@ Jeden plik `.safetensors` (497 793 896 B) został zahashowany, ale nie był dese
 
 Wśród 805 plików bez jawnego pola `format` jest 713 plików z drzewa `integrated_math`, 72 z `training`, 17 z `artifacts` i 3 z `backups`. Brak etykiety formatu nie oznacza automatycznie uszkodzenia: część plików to starsze lub wyspecjalizowane moduły, których rozpoznanie wymaga kodu konstrukcyjnego i manifestów.
 
-Pozostałe rozpoznane formaty (poza tabelą główną): `tsi_ternary_readout_direct_v1` (1), `tsi_dual_task_matrix_v3` (1), `tsi_matrix_consolidation_v1` (1) i `tsi_logic_operator_joint_v1` (1). Łącznie 15 nazw formatów.
+Pozostałe rozpoznane formaty (poza tabelą główną): `tsi_ternary_readout_direct_v1` (1), `tsi_unified_h512_matrix_v1` (1), `tsi_dual_task_matrix_v3` (1), `tsi_matrix_consolidation_v1` (1) i `tsi_logic_operator_joint_v1` (1). Łącznie 14 nazw formatów.
 
 ## 3. Najważniejsze rodziny
 
