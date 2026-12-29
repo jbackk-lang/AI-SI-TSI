@@ -6,9 +6,7 @@ To repozytorium udostępnia kod źródłowy TSI 1.4 oraz materiały do jego prze
 
 ## Wydanie 1.4
 
-<badge>Wydanie opublikowane</badge>
-
-Oficjalne wydanie: **TSI 1.4**, tag `tsi-1.4-2026-12-29`.
+Oficjalne wydanie **TSI 1.4** jest opublikowane pod tagiem `tsi-1.4-2026-12-29`.
 
 - [Strona wydania i pliki do pobrania](https://github.com/jbackk-lang/AI-SI-TSI/releases/tag/tsi-1.4-2026-12-29)
 - [Archiwum kodu źródłowego TSI-1.4-source.zip](https://github.com/jbackk-lang/AI-SI-TSI/releases/download/tsi-1.4-2026-12-29/TSI-1.4-source.zip)
