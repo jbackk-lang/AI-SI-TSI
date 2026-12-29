@@ -1,40 +1,43 @@
-# TSI — lokalny asystent do nauki i analizy
+# TSI 1.4
 
-**Wersja 1.3 · 13 listopada 2026 · Windows x64**
+**TSI — lokalny system asystujący do nauki, analizy i pracy z informacją.**
 
-TSI pomaga uczyć się, porządkować informacje i sprawdzać rozwiązania w rozmowie. Możesz podać dane zadania, dopytać o wzór albo poprawić wartość w kolejnej wiadomości.
+To repozytorium udostępnia kod źródłowy projektu TSI 1.4 oraz materiały potrzebne do jego przeglądu i dalszego rozwoju.
 
-## Co oferuje pełna wersja
+## Wydanie 1.4
 
-- **Matematyka.** Obliczaj całki, analizuj wybrane własności funkcji i sprawdzaj rozwiązania geometryczne krok po kroku.
-- **Rozmowa o zadaniu.** Przy obliczaniu pola trójkąta TSI może zapamiętać dwa boki, dopytać o kąt i użyć go w kolejnej odpowiedzi. W wersji 1.3 sprawdzono przykład 7 cm, 9 cm i 30° z wynikiem **15,75 cm²**.
-- **Wiedza i pamięć.** Korzystaj z lokalnego słownika, definicji i historii rozmowy. Dostępne funkcje zależą od rodzaju pytania i podanych danych.
+Publikacja pakietu TSI 1.4 jest przygotowywana. Pliki do pobrania zostaną udostępnione na stronie [Releases](https://github.com/jbackk-lang/AI-SI-TSI/releases) po zakończeniu wysyłania i sprawdzeniu wszystkich zasobów.
 
-## Demo i pełna wersja
+Do czasu zakończenia tej kontroli nie traktuj wydania jako opublikowanego ani zweryfikowanego.
 
-| Wydanie | Rozmiar | Jak uruchomić |
-|---|---:|---|
-| Demo 1.3 | ok. 2,0 KB | Pobierz [START.html](https://raw.githubusercontent.com/jbackk-lang/AI-SI-TSI/main/demo/1.3/START.html), zapisz plik i otwórz go w przeglądarce. |
-| Pełne 1.3 | ok. 4,55 GB | W lokalnym zestawie 1.3 otwórz `Pełne/TSI`. Skopiuj cały folder na lokalny dysk i uruchom `START.bat`. |
+## Co zawiera projekt
 
-Demo odtwarza trzy gotowe dialogi o definicji, całce i niepewności. Działa bez instalacji i bez serwera. Pełna paczka zawiera Pythona i modele. Panel otwiera się w przeglądarce, a serwer można zamknąć przez `ZATRZYMAJ.bat`. Podane rozmiary dotyczą plików w folderach wydania.
+- rdzeń TSI i moduły obliczeniowe;
+- obsługę rozmowy, kontekstu i pamięci;
+- mechanizm informacji zwrotnej oraz korekty odpowiedzi;
+- eksport zweryfikowanych korekt do danych przygotowywanych do treningu;
+- integrację agenta i przepływy zadań;
+- testy, raporty audytowe i materiały odtworzeniowe.
 
-## Informacja o dostępności pełnego kodu projektu
+## Korekta odpowiedzi i uczenie
 
-Ze względu na ograniczenia finansowe nie mam obecnie możliwości udostępnienia pełnego kodu źródłowego projektu TSI 1.4 w tym repozytorium.
+TSI może zapisać jawną korektę odpowiedzi i wykorzystać ją przy ponownym zadaniu tego samego, znormalizowanego pytania. Korekty są wersjonowane. Sam zapis korekty nie zmienia wag modelu.
 
-Projekt obejmuje rozbudowaną strukturę kodu, modułów, modeli, wag i pozostałych zasobów, których kompletna publikacja wymaga odpowiednich możliwości technicznych i finansowych. W obecnej sytuacji nie jestem w stanie zapewnić takiego transferu i utrzymania wszystkich plików.
+Dopuszczenie przykładu do danych treningowych wymaga osobnej weryfikacji, źródła dowodowego i kontroli konfliktów. Eksport danych nie uruchamia automatycznie treningu.
 
-Repozytorium będzie zatem udostępniać dostępne materiały, dokumentację, historię rozwoju, opisy architektury oraz wybrane elementy implementacji.
+## Instalacja i uruchomienie
 
-**Brak pełnego kodu w repozytorium nie oznacza, że projekt jest niekompletny lub że jego rozwój został zakończony.** Pełna wersja TSI 1.4 istnieje poza tym repozytorium, a jej udostępnienie pozostaje uzależnione od możliwości technicznych i finansowych.
+Repozytorium zawiera kod źródłowy, ale samo pobranie archiwum nie gwarantuje poprawnego uruchomienia na każdym komputerze. Przed uruchomieniem zapoznaj się z instrukcjami i zależnościami w odpowiednim katalogu projektu.
 
-Dziękuję wszystkim osobom zainteresowanym projektem za zrozumienie.
+Pełny test instalacyjny end-to-end na Windows pozostaje osobnym zadaniem. Testy CI nie zastępują testu aplikacji na docelowym komputerze.
 
-## Sprzęt i połączenie
+## Stan prac i przegląd kodu
 
-- **Windows x64** i przeglądarka z obsługą JavaScriptu. Uruchomienie i rozmowę testową sprawdzono na komputerze z **Intel Core i5-3470T**.
-- **8 GB RAM**, lokalny SSD i **co najmniej 6 GB wolnego miejsca** to zalecenie na start. Formalnego minimum RAM jeszcze nie zmierzono.
-- Podstawowe funkcje działają lokalnie. Wyszukiwanie online i zewnętrzne usługi wymagają internetu.
+- Główna gałąź importu: [import/tsi-lokalna-2026-12-28](https://github.com/jbackk-lang/AI-SI-TSI/tree/import/tsi-lokalna-2026-12-28).
+- [Pull request #1 — główny import TSI 1.4](https://github.com/jbackk-lang/AI-SI-TSI/pull/1) pozostaje otwarty do przeglądu.
+- [Pull request #2 — uzupełnienia i odzyskane komponenty](https://github.com/jbackk-lang/AI-SI-TSI/pull/2) pozostaje otwarty.
+- Zmiany nie są scalone z `main`. Nie należy zakładać, że kod przeszedł pełną walidację instalacyjną.
 
-[Archiwalny opis i wcześniejsze wydania](docs/README-przed-wersja-1.3.md)
+## Licencje i pochodzenie
+
+Przed ponownym wykorzystaniem kodu, modeli lub danych sprawdź licencje i informacje o pochodzeniu w odpowiednich katalogach. Licencje komponentów zewnętrznych mogą różnić się od licencji kodu TSI.
